@@ -91,16 +91,3 @@
 			"timeout": 8000
 			}
 },
-
-{
-	"command": "lava_test_shell",
-		"parameters": {
-		"testdef_repos": [
-				  {
-					  "git-repo": "http://git.linaro.org/qa/test-definitions.git",
-						  "testdef": "ubuntu/ltp.yaml"
-						  }
-				  ],
-			"timeout": 10800
-			}
-},
