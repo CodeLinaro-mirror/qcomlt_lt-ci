@@ -1,0 +1,23 @@
+metadata:
+  name: lt-qcom-plan-smoke
+  description: Smoke test plan
+  os: openembedded
+  devices:
+    - db410c
+  maintainer:
+    - nicolas.dechesne@linaro.org
+  format: Linaro Smoke Test Plan
+
+requirements:
+  - name:
+    tests:
+      automated:
+        - path: automated/linux/smoke/smoke.yaml
+          repository: https://git.linaro.org/qa/test-definitions.git
+          timeout: 1200
+        - path: automated/linux/usb-smoke/usb-smoke-test.yaml
+          repository: https://git.linaro.org/qa/test-definitions.git
+          timeout: 1200
+        - path: automated/linux/toolchain-smoke/toolchain-smoke.yaml
+          repository: https://git.linaro.org/qa/test-definitions.git
+          timeout: 1200
