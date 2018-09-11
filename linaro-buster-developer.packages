@@ -13,9 +13,9 @@ ii  base-files                        10.1                           arm64      
 ii  base-passwd                       3.5.45                         arm64        Debian base system master password and group files
 ii  bash                              4.4.18-3                       arm64        GNU Bourne Again SHell
 ii  bc                                1.07.1-2+b1                    arm64        GNU bc arbitrary precision calculator language
-ii  binutils                          2.30-21                        arm64        GNU assembler, linker and binary utilities
-ii  binutils-aarch64-linux-gnu        2.30-21                        arm64        GNU binary utilities, for aarch64-linux-gnu target
-ii  binutils-common:arm64             2.30-21                        arm64        Common files for the GNU assembler, linker and binary utilities
+ii  binutils                          2.30-22                        arm64        GNU assembler, linker and binary utilities
+ii  binutils-aarch64-linux-gnu        2.30-22                        arm64        GNU binary utilities, for aarch64-linux-gnu target
+ii  binutils-common:arm64             2.30-22                        arm64        Common files for the GNU assembler, linker and binary utilities
 ii  bluez                             5.49-4                         arm64        Bluetooth tools and daemons
 ii  bsdmainutils                      11.1.2+b1                      arm64        collection of more utilities from FreeBSD
 ii  bsdutils                          1:2.32-0.1                     arm64        basic utilities from 4.4BSD-Lite
@@ -134,7 +134,7 @@ ii  libavresample3:arm64              7:3.4.2-2+b2                   arm64      
 ii  libavutil55:arm64                 7:3.4.2-2+b2                   arm64        FFmpeg library with functions for simplifying programming - runtime files
 ii  libbabeltrace1:arm64              1.5.5-1                        arm64        Babeltrace conversion libraries
 ii  libbfb0                           0.24-5+b4                      arm64        bfb protocol library
-ii  libbinutils:arm64                 2.30-21                        arm64        GNU binary utilities (private shared library)
+ii  libbinutils:arm64                 2.30-22                        arm64        GNU binary utilities (private shared library)
 ii  libblkid1:arm64                   2.32-0.1                       arm64        block device ID library
 ii  libbluetooth3:arm64               5.49-4                         arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libbsd0:arm64                     0.9.1-1                        arm64        utility functions from BSD systems - shared library

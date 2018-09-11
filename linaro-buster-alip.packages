@@ -15,9 +15,9 @@ ii  base-files                                    10.1                          
 ii  base-passwd                                   3.5.45                                arm64        Debian base system master password and group files
 ii  bash                                          4.4.18-3                              arm64        GNU Bourne Again SHell
 ii  bc                                            1.07.1-2+b1                           arm64        GNU bc arbitrary precision calculator language
-ii  binutils                                      2.30-21                               arm64        GNU assembler, linker and binary utilities
-ii  binutils-aarch64-linux-gnu                    2.30-21                               arm64        GNU binary utilities, for aarch64-linux-gnu target
-ii  binutils-common:arm64                         2.30-21                               arm64        Common files for the GNU assembler, linker and binary utilities
+ii  binutils                                      2.30-22                               arm64        GNU assembler, linker and binary utilities
+ii  binutils-aarch64-linux-gnu                    2.30-22                               arm64        GNU binary utilities, for aarch64-linux-gnu target
+ii  binutils-common:arm64                         2.30-22                               arm64        Common files for the GNU assembler, linker and binary utilities
 ii  bluedevil                                     4:5.12.5-1                            arm64        KDE Bluetooth stack
 ii  bluez                                         5.49-4                                arm64        Bluetooth tools and daemons
 ii  bluez-obexd                                   5.49-4                                arm64        bluez obex daemon
@@ -169,7 +169,7 @@ ii  kinit                                         5.46.0-1                      
 ii  kio                                           5.46.0-1                              arm64        resource and network access abstraction
 ii  klibc-utils                                   2.0.4-11                              arm64        small utilities built with klibc for early boot
 ii  kmod                                          25-1                                  arm64        tools for managing Linux kernel modules
-ii  kmscube                                       0.0.0~git20170508-1+linaro1           arm64        Example KMS/GBM/EGL application
+ii  kmscube                                       0.0.0~git20180627-1~linaro1           arm64        Example KMS/GBM/EGL application
 ii  kpackagetool5                                 5.46.0-1                              arm64        command line kpackage tool
 ii  ktexteditor-data                              5.46.0-1                              all          provide advanced plain text editing services
 ii  kwayland-data                                 4:5.46.0-1                            all          Qt library wrapper for Wayland libraries - data files
@@ -217,7 +217,7 @@ ii  libayatana-appindicator3-1                    0.5.3-3                       
 ii  libayatana-ido3-0.4-0:arm64                   0.4.2-1                               arm64        Widgets and other objects used for Ayatana Indicators
 ii  libayatana-indicator3-7:arm64                 0.6.2-1                               arm64        panel indicator applet - shared library (GTK-3+ variant)
 ii  libbfb0                                       0.24-5+b4                             arm64        bfb protocol library
-ii  libbinutils:arm64                             2.30-21                               arm64        GNU binary utilities (private shared library)
+ii  libbinutils:arm64                             2.30-22                               arm64        GNU binary utilities (private shared library)
 ii  libblas3:arm64                                3.8.0-1                               arm64        Basic Linear Algebra Reference implementations, shared library
 ii  libblkid1:arm64                               2.32-0.1                              arm64        block device ID library
 ii  libblockdev-fs2:arm64                         2.16-2                                arm64        file system plugin for libblockdev
@@ -386,8 +386,8 @@ ii  libidn2-0:arm64                               2.0.4-1.1                     
 ii  libiec61883-0:arm64                           1.2.0-2                               arm64        partial implementation of IEC 61883 (shared lib)
 ii  libilmbase23:arm64                            2.2.1-2                               arm64        several utility libraries from ILM used by OpenEXR
 ii  libimobiledevice6:arm64                       1.2.1~git20180302.3a37a4e-1           arm64        Library for communicating with the iPhone and iPod Touch
-ii  libinput-bin                                  1.10.7-1                              arm64        input device management and event handling library - udev quirks
-ii  libinput10:arm64                              1.10.7-1                              arm64        input device management and event handling library - shared library
+ii  libinput-bin                                  1.11.1-1                              arm64        input device management and event handling library - udev quirks
+ii  libinput10:arm64                              1.11.1-1                              arm64        input device management and event handling library - shared library
 ii  libip4tc0:arm64                               1.6.2-1                               arm64        netfilter libip4tc library
 ii  libip6tc0:arm64                               1.6.2-1                               arm64        netfilter libip6tc library
 ii  libipc-system-simple-perl                     1.25-4                                all          Perl module to run commands simply, with detailed diagnostics
@@ -783,7 +783,7 @@ ii  libudev1:arm64                                238-5                         
 ii  libudisks2-0:arm64                            2.7.6-3                               arm64        GObject based library to access udisks2
 ii  libunistring2:arm64                           0.9.8-1                               arm64        Unicode string library for C
 ii  libupm0                                       0.8.0-1linarostretch1                 arm64        Sensor/Actuator repository for MRAA (runtime)
-ii  libupower-glib3:arm64                         0.99.7-2                              arm64        abstraction for power management - shared library
+ii  libupower-glib3:arm64                         0.99.8-1                              arm64        abstraction for power management - shared library
 ii  liburi-perl                                   1.74-1                                all          module to manipulate and access URI strings
 ii  libusb-1.0-0:arm64                            2:1.0.22-2                            arm64        userspace USB programming library
 ii  libusbmuxd4:arm64                             1.1.0~git20171206.c724e70f-0.1        arm64        USB multiplexor daemon for iPhone and iPod Touch devices - library
@@ -1062,7 +1062,7 @@ ii  ucf                                           3.0038                        
 ii  udev                                          238-5                                 arm64        /dev/ and hotplug management daemon
 ii  udisks2                                       2.7.6-3                               arm64        D-Bus service to access and manipulate storage devices
 ii  unzip                                         6.0-21                                arm64        De-archiver for .zip files
-ii  upower                                        0.99.7-2                              arm64        abstraction for power management
+ii  upower                                        0.99.8-1                              arm64        abstraction for power management
 ii  usb-modeswitch                                2.5.2+repack0-2                       arm64        mode switching tool for controlling "flip flop" USB devices
 ii  usb-modeswitch-data                           20170806-2                            all          mode switching data for usb-modeswitch
 ii  usbutils                                      1:007-4+b1                            arm64        Linux USB utilities
