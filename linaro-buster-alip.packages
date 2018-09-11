@@ -182,8 +182,8 @@ ii  less                                          487-0.1+b1                    
 ii  libaa1:arm64                                  1.4p5-44+b2                           arm64        ASCII art library
 ii  libacl1:arm64                                 2.2.52-3+b1                           arm64        Access control list shared library
 ii  libapparmor1:arm64                            2.12-4                                arm64        changehat AppArmor library
-ii  libappstream4:arm64                           0.12.0-3                              arm64        Library to access AppStream services
-ii  libappstreamqt2:arm64                         0.12.0-3                              arm64        Qt5 library to access AppStream services
+ii  libappstream4:arm64                           0.12.1-1                              arm64        Library to access AppStream services
+ii  libappstreamqt2:arm64                         0.12.1-1                              arm64        Qt5 library to access AppStream services
 ii  libapt-inst2.0:arm64                          1.6.1                                 arm64        deb package format runtime library
 ii  libapt-pkg5.0:arm64                           1.6.1                                 arm64        package management runtime library
 ii  libargon2-0:arm64                             0~20161029-2                          arm64        memory-hard hashing function - runtime library
@@ -288,7 +288,7 @@ ii  libdvdread4:arm64                             6.0.0-1                       
 ii  libdw1:arm64                                  0.170-0.4                             arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                                3.1-20180525-1                        arm64        BSD editline and history libraries
 ii  libeditorconfig0:arm64                        0.12.1-1.1                            arm64        coding style indenter across editors - library
-ii  libegl-mesa0:arm64                            18.1.2-1                              arm64        free implementation of the EGL API -- Mesa vendor library
+ii  libegl-mesa0:arm64                            18.1.2-1+linaro1                      arm64        free implementation of the EGL API -- Mesa vendor library
 ii  libegl1:arm64                                 1.0.0+git20180308-3                   arm64        Vendor neutral GL dispatch library -- EGL support
 ii  libelf1:arm64                                 0.170-0.4                             arm64        library to read and write ELF files
 ii  libepoxy0:arm64                               1.4.3-1                               arm64        OpenGL function pointer management library
@@ -323,7 +323,7 @@ ii  libfontconfig1:arm64                          2.13.0-5                      
 ii  libfontenc1:arm64                             1:1.1.3-1+b2                          arm64        X11 font encoding library
 ii  libfreetype6:arm64                            2.8.1-2                               arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                             0.19.7-2                              arm64        Free Implementation of the Unicode BiDi algorithm
-ii  libgbm1:arm64                                 18.1.2-1                              arm64        generic buffer management API -- runtime
+ii  libgbm1:arm64                                 18.1.2-1+linaro1                      arm64        generic buffer management API -- runtime
 ii  libgcc-7-dev:arm64                            7.3.0-23                              arm64        GCC support library (development files)
 ii  libgcc1:arm64                                 1:8.1.0-8                             arm64        GCC support library
 ii  libgck-1-0:arm64                              3.28.0-1                              arm64        Glib wrapper library for PKCS#11 - runtime
@@ -338,15 +338,15 @@ ii  libgfortran4:arm64                            7.3.0-23                      
 ii  libgif7:arm64                                 5.1.4-3                               arm64        library for GIF images (library)
 ii  libgit2-26:arm64                              0.26.0+dfsg.1-1.1+b2                  arm64        low-level Git library
 ii  libgl1:arm64                                  1.0.0+git20180308-3                   arm64        Vendor neutral GL dispatch library -- legacy GL support
-ii  libgl1-mesa-dri:arm64                         18.1.2-1                              arm64        free implementation of the OpenGL API -- DRI modules
-ii  libgl1-mesa-glx:arm64                         18.1.2-1                              arm64        transitional dummy package
-ii  libglapi-mesa:arm64                           18.1.2-1                              arm64        free implementation of the GL API -- shared library
+ii  libgl1-mesa-dri:arm64                         18.1.2-1+linaro1                      arm64        free implementation of the OpenGL API -- DRI modules
+ii  libgl1-mesa-glx:arm64                         18.1.2-1+linaro1                      arm64        transitional dummy package
+ii  libglapi-mesa:arm64                           18.1.2-1+linaro1                      arm64        free implementation of the GL API -- shared library
 ii  libgles2:arm64                                1.0.0+git20180308-3                   arm64        Vendor neutral GL dispatch library -- GLES support
 ii  libglew2.0:arm64                              2.0.0-6                               arm64        OpenGL Extension Wrangler - runtime environment
 ii  libglib2.0-0:arm64                            2.56.1-2                              arm64        GLib library of C routines
 ii  libglu1-mesa:arm64                            9.0.0-2.1                             arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                               1.0.0+git20180308-3                   arm64        Vendor neutral GL dispatch library
-ii  libglx-mesa0:arm64                            18.1.2-1                              arm64        free implementation of the OpenGL API -- GLX vendor library
+ii  libglx-mesa0:arm64                            18.1.2-1+linaro1                      arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                                 1.0.0+git20180308-3                   arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgme0:arm64                                 0.6.2-1                               arm64        Playback library for video game music files - shared library
 ii  libgmp10:arm64                                2:6.1.2+dfsg-3                        arm64        Multiprecision arithmetic library
@@ -812,7 +812,7 @@ ii  libwavpack1:arm64                             5.1.0-3                       
 ii  libwayland-client0:arm64                      1.15.0-2                              arm64        wayland compositor infrastructure - client library
 ii  libwayland-cursor0:arm64                      1.15.0-2                              arm64        wayland compositor infrastructure - cursor library
 ii  libwayland-egl1:arm64                         1.15.0-2                              arm64        wayland compositor infrastructure - EGL library
-ii  libwayland-egl1-mesa:arm64                    18.1.2-1                              arm64        transitional dummy package
+ii  libwayland-egl1-mesa:arm64                    18.1.2-1+linaro1                      arm64        transitional dummy package
 ii  libwayland-server0:arm64                      1.15.0-2                              arm64        wayland compositor infrastructure - server library
 ii  libweather-ion7                               4:5.12.5-1                            arm64        Plasma Workspace for KF5 library
 ii  libwebp6:arm64                                0.6.1-2                               arm64        Lossy compression of digital photographic images.
@@ -827,7 +827,7 @@ ii  libx11-6:arm64                                2:1.6.5-1                     
 ii  libx11-data                                   2:1.6.5-1                             all          X11 client-side library
 ii  libx11-xcb1:arm64                             2:1.6.5-1                             arm64        Xlib/XCB interface library
 ii  libx264-152:arm64                             2:0.152.2854+gite9a5903-2             arm64        x264 video coding library
-ii  libx265-160:arm64                             2.8-3                                 arm64        H.265/HEVC video stream encoder (shared library)
+ii  libx265-160:arm64                             2.8-4                                 arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                                 1:1.0.8-1+b2                          arm64        X11 authorisation library
 ii  libxaw7:arm64                                 2:1.0.13-1+b2                         arm64        X11 Athena Widget library
 ii  libxcb-composite0:arm64                       1.13-1                                arm64        X C Binding, composite extension
@@ -993,7 +993,7 @@ ii  python2-minimal                               2.7.15-3                      
 ii  python2.7                                     2.7.15-1                              arm64        Interactive high-level object-oriented language (version 2.7)
 ii  python2.7-minimal                             2.7.15-1                              arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                                       3.6.5-3                               arm64        interactive high-level object-oriented language (default python3 version)
-ii  python3-certifi                               2018.1.18-3                           all          root certificates for validating SSL certs and verifying TLS hosts (python3)
+ii  python3-certifi                               2018.4.16-1                           all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                               3.0.4-1                               all          universal character encoding detector for Python3
 ii  python3-idna                                  2.6-1                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                               3.6.5-3                               arm64        minimal subset of the Python language (default python3 version)
