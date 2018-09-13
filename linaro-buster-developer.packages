@@ -387,7 +387,7 @@ ii  libzvbi-common                    0.2.35-13                      all        
 ii  libzvbi0:arm64                    0.2.35-13                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal            1112.13                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.5                            all          Linux image base package
-ii  linux-image-4.14.0-qcomlt-arm64   4.14.53-00487-g1d9f9c9a67bf-38 arm64        Linux kernel, version 4.14.0-qcomlt-arm64
+ii  linux-image-4.14.0-qcomlt-arm64   4.14.69-00698-g0848e5631cd2-39 arm64        Linux kernel, version 4.14.0-qcomlt-arm64
 ii  linux-libc-dev:arm64              4.18.6-1                       arm64        Linux support headers for userspace development
 ii  lm-sensors                        1:3.4.0-4                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                             1:4.5-1.1                      arm64        system login tools
