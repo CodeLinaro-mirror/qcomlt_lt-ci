@@ -257,7 +257,7 @@ ii  libnm0:arm64                      1.12.2-3                       arm64      
 ii  libnpth0:arm64                    1.6-1                          arm64        replacement for GNU Pth using system threads
 ii  libnspr4:arm64                    2:4.19-3                       arm64        NetScape Portable Runtime Library
 ii  libnss3:arm64                     2:3.38-1                       arm64        Network Security Service libraries
-ii  libnuma1:arm64                    2.0.11-2.2                     arm64        Libraries for controlling NUMA policy
+ii  libnuma1:arm64                    2.0.12-1                       arm64        Libraries for controlling NUMA policy
 ii  libobexftp0                       0.24-5+b4                      arm64        object exchange file transfer library
 ii  libogg0:arm64                     1.3.2-1+b1                     arm64        Ogg bitstream library
 ii  libopenjp2-7:arm64                2.3.0-1                        arm64        JPEG 2000 image compression/decompression library
@@ -387,7 +387,7 @@ ii  libzvbi0:arm64                    0.2.35-13                      arm64      
 ii  linaro-overlay-minimal            1112.13                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.5                            all          Linux image base package
 ii  linux-image-4.14.0-qcomlt-arm64   4.14.53-00487-g1d9f9c9a67bf-38 arm64        Linux kernel, version 4.14.0-qcomlt-arm64
-ii  linux-libc-dev:arm64              4.17.17-1                      arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64              4.18.6-1                       arm64        Linux support headers for userspace development
 ii  lm-sensors                        1:3.4.0-4                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                             1:4.5-1.1                      arm64        system login tools
 ii  logrotate                         3.14.0-4                       arm64        Log rotation utility
