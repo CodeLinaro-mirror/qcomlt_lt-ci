@@ -96,7 +96,7 @@ ii  initramfs-tools                   0.132                          all        
 ii  initramfs-tools-core              0.132                          all          generic modular initramfs generator (core tools)
 ii  initscripts                       2.93-1                         arm64        scripts for initializing and shutting down the system
 ii  input-utils                       1.0-1.1+b1                     arm64        utilities for the input layer of the Linux kernel
-ii  insserv                           1.14.0-5.4+b1                  arm64        boot sequence organizer using LSB init.d script dependency information
+ii  insserv                           1.18.0-1                       arm64        boot sequence organizer using LSB init.d script dependency information
 ii  iotop                             0.6-24-g733f3f8-1              arm64        simple top-like I/O monitor
 ii  iperf                             2.0.12+dfsg1-2                 arm64        Internet Protocol bandwidth measuring tool
 ii  iproute2                          4.18.0-2                       arm64        networking and traffic control tools
@@ -145,7 +145,7 @@ ii  libc6:arm64                       2.28-2                         arm64      
 ii  libc6-dbg:arm64                   2.28-2                         arm64        GNU C Library: detached debugging symbols
 ii  libc6-dev:arm64                   2.28-2                         arm64        GNU C Library: Development Libraries and Header Files
 ii  libcairo2:arm64                   1.16.0-1                       arm64        Cairo 2D vector graphics library
-ii  libcap-ng0:arm64                  0.7.9-1                        arm64        An alternate POSIX capabilities library
+ii  libcap-ng0:arm64                  0.7.9-1+b1                     arm64        An alternate POSIX capabilities library
 ii  libcap2:arm64                     1:2.25-1.2                     arm64        POSIX 1003.1e capabilities (library)
 ii  libcap2-bin                       1:2.25-1.2                     arm64        POSIX 1003.1e capabilities (utilities)
 ii  libcc1-0:arm64                    8.2.0-12                       arm64        GCC cc1 plugin for GDB
@@ -167,7 +167,7 @@ ii  libdpkg-perl                      1.19.2                         all        
 ii  libdrm-common                     2.4.95-1                       all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                     2.4.95-1                       arm64        Userspace interface to kernel DRM services -- runtime
 ii  libdw1:arm64                      0.170-0.5                      arm64        library that provides access to the DWARF debug information
-ii  libedit2:arm64                    3.1-20180525-1                 arm64        BSD editline and history libraries
+ii  libedit2:arm64                    3.1-20181209-1                 arm64        BSD editline and history libraries
 ii  libelf1:arm64                     0.170-0.5                      arm64        library to read and write ELF files
 ii  liberror-perl                     0.17027-1                      all          Perl module for error/exception handling in an OO-ish way
 ii  libestr0:arm64                    0.1.10-2.1                     arm64        Helper functions for handling strings (lib)
@@ -256,7 +256,7 @@ ii  libnl-route-3-200:arm64           3.4.0-1                        arm64      
 ii  libnm0:arm64                      1.14.4-4                       arm64        GObject-based client library for NetworkManager
 ii  libnpth0:arm64                    1.6-1                          arm64        replacement for GNU Pth using system threads
 ii  libnspr4:arm64                    2:4.20-1                       arm64        NetScape Portable Runtime Library
-ii  libnss3:arm64                     2:3.40-1                       arm64        Network Security Service libraries
+ii  libnss3:arm64                     2:3.41-1                       arm64        Network Security Service libraries
 ii  libnuma1:arm64                    2.0.12-1                       arm64        Libraries for controlling NUMA policy
 ii  libogg0:arm64                     1.3.2-1+b1                     arm64        Ogg bitstream library
 ii  libopenjp2-7:arm64                2.3.0-1.1                      arm64        JPEG 2000 image compression/decompression library
@@ -277,7 +277,7 @@ ii  libpcre2-8-0:arm64                10.32-3                        arm64      
 ii  libpcre3:arm64                    2:8.39-11                      arm64        Old Perl 5 Compatible Regular Expression Library - runtime files
 ii  libpcsclite1:arm64                1.8.24-1                       arm64        Middleware to access a smart card using PC/SC (library)
 ii  libperl5.28:arm64                 5.28.1-3                       arm64        shared Perl library
-ii  libpixman-1-0:arm64               0.34.0-2                       arm64        pixel-manipulation library for X and cairo
+ii  libpixman-1-0:arm64               0.36.0-1                       arm64        pixel-manipulation library for X and cairo
 ii  libpng16-16:arm64                 1.6.34-2                       arm64        PNG library - runtime (version 1.6)
 ii  libpolkit-agent-1-0:arm64         0.105-23                       arm64        PolicyKit Authentication Agent API
 ii  libpolkit-backend-1-0:arm64       0.105-23                       arm64        PolicyKit backend API
@@ -292,9 +292,7 @@ ii  libpython2-stdlib:arm64           2.7.15-3                       arm64      
 ii  libpython2.7:arm64                2.7.15-5                       arm64        Shared Python runtime library (version 2.7)
 ii  libpython2.7-minimal:arm64        2.7.15-5                       arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64         2.7.15-5                       arm64        Interactive high-level object-oriented language (standard library, version 2.7)
-ii  libpython3-stdlib:arm64           3.6.7-1                        arm64        interactive high-level object-oriented language (default python3 version)
-ii  libpython3.6-minimal:arm64        3.6.8~rc1-1                    arm64        Minimal subset of the Python language (version 3.6)
-ii  libpython3.6-stdlib:arm64         3.6.8~rc1-1                    arm64        Interactive high-level object-oriented language (standard library, version 3.6)
+ii  libpython3-stdlib:arm64           3.7.1-2                        arm64        interactive high-level object-oriented language (default python3 version)
 ii  libpython3.7:arm64                3.7.2~rc1-1                    arm64        Shared Python runtime library (version 3.7)
 ii  libpython3.7-minimal:arm64        3.7.2~rc1-1                    arm64        Minimal subset of the Python language (version 3.7)
 ii  libpython3.7-stdlib:arm64         3.7.2~rc1-1                    arm64        Interactive high-level object-oriented language (standard library, version 3.7)
@@ -331,7 +329,7 @@ ii  libstdc++6:arm64                  8.2.0-12                       arm64      
 ii  libswresample3:arm64              7:4.0.3-1                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd0:arm64                 239-15                         arm64        systemd utility library
 ii  libtasn1-6:arm64                  4.13-3                         arm64        Manage ASN.1 structures (runtime)
-ii  libtdb1:arm64                     1.3.16-2                       arm64        Trivial Database - shared library
+ii  libtdb1:arm64                     1.3.16-2+b1                    arm64        Trivial Database - shared library
 ii  libteamdctl0:arm64                1.27-1                         arm64        library for communication with `teamd` process
 ii  libtext-charwidth-perl            0.04-7.1+b1                    arm64        get display widths of characters on the terminal
 ii  libtext-iconv-perl                1.7-5+b6                       arm64        converts between character sets in Perl
@@ -438,17 +436,17 @@ ii  python2                           2.7.15-3                       arm64      
 ii  python2-minimal                   2.7.15-3                       arm64        minimal subset of the Python2 language
 ii  python2.7                         2.7.15-5                       arm64        Interactive high-level object-oriented language (version 2.7)
 ii  python2.7-minimal                 2.7.15-5                       arm64        Minimal subset of the Python language (version 2.7)
-ii  python3                           3.6.7-1                        arm64        interactive high-level object-oriented language (default python3 version)
+ii  python3                           3.7.1-2                        arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-certifi                   2018.8.24-1                    all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                   3.0.4-1                        all          universal character encoding detector for Python3
 ii  python3-idna                      2.6-1                          all          Python IDNA2008 (RFC 5891) handling (Python 3)
-ii  python3-minimal                   3.6.7-1                        arm64        minimal subset of the Python language (default python3 version)
+ii  python3-minimal                   3.7.1-2                        arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources             40.6.2-1                       all          Package Discovery and Resource Access using pkg_resources
 ii  python3-requests                  2.20.0-2                       all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.12.0-1                       all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.24-1                         all          HTTP library with thread-safe connection pooling for Python3
-ii  python3.6                         3.6.8~rc1-1                    arm64        Interactive high-level object-oriented language (version 3.6)
-ii  python3.6-minimal                 3.6.8~rc1-1                    arm64        Minimal subset of the Python language (version 3.6)
+ii  python3.7                         3.7.2~rc1-1                    arm64        Interactive high-level object-oriented language (version 3.7)
+ii  python3.7-minimal                 3.7.2~rc1-1                    arm64        Minimal subset of the Python language (version 3.7)
 ii  qrtr                              0.3+1ga1694a1c938f-1           arm64        QRTR applications
 ii  read-edid                         3.0.2-1+b1                     arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                   7.0-5                          all          GNU readline and history libraries, common files
