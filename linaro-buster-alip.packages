@@ -414,8 +414,8 @@ ii  libkf5auth-data                               5.51.0-1                      
 ii  libkf5auth5:arm64                             5.51.0-1                              arm64        Abstraction to system policy and authentication features
 ii  libkf5baloo5                                  5.51.0-1                              arm64        framework for searching and managing metadata core lib.
 ii  libkf5balooengine5                            5.51.0-1                              arm64        framework for searching and managing metadata plugins
-ii  libkf5bluezqt-data                            5.51.0-1                              all          data files for bluez-qt
-ii  libkf5bluezqt6:arm64                          5.51.0-1                              arm64        Qt wrapper for bluez
+ii  libkf5bluezqt-data                            5.54.0-1                              all          data files for bluez-qt
+ii  libkf5bluezqt6:arm64                          5.54.0-1                              arm64        Qt wrapper for bluez
 ii  libkf5bookmarks-data                          5.51.0-1                              all          Qt library with support for bookmarks and the XBEL format.
 ii  libkf5bookmarks5:arm64                        5.51.0-1                              arm64        Qt library with support for bookmarks and the XBEL format.
 ii  libkf5calendarevents5:arm64                   5.51.0-2                              arm64        provides integration of QML and KDE frameworks -- calendarevents
@@ -444,8 +444,8 @@ ii  libkf5globalaccel-data                        5.51.0-1                      
 ii  libkf5globalaccel5:arm64                      5.51.0-1                              arm64        Configurable global shortcut support.
 ii  libkf5globalaccelprivate5:arm64               5.51.0-1                              arm64        Configurable global shortcut support - private runtime library
 ii  libkf5guiaddons5:arm64                        5.51.0-1                              arm64        additional addons for QtGui
-ii  libkf5holidays-data                           1:5.51.0-1                            all          holidays calculation library
-ii  libkf5holidays5:arm64                         1:5.51.0-1                            arm64        holidays calculation library
+ii  libkf5holidays-data                           1:5.54.0-1                            all          holidays calculation library
+ii  libkf5holidays5:arm64                         1:5.54.0-1                            arm64        holidays calculation library
 ii  libkf5i18n-data                               5.51.0-1                              all          Advanced internationalization framework.
 ii  libkf5i18n5:arm64                             5.51.0-1                              arm64        Advanced internationalization framework.
 ii  libkf5iconthemes-data                         5.51.0-1                              all          Support for icon themes.
@@ -471,8 +471,8 @@ ii  libkf5kiogui5:arm64                           5.51.0-1                      
 ii  libkf5kiontlm5:arm64                          5.51.0-1                              arm64        resource and network access abstraction (KIO NTLM library)
 ii  libkf5kiowidgets5:arm64                       5.51.0-1                              arm64        resource and network access abstraction (KIO widgets library)
 ii  libkf5kirigami2-5                             5.51.0-1                              arm64        set of QtQuick components targeted for mobile use
-ii  libkf5modemmanagerqt6:arm64                   5.51.0-1                              arm64        Qt wrapper library for ModemManager
-ii  libkf5networkmanagerqt6                       5.51.0-1                              arm64        Qt wrapper for NetworkManager - library
+ii  libkf5modemmanagerqt6:arm64                   5.54.0-1                              arm64        Qt wrapper library for ModemManager
+ii  libkf5networkmanagerqt6                       5.54.0-1                              arm64        Qt wrapper for NetworkManager - library
 ii  libkf5newstuff-data                           5.51.0-1                              all          Support for downloading application assets from the network.
 ii  libkf5newstuff5:arm64                         5.51.0-1                              arm64        Support for downloading application assets from the network.
 ii  libkf5newstuffcore5:arm64                     5.51.0-1                              arm64        Support for downloading application assets from the network.
@@ -997,12 +997,12 @@ ii  python3-yaml                                  3.13-2                        
 ii  python3.7                                     3.7.2-1                               arm64        Interactive high-level object-oriented language (version 3.7)
 ii  python3.7-minimal                             3.7.2-1                               arm64        Minimal subset of the Python language (version 3.7)
 ii  qdbus-qt5                                     5.11.3-4                              arm64        Qt 5 D-Bus tool
-ii  qml-module-org-kde-bluezqt:arm64              5.51.0-1                              arm64        QML wrapper for bluez
+ii  qml-module-org-kde-bluezqt:arm64              5.54.0-1                              arm64        QML wrapper for bluez
 ii  qml-module-org-kde-draganddrop:arm64          5.51.0-2                              arm64        provides integration of QML and KDE frameworks - draganddrop
 ii  qml-module-org-kde-kcm:arm64                  5.51.0-2                              arm64        provides integration of QML and KDE Frameworks - kcm
 ii  qml-module-org-kde-kconfig:arm64              5.51.0-2                              arm64        provides integration of QML and KDE Frameworks - kconfig
 ii  qml-module-org-kde-kcoreaddons:arm64          5.51.0-2                              arm64        provides integration of QML and KDE frameworks - kcoreaddons
-ii  qml-module-org-kde-kholidays:arm64            1:5.51.0-1                            arm64        holidays calculation library - qml files
+ii  qml-module-org-kde-kholidays:arm64            1:5.54.0-1                            arm64        holidays calculation library - qml files
 ii  qml-module-org-kde-kio:arm64                  5.51.0-2                              arm64        provides integration of QML and KDE Frameworks - kio
 ii  qml-module-org-kde-kirigami2                  5.51.0-1                              arm64        set of QtQuick components targeted for mobile use
 ii  qml-module-org-kde-kquickcontrols:arm64       5.51.0-2                              arm64        provides integration of QML and KDE frameworks - kquickcontrols
