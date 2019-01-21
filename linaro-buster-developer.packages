@@ -35,8 +35,8 @@ ii  cron                              3.0pl1-130                     arm64      
 ii  curl                              7.62.0-1                       arm64        command line tool for transferring data with URL syntax
 ii  dash                              0.5.10.2-5                     arm64        POSIX-compliant shell
 ii  dbus                              1.12.12-1                      arm64        simple interprocess messaging system (daemon and utilities)
-ii  debconf                           1.5.69                         all          Debian configuration management system
-ii  debconf-i18n                      1.5.69                         all          full internationalization support for debconf
+ii  debconf                           1.5.70                         all          Debian configuration management system
+ii  debconf-i18n                      1.5.70                         all          full internationalization support for debconf
 ii  debian-archive-keyring            2018.1                         all          GnuPG archive keys of the Debian archive
 ii  debian-keyring                    2018.12.24                     all          GnuPG keys of Debian Developers and Maintainers
 ii  debianutils                       4.8.6                          arm64        Miscellaneous utilities specific to Debian
@@ -56,7 +56,7 @@ ii  fbset                             2.1-30                         arm64      
 ii  fdisk                             2.33.1-0.1                     arm64        collection of partitioning utilities
 ii  file                              1:5.35-2                       arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                         4.6.0+git+20181018-1           arm64        utilities for finding files--find, xargs
-ii  firmware-atheros                  20180825+dfsg-1                all          Binary firmware for Atheros wireless cards
+ii  firmware-atheros                  20190114-1                     all          Binary firmware for Atheros wireless cards
 ii  firmware-qcom-dragonboard820c     01700.1-2                      all          Binary firmware for various Qualcomm drivers used on Dragonboard 820c
 ii  fontconfig                        2.13.1-2                       arm64        generic font configuration library - support binaries
 ii  fontconfig-config                 2.13.1-2                       all          generic font configuration library - configuration
@@ -195,7 +195,7 @@ ii  libgpg-error0:arm64               1.33-3                         arm64      
 ii  libgpm2:arm64                     1.20.7-5                       arm64        General Purpose Mouse - shared library
 ii  libgraphite2-3:arm64              1.3.13-7                       arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                     1.0.18-1                       arm64        Shared libraries for GSM speech compressor
-ii  libgssapi-krb5-2:arm64            1.16.2-1                       arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ii  libgssapi-krb5-2:arm64            1.17-1                         arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii  libharfbuzz0b:arm64               2.3.0-1                        arm64        OpenType text shaping engine (shared library)
 ii  libhogweed4:arm64                 3.4.1~rc1-1                    arm64        low level cryptographic library (public-key cryptos)
 ii  libi2c0:arm64                     4.1-1                          arm64        userspace I2C programming library
@@ -215,12 +215,12 @@ ii  libjansson4:arm64                 2.12-1                         arm64      
 ii  libjbig0:arm64                    2.1-3.1+b2                     arm64        JBIGkit libraries
 ii  libjpeg62-turbo:arm64             1:1.5.2-2+b1                   arm64        libjpeg-turbo JPEG runtime library
 ii  libjson-c3:arm64                  0.12.1-1.3                     arm64        JSON manipulation library - shared library
-ii  libk5crypto3:arm64                1.16.2-1                       arm64        MIT Kerberos runtime libraries - Crypto Library
+ii  libk5crypto3:arm64                1.17-1                         arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkeyutils1:arm64                1.5.9-9.3                      arm64        Linux Key Management Utilities (library)
 ii  libklibc                          2.0.4-15                       arm64        minimal libc subset for use with initramfs
 ii  libkmod2:arm64                    25-2                           arm64        libkmod shared library
-ii  libkrb5-3:arm64                   1.16.2-1                       arm64        MIT Kerberos runtime libraries
-ii  libkrb5support0:arm64             1.16.2-1                       arm64        MIT Kerberos runtime libraries - Support library
+ii  libkrb5-3:arm64                   1.17-1                         arm64        MIT Kerberos runtime libraries
+ii  libkrb5support0:arm64             1.17-1                         arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                    1.3.5-2                        arm64        X.509 and CMS support library
 ii  liblcms2-2:arm64                  2.9-3                          arm64        Little CMS 2 color management library
 ii  libldap-2.4-2:arm64               2.4.47+dfsg-2                  arm64        OpenLDAP libraries
@@ -228,7 +228,7 @@ ii  libldap-common                    2.4.47+dfsg-2                  all        
 ii  liblocale-gettext-perl            1.07-3+b4                      arm64        module using libc functions for internationalization in Perl
 ii  liblognorm5:arm64                 2.0.5-1                        arm64        log normalizing library
 ii  liblsan0:arm64                    8.2.0-14                       arm64        LeakSanitizer -- a memory leak detector (runtime)
-ii  libltdl7:arm64                    2.4.6-6                        arm64        System independent dlopen wrapper for GNU libtool
+ii  libltdl7:arm64                    2.4.6-8                        arm64        System independent dlopen wrapper for GNU libtool
 ii  liblz4-1:arm64                    1.8.3-1                        arm64        Fast LZ compression algorithm library - runtime
 ii  liblzma5:arm64                    5.2.2-1.3                      arm64        XZ-format compression library
 ii  libmagic-mgc                      1:5.35-2                       arm64        File type determination library using "magic" numbers (compiled magic file)
