@@ -36,8 +36,8 @@ ii  dbus                              1.12.12-1                      arm64      
 ii  dbus-user-session                 1.12.12-1                      arm64        simple interprocess messaging system (systemd --user integration)
 ii  dconf-gsettings-backend:arm64     0.30.1-2                       arm64        simple configuration storage system - GSettings back-end
 ii  dconf-service                     0.30.1-2                       arm64        simple configuration storage system - D-Bus service
-ii  debconf                           1.5.69                         all          Debian configuration management system
-ii  debconf-i18n                      1.5.69                         all          full internationalization support for debconf
+ii  debconf                           1.5.70                         all          Debian configuration management system
+ii  debconf-i18n                      1.5.70                         all          full internationalization support for debconf
 ii  debian-archive-keyring            2018.1                         all          GnuPG archive keys of the Debian archive
 ii  debianutils                       4.8.6                          arm64        Miscellaneous utilities specific to Debian
 ii  diffutils                         1:3.6-1                        arm64        File comparison utilities
@@ -202,7 +202,7 @@ ii  libgomp1:arm64                    8.2.0-14                       arm64      
 ii  libgpg-error0:arm64               1.33-3                         arm64        GnuPG development runtime library
 ii  libgraphite2-3:arm64              1.3.13-7                       arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                     1.0.18-1                       arm64        Shared libraries for GSM speech compressor
-ii  libgssapi-krb5-2:arm64            1.16.2-1                       arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ii  libgssapi-krb5-2:arm64            1.17-1                         arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii  libgtk-3-0:arm64                  3.24.3-1                       arm64        GTK+ graphical user interface library
 ii  libgtk-3-common                   3.24.3-1                       all          common files for the GTK+ graphical user interface library
 ii  libgudev-1.0-0:arm64              232-2                          arm64        GObject-based wrapper library for libudev
@@ -227,12 +227,12 @@ ii  libjpeg62-turbo:arm64             1:1.5.2-2+b1                   arm64      
 ii  libjson-c3:arm64                  0.12.1-1.3                     arm64        JSON manipulation library - shared library
 ii  libjson-glib-1.0-0:arm64          1.4.4-2                        arm64        GLib JSON manipulation library
 ii  libjson-glib-1.0-common           1.4.4-2                        all          GLib JSON manipulation library (common files)
-ii  libk5crypto3:arm64                1.16.2-1                       arm64        MIT Kerberos runtime libraries - Crypto Library
+ii  libk5crypto3:arm64                1.17-1                         arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkeyutils1:arm64                1.5.9-9.3                      arm64        Linux Key Management Utilities (library)
 ii  libklibc                          2.0.4-15                       arm64        minimal libc subset for use with initramfs
 ii  libkmod2:arm64                    25-2                           arm64        libkmod shared library
-ii  libkrb5-3:arm64                   1.16.2-1                       arm64        MIT Kerberos runtime libraries
-ii  libkrb5support0:arm64             1.16.2-1                       arm64        MIT Kerberos runtime libraries - Support library
+ii  libkrb5-3:arm64                   1.17-1                         arm64        MIT Kerberos runtime libraries
+ii  libkrb5support0:arm64             1.17-1                         arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                    1.3.5-2                        arm64        X.509 and CMS support library
 ii  liblcms2-2:arm64                  2.9-3                          arm64        Little CMS 2 color management library
 ii  libldap-2.4-2:arm64               2.4.47+dfsg-2                  arm64        OpenLDAP libraries
@@ -241,7 +241,7 @@ ii  liblightdm-gobject-1-0:arm64      1.26.0-3                       arm64      
 ii  libllvm7:arm64                    1:7.0.1-4                      arm64        Modular compiler and toolchain technologies, runtime library
 ii  liblocale-gettext-perl            1.07-3+b4                      arm64        module using libc functions for internationalization in Perl
 ii  liblognorm5:arm64                 2.0.5-1                        arm64        log normalizing library
-ii  libltdl7:arm64                    2.4.6-6                        arm64        System independent dlopen wrapper for GNU libtool
+ii  libltdl7:arm64                    2.4.6-8                        arm64        System independent dlopen wrapper for GNU libtool
 ii  liblz4-1:arm64                    1.8.3-1                        arm64        Fast LZ compression algorithm library - runtime
 ii  liblzma5:arm64                    5.2.2-1.3                      arm64        XZ-format compression library
 ii  libmagic-mgc                      1:5.35-2                       arm64        File type determination library using "magic" numbers (compiled magic file)
