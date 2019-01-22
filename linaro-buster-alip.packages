@@ -293,7 +293,7 @@ ii  libexif12:arm64                               0.6.21-5                      
 ii  libexpat1:arm64                               2.2.6-1                               arm64        XML parsing C library - runtime library
 ii  libext2fs2:arm64                              1.44.5-1                              arm64        ext2/ext3/ext4 file system libraries
 ii  libfaad2:arm64                                2.8.8-1                               arm64        freeware Advanced Audio Decoder - runtime files
-ii  libfam0:arm64                                 2.7.0-17.2+b1                         arm64        Client library to control the FAM daemon
+ii  libfam0:arm64                                 2.7.0-17.3                            arm64        Client library to control the FAM daemon
 ii  libfastjson4:arm64                            0.99.8-2                              arm64        fast json library for C
 ii  libfdisk1:arm64                               2.33.1-0.1                            arm64        fdisk partitioning library
 ii  libffi6:arm64                                 3.2.1-9                               arm64        Foreign Function Interface library runtime
@@ -892,7 +892,7 @@ ii  login                                         1:4.5-1.1                     
 ii  logrotate                                     3.14.0-4                              arm64        Log rotation utility
 ii  lsb-base                                      10.2018112800                         all          Linux Standard Base init script functionality
 ii  lsb-release                                   10.2018112800                         all          Linux Standard Base version reporting utility
-ii  lsof                                          4.89+dfsg-0.1                         arm64        Utility to list open files
+ii  lsof                                          4.91+dfsg-1                           arm64        utility to list open files
 ii  lximage-qt                                    0.7.0-2                               arm64        Image viewer for LXQt
 ii  lxmenu-data                                   0.1.5-2                               all          LXDE freedesktop.org menu specification
 ii  lxqt-about                                    0.13.0-1                              arm64        About screen for LXQt
@@ -973,7 +973,7 @@ ii  python-gtk2                                   2.24.0-5.1+b1                 
 ii  python-libsoc                                 0.8.2-1                               arm64        Python binding for libsoc
 ii  python-minimal                                2.7.15-3                              arm64        minimal subset of the Python2 language
 ii  python-mraa                                   1.9.0-1                               arm64        Python binding for mraa
-ii  python-numpy                                  1:1.16.0~rc2-2                        arm64        Numerical Python adds a fast array facility to the Python language
+ii  python-numpy                                  1:1.16.0-1                            arm64        Numerical Python adds a fast array facility to the Python language
 ii  python-pexpect                                4.6.0-1                               all          Python module for automating interactive applications
 ii  python-pkg-resources                          40.6.2-1                              all          Package Discovery and Resource Access using pkg_resources
 ii  python-ptyprocess                             0.6.0-1                               all          Run a subprocess in a pseudo terminal from Python 2
@@ -1091,7 +1091,7 @@ ii  xserver-xorg                                  1:7.7+19                      
 ii  xserver-xorg-core                             2:1.20.3-1                            arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev                      1:2.10.6-1                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
-ii  xterm                                         342-1                                 arm64        X terminal emulator
+ii  xterm                                         343-1                                 arm64        X terminal emulator
 ii  xxd                                           2:8.1.0693-2                          arm64        tool to make (or reverse) a hex dump
 ii  xz-utils                                      5.2.2-1.3                             arm64        XZ-format compression utilities
 ii  zip                                           3.0-11+b1                             arm64        Archiver for .zip files
