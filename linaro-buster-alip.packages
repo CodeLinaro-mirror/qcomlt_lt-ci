@@ -40,7 +40,7 @@ ii  cpp                                           4:8.2.0-2                     
 ii  cpp-8                                         8.2.0-14                              arm64        GNU C preprocessor
 ii  cpufrequtils                                  008-1.1                               arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                          3.0pl1-130                            arm64        process scheduling daemon
-ii  curl                                          7.62.0-1                              arm64        command line tool for transferring data with URL syntax
+ii  curl                                          7.63.0-1                              arm64        command line tool for transferring data with URL syntax
 ii  dash                                          0.5.10.2-5                            arm64        POSIX-compliant shell
 ii  dbus                                          1.12.12-1                             arm64        simple interprocess messaging system (daemon and utilities)
 ii  dbus-x11                                      1.12.12-1                             arm64        simple interprocess messaging system (X11 deps)
@@ -250,8 +250,8 @@ ii  libcpufreq0                                   008-1.1                       
 ii  libcroco3:arm64                               0.6.12-3                              arm64        Cascading Style Sheet (CSS) parsing and manipulation toolkit
 ii  libcryptsetup12:arm64                         2:2.0.6-1                             arm64        disk encryption support - shared library
 ii  libcups2:arm64                                2.2.10-3                              arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                         7.62.0-1                              arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                                7.62.0-1                              arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                         7.63.0-1                              arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                                7.63.0-1                              arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                              0.2.12-1                              arm64        Double-array trie library
 ii  libdb5.3:arm64                                5.3.28+dfsg1-0.2                      arm64        Berkeley v5.3 Database Libraries [runtime]
 ii  libdbus-1-3:arm64                             1.12.12-1                             arm64        simple interprocess messaging system (library)
@@ -875,7 +875,7 @@ ii  libxxf86dga1:arm64                            2:1.1.4-1+b3                  
 ii  libxxf86vm1:arm64                             1:1.1.4-1+b2                          arm64        X11 XFree86 video mode extension library
 ii  libyaml-0-2:arm64                             0.2.1-1                               arm64        Fast YAML 1.1 parser and emitter library
 ii  libzbar0:arm64                                0.10+doc-10.1+b4                      arm64        bar code scanner and decoder (library)
-ii  libzmq5:arm64                                 4.2.5-2                               arm64        lightweight messaging kernel (shared library)
+ii  libzmq5:arm64                                 4.3.1-2                               arm64        lightweight messaging kernel (shared library)
 ii  libzstd1:arm64                                1.3.8+dfsg-3                          arm64        fast lossless compression algorithm
 ii  libzvbi-common                                0.2.35-15                             all          Vertical Blanking Interval decoder (VBI) - common files
 ii  libzvbi0:arm64                                0.2.35-15                             arm64        Vertical Blanking Interval decoder (VBI) - runtime files
