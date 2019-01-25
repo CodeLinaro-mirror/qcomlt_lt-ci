@@ -13,8 +13,8 @@ ii  android-libbase                   1:8.1.0+r23-4                  arm64      
 ii  android-liblog                    1:8.1.0+r23-4                  arm64        Android NDK logger interfaces
 ii  android-libsparse                 1:8.1.0+r23-4                  arm64        Library for sparse files
 ii  android-sdk-libsparse-utils       1:8.1.0+r23-4                  arm64        Android sparse image creation tool
-ii  apt                               1.8.0~alpha3                   arm64        commandline package manager
-ii  apt-utils                         1.8.0~alpha3                   arm64        package management related utility programs
+ii  apt                               1.8.0~alpha3.1                 arm64        commandline package manager
+ii  apt-utils                         1.8.0~alpha3.1                 arm64        package management related utility programs
 ii  base-files                        10.1                           arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.45                         arm64        Debian base system master password and group files
 ii  bash                              5.0-1                          arm64        GNU Bourne Again SHell
@@ -79,7 +79,7 @@ ii  grub-efi-arm64                    2.02+dfsg1-10                  arm64      
 ii  grub-efi-arm64-bin                2.02+dfsg1-10                  arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI modules)
 ii  grub2-common                      2.02+dfsg1-10                  arm64        GRand Unified Bootloader (common files for version 2)
 ii  gsettings-desktop-schemas         3.28.1-1                       all          GSettings desktop-wide schemas
-ii  gtk-update-icon-cache             3.24.3-1                       arm64        icon theme caching utility
+ii  gtk-update-icon-cache             3.24.4-1                       arm64        icon theme caching utility
 ii  gzip                              1.9-3                          arm64        GNU compression utilities
 ii  hicolor-icon-theme                0.17-2                         all          default fallback theme for FreeDesktop.org icon themes
 ii  hostname                          3.21                           arm64        utility to set/show the host name or domain name
@@ -88,7 +88,7 @@ ii  init                              1.56+nmu1                      arm64      
 ii  init-system-helpers               1.56+nmu1                      all          helper tools for all init systems
 ii  initramfs-tools                   0.132                          all          generic modular initramfs generator (automation)
 ii  initramfs-tools-core              0.132                          all          generic modular initramfs generator (core tools)
-ii  initscripts                       2.93-3                         arm64        scripts for initializing and shutting down the system
+ii  initscripts                       2.93-5                         arm64        scripts for initializing and shutting down the system
 ii  insserv                           1.18.0-1                       arm64        boot sequence organizer using LSB init.d script dependency information
 ii  iproute2                          4.20.0-2                       arm64        networking and traffic control tools
 ii  iptables                          1.8.2-3                        arm64        administration tools for packet filtering and NAT
@@ -104,8 +104,8 @@ ii  less                              487-0.1+b1                     arm64      
 ii  libacl1:arm64                     2.2.52-3+b1                    arm64        Access control list shared library
 ii  libaom0:arm64                     1.0.0-3                        arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                2.13.2-3                       arm64        changehat AppArmor library
-ii  libapt-inst2.0:arm64              1.8.0~alpha3                   arm64        deb package format runtime library
-ii  libapt-pkg5.0:arm64               1.8.0~alpha3                   arm64        package management runtime library
+ii  libapt-inst2.0:arm64              1.8.0~alpha3.1                 arm64        deb package format runtime library
+ii  libapt-pkg5.0:arm64               1.8.0~alpha3.1                 arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.1                 arm64        memory-hard hashing function - runtime library
 ii  libasound2:arm64                  1.1.7-2                        arm64        shared library for ALSA applications
 ii  libasound2-data                   1.1.7-2                        all          Configuration files and profiles for ALSA drivers
@@ -137,7 +137,7 @@ ii  libcap-ng0:arm64                  0.7.9-2                        arm64      
 ii  libcap2:arm64                     1:2.25-1.2                     arm64        POSIX 1003.1e capabilities (library)
 ii  libcap2-bin                       1:2.25-1.2                     arm64        POSIX 1003.1e capabilities (utilities)
 ii  libcodec2-0.8.1:arm64             0.8.1-2                        arm64        Codec2 runtime library
-ii  libcolord2:arm64                  1.4.3-3+b1                     arm64        system service to manage device colour profiles -- runtime
+ii  libcolord2:arm64                  1.4.3-4                        arm64        system service to manage device colour profiles -- runtime
 ii  libcom-err2:arm64                 1.44.5-1                       arm64        common error description library
 ii  libcpufreq0                       008-1.1                        arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcroco3:arm64                   0.6.12-3                       arm64        Cascading Style Sheet (CSS) parsing and manipulation toolkit
@@ -203,8 +203,8 @@ ii  libgpg-error0:arm64               1.33-3                         arm64      
 ii  libgraphite2-3:arm64              1.3.13-7                       arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                     1.0.18-1                       arm64        Shared libraries for GSM speech compressor
 ii  libgssapi-krb5-2:arm64            1.17-1                         arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
-ii  libgtk-3-0:arm64                  3.24.3-1                       arm64        GTK+ graphical user interface library
-ii  libgtk-3-common                   3.24.3-1                       all          common files for the GTK+ graphical user interface library
+ii  libgtk-3-0:arm64                  3.24.4-1                       arm64        GTK+ graphical user interface library
+ii  libgtk-3-common                   3.24.4-1                       all          common files for the GTK+ graphical user interface library
 ii  libgudev-1.0-0:arm64              232-2                          arm64        GObject-based wrapper library for libudev
 ii  libharfbuzz0b:arm64               2.3.0-1                        arm64        OpenType text shaping engine (shared library)
 ii  libhogweed4:arm64                 3.4.1~rc1-1                    arm64        low level cryptographic library (public-key cryptos)
@@ -298,8 +298,8 @@ ii  libproxy1v5:arm64                 0.4.15-5                       arm64      
 ii  libpsl5:arm64                     0.20.2-2                       arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                   12.2-3                         arm64        PulseAudio client libraries
 ii  libpulsedsp:arm64                 12.2-3                         arm64        PulseAudio OSS pre-load library
-ii  libpython-stdlib:arm64            2.7.15-3                       arm64        interactive high-level object-oriented language (Python2)
-ii  libpython2-stdlib:arm64           2.7.15-3                       arm64        interactive high-level object-oriented language (Python2)
+ii  libpython-stdlib:arm64            2.7.15-4                       arm64        interactive high-level object-oriented language (Python2)
+ii  libpython2-stdlib:arm64           2.7.15-4                       arm64        interactive high-level object-oriented language (Python2)
 ii  libpython2.7-minimal:arm64        2.7.15-5                       arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64         2.7.15-5                       arm64        Interactive high-level object-oriented language (standard library, version 2.7)
 ii  libpython3-stdlib:arm64           3.7.1-3                        arm64        interactive high-level object-oriented language (default python3 version)
@@ -436,8 +436,8 @@ ii  libxxf86dga1:arm64                2:1.1.4-1+b3                   arm64      
 ii  libxxf86vm1:arm64                 1:1.1.4-1+b2                   arm64        X11 XFree86 video mode extension library
 ii  libyaml-0-2:arm64                 0.2.1-1                        arm64        Fast YAML 1.1 parser and emitter library
 ii  libzstd1:arm64                    1.3.8+dfsg-3                   arm64        fast lossless compression algorithm
-ii  libzvbi-common                    0.2.35-15                      all          Vertical Blanking Interval decoder (VBI) - common files
-ii  libzvbi0:arm64                    0.2.35-15                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
+ii  libzvbi-common                    0.2.35-16                      all          Vertical Blanking Interval decoder (VBI) - common files
+ii  libzvbi0:arm64                    0.2.35-16                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  lightdm                           1.26.0-3                       arm64        simple display manager
 ii  lightdm-gtk-greeter               2.0.6-1                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.13                        all          Linaro Overlay for Linaro headless/minimal images
@@ -457,7 +457,6 @@ ii  ncurses-base                      6.1+20181013-1                 all        
 ii  ncurses-bin                       6.1+20181013-1                 arm64        terminal-related programs and man pages
 ii  net-tools                         1.60+git20180626.aebd88e-1     arm64        NET-3 networking toolkit
 ii  netbase                           5.5                            all          Basic TCP/IP networking system
-ii  netplan.io                        0.95-1                         arm64        YAML network configuration abstraction for various backends
 ii  network-manager                   1.14.4-4                       arm64        network management framework (daemon and userspace tools)
 ii  ntpdate                           1:4.2.8p12+dfsg-3              arm64        client for setting system time from NTP servers (deprecated)
 ii  openssh-client                    1:7.9p1-5                      arm64        secure shell (SSH) client, for secure access to remote machines
@@ -473,26 +472,24 @@ ii  procps                            2:3.3.15-2                     arm64      
 ii  pulseaudio                        12.2-3                         arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth       12.2-3                         arm64        Bluetooth module for PulseAudio sound server
 ii  pulseaudio-utils                  12.2-3                         arm64        Command line tools for the PulseAudio sound server
-ii  python                            2.7.15-3                       arm64        interactive high-level object-oriented language (Python2 version)
-ii  python-minimal                    2.7.15-3                       arm64        minimal subset of the Python2 language
+ii  python                            2.7.15-4                       arm64        interactive high-level object-oriented language (Python2 version)
+ii  python-minimal                    2.7.15-4                       arm64        minimal subset of the Python2 language
 ii  python-pexpect                    4.6.0-1                        all          Python module for automating interactive applications
 ii  python-ptyprocess                 0.6.0-1                        all          Run a subprocess in a pseudo terminal from Python 2
 ii  python-yaml                       3.13-2                         arm64        YAML parser and emitter for Python
-ii  python2                           2.7.15-3                       arm64        interactive high-level object-oriented language (Python2 version)
-ii  python2-minimal                   2.7.15-3                       arm64        minimal subset of the Python2 language
+ii  python2                           2.7.15-4                       arm64        interactive high-level object-oriented language (Python2 version)
+ii  python2-minimal                   2.7.15-4                       arm64        minimal subset of the Python2 language
 ii  python2.7                         2.7.15-5                       arm64        Interactive high-level object-oriented language (version 2.7)
 ii  python2.7-minimal                 2.7.15-5                       arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                           3.7.1-3                        arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-certifi                   2018.8.24-1                    all          root certificates for validating SSL certs and verifying TLS hosts (python3)
-ii  python3-chardet                   3.0.4-2                        all          universal character encoding detector for Python3
+ii  python3-chardet                   3.0.4-3                        all          universal character encoding detector for Python3
 ii  python3-idna                      2.6-1                          all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                   3.7.1-3                        arm64        minimal subset of the Python language (default python3 version)
-ii  python3-netifaces                 0.10.4-1+b1                    arm64        portable network interface information - Python 3.x
-ii  python3-pkg-resources             40.6.2-1                       all          Package Discovery and Resource Access using pkg_resources
+ii  python3-pkg-resources             40.6.3-1                       all          Package Discovery and Resource Access using pkg_resources
 ii  python3-requests                  2.20.0-2                       all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.12.0-1                       all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.24-1                         all          HTTP library with thread-safe connection pooling for Python3
-ii  python3-yaml                      3.13-2                         arm64        YAML parser and emitter for Python3
 ii  python3.7                         3.7.2-1                        arm64        Interactive high-level object-oriented language (version 3.7)
 ii  python3.7-minimal                 3.7.2-1                        arm64        Minimal subset of the Python language (version 3.7)
 ii  qrtr                              0.3+1ga1694a1c938f-1           arm64        QRTR applications
@@ -500,7 +497,7 @@ ii  readline-common                   7.0-5                          all        
 ii  resolvconf                        1.79                           all          name server information handler
 ii  rfkill                            2.33.1-0.1                     arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                             0.0+2g0d3c49ec-2               arm64        RMTFS QMI service
-ii  rsync                             3.1.3-1                        arm64        fast, versatile, remote (and local) file-copying tool
+ii  rsync                             3.1.3-2                        arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                           8.40.0-1                       arm64        reliable system and kernel logging daemon
 ii  sed                               4.7-1                          arm64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                    0.0.12                         all          Utilities for sensible alternative selection
@@ -511,8 +508,8 @@ ii  startpar                          0.61-1                         arm64      
 ii  sudo                              1.8.27-1                       arm64        Provide limited super user privileges to specific users
 ii  systemd                           240-4                          arm64        system and service manager
 ii  systemd-sysv                      240-4                          arm64        system and service manager - SysV links
-ii  sysv-rc                           2.93-3                         all          System-V-like runlevel change mechanism
-ii  sysvinit-utils                    2.93-3                         arm64        System-V-like utilities
+ii  sysv-rc                           2.93-5                         all          System-V-like runlevel change mechanism
+ii  sysvinit-utils                    2.93-5                         arm64        System-V-like utilities
 ii  tar                               1.30+dfsg-4                    arm64        GNU version of the tar archiving utility
 ii  tasksel                           3.49                           all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                      3.49                           all          official tasks used for installation of Debian systems

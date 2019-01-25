@@ -6,8 +6,8 @@ Desired=Unknown/Install/Remove/Purge/Hold
 ii  96boards-tools-common             0.9                            all          common files used by 96boards
 ii  adduser                           3.118                          all          add and remove users and groups
 ii  anacron                           2.3-27                         arm64        cron-like program that doesn't go by time
-ii  apt                               1.8.0~alpha3                   arm64        commandline package manager
-ii  apt-utils                         1.8.0~alpha3                   arm64        package management related utility programs
+ii  apt                               1.8.0~alpha3.1                 arm64        commandline package manager
+ii  apt-utils                         1.8.0~alpha3.1                 arm64        package management related utility programs
 ii  babeltrace                        1.5.6-2                        arm64        Trace conversion program
 ii  base-files                        10.1                           arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.45                         arm64        Debian base system master password and group files
@@ -93,7 +93,7 @@ ii  init                              1.56+nmu1                      arm64      
 ii  init-system-helpers               1.56+nmu1                      all          helper tools for all init systems
 ii  initramfs-tools                   0.132                          all          generic modular initramfs generator (automation)
 ii  initramfs-tools-core              0.132                          all          generic modular initramfs generator (core tools)
-ii  initscripts                       2.93-3                         arm64        scripts for initializing and shutting down the system
+ii  initscripts                       2.93-5                         arm64        scripts for initializing and shutting down the system
 ii  input-utils                       1.0-1.1+b1                     arm64        utilities for the input layer of the Linux kernel
 ii  insserv                           1.18.0-1                       arm64        boot sequence organizer using LSB init.d script dependency information
 ii  iotop                             0.6-24-g733f3f8-1              arm64        simple top-like I/O monitor
@@ -113,8 +113,8 @@ ii  less                              487-0.1+b1                     arm64      
 ii  libacl1:arm64                     2.2.52-3+b1                    arm64        Access control list shared library
 ii  libaom0:arm64                     1.0.0-3                        arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                2.13.2-3                       arm64        changehat AppArmor library
-ii  libapt-inst2.0:arm64              1.8.0~alpha3                   arm64        deb package format runtime library
-ii  libapt-pkg5.0:arm64               1.8.0~alpha3                   arm64        package management runtime library
+ii  libapt-inst2.0:arm64              1.8.0~alpha3.1                 arm64        deb package format runtime library
+ii  libapt-pkg5.0:arm64               1.8.0~alpha3.1                 arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.1                 arm64        memory-hard hashing function - runtime library
 ii  libasan5:arm64                    8.2.0-14                       arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                  1.1.7-2                        arm64        shared library for ALSA applications
@@ -286,8 +286,8 @@ ii  libprocps7:arm64                  2:3.3.15-2                     arm64      
 ii  libpsl5:arm64                     0.20.2-2                       arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                   12.2-3                         arm64        PulseAudio client libraries
 ii  libpulsedsp:arm64                 12.2-3                         arm64        PulseAudio OSS pre-load library
-ii  libpython-stdlib:arm64            2.7.15-3                       arm64        interactive high-level object-oriented language (Python2)
-ii  libpython2-stdlib:arm64           2.7.15-3                       arm64        interactive high-level object-oriented language (Python2)
+ii  libpython-stdlib:arm64            2.7.15-4                       arm64        interactive high-level object-oriented language (Python2)
+ii  libpython2-stdlib:arm64           2.7.15-4                       arm64        interactive high-level object-oriented language (Python2)
 ii  libpython2.7:arm64                2.7.15-5                       arm64        Shared Python runtime library (version 2.7)
 ii  libpython2.7-minimal:arm64        2.7.15-5                       arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64         2.7.15-5                       arm64        Interactive high-level object-oriented language (standard library, version 2.7)
@@ -379,8 +379,8 @@ ii  libxtst6:arm64                    2:1.2.3-1                      arm64      
 ii  libxvidcore4:arm64                2:1.3.5-1                      arm64        Open source MPEG-4 video codec (library)
 ii  libyaml-0-2:arm64                 0.2.1-1                        arm64        Fast YAML 1.1 parser and emitter library
 ii  libzstd1:arm64                    1.3.8+dfsg-3                   arm64        fast lossless compression algorithm
-ii  libzvbi-common                    0.2.35-15                      all          Vertical Blanking Interval decoder (VBI) - common files
-ii  libzvbi0:arm64                    0.2.35-15                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
+ii  libzvbi-common                    0.2.35-16                      all          Vertical Blanking Interval decoder (VBI) - common files
+ii  libzvbi0:arm64                    0.2.35-16                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal            1112.13                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.5                            all          Linux image base package
 ii  linux-image-4.14.0-qcomlt-arm64   4.14.90-00723-g5354ea814aeb-43 arm64        Linux kernel, version 4.14.0-qcomlt-arm64
@@ -402,7 +402,6 @@ ii  ncurses-bin                       6.1+20181013-1                 arm64      
 ii  net-tools                         1.60+git20180626.aebd88e-1     arm64        NET-3 networking toolkit
 ii  netbase                           5.5                            all          Basic TCP/IP networking system
 ii  netcat-openbsd                    1.195-1                        arm64        TCP/IP swiss army knife
-ii  netplan.io                        0.95-1                         arm64        YAML network configuration abstraction for various backends
 ii  network-manager                   1.14.4-4                       arm64        network management framework (daemon and userspace tools)
 ii  ntpdate                           1:4.2.8p12+dfsg-3              arm64        client for setting system time from NTP servers (deprecated)
 ii  openjdk-11-jre-headless:arm64     11.0.2+7-1                     arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
@@ -425,29 +424,27 @@ ii  psmisc                            23.2-1                         arm64      
 ii  pulseaudio                        12.2-3                         arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth       12.2-3                         arm64        Bluetooth module for PulseAudio sound server
 ii  pulseaudio-utils                  12.2-3                         arm64        Command line tools for the PulseAudio sound server
-ii  python                            2.7.15-3                       arm64        interactive high-level object-oriented language (Python2 version)
+ii  python                            2.7.15-4                       arm64        interactive high-level object-oriented language (Python2 version)
 ii  python-libsoc                     0.8.2-1                        arm64        Python binding for libsoc
-ii  python-minimal                    2.7.15-3                       arm64        minimal subset of the Python2 language
+ii  python-minimal                    2.7.15-4                       arm64        minimal subset of the Python2 language
 ii  python-mraa                       1.9.0-1                        arm64        Python binding for mraa
 ii  python-pexpect                    4.6.0-1                        all          Python module for automating interactive applications
 ii  python-ptyprocess                 0.6.0-1                        all          Run a subprocess in a pseudo terminal from Python 2
 ii  python-upm                        1.6.0-1                        arm64        Python binding for UPM
 ii  python-yaml                       3.13-2                         arm64        YAML parser and emitter for Python
-ii  python2                           2.7.15-3                       arm64        interactive high-level object-oriented language (Python2 version)
-ii  python2-minimal                   2.7.15-3                       arm64        minimal subset of the Python2 language
+ii  python2                           2.7.15-4                       arm64        interactive high-level object-oriented language (Python2 version)
+ii  python2-minimal                   2.7.15-4                       arm64        minimal subset of the Python2 language
 ii  python2.7                         2.7.15-5                       arm64        Interactive high-level object-oriented language (version 2.7)
 ii  python2.7-minimal                 2.7.15-5                       arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                           3.7.1-3                        arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-certifi                   2018.8.24-1                    all          root certificates for validating SSL certs and verifying TLS hosts (python3)
-ii  python3-chardet                   3.0.4-2                        all          universal character encoding detector for Python3
+ii  python3-chardet                   3.0.4-3                        all          universal character encoding detector for Python3
 ii  python3-idna                      2.6-1                          all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                   3.7.1-3                        arm64        minimal subset of the Python language (default python3 version)
-ii  python3-netifaces                 0.10.4-1+b1                    arm64        portable network interface information - Python 3.x
-ii  python3-pkg-resources             40.6.2-1                       all          Package Discovery and Resource Access using pkg_resources
+ii  python3-pkg-resources             40.6.3-1                       all          Package Discovery and Resource Access using pkg_resources
 ii  python3-requests                  2.20.0-2                       all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.12.0-1                       all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.24-1                         all          HTTP library with thread-safe connection pooling for Python3
-ii  python3-yaml                      3.13-2                         arm64        YAML parser and emitter for Python3
 ii  python3.7                         3.7.2-1                        arm64        Interactive high-level object-oriented language (version 3.7)
 ii  python3.7-minimal                 3.7.2-1                        arm64        Minimal subset of the Python language (version 3.7)
 ii  qrtr                              0.3+1ga1694a1c938f-1           arm64        QRTR applications
@@ -456,7 +453,7 @@ ii  readline-common                   7.0-5                          all        
 ii  resolvconf                        1.79                           all          name server information handler
 ii  rfkill                            2.33.1-0.1                     arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                             0.0+2g0d3c49ec-2               arm64        RMTFS QMI service
-ii  rsync                             3.1.3-1                        arm64        fast, versatile, remote (and local) file-copying tool
+ii  rsync                             3.1.3-2                        arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                           8.40.0-1                       arm64        reliable system and kernel logging daemon
 ii  sed                               4.7-1                          arm64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                    0.0.12                         all          Utilities for sensible alternative selection
@@ -467,8 +464,8 @@ ii  strace                            4.21-1                         arm64      
 ii  sudo                              1.8.27-1                       arm64        Provide limited super user privileges to specific users
 ii  systemd                           240-4                          arm64        system and service manager
 ii  systemd-sysv                      240-4                          arm64        system and service manager - SysV links
-ii  sysv-rc                           2.93-3                         all          System-V-like runlevel change mechanism
-ii  sysvinit-utils                    2.93-3                         arm64        System-V-like utilities
+ii  sysv-rc                           2.93-5                         all          System-V-like runlevel change mechanism
+ii  sysvinit-utils                    2.93-5                         arm64        System-V-like utilities
 ii  tar                               1.30+dfsg-4                    arm64        GNU version of the tar archiving utility
 ii  tasksel                           3.49                           all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                      3.49                           all          official tasks used for installation of Debian systems
