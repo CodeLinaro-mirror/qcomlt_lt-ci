@@ -141,7 +141,7 @@ ii  libcom-err2:arm64                 1.44.5-1                       arm64      
 ii  libcpufreq0                       008-1.1                        arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcroco3:arm64                   0.6.12-3                       arm64        Cascading Style Sheet (CSS) parsing and manipulation toolkit
 ii  libcryptsetup12:arm64             2:2.1.0-2                      arm64        disk encryption support - shared library
-ii  libcups2:arm64                    2.2.10-5                       arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.2.10-6                       arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.64.0-2                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.64.0-2                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-2                       arm64        Double-array trie library
@@ -150,7 +150,7 @@ ii  libdbus-1-3:arm64                 1.12.12-1                      arm64      
 ii  libdconf1:arm64                   0.30.1-2                       arm64        simple configuration storage system - runtime library
 ii  libdebconfclient0:arm64           0.249                          arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64          2:1.02.155-2                   arm64        Linux Kernel Device Mapper userspace library
-ii  libdns-export1104                 1:9.11.5.P4+dfsg-1             arm64        Exported DNS Shared Library
+ii  libdns-export1104                 1:9.11.5.P4+dfsg-3             arm64        Exported DNS Shared Library
 ii  libdouble-conversion1:arm64       3.1.0-3                        arm64        routines to convert IEEE floats to and from strings
 ii  libdrm-amdgpu1:arm64              2.4.97-1                       arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
 ii  libdrm-common                     2.4.97-1                       all          Userspace interface to kernel DRM services -- common files
@@ -217,7 +217,7 @@ ii  libinput10:arm64                  1.12.6-2                       arm64      
 ii  libip4tc0:arm64                   1.8.2-4                        arm64        netfilter libip4tc library
 ii  libip6tc0:arm64                   1.8.2-4                        arm64        netfilter libip6tc library
 ii  libiptc0:arm64                    1.8.2-4                        arm64        netfilter libiptc library
-ii  libisc-export1100:arm64           1:9.11.5.P4+dfsg-1             arm64        Exported ISC Shared Library
+ii  libisc-export1100:arm64           1:9.11.5.P4+dfsg-3             arm64        Exported ISC Shared Library
 ii  libisl19:arm64                    0.20-2                         arm64        manipulating sets and relations of integer points bounded by linear constraints
 ii  libjack-jackd2-0:arm64            1.9.12~dfsg-2                  arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                 2.12-1                         arm64        C library for encoding, decoding and manipulating JSON data

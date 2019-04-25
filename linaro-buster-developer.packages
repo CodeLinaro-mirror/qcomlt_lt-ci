@@ -13,9 +13,9 @@ ii  base-files                        10.1                           arm64      
 ii  base-passwd                       3.5.46                         arm64        Debian base system master password and group files
 ii  bash                              5.0-4                          arm64        GNU Bourne Again SHell
 ii  bc                                1.07.1-2+b1                    arm64        GNU bc arbitrary precision calculator language
-ii  binutils                          2.31.1-15                      arm64        GNU assembler, linker and binary utilities
-ii  binutils-aarch64-linux-gnu        2.31.1-15                      arm64        GNU binary utilities, for aarch64-linux-gnu target
-ii  binutils-common:arm64             2.31.1-15                      arm64        Common files for the GNU assembler, linker and binary utilities
+ii  binutils                          2.31.1-16                      arm64        GNU assembler, linker and binary utilities
+ii  binutils-aarch64-linux-gnu        2.31.1-16                      arm64        GNU binary utilities, for aarch64-linux-gnu target
+ii  binutils-common:arm64             2.31.1-16                      arm64        Common files for the GNU assembler, linker and binary utilities
 ii  bluez                             5.50-1                         arm64        Bluetooth tools and daemons
 ii  bsdmainutils                      11.1.2+b1                      arm64        collection of more utilities from FreeBSD
 ii  bsdutils                          1:2.33.1-0.1                   arm64        basic utilities from 4.4BSD-Lite
@@ -133,7 +133,7 @@ ii  libavcodec58:arm64                7:4.1.1-1                      arm64      
 ii  libavresample4:arm64              7:4.1.1-1                      arm64        FFmpeg compatibility library for resampling - runtime files
 ii  libavutil56:arm64                 7:4.1.1-1                      arm64        FFmpeg library with functions for simplifying programming - runtime files
 ii  libbabeltrace1:arm64              1.5.6-2                        arm64        Babeltrace conversion libraries
-ii  libbinutils:arm64                 2.31.1-15                      arm64        GNU binary utilities (private shared library)
+ii  libbinutils:arm64                 2.31.1-16                      arm64        GNU binary utilities (private shared library)
 ii  libblkid1:arm64                   2.33.1-0.1                     arm64        block device ID library
 ii  libbluetooth3:arm64               5.50-1                         arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libbsd0:arm64                     0.9.1-2                        arm64        utility functions from BSD systems - shared library
@@ -153,7 +153,7 @@ ii  libcom-err2:arm64                 1.44.5-1                       arm64      
 ii  libcpufreq0                       008-1.1                        arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcroco3:arm64                   0.6.12-3                       arm64        Cascading Style Sheet (CSS) parsing and manipulation toolkit
 ii  libcryptsetup12:arm64             2:2.1.0-2                      arm64        disk encryption support - shared library
-ii  libcups2:arm64                    2.2.10-5                       arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.2.10-6                       arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.64.0-2                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.64.0-2                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-2                       arm64        Double-array trie library
@@ -161,7 +161,7 @@ ii  libdb5.3:arm64                    5.3.28+dfsg1-0.5               arm64      
 ii  libdbus-1-3:arm64                 1.12.12-1                      arm64        simple interprocess messaging system (library)
 ii  libdebconfclient0:arm64           0.249                          arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64          2:1.02.155-2                   arm64        Linux Kernel Device Mapper userspace library
-ii  libdns-export1104                 1:9.11.5.P4+dfsg-1             arm64        Exported DNS Shared Library
+ii  libdns-export1104                 1:9.11.5.P4+dfsg-3             arm64        Exported DNS Shared Library
 ii  libdpkg-perl                      1.19.6                         all          Dpkg perl modules
 ii  libdrm-common                     2.4.97-1                       all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                     2.4.97-1                       arm64        Userspace interface to kernel DRM services -- runtime
@@ -205,7 +205,7 @@ ii  libidn2-0:arm64                   2.0.5-1                        arm64      
 ii  libip4tc0:arm64                   1.8.2-4                        arm64        netfilter libip4tc library
 ii  libip6tc0:arm64                   1.8.2-4                        arm64        netfilter libip6tc library
 ii  libiptc0:arm64                    1.8.2-4                        arm64        netfilter libiptc library
-ii  libisc-export1100:arm64           1:9.11.5.P4+dfsg-1             arm64        Exported ISC Shared Library
+ii  libisc-export1100:arm64           1:9.11.5.P4+dfsg-3             arm64        Exported ISC Shared Library
 ii  libisl19:arm64                    0.20-2                         arm64        manipulating sets and relations of integer points bounded by linear constraints
 ii  libitm1:arm64                     8.3.0-6                        arm64        GNU Transactional Memory Library
 ii  libiw30:arm64                     30~pre9-13                     arm64        Wireless tools - library
