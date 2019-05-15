@@ -684,8 +684,8 @@ ii  libqt5webchannel5:arm64                       5.11.3-2                      
 ii  libqt5webkit5:arm64                           5.212.0~alpha2-21                     arm64        Web content engine library for Qt
 ii  libqt5widgets5:arm64                          5.11.3+dfsg1-1                        arm64        Qt 5 widgets module
 ii  libqt5x11extras5:arm64                        5.11.3-2                              arm64        Qt 5 X11 extras
-ii  libqt5xdg3:arm64                              3.3.1-1                               arm64        Implementation of the XDG Specifications for Qt (shared lib)
-ii  libqt5xdgiconloader3:arm64                    3.3.1-1                               arm64        Implementation of the XDG Iconloader for Qt (shared lib)
+ii  libqt5xdg3:arm64                              3.3.1-2                               arm64        Implementation of the XDG Specifications for Qt (shared lib)
+ii  libqt5xdgiconloader3:arm64                    3.3.1-2                               arm64        Implementation of the XDG Iconloader for Qt (shared lib)
 ii  libqt5xml5:arm64                              5.11.3+dfsg1-1                        arm64        Qt 5 XML module
 ii  libqtermwidget5-0:arm64                       0.14.1-1                              arm64        Terminal emulator widget for Qt 5 (shared libraries)
 ii  libraw1394-11:arm64                           2.1.2-1+b1                            arm64        library for direct access to IEEE 1394 bus (aka FireWire)
@@ -775,7 +775,7 @@ ii  liburi-perl                                   1.76-1                        
 ii  libusb-1.0-0:arm64                            2:1.0.22-2                            arm64        userspace USB programming library
 ii  libusbmuxd4:arm64                             1.1.0~git20181007.07a493a-1           arm64        USB multiplexor daemon for iPhone and iPod Touch devices - library
 ii  libutempter0:arm64                            1.1.6-3                               arm64        privileged helper for utmp/wtmp updates (runtime)
-ii  libutf8proc2:arm64                            2.2.0-1                               arm64        C library for processing UTF-8 Unicode data (shared library)
+ii  libutf8proc2:arm64                            2.3.0-1                               arm64        C library for processing UTF-8 Unicode data (shared library)
 ii  libuuid1:arm64                                2.33.1-0.1                            arm64        Universally Unique ID library
 ii  libv4l-0:arm64                                1.16.3-3                              arm64        Collection of video4linux support libraries
 ii  libv4lconvert0:arm64                          1.16.3-3                              arm64        Video4linux frame format conversion library
@@ -1013,7 +1013,7 @@ ii  qml-module-qtquick-templates2:arm64           5.11.3+dfsg-2                 
 ii  qml-module-qtquick-window2:arm64              5.11.3-4                              arm64        Qt 5 window 2 QML module
 ii  qml-module-qtquick2:arm64                     5.11.3-4                              arm64        Qt 5 Qt Quick 2 QML module
 ii  qrtr                                          0.3+1ga1694a1c938f-1                  arm64        QRTR applications
-ii  qtchooser                                     66-1                                  arm64        Wrapper to select between Qt development binary versions
+ii  qtchooser                                     66-2                                  arm64        Wrapper to select between Qt development binary versions
 ii  qterminal                                     0.14.1-1                              arm64        Lightweight Qt terminal emulator
 ii  qtermwidget5-data                             0.14.1-1                              all          Terminal emulator widget for Qt 5 (data files)
 ii  read-edid                                     3.0.2-1+b1                            arm64        hardware information-gathering tool for VESA PnP monitors
