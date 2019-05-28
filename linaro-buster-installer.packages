@@ -8,14 +8,14 @@ ii  96boards-installer-session        1.0~6linarostretch1            all        
 ii  96boards-tools-common             0.9                            all          common files used by 96boards
 ii  adduser                           3.118                          all          add and remove users and groups
 ii  adwaita-icon-theme                3.30.1-1                       all          default icon theme of GNOME
-ii  anacron                           2.3-27                         arm64        cron-like program that doesn't go by time
+ii  anacron                           2.3-28                         arm64        cron-like program that doesn't go by time
 ii  android-libbase                   1:8.1.0+r23-5                  arm64        Android base library
 ii  android-liblog                    1:8.1.0+r23-5                  arm64        Android NDK logger interfaces
 ii  android-libsparse                 1:8.1.0+r23-5                  arm64        Library for sparse files
 ii  android-sdk-libsparse-utils       1:8.1.0+r23-5                  arm64        Android sparse image creation tool
 ii  apt                               1.8.1                          arm64        commandline package manager
 ii  apt-utils                         1.8.1                          arm64        package management related utility programs
-ii  base-files                        10.1                           arm64        Debian base system miscellaneous files
+ii  base-files                        10.3                           arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.46                         arm64        Debian base system master password and group files
 ii  bash                              5.0-4                          arm64        GNU Bourne Again SHell
 ii  bluez                             5.50-1                         arm64        Bluetooth tools and daemons
@@ -30,7 +30,7 @@ ii  cpp                               4:8.3.0-1                      arm64      
 ii  cpp-8                             8.3.0-6                        arm64        GNU C preprocessor
 ii  cpufrequtils                      008-1.1                        arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                              3.0pl1-133                     arm64        process scheduling daemon
-ii  curl                              7.64.0-2                       arm64        command line tool for transferring data with URL syntax
+ii  curl                              7.64.0-3                       arm64        command line tool for transferring data with URL syntax
 ii  dash                              0.5.10.2-5                     arm64        POSIX-compliant shell
 ii  dbus                              1.12.12-1                      arm64        simple interprocess messaging system (daemon and utilities)
 ii  dbus-user-session                 1.12.12-1                      arm64        simple interprocess messaging system (systemd --user integration)
@@ -121,9 +121,9 @@ ii  libaudit1:arm64                   1:2.8.4-3                      arm64      
 ii  libavahi-client3:arm64            0.7-4+b1                       arm64        Avahi client library
 ii  libavahi-common-data:arm64        0.7-4+b1                       arm64        Avahi common data files
 ii  libavahi-common3:arm64            0.7-4+b1                       arm64        Avahi common library
-ii  libavcodec58:arm64                7:4.1.1-1                      arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
-ii  libavresample4:arm64              7:4.1.1-1                      arm64        FFmpeg compatibility library for resampling - runtime files
-ii  libavutil56:arm64                 7:4.1.1-1                      arm64        FFmpeg library with functions for simplifying programming - runtime files
+ii  libavcodec58:arm64                7:4.1.3-1                      arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
+ii  libavresample4:arm64              7:4.1.3-1                      arm64        FFmpeg compatibility library for resampling - runtime files
+ii  libavutil56:arm64                 7:4.1.3-1                      arm64        FFmpeg library with functions for simplifying programming - runtime files
 ii  libblkid1:arm64                   2.33.1-0.1                     arm64        block device ID library
 ii  libbluetooth3:arm64               5.50-1                         arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libbsd0:arm64                     0.9.1-2                        arm64        utility functions from BSD systems - shared library
@@ -142,8 +142,8 @@ ii  libcpufreq0                       008-1.1                        arm64      
 ii  libcroco3:arm64                   0.6.12-3                       arm64        Cascading Style Sheet (CSS) parsing and manipulation toolkit
 ii  libcryptsetup12:arm64             2:2.1.0-3                      arm64        disk encryption support - shared library
 ii  libcups2:arm64                    2.2.10-6                       arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64             7.64.0-2                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                    7.64.0-2                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64             7.64.0-3                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                    7.64.0-3                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-2                       arm64        Double-array trie library
 ii  libdb5.3:arm64                    5.3.28+dfsg1-0.5               arm64        Berkeley v5.3 Database Libraries [runtime]
 ii  libdbus-1-3:arm64                 1.12.12-1                      arm64        simple interprocess messaging system (library)
@@ -344,7 +344,7 @@ ii  libss2:arm64                      1.44.5-1                       arm64      
 ii  libssh2-1:arm64                   1.8.0-2.1                      arm64        SSH2 client-side library
 ii  libssl1.1:arm64                   1.1.1b-2                       arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstdc++6:arm64                  8.3.0-6                        arm64        GNU Standard C++ Library v3
-ii  libswresample3:arm64              7:4.1.1-1                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
+ii  libswresample3:arm64              7:4.1.3-1                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd0:arm64                 241-3                          arm64        systemd utility library
 ii  libtasn1-6:arm64                  4.13-3                         arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                     1.3.16-2+b1                    arm64        Trivial Database - shared library
@@ -445,8 +445,8 @@ ii  linux-base                        4.6                            all        
 ii  linux-image-4.14.0-qcomlt-arm64   4.14.96-00726-g8bdd343f96dc-45 arm64        Linux kernel, version 4.14.0-qcomlt-arm64
 ii  login                             1:4.5-1.1                      arm64        system login tools
 ii  logrotate                         3.14.0-4                       arm64        Log rotation utility
-ii  lsb-base                          10.2019031300                  all          Linux Standard Base init script functionality
-ii  lsb-release                       10.2019031300                  all          Linux Standard Base version reporting utility
+ii  lsb-base                          10.2019051400                  all          Linux Standard Base init script functionality
+ii  lsb-release                       10.2019051400                  all          Linux Standard Base version reporting utility
 ii  makedev                           2.3.1-94                       all          creates device files in /dev
 ii  mawk                              1.3.3-17+b3                    arm64        a pattern scanning and text processing language
 ii  mesa-utils                        8.4.0-1+b1                     arm64        Miscellaneous Mesa GL utilities
