@@ -40,10 +40,10 @@ ii  cpp                                           4:8.3.0-1                     
 ii  cpp-8                                         8.3.0-6                               arm64        GNU C preprocessor
 ii  cpufrequtils                                  008-1.1                               arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                          3.0pl1-133                            arm64        process scheduling daemon
-ii  curl                                          7.64.0-3                              arm64        command line tool for transferring data with URL syntax
+ii  curl                                          7.64.0-4                              arm64        command line tool for transferring data with URL syntax
 ii  dash                                          0.5.10.2-5                            arm64        POSIX-compliant shell
-ii  dbus                                          1.12.14-1                             arm64        simple interprocess messaging system (daemon and utilities)
-ii  dbus-x11                                      1.12.14-1                             arm64        simple interprocess messaging system (X11 deps)
+ii  dbus                                          1.12.16-1                             arm64        simple interprocess messaging system (daemon and utilities)
+ii  dbus-x11                                      1.12.16-1                             arm64        simple interprocess messaging system (X11 deps)
 ii  dconf-gsettings-backend:arm64                 0.30.1-2                              arm64        simple configuration storage system - GSettings back-end
 ii  dconf-service                                 0.30.1-2                              arm64        simple configuration storage system - D-Bus service
 ii  debconf                                       1.5.71                                all          Debian configuration management system
@@ -56,7 +56,7 @@ ii  default-jre-headless                          2:1.11-71                     
 ii  desktop-file-utils                            0.23-4                                arm64        Utilities for .desktop files
 ii  diffutils                                     1:3.7-3                               arm64        File comparison utilities
 ii  dirmngr                                       2.2.12-1                              arm64        GNU privacy guard - network certificate management service
-ii  distro-info-data                              0.40                                  all          information about the distributions' releases (data files)
+ii  distro-info-data                              0.41                                  all          information about the distributions' releases (data files)
 ii  dmidecode                                     3.2-1                                 arm64        SMBIOS/DMI table decoder
 ii  dmsetup                                       2:1.02.155-2                          arm64        Linux Kernel Device Mapper userspace library
 ii  dmz-cursor-theme                              0.4.5                                 all          Style neutral, scalable cursor theme
@@ -248,13 +248,13 @@ ii  libcolord2:arm64                              1.4.3-4                       
 ii  libcom-err2:arm64                             1.44.5-1                              arm64        common error description library
 ii  libcpufreq0                                   008-1.1                               arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcroco3:arm64                               0.6.12-3                              arm64        Cascading Style Sheet (CSS) parsing and manipulation toolkit
-ii  libcryptsetup12:arm64                         2:2.1.0-4                             arm64        disk encryption support - shared library
+ii  libcryptsetup12:arm64                         2:2.1.0-5                             arm64        disk encryption support - shared library
 ii  libcups2:arm64                                2.2.10-6                              arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                         7.64.0-3                              arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                                7.64.0-3                              arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                         7.64.0-4                              arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                                7.64.0-4                              arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                              0.2.12-2                              arm64        Double-array trie library
 ii  libdb5.3:arm64                                5.3.28+dfsg1-0.5                      arm64        Berkeley v5.3 Database Libraries [runtime]
-ii  libdbus-1-3:arm64                             1.12.14-1                             arm64        simple interprocess messaging system (library)
+ii  libdbus-1-3:arm64                             1.12.16-1                             arm64        simple interprocess messaging system (library)
 ii  libdbusmenu-glib4:arm64                       18.10.20180917~bzr490+repack1-1       arm64        library for passing menus over DBus
 ii  libdbusmenu-gtk3-4:arm64                      18.10.20180917~bzr490+repack1-1       arm64        library for passing menus over DBus - GTK-3+ version
 ii  libdbusmenu-qt5-2:arm64                       0.9.3+16.04.20160218-1                arm64        Qt implementation of the DBusMenu protocol
@@ -264,7 +264,7 @@ ii  libdconf1:arm64                               0.30.1-2                      
 ii  libde265-0:arm64                              1.0.3-1+b1                            arm64        Open H.265 video codec implementation
 ii  libdebconfclient0:arm64                       0.249                                 arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64                      2:1.02.155-2                          arm64        Linux Kernel Device Mapper userspace library
-ii  libdmtx0b:arm64                               0.7.5-2.2                             arm64        Data Matrix barcodes (runtime library)
+ii  libdmtx0b:arm64                               0.7.5-3                               arm64        Data Matrix barcodes (runtime library)
 ii  libdns-export1104                             1:9.11.5.P4+dfsg-5                    arm64        Exported DNS Shared Library
 ii  libdouble-conversion1:arm64                   3.1.0-3                               arm64        routines to convert IEEE floats to and from strings
 ii  libdpkg-perl                                  1.19.7                                all          Dpkg perl modules
@@ -339,7 +339,7 @@ ii  libglx-mesa0:arm64                            18.3.6-2                      
 ii  libglx0:arm64                                 1.1.0-1                               arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgme0:arm64                                 0.6.2-1                               arm64        Playback library for video game music files - shared library
 ii  libgmp10:arm64                                2:6.1.2+dfsg-4                        arm64        Multiprecision arithmetic library
-ii  libgnutls30:arm64                             3.6.7-3                               arm64        GNU TLS library - main runtime library
+ii  libgnutls30:arm64                             3.6.7-4                               arm64        GNU TLS library - main runtime library
 ii  libgomp1:arm64                                8.3.0-6                               arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64                           1.35-1                                arm64        GnuPG development runtime library
 ii  libgpgme11:arm64                              1.12.0-6                              arm64        GPGME - GnuPG Made Easy (library)
@@ -734,7 +734,7 @@ ii  libsrtp2-1:arm64                              2.2.0-1                       
 ii  libss2:arm64                                  1.44.5-1                              arm64        command-line interface parsing library
 ii  libssh-gcrypt-4:arm64                         0.8.7-1                               arm64        tiny C SSH library (gcrypt flavor)
 ii  libssh2-1:arm64                               1.8.0-2.1                             arm64        SSH2 client-side library
-ii  libssl1.1:arm64                               1.1.1b-2                              arm64        Secure Sockets Layer toolkit - shared libraries
+ii  libssl1.1:arm64                               1.1.1c-1                              arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstatgrab10                                 0.91-1+b2                             arm64        library being useful interface to system statistics
 ii  libstdc++-8-dev:arm64                         8.3.0-6                               arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                              8.3.0-6                               arm64        GNU Standard C++ Library v3
@@ -926,7 +926,7 @@ ii  openjdk-11-jre-headless:arm64                 11.0.3+1-1                    
 ii  openssh-client                                1:7.9p1-10                            arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                                1:7.9p1-10                            arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server                           1:7.9p1-10                            arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
-ii  openssl                                       1.1.1b-2                              arm64        Secure Sockets Layer toolkit - cryptographic utility
+ii  openssl                                       1.1.1c-1                              arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  p11-kit                                       0.23.15-2                             arm64        p11-glue utilities
 ii  p11-kit-modules:arm64                         0.23.15-2                             arm64        p11-glue proxy and trust modules
 ii  parted                                        3.2-25                                arm64        disk partition manipulator

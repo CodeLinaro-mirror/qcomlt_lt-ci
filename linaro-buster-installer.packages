@@ -30,10 +30,10 @@ ii  cpp                               4:8.3.0-1                      arm64      
 ii  cpp-8                             8.3.0-6                        arm64        GNU C preprocessor
 ii  cpufrequtils                      008-1.1                        arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                              3.0pl1-133                     arm64        process scheduling daemon
-ii  curl                              7.64.0-3                       arm64        command line tool for transferring data with URL syntax
+ii  curl                              7.64.0-4                       arm64        command line tool for transferring data with URL syntax
 ii  dash                              0.5.10.2-5                     arm64        POSIX-compliant shell
-ii  dbus                              1.12.14-1                      arm64        simple interprocess messaging system (daemon and utilities)
-ii  dbus-user-session                 1.12.14-1                      arm64        simple interprocess messaging system (systemd --user integration)
+ii  dbus                              1.12.16-1                      arm64        simple interprocess messaging system (daemon and utilities)
+ii  dbus-user-session                 1.12.16-1                      arm64        simple interprocess messaging system (systemd --user integration)
 ii  dconf-gsettings-backend:arm64     0.30.1-2                       arm64        simple configuration storage system - GSettings back-end
 ii  dconf-service                     0.30.1-2                       arm64        simple configuration storage system - D-Bus service
 ii  debconf                           1.5.71                         all          Debian configuration management system
@@ -42,7 +42,7 @@ ii  debian-archive-keyring            2019.1                         all        
 ii  debianutils                       4.8.6.1                        arm64        Miscellaneous utilities specific to Debian
 ii  diffutils                         1:3.7-3                        arm64        File comparison utilities
 ii  dirmngr                           2.2.12-1                       arm64        GNU privacy guard - network certificate management service
-ii  distro-info-data                  0.40                           all          information about the distributions' releases (data files)
+ii  distro-info-data                  0.41                           all          information about the distributions' releases (data files)
 ii  dmidecode                         3.2-1                          arm64        SMBIOS/DMI table decoder
 ii  dmsetup                           2:1.02.155-2                   arm64        Linux Kernel Device Mapper userspace library
 ii  dpkg                              1.19.7                         arm64        Debian package management system
@@ -140,13 +140,13 @@ ii  libcolord2:arm64                  1.4.3-4                        arm64      
 ii  libcom-err2:arm64                 1.44.5-1                       arm64        common error description library
 ii  libcpufreq0                       008-1.1                        arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcroco3:arm64                   0.6.12-3                       arm64        Cascading Style Sheet (CSS) parsing and manipulation toolkit
-ii  libcryptsetup12:arm64             2:2.1.0-4                      arm64        disk encryption support - shared library
+ii  libcryptsetup12:arm64             2:2.1.0-5                      arm64        disk encryption support - shared library
 ii  libcups2:arm64                    2.2.10-6                       arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64             7.64.0-3                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                    7.64.0-3                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64             7.64.0-4                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                    7.64.0-4                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-2                       arm64        Double-array trie library
 ii  libdb5.3:arm64                    5.3.28+dfsg1-0.5               arm64        Berkeley v5.3 Database Libraries [runtime]
-ii  libdbus-1-3:arm64                 1.12.14-1                      arm64        simple interprocess messaging system (library)
+ii  libdbus-1-3:arm64                 1.12.16-1                      arm64        simple interprocess messaging system (library)
 ii  libdconf1:arm64                   0.30.1-2                       arm64        simple configuration storage system - runtime library
 ii  libdebconfclient0:arm64           0.249                          arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64          2:1.02.155-2                   arm64        Linux Kernel Device Mapper userspace library
@@ -196,7 +196,7 @@ ii  libglvnd0:arm64                   1.1.0-1                        arm64      
 ii  libglx-mesa0:arm64                18.3.6-2                       arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                     1.1.0-1                        arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgmp10:arm64                    2:6.1.2+dfsg-4                 arm64        Multiprecision arithmetic library
-ii  libgnutls30:arm64                 3.6.7-3                        arm64        GNU TLS library - main runtime library
+ii  libgnutls30:arm64                 3.6.7-4                        arm64        GNU TLS library - main runtime library
 ii  libgomp1:arm64                    8.3.0-6                        arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64               1.35-1                         arm64        GnuPG development runtime library
 ii  libgraphite2-3:arm64              1.3.13-7                       arm64        Font rendering engine for Complex Scripts -- library
@@ -342,7 +342,7 @@ ii  libspeexdsp1:arm64                1.2~rc1.2-1+b2                 arm64      
 ii  libsqlite3-0:arm64                3.27.2-3                       arm64        SQLite 3 shared library
 ii  libss2:arm64                      1.44.5-1                       arm64        command-line interface parsing library
 ii  libssh2-1:arm64                   1.8.0-2.1                      arm64        SSH2 client-side library
-ii  libssl1.1:arm64                   1.1.1b-2                       arm64        Secure Sockets Layer toolkit - shared libraries
+ii  libssl1.1:arm64                   1.1.1c-1                       arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstdc++6:arm64                  8.3.0-6                        arm64        GNU Standard C++ Library v3
 ii  libswresample3:arm64              7:4.1.3-1                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd0:arm64                 241-5                          arm64        systemd utility library
@@ -462,7 +462,7 @@ ii  ntpdate                           1:4.2.8p12+dfsg-4              arm64      
 ii  openssh-client                    1:7.9p1-10                     arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                    1:7.9p1-10                     arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server               1:7.9p1-10                     arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
-ii  openssl                           1.1.1b-2                       arm64        Secure Sockets Layer toolkit - cryptographic utility
+ii  openssl                           1.1.1c-1                       arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  parted                            3.2-25                         arm64        disk partition manipulator
 ii  passwd                            1:4.5-1.1                      arm64        change and administer password and group data
 ii  perl-base                         5.28.1-6                       arm64        minimal Perl system
