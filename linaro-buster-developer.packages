@@ -20,7 +20,7 @@ ii  bluez                             5.50-1                         arm64      
 ii  bsdmainutils                      11.1.2+b1                      arm64        collection of more utilities from FreeBSD
 ii  bsdutils                          1:2.33.1-0.1                   arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                   12.6                           arm64        Informational list of build-essential packages
-ii  bzip2                             1.0.6-9                        arm64        high-quality block-sorting file compressor - utilities
+ii  bzip2                             1.0.6-9.1                      arm64        high-quality block-sorting file compressor - utilities
 ii  ca-certificates                   20190110                       all          Common CA certificates
 ii  ca-certificates-java              20190405                       all          Common CA certificates (JKS keystore)
 ii  console-setup                     1.191                          all          console font and keymap setup program
@@ -31,7 +31,7 @@ ii  cpp                               4:8.3.0-1                      arm64      
 ii  cpp-8                             8.3.0-6                        arm64        GNU C preprocessor
 ii  cpufrequtils                      008-1.1                        arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  crda                              3.18-1                         arm64        wireless Central Regulatory Domain Agent
-ii  cron                              3.0pl1-133                     arm64        process scheduling daemon
+ii  cron                              3.0pl1-134                     arm64        process scheduling daemon
 ii  curl                              7.64.0-4                       arm64        command line tool for transferring data with URL syntax
 ii  dash                              0.5.10.2-5                     arm64        POSIX-compliant shell
 ii  dbus                              1.12.16-1                      arm64        simple interprocess messaging system (daemon and utilities)
@@ -45,7 +45,7 @@ ii  diffutils                         1:3.7-3                        arm64      
 ii  dirmngr                           2.2.12-1                       arm64        GNU privacy guard - network certificate management service
 ii  distro-info-data                  0.41                           all          information about the distributions' releases (data files)
 ii  dmidecode                         3.2-1                          arm64        SMBIOS/DMI table decoder
-ii  dmsetup                           2:1.02.155-2                   arm64        Linux Kernel Device Mapper userspace library
+ii  dmsetup                           2:1.02.155-3                   arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                      2.80-1                         arm64        Small caching DNS proxy and DHCP/TFTP server
 ii  dpkg                              1.19.7                         arm64        Debian package management system
 ii  dpkg-dev                          1.19.7                         all          Debian package development tools
@@ -137,7 +137,7 @@ ii  libbinutils:arm64                 2.31.1-16                      arm64      
 ii  libblkid1:arm64                   2.33.1-0.1                     arm64        block device ID library
 ii  libbluetooth3:arm64               5.50-1                         arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libbsd0:arm64                     0.9.1-2                        arm64        utility functions from BSD systems - shared library
-ii  libbz2-1.0:arm64                  1.0.6-9                        arm64        high-quality block-sorting file compressor library - runtime
+ii  libbz2-1.0:arm64                  1.0.6-9.1                      arm64        high-quality block-sorting file compressor library - runtime
 ii  libc-bin                          2.28-10                        arm64        GNU C Library: Binaries
 ii  libc-dev-bin                      2.28-10                        arm64        GNU C Library: Development binaries
 ii  libc6:arm64                       2.28-10                        arm64        GNU C Library: Shared libraries
@@ -160,8 +160,8 @@ ii  libdatrie1:arm64                  0.2.12-2                       arm64      
 ii  libdb5.3:arm64                    5.3.28+dfsg1-0.5               arm64        Berkeley v5.3 Database Libraries [runtime]
 ii  libdbus-1-3:arm64                 1.12.16-1                      arm64        simple interprocess messaging system (library)
 ii  libdebconfclient0:arm64           0.249                          arm64        Debian Configuration Management System (C-implementation library)
-ii  libdevmapper1.02.1:arm64          2:1.02.155-2                   arm64        Linux Kernel Device Mapper userspace library
-ii  libdns-export1104                 1:9.11.5.P4+dfsg-5             arm64        Exported DNS Shared Library
+ii  libdevmapper1.02.1:arm64          2:1.02.155-3                   arm64        Linux Kernel Device Mapper userspace library
+ii  libdns-export1104                 1:9.11.5.P4+dfsg-5.1           arm64        Exported DNS Shared Library
 ii  libdpkg-perl                      1.19.7                         all          Dpkg perl modules
 ii  libdrm-common                     2.4.97-1                       all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                     2.4.97-1                       arm64        Userspace interface to kernel DRM services -- runtime
@@ -205,7 +205,7 @@ ii  libidn2-0:arm64                   2.0.5-1                        arm64      
 ii  libip4tc0:arm64                   1.8.2-4                        arm64        netfilter libip4tc library
 ii  libip6tc0:arm64                   1.8.2-4                        arm64        netfilter libip6tc library
 ii  libiptc0:arm64                    1.8.2-4                        arm64        netfilter libiptc library
-ii  libisc-export1100:arm64           1:9.11.5.P4+dfsg-5             arm64        Exported ISC Shared Library
+ii  libisc-export1100:arm64           1:9.11.5.P4+dfsg-5.1           arm64        Exported ISC Shared Library
 ii  libisl19:arm64                    0.20-2                         arm64        manipulating sets and relations of integer points bounded by linear constraints
 ii  libitm1:arm64                     8.3.0-6                        arm64        GNU Transactional Memory Library
 ii  libiw30:arm64                     30~pre9-13                     arm64        Wireless tools - library
@@ -396,7 +396,7 @@ ii  makedev                           2.3.1-94                       all        
 ii  mawk                              1.3.3-17+b3                    arm64        a pattern scanning and text processing language
 ii  mime-support                      3.62                           all          MIME files 'mime.types' & 'mailcap', and support programs
 ii  mount                             2.33.1-0.1                     arm64        tools for mounting and manipulating filesystems
-ii  nano                              3.2-2                          arm64        small, friendly text editor inspired by Pico
+ii  nano                              3.2-3                          arm64        small, friendly text editor inspired by Pico
 ii  ncurses-base                      6.1+20181013-2                 all          basic terminal type definitions
 ii  ncurses-bin                       6.1+20181013-2                 arm64        terminal-related programs and man pages
 ii  net-tools                         1.60+git20180626.aebd88e-1     arm64        NET-3 networking toolkit
@@ -404,7 +404,7 @@ ii  netbase                           5.6                            all        
 ii  netcat-openbsd                    1.195-2                        arm64        TCP/IP swiss army knife
 ii  network-manager                   1.14.6-2                       arm64        network management framework (daemon and userspace tools)
 ii  ntpdate                           1:4.2.8p12+dfsg-4              arm64        client for setting system time from NTP servers (deprecated)
-ii  openjdk-11-jre-headless:arm64     11.0.3+1-1                     arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
+ii  openjdk-11-jre-headless:arm64     11.0.3+7-5                     arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
 ii  openssh-client                    1:7.9p1-10                     arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                    1:7.9p1-10                     arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server               1:7.9p1-10                     arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines

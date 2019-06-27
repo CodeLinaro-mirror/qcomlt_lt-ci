@@ -29,7 +29,7 @@ ii  cpio                              2.12+dfsg-9                    arm64      
 ii  cpp                               4:8.3.0-1                      arm64        GNU C preprocessor (cpp)
 ii  cpp-8                             8.3.0-6                        arm64        GNU C preprocessor
 ii  cpufrequtils                      008-1.1                        arm64        utilities to deal with the cpufreq Linux kernel feature
-ii  cron                              3.0pl1-133                     arm64        process scheduling daemon
+ii  cron                              3.0pl1-134                     arm64        process scheduling daemon
 ii  curl                              7.64.0-4                       arm64        command line tool for transferring data with URL syntax
 ii  dash                              0.5.10.2-5                     arm64        POSIX-compliant shell
 ii  dbus                              1.12.16-1                      arm64        simple interprocess messaging system (daemon and utilities)
@@ -44,7 +44,7 @@ ii  diffutils                         1:3.7-3                        arm64      
 ii  dirmngr                           2.2.12-1                       arm64        GNU privacy guard - network certificate management service
 ii  distro-info-data                  0.41                           all          information about the distributions' releases (data files)
 ii  dmidecode                         3.2-1                          arm64        SMBIOS/DMI table decoder
-ii  dmsetup                           2:1.02.155-2                   arm64        Linux Kernel Device Mapper userspace library
+ii  dmsetup                           2:1.02.155-3                   arm64        Linux Kernel Device Mapper userspace library
 ii  dpkg                              1.19.7                         arm64        Debian package management system
 ii  e2fsprogs                         1.44.5-1                       arm64        ext2/ext3/ext4 file system utilities
 ii  fdisk                             2.33.1-0.1                     arm64        collection of partitioning utilities
@@ -73,10 +73,10 @@ ii  gpgconf                           2.2.12-1                       arm64      
 ii  gpgsm                             2.2.12-1                       arm64        GNU privacy guard - S/MIME version
 ii  gpgv                              2.2.12-1                       arm64        GNU privacy guard - signature verification tool
 ii  grep                              3.3-1                          arm64        GNU grep, egrep and fgrep
-ii  grub-common                       2.02+dfsg1-18                  arm64        GRand Unified Bootloader (common files)
-ii  grub-efi-arm64                    2.02+dfsg1-18                  arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI version)
-ii  grub-efi-arm64-bin                2.02+dfsg1-18                  arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI modules)
-ii  grub2-common                      2.02+dfsg1-18                  arm64        GRand Unified Bootloader (common files for version 2)
+ii  grub-common                       2.02+dfsg1-19                  arm64        GRand Unified Bootloader (common files)
+ii  grub-efi-arm64                    2.02+dfsg1-19                  arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI version)
+ii  grub-efi-arm64-bin                2.02+dfsg1-19                  arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI modules)
+ii  grub2-common                      2.02+dfsg1-19                  arm64        GRand Unified Bootloader (common files for version 2)
 ii  gsettings-desktop-schemas         3.28.1-1                       all          GSettings desktop-wide schemas
 ii  gtk-update-icon-cache             3.24.5-1                       arm64        icon theme caching utility
 ii  gzip                              1.9-3                          arm64        GNU compression utilities
@@ -127,7 +127,7 @@ ii  libavutil56:arm64                 7:4.1.3-1                      arm64      
 ii  libblkid1:arm64                   2.33.1-0.1                     arm64        block device ID library
 ii  libbluetooth3:arm64               5.50-1                         arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libbsd0:arm64                     0.9.1-2                        arm64        utility functions from BSD systems - shared library
-ii  libbz2-1.0:arm64                  1.0.6-9                        arm64        high-quality block-sorting file compressor library - runtime
+ii  libbz2-1.0:arm64                  1.0.6-9.1                      arm64        high-quality block-sorting file compressor library - runtime
 ii  libc-bin                          2.28-10                        arm64        GNU C Library: Binaries
 ii  libc6:arm64                       2.28-10                        arm64        GNU C Library: Shared libraries
 ii  libcairo-gobject2:arm64           1.16.0-4                       arm64        Cairo 2D vector graphics library (GObject library)
@@ -149,8 +149,8 @@ ii  libdb5.3:arm64                    5.3.28+dfsg1-0.5               arm64      
 ii  libdbus-1-3:arm64                 1.12.16-1                      arm64        simple interprocess messaging system (library)
 ii  libdconf1:arm64                   0.30.1-2                       arm64        simple configuration storage system - runtime library
 ii  libdebconfclient0:arm64           0.249                          arm64        Debian Configuration Management System (C-implementation library)
-ii  libdevmapper1.02.1:arm64          2:1.02.155-2                   arm64        Linux Kernel Device Mapper userspace library
-ii  libdns-export1104                 1:9.11.5.P4+dfsg-5             arm64        Exported DNS Shared Library
+ii  libdevmapper1.02.1:arm64          2:1.02.155-3                   arm64        Linux Kernel Device Mapper userspace library
+ii  libdns-export1104                 1:9.11.5.P4+dfsg-5.1           arm64        Exported DNS Shared Library
 ii  libdouble-conversion1:arm64       3.1.0-3                        arm64        routines to convert IEEE floats to and from strings
 ii  libdrm-amdgpu1:arm64              2.4.97-1                       arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
 ii  libdrm-common                     2.4.97-1                       all          Userspace interface to kernel DRM services -- common files
@@ -217,7 +217,7 @@ ii  libinput10:arm64                  1.12.6-2                       arm64      
 ii  libip4tc0:arm64                   1.8.2-4                        arm64        netfilter libip4tc library
 ii  libip6tc0:arm64                   1.8.2-4                        arm64        netfilter libip6tc library
 ii  libiptc0:arm64                    1.8.2-4                        arm64        netfilter libiptc library
-ii  libisc-export1100:arm64           1:9.11.5.P4+dfsg-5             arm64        Exported ISC Shared Library
+ii  libisc-export1100:arm64           1:9.11.5.P4+dfsg-5.1           arm64        Exported ISC Shared Library
 ii  libisl19:arm64                    0.20-2                         arm64        manipulating sets and relations of integer points bounded by linear constraints
 ii  libjack-jackd2-0:arm64            1.9.12~dfsg-2                  arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                 2.12-1                         arm64        C library for encoding, decoding and manipulating JSON data
@@ -452,7 +452,7 @@ ii  mawk                              1.3.3-17+b3                    arm64      
 ii  mesa-utils                        8.4.0-1+b1                     arm64        Miscellaneous Mesa GL utilities
 ii  mime-support                      3.62                           all          MIME files 'mime.types' & 'mailcap', and support programs
 ii  mount                             2.33.1-0.1                     arm64        tools for mounting and manipulating filesystems
-ii  nano                              3.2-2                          arm64        small, friendly text editor inspired by Pico
+ii  nano                              3.2-3                          arm64        small, friendly text editor inspired by Pico
 ii  ncurses-base                      6.1+20181013-2                 all          basic terminal type definitions
 ii  ncurses-bin                       6.1+20181013-2                 arm64        terminal-related programs and man pages
 ii  net-tools                         1.60+git20180626.aebd88e-1     arm64        NET-3 networking toolkit
