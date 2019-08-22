@@ -5,6 +5,7 @@ Desired=Unknown/Install/Remove/Purge/Hold
 +++-=================================-==============================-============-===============================================================================
 ii  96boards-tools-common             0.9                            all          common files used by 96boards
 ii  adduser                           3.118                          all          add and remove users and groups
+ii  adsprpc                           0.0+741c1415df-1               arm64        Qualcomm ADSPRPC applications and library
 ii  anacron                           2.3-28                         arm64        cron-like program that doesn't go by time
 ii  apt                               1.8.2                          arm64        commandline package manager
 ii  apt-utils                         1.8.2                          arm64        package management related utility programs
