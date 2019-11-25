@@ -413,6 +413,7 @@ ii  openssl                           1.1.1d-0+deb10u2                    arm64 
 ii  parted                            3.2-25                              arm64        disk partition manipulator
 ii  passwd                            1:4.5-1.1                           arm64        change and administer password and group data
 ii  patch                             2.7.6-3+deb10u1                     arm64        Apply a diff file to an original
+ii  pd-mapper                         0.0+0+4236829-1                     arm64        pd-mapper QMI service
 ii  perl                              5.28.1-6                            arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                         5.28.1-6                            arm64        minimal Perl system
 ii  perl-modules-5.28                 5.28.1-6                            all          Core Perl modules
@@ -470,6 +471,7 @@ ii  sysvinit-utils                    2.93-8                              arm64 
 ii  tar                               1.30+dfsg-6                         arm64        GNU version of the tar archiving utility
 ii  tasksel                           3.53                                all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                      3.53                                all          official tasks used for installation of Debian systems
+ii  tqftpserv                         0.0+0+fe53d2a-1                     arm64        tqftpserv QMI service
 ii  trace-cmd                         2.6.1-0.1                           arm64        Utility for retrieving and analyzing function tracing in the kernel
 ii  tzdata                            2019c-0+deb10u1                     all          time zone and daylight-saving time data
 ii  ucf                               3.0038+nmu1                         all          Update Configuration File(s): preserve user changes to config files

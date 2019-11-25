@@ -934,6 +934,7 @@ ii  passwd                                        1:4.5-1.1                     
 ii  patch                                         2.7.6-3+deb10u1                       arm64        Apply a diff file to an original
 ii  pavucontrol-qt                                0.14.1-1                              arm64        Qt port of volume control pavucontrol
 ii  pcmanfm-qt                                    0.14.1-3                              arm64        extremely fast and lightweight file and desktop icon manager
+ii  pd-mapper                                     0.0+0+4236829-1                       arm64        pd-mapper QMI service
 ii  perl                                          5.28.1-6                              arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                                     5.28.1-6                              arm64        minimal Perl system
 ii  perl-modules-5.28                             5.28.1-6                              all          Core Perl modules
@@ -1040,6 +1041,7 @@ ii  sysvinit-utils                                2.93-8                        
 ii  tar                                           1.30+dfsg-6                           arm64        GNU version of the tar archiving utility
 ii  tasksel                                       3.53                                  all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                                  3.53                                  all          official tasks used for installation of Debian systems
+ii  tqftpserv                                     0.0+0+fe53d2a-1                       arm64        tqftpserv QMI service
 ii  tzdata                                        2019c-0+deb10u1                       all          time zone and daylight-saving time data
 ii  ucf                                           3.0038+nmu1                           all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                          241-7~deb10u2                         arm64        /dev/ and hotplug management daemon
