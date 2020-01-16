@@ -72,7 +72,7 @@ ii  fbset                                         2.1-30                        
 ii  fdisk                                         2.33.1-0.1                            arm64        collection of partitioning utilities
 ii  file                                          1:5.35-4+deb10u1                      arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                                     4.6.0+git+20190209-2                  arm64        utilities for finding files--find, xargs
-ii  firmware-qcom-dragonboard410c                 1034.2.1-3                            all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
+ii  firmware-qcom-dragonboard410c                 1034.2.1-4                            all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
 ii  fontconfig                                    2.13.1-2                              arm64        generic font configuration library - support binaries
 ii  fontconfig-config                             2.13.1-2                              all          generic font configuration library - configuration
 ii  fonts-arphic-ukai                             0.2.20080216.2-4                      all          "AR PL UKai" Chinese Unicode TrueType font collection Kaiti style
@@ -876,7 +876,7 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.4.0-qcomlt-arm64                5.4.12-00237-ge3f877a7ce19-81         arm64        Linux kernel, version 5.4.0-qcomlt-arm64
+ii  linux-image-4.14.0-qcomlt-arm64               4.14.96-00728-gcfdd5dcc5327-68        arm64        Linux kernel, version 4.14.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                          5.4.12-00237-ge3f877a7ce19-81         arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.5.0-3                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.28-10                               all          GNU C Library: National Language (locale) data [support]
