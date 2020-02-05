@@ -282,7 +282,7 @@ ii  libdvdread4:arm64                             6.0.1-1                       
 ii  libdw1:arm64                                  0.176-1.1                             arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                                3.1-20181209-1                        arm64        BSD editline and history libraries
 ii  libeditorconfig0:arm64                        0.12.1-1.1                            arm64        coding style indenter across editors - library
-ii  libegl-mesa0:arm64                            19.1.1-1+linaro2                      arm64        free implementation of the EGL API -- Mesa vendor library
+ii  libegl-mesa0:arm64                            19.1.8-1+linaro1                      arm64        free implementation of the EGL API -- Mesa vendor library
 ii  libegl1:arm64                                 1.1.0-1                               arm64        Vendor neutral GL dispatch library -- EGL support
 ii  libelf1:arm64                                 0.176-1.1                             arm64        library to read and write ELF files
 ii  libepoxy0:arm64                               1.5.3-0.1                             arm64        OpenGL function pointer management library
@@ -312,7 +312,7 @@ ii  libfontconfig1:arm64                          2.13.1-2                      
 ii  libfontenc1:arm64                             1:1.1.3-1+b2                          arm64        X11 font encoding library
 ii  libfreetype6:arm64                            2.9.1-3+deb10u1                       arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                             1.0.5-3.1+deb10u1                     arm64        Free Implementation of the Unicode BiDi algorithm
-ii  libgbm1:arm64                                 19.1.1-1+linaro2                      arm64        generic buffer management API -- runtime
+ii  libgbm1:arm64                                 19.1.8-1+linaro1                      arm64        generic buffer management API -- runtime
 ii  libgcc-8-dev:arm64                            8.3.0-6                               arm64        GCC support library (development files)
 ii  libgcc1:arm64                                 1:8.3.0-6                             arm64        GCC support library
 ii  libgck-1-0:arm64                              3.28.1-1                              arm64        Glib wrapper library for PKCS#11 - runtime
@@ -327,8 +327,8 @@ ii  libgfortran5:arm64                            8.3.0-6                       
 ii  libgif7:arm64                                 5.1.4-3                               arm64        library for GIF images (library)
 ii  libgit2-27:arm64                              0.27.7+dfsg.1-0.2                     arm64        low-level Git library
 ii  libgl1:arm64                                  1.1.0-1                               arm64        Vendor neutral GL dispatch library -- legacy GL support
-ii  libgl1-mesa-dri:arm64                         19.1.1-1+linaro2                      arm64        free implementation of the OpenGL API -- DRI modules
-ii  libglapi-mesa:arm64                           19.1.1-1+linaro2                      arm64        free implementation of the GL API -- shared library
+ii  libgl1-mesa-dri:arm64                         19.1.8-1+linaro1                      arm64        free implementation of the OpenGL API -- DRI modules
+ii  libglapi-mesa:arm64                           19.1.8-1+linaro1                      arm64        free implementation of the GL API -- shared library
 ii  libgles2:arm64                                1.1.0-1                               arm64        Vendor neutral GL dispatch library -- GLESv2 support
 ii  libglew2.1:arm64                              2.1.0-4                               arm64        OpenGL Extension Wrangler - runtime environment
 ii  libglib2.0-0:arm64                            2.58.3-2+deb10u2                      arm64        GLib library of C routines
@@ -336,7 +336,7 @@ ii  libglib2.0-bin                                2.58.3-2+deb10u2              
 ii  libglib2.0-data                               2.58.3-2+deb10u2                      all          Common files for GLib library
 ii  libglu1-mesa:arm64                            9.0.0-2.1+b3                          arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                               1.1.0-1                               arm64        Vendor neutral GL dispatch library
-ii  libglx-mesa0:arm64                            19.1.1-1+linaro2                      arm64        free implementation of the OpenGL API -- GLX vendor library
+ii  libglx-mesa0:arm64                            19.1.8-1+linaro1                      arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                                 1.1.0-1                               arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgme0:arm64                                 0.6.2-1                               arm64        Playback library for video game music files - shared library
 ii  libgmp10:arm64                                2:6.1.2+dfsg-4                        arm64        Multiprecision arithmetic library
