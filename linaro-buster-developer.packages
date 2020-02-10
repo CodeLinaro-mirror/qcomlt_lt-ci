@@ -10,7 +10,7 @@ ii  anacron                           2.3-28                              arm64 
 ii  apt                               1.8.2                               arm64        commandline package manager
 ii  apt-utils                         1.8.2                               arm64        package management related utility programs
 ii  babeltrace                        1.5.6-2+deb10u1                     arm64        Trace conversion program
-ii  base-files                        10.3+deb10u2                        arm64        Debian base system miscellaneous files
+ii  base-files                        10.3+deb10u3                        arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.46                              arm64        Debian base system master password and group files
 ii  bash                              5.0-4                               arm64        GNU Bourne Again SHell
 ii  bc                                1.07.1-2+b1                         arm64        GNU bc arbitrary precision calculator language
@@ -50,7 +50,7 @@ ii  dmsetup                           2:1.02.155-3                        arm64 
 ii  dnsmasq-base                      2.80-1                              arm64        Small caching DNS proxy and DHCP/TFTP server
 ii  dpkg                              1.19.7                              arm64        Debian package management system
 ii  dpkg-dev                          1.19.7                              all          Debian package development tools
-ii  e2fsprogs                         1.44.5-1+deb10u2                    arm64        ext2/ext3/ext4 file system utilities
+ii  e2fsprogs                         1.44.5-1+deb10u3                    arm64        ext2/ext3/ext4 file system utilities
 ii  eject                             2.1.5+deb1+cvs20081104-13.2         arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                            1:1.33-2                            arm64        utility to monitor Linux input device events
 ii  fbset                             2.1-30                              arm64        framebuffer device maintenance program
@@ -71,8 +71,8 @@ ii  gdb                               8.2.1-2+b3                          arm64 
 ii  gdbm-l10n                         1.18.1-4                            all          GNU dbm database routines (translation files) 
 ii  gdbserver                         8.2.1-2+b3                          arm64        GNU Debugger (remote server)
 ii  gdisk                             1.0.3-1.1                           arm64        GPT fdisk text-mode partitioning tool
-ii  git                               1:2.20.1-2                          arm64        fast, scalable, distributed revision control system
-ii  git-man                           1:2.20.1-2                          all          fast, scalable, distributed revision control system (manual pages)
+ii  git                               1:2.20.1-2+deb10u1                  arm64        fast, scalable, distributed revision control system
+ii  git-man                           1:2.20.1-2+deb10u1                  all          fast, scalable, distributed revision control system (manual pages)
 ii  gnupg                             2.2.12-1+deb10u1                    all          GNU privacy guard - a free PGP replacement
 ii  gnupg-l10n                        2.2.12-1+deb10u1                    all          GNU privacy guard - localization files
 ii  gnupg-utils                       2.2.12-1+deb10u1                    arm64        GNU privacy guard - utility programs
@@ -151,11 +151,11 @@ ii  libcap2:arm64                     1:2.25-2                            arm64 
 ii  libcap2-bin                       1:2.25-2                            arm64        POSIX 1003.1e capabilities (utilities)
 ii  libcc1-0:arm64                    8.3.0-6                             arm64        GCC cc1 plugin for GDB
 ii  libcodec2-0.8.1:arm64             0.8.1-2                             arm64        Codec2 runtime library
-ii  libcom-err2:arm64                 1.44.5-1+deb10u2                    arm64        common error description library
+ii  libcom-err2:arm64                 1.44.5-1+deb10u3                    arm64        common error description library
 ii  libcpufreq0                       008-1.1                             arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcroco3:arm64                   0.6.12-3                            arm64        Cascading Style Sheet (CSS) parsing and manipulation toolkit
 ii  libcryptsetup12:arm64             2:2.1.0-5+deb10u2                   arm64        disk encryption support - shared library
-ii  libcups2:arm64                    2.2.10-6+deb10u1                    arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.2.10-6+deb10u2                    arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.64.0-4                            arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.64.0-4                            arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-2                            arm64        Double-array trie library
@@ -173,7 +173,7 @@ ii  libelf1:arm64                     0.176-1.1                           arm64 
 ii  liberror-perl                     0.17027-2                           all          Perl module for error/exception handling in an OO-ish way
 ii  libestr0:arm64                    0.1.10-2.1                          arm64        Helper functions for handling strings (lib)
 ii  libexpat1:arm64                   2.2.6-2+deb10u1                     arm64        XML parsing C library - runtime library
-ii  libext2fs2:arm64                  1.44.5-1+deb10u2                    arm64        ext2/ext3/ext4 file system libraries
+ii  libext2fs2:arm64                  1.44.5-1+deb10u3                    arm64        ext2/ext3/ext4 file system libraries
 ii  libfastjson4:arm64                0.99.8-2                            arm64        fast json library for C
 ii  libfdisk1:arm64                   2.33.1-0.1                          arm64        fdisk partitioning library
 ii  libffi6:arm64                     3.2.1-9                             arm64        Foreign Function Interface library runtime
@@ -190,7 +190,7 @@ ii  libgdk-pixbuf2.0-0:arm64          2.38.1+dfsg-1                       arm64 
 ii  libgdk-pixbuf2.0-common           2.38.1+dfsg-1                       all          GDK Pixbuf library - data files
 ii  libglib2.0-0:arm64                2.58.3-2+deb10u2                    arm64        GLib library of C routines
 ii  libgmp10:arm64                    2:6.1.2+dfsg-4                      arm64        Multiprecision arithmetic library
-ii  libgnutls30:arm64                 3.6.7-4                             arm64        GNU TLS library - main runtime library
+ii  libgnutls30:arm64                 3.6.7-4+deb10u2                     arm64        GNU TLS library - main runtime library
 ii  libgomp1:arm64                    8.3.0-6                             arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64               1.35-1                              arm64        GnuPG development runtime library
 ii  libgpm2:arm64                     1.20.7-5                            arm64        General Purpose Mouse - shared library
@@ -203,7 +203,7 @@ ii  libi2c0:arm64                     4.1-1                               arm64 
 ii  libice6:arm64                     2:1.0.9-2                           arm64        X11 Inter-Client Exchange library
 ii  libicu63:arm64                    63.1-6                              arm64        International Components for Unicode
 ii  libidn11:arm64                    1.33-2.2                            arm64        GNU Libidn library, implementation of IETF IDN specifications
-ii  libidn2-0:arm64                   2.0.5-1                             arm64        Internationalized domain names (IDNA2008/TR46) library
+ii  libidn2-0:arm64                   2.0.5-1+deb10u1                     arm64        Internationalized domain names (IDNA2008/TR46) library
 ii  libip4tc0:arm64                   1.8.2-4                             arm64        netfilter libip4tc library
 ii  libip6tc0:arm64                   1.8.2-4                             arm64        netfilter libip6tc library
 ii  libiptc0:arm64                    1.8.2-4                             arm64        netfilter libiptc library
@@ -257,17 +257,17 @@ ii  libnl-route-3-200:arm64           3.4.0-1                             arm64 
 ii  libnm0:arm64                      1.14.6-2+deb10u1                    arm64        GObject-based client library for NetworkManager
 ii  libnpth0:arm64                    1.6-1                               arm64        replacement for GNU Pth using system threads
 ii  libnspr4:arm64                    2:4.20-1                            arm64        NetScape Portable Runtime Library
-ii  libnss3:arm64                     2:3.42.1-1+deb10u1                  arm64        Network Security Service libraries
+ii  libnss3:arm64                     2:3.42.1-1+deb10u2                  arm64        Network Security Service libraries
 ii  libnuma1:arm64                    2.0.12-1                            arm64        Libraries for controlling NUMA policy
 ii  libogg0:arm64                     1.3.2-1+b1                          arm64        Ogg bitstream library
-ii  libopenjp2-7:arm64                2.3.0-2                             arm64        JPEG 2000 image compression/decompression library
+ii  libopenjp2-7:arm64                2.3.0-2+deb10u1                     arm64        JPEG 2000 image compression/decompression library
 ii  libopus0:arm64                    1.3-1                               arm64        Opus codec runtime library
 ii  liborc-0.4-0:arm64                1:0.4.28-3.1                        arm64        Library of Optimized Inner Loops Runtime Compiler
 ii  libp11-kit0:arm64                 0.23.15-2                           arm64        library for loading and coordinating access to PKCS#11 modules - runtime
 ii  libpam-modules:arm64              1.3.1-5                             arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                1.3.1-5                             arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                    1.3.1-5                             all          Runtime support for the PAM library
-ii  libpam-systemd:arm64              241-7~deb10u2                       arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64              241-7~deb10u3                       arm64        system and service manager - PAM module
 ii  libpam0g:arm64                    1.3.1-5                             arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64              1.42.4-7~deb10u1                    arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64         1.42.4-7~deb10u1                    arm64        Layout and rendering of internationalized text
@@ -294,16 +294,16 @@ ii  libpython2.7:arm64                2.7.16-2+deb10u1                    arm64 
 ii  libpython2.7-minimal:arm64        2.7.16-2+deb10u1                    arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64         2.7.16-2+deb10u1                    arm64        Interactive high-level object-oriented language (standard library, version 2.7)
 ii  libpython3-stdlib:arm64           3.7.3-1                             arm64        interactive high-level object-oriented language (default python3 version)
-ii  libpython3.7:arm64                3.7.3-2                             arm64        Shared Python runtime library (version 3.7)
-ii  libpython3.7-minimal:arm64        3.7.3-2                             arm64        Minimal subset of the Python language (version 3.7)
-ii  libpython3.7-stdlib:arm64         3.7.3-2                             arm64        Interactive high-level object-oriented language (standard library, version 3.7)
+ii  libpython3.7:arm64                3.7.3-2+deb10u1                     arm64        Shared Python runtime library (version 3.7)
+ii  libpython3.7-minimal:arm64        3.7.3-2+deb10u1                     arm64        Minimal subset of the Python language (version 3.7)
+ii  libpython3.7-stdlib:arm64         3.7.3-2+deb10u1                     arm64        Interactive high-level object-oriented language (standard library, version 3.7)
 ii  libqrtr1                          0.4+cd6bedd5d00f21-1                arm64        QRTR library
 ii  libreadline7:arm64                7.0-5                               arm64        GNU readline and history libraries, run-time libraries
 ii  librsvg2-2:arm64                  2.44.10-2.1                         arm64        SAX-based renderer library for SVG files (runtime)
 ii  librtmp1:arm64                    2.4+20151223.gitfa8646d.1-2         arm64        toolkit for RTMP streams (shared library)
 ii  libsamplerate0:arm64              0.1.9-2                             arm64        Audio sample rate conversion library
-ii  libsasl2-2:arm64                  2.1.27+dfsg-1                       arm64        Cyrus SASL - authentication abstraction library
-ii  libsasl2-modules-db:arm64         2.1.27+dfsg-1                       arm64        Cyrus SASL - pluggable authentication modules (DB)
+ii  libsasl2-2:arm64                  2.1.27+dfsg-1+deb10u1               arm64        Cyrus SASL - authentication abstraction library
+ii  libsasl2-modules-db:arm64         2.1.27+dfsg-1+deb10u1               arm64        Cyrus SASL - pluggable authentication modules (DB)
 ii  libsbc1:arm64                     1.4-1                               arm64        Sub Band CODEC library - runtime
 ii  libseccomp2:arm64                 2.3.3-4                             arm64        high level interface to Linux seccomp filter
 ii  libselinux1:arm64                 2.8-1+b1                            arm64        SELinux runtime shared libraries
@@ -323,13 +323,13 @@ ii  libsoxr0:arm64                    0.1.2-3                             arm64 
 ii  libspeex1:arm64                   1.2~rc1.2-1+b2                      arm64        The Speex codec runtime library
 ii  libspeexdsp1:arm64                1.2~rc1.2-1+b2                      arm64        The Speex extended runtime library
 ii  libsqlite3-0:arm64                3.27.2-3                            arm64        SQLite 3 shared library
-ii  libss2:arm64                      1.44.5-1+deb10u2                    arm64        command-line interface parsing library
+ii  libss2:arm64                      1.44.5-1+deb10u3                    arm64        command-line interface parsing library
 ii  libssh2-1:arm64                   1.8.0-2.1                           arm64        SSH2 client-side library
 ii  libssl1.1:arm64                   1.1.1d-0+deb10u2                    arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstdc++-8-dev:arm64             8.3.0-6                             arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                  8.3.0-6                             arm64        GNU Standard C++ Library v3
 ii  libswresample3:arm64              7:4.1.4-1~deb10u1                   arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
-ii  libsystemd0:arm64                 241-7~deb10u2                       arm64        systemd utility library
+ii  libsystemd0:arm64                 241-7~deb10u3                       arm64        systemd utility library
 ii  libtasn1-6:arm64                  4.13-3                              arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                     1.3.16-2+b1                         arm64        Trivial Database - shared library
 ii  libteamdctl0:arm64                1.28-1                              arm64        library for communication with `teamd` process
@@ -339,12 +339,12 @@ ii  libtext-wrapi18n-perl             0.06-7.1                            all   
 ii  libthai-data                      0.1.28-2                            all          Data files for Thai language support library
 ii  libthai0:arm64                    0.1.28-2                            arm64        Thai language support library
 ii  libtheora0:arm64                  1.1.1+dfsg.1-15                     arm64        Theora Video Compression Codec
-ii  libtiff5:arm64                    4.0.10-4                            arm64        Tag Image File Format (TIFF) library
+ii  libtiff5:arm64                    4.1.0+git191117-2~deb10u1           arm64        Tag Image File Format (TIFF) library
 ii  libtinfo6:arm64                   6.1+20181013-2+deb10u2              arm64        shared low-level terminfo library for terminal handling
 ii  libtsan0:arm64                    8.3.0-6                             arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
 ii  libtwolame0:arm64                 0.3.13-4                            arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                   8.3.0-6                             arm64        UBSan -- undefined behaviour sanitizer (runtime)
-ii  libudev1:arm64                    241-7~deb10u2                       arm64        libudev shared library
+ii  libudev1:arm64                    241-7~deb10u3                       arm64        libudev shared library
 ii  libunistring2:arm64               0.9.10-1                            arm64        Unicode string library for C
 ii  libupm0                           1.6.0-1                             arm64        Sensor/Actuator repository for MRAA (runtime)
 ii  libusb-1.0-0:arm64                2:1.0.22-2                          arm64        userspace USB programming library
@@ -355,7 +355,7 @@ ii  libva2:arm64                      2.4.0-1                             arm64 
 ii  libvdpau1:arm64                   1.1.1-10                            arm64        Video Decode and Presentation API for Unix (libraries)
 ii  libvorbis0a:arm64                 1.3.6-2                             arm64        decoder library for Vorbis General Audio Compression Codec
 ii  libvorbisenc2:arm64               1.3.6-2                             arm64        encoder library for Vorbis General Audio Compression Codec
-ii  libvpx5:arm64                     1.7.0-3                             arm64        VP8 and VP9 video codec (shared library)
+ii  libvpx5:arm64                     1.7.0-3+deb10u1                     arm64        VP8 and VP9 video codec (shared library)
 ii  libwavpack1:arm64                 5.1.0-6                             arm64        audio codec (lossy and lossless) - library
 ii  libwebp6:arm64                    0.6.1-2                             arm64        Lossy compression of digital photographic images.
 ii  libwebpmux3:arm64                 0.6.1-2                             arm64        Lossy compression of digital photographic images.
@@ -385,8 +385,8 @@ ii  libzvbi-common                    0.2.35-16                           all   
 ii  libzvbi0:arm64                    0.2.35-16                           arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal            1112.14                             all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                                 all          Linux image base package
-ii  linux-image-5.4.0-qcomlt-arm64    5.4.17-00242-g8a9b29362e55-86       arm64        Linux kernel, version 5.4.0-qcomlt-arm64
-ii  linux-libc-dev:arm64              5.4.17-00242-g8a9b29362e55-86       arm64        Linux support headers for userspace development
+ii  linux-image-5.4.0-qcomlt-arm64    5.4.17-00249-g37a87299c862-89       arm64        Linux kernel, version 5.4.0-qcomlt-arm64
+ii  linux-libc-dev:arm64              5.4.17-00249-g37a87299c862-89       arm64        Linux support headers for userspace development
 ii  lm-sensors                        1:3.5.0-3                           arm64        utilities to read temperature/voltage/fan sensors
 ii  login                             1:4.5-1.1                           arm64        system login tools
 ii  logrotate                         3.14.0-4                            arm64        Log rotation utility
@@ -406,10 +406,10 @@ ii  netbase                           5.6                                 all   
 ii  netcat-openbsd                    1.195-2                             arm64        TCP/IP swiss army knife
 ii  network-manager                   1.14.6-2+deb10u1                    arm64        network management framework (daemon and userspace tools)
 ii  ntpdate                           1:4.2.8p12+dfsg-4                   arm64        client for setting system time from NTP servers (deprecated)
-ii  openjdk-11-jre-headless:arm64     11.0.4+11-1~deb10u1                 arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
-ii  openssh-client                    1:7.9p1-10+deb10u1                  arm64        secure shell (SSH) client, for secure access to remote machines
-ii  openssh-server                    1:7.9p1-10+deb10u1                  arm64        secure shell (SSH) server, for secure access from remote machines
-ii  openssh-sftp-server               1:7.9p1-10+deb10u1                  arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
+ii  openjdk-11-jre-headless:arm64     11.0.6+10-1~deb10u1                 arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
+ii  openssh-client                    1:7.9p1-10+deb10u2                  arm64        secure shell (SSH) client, for secure access to remote machines
+ii  openssh-server                    1:7.9p1-10+deb10u2                  arm64        secure shell (SSH) server, for secure access from remote machines
+ii  openssh-sftp-server               1:7.9p1-10+deb10u2                  arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
 ii  openssl                           1.1.1d-0+deb10u2                    arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  parted                            3.2-25                              arm64        disk partition manipulator
 ii  passwd                            1:4.5-1.1                           arm64        change and administer password and group data
@@ -448,8 +448,8 @@ ii  python3-pkg-resources             40.8.0-1                            all   
 ii  python3-requests                  2.21.0-1                            all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.12.0-1                            all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.24.1-1                            all          HTTP library with thread-safe connection pooling for Python3
-ii  python3.7                         3.7.3-2                             arm64        Interactive high-level object-oriented language (version 3.7)
-ii  python3.7-minimal                 3.7.3-2                             arm64        Minimal subset of the Python language (version 3.7)
+ii  python3.7                         3.7.3-2+deb10u1                     arm64        Interactive high-level object-oriented language (version 3.7)
+ii  python3.7-minimal                 3.7.3-2+deb10u1                     arm64        Minimal subset of the Python language (version 3.7)
 ii  qrtr                              0.4+cd6bedd5d00f21-1                arm64        QRTR applications
 ii  read-edid                         3.0.2-1+b1                          arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                   7.0-5                               all          GNU readline and history libraries, common files
@@ -464,9 +464,9 @@ ii  shared-mime-info                  1.10-1                              arm64 
 ii  ssh-import-id                     5.7-1                               all          securely retrieve an SSH public key and install it locally
 ii  startpar                          0.61-1                              arm64        run processes in parallel and multiplex their output
 ii  strace                            4.26-0.2                            arm64        System call tracer
-ii  sudo                              1.8.27-1+deb10u1                    arm64        Provide limited super user privileges to specific users
-ii  systemd                           241-7~deb10u2                       arm64        system and service manager
-ii  systemd-sysv                      241-7~deb10u2                       arm64        system and service manager - SysV links
+ii  sudo                              1.8.27-1+deb10u2                    arm64        Provide limited super user privileges to specific users
+ii  systemd                           241-7~deb10u3                       arm64        system and service manager
+ii  systemd-sysv                      241-7~deb10u3                       arm64        system and service manager - SysV links
 ii  sysv-rc                           2.93-8                              all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                    2.93-8                              arm64        System-V-like utilities
 ii  tar                               1.30+dfsg-6                         arm64        GNU version of the tar archiving utility
@@ -476,7 +476,7 @@ ii  tqftpserv                         0.0+0+fe53d2a-1                     arm64 
 ii  trace-cmd                         2.6.1-0.1                           arm64        Utility for retrieving and analyzing function tracing in the kernel
 ii  tzdata                            2019c-0+deb10u1                     all          time zone and daylight-saving time data
 ii  ucf                               3.0038+nmu1                         all          Update Configuration File(s): preserve user changes to config files
-ii  udev                              241-7~deb10u2                       arm64        /dev/ and hotplug management daemon
+ii  udev                              241-7~deb10u3                       arm64        /dev/ and hotplug management daemon
 ii  unzip                             6.0-23+deb10u1                      arm64        De-archiver for .zip files
 ii  usb.ids                           2019.07.27-0+deb10u1                all          USB ID Repository
 ii  usbutils                          1:010-3                             arm64        Linux USB utilities
