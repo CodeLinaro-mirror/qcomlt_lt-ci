@@ -298,7 +298,7 @@ ii  libelf1:arm64                                 0.176-1.1                     
 ii  libepoxy0:arm64                               1.5.4-1                               arm64        OpenGL function pointer management library
 ii  liberror-perl                                 0.17029-1                             all          Perl module for error/exception handling in an OO-ish way
 ii  libestr0:arm64                                0.1.10-2.1+b1                         arm64        Helper functions for handling strings (lib)
-ii  libevdev2:arm64                               1.8.901+dfsg-1                        arm64        wrapper library for evdev devices
+ii  libevdev2:arm64                               1.9.0+dfsg-1                          arm64        wrapper library for evdev devices
 ii  libevent-2.1-7:arm64                          2.1.11-stable-1                       arm64        Asynchronous event notification library
 ii  libexif12:arm64                               0.6.21-6                              arm64        library to parse EXIF files
 ii  libexpat1:arm64                               2.2.9-1                               arm64        XML parsing C library - runtime library
@@ -384,7 +384,7 @@ ii  libidn11:arm64                                1.33-2.2                      
 ii  libidn2-0:arm64                               2.3.0-1                               arm64        Internationalized domain names (IDNA2008/TR46) library
 ii  libiec61883-0:arm64                           1.2.0-3                               arm64        partial implementation of IEC 61883 (shared lib)
 ii  libilmbase24:arm64                            2.3.0-6                               arm64        several utility libraries from ILM used by OpenEXR
-ii  libimobiledevice6:arm64                       1.2.1~git20191129.9f79242-1           arm64        Library for communicating with iPhone and other Apple devices
+ii  libimobiledevice6:arm64                       1.2.1~git20191129.9f79242-1+b1        arm64        Library for communicating with iPhone and other Apple devices
 ii  libinput-bin                                  1.15.2-1                              arm64        input device management and event handling library - udev quirks
 ii  libinput10:arm64                              1.15.2-1                              arm64        input device management and event handling library - shared library
 ii  libinstpatch-1.0-2:arm64                      1.1.3-1                               arm64        MIDI instrument editing library
@@ -537,10 +537,10 @@ ii  libkwinglutils12                              4:5.17.5-2                    
 ii  libkwinxrenderutils12                         4:5.17.5-2                            arm64        KDE window manager render utils library
 ii  libkworkspace5-5                              4:5.17.5-4                            arm64        Plasma Workspace for KF5 library
 ii  liblcms2-2:arm64                              2.9-4                                 arm64        Little CMS 2 color management library
-ii  libldap-2.4-2:arm64                           2.4.49+dfsg-1                         arm64        OpenLDAP libraries
-ii  libldap-common                                2.4.49+dfsg-1                         all          OpenLDAP common files for libraries
+ii  libldap-2.4-2:arm64                           2.4.49+dfsg-2                         arm64        OpenLDAP libraries
+ii  libldap-common                                2.4.49+dfsg-2                         all          OpenLDAP common files for libraries
 ii  liblilv-0-0:arm64                             0.24.6-1                              arm64        library for simple use of LV2 plugins
-ii  libllvm9:arm64                                1:9.0.1-8                             arm64        Modular compiler and toolchain technologies, runtime library
+ii  libllvm9:arm64                                1:9.0.1-8+b1                          arm64        Modular compiler and toolchain technologies, runtime library
 ii  liblmdb0:arm64                                0.9.22-1                              arm64        Lightning Memory-Mapped Database shared library
 ii  liblocale-gettext-perl                        1.07-4                                arm64        module using libc functions for internationalization in Perl
 ii  liblognorm5:arm64                             2.0.5-1+b1                            arm64        log normalizing library
@@ -742,7 +742,7 @@ ii  libsoxr0:arm64                                0.1.3-2                       
 ii  libspandsp2:arm64                             0.0.6+dfsg-2                          arm64        Telephony signal processing library
 ii  libspeex1:arm64                               1.2~rc1.2-1.1                         arm64        The Speex codec runtime library
 ii  libspeexdsp1:arm64                            1.2~rc1.2-1.1                         arm64        The Speex extended runtime library
-ii  libsqlite3-0:arm64                            3.31.1-3                              arm64        SQLite 3 shared library
+ii  libsqlite3-0:arm64                            3.31.1-4                              arm64        SQLite 3 shared library
 ii  libsratom-0-0:arm64                           0.6.4-1                               arm64        library for serialising LV2 atoms to/from Turtle
 ii  libsrt1:arm64                                 1.4.0-1                               arm64        Secure Reliable Transport UDP streaming library
 ii  libsrtp2-1:arm64                              2.3.0-2                               arm64        Secure RTP (SRTP) and UST Reference Implementations - shared library
