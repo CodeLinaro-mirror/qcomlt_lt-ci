@@ -14,8 +14,8 @@ ii  android-libbase                   1:8.1.0+r23-5                  arm64      
 ii  android-liblog                    1:8.1.0+r23-5                  arm64        Android NDK logger interfaces
 ii  android-libsparse                 1:8.1.0+r23-5                  arm64        Library for sparse files
 ii  android-sdk-libsparse-utils       1:8.1.0+r23-5                  arm64        Android sparse image creation tool
-ii  apt                               1.8.4                          arm64        commandline package manager
-ii  apt-utils                         1.8.4                          arm64        package management related utility programs
+ii  apt                               2.0.0                          arm64        commandline package manager
+ii  apt-utils                         2.0.0                          arm64        package management related utility programs
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.47                         arm64        Debian base system master password and group files
 ii  bash                              5.0-6                          arm64        GNU Bourne Again SHell
@@ -28,7 +28,7 @@ ii  console-setup-linux               1.194                          all        
 ii  coreutils                         8.30-3                         arm64        GNU core utilities
 ii  cpio                              2.13+dfsg-2                    arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                               4:9.2.1-3.1                    arm64        GNU C preprocessor (cpp)
-ii  cpp-9                             9.2.1-30                       arm64        GNU C preprocessor
+ii  cpp-9                             9.2.1-31                       arm64        GNU C preprocessor
 ii  cpufrequtils                      008-1.1                        arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                              3.0pl1-136                     arm64        process scheduling daemon
 ii  curl                              7.68.0-1                       arm64        command line tool for transferring data with URL syntax
@@ -42,7 +42,7 @@ ii  debconf-i18n                      1.5.73                         all        
 ii  debian-archive-keyring            2019.1                         all          GnuPG archive keys of the Debian archive
 ii  debianutils                       4.9.1                          arm64        Miscellaneous utilities specific to Debian
 ii  diffutils                         1:3.7-3                        arm64        File comparison utilities
-ii  dirmngr                           2.2.19-2                       arm64        GNU privacy guard - network certificate management service
+ii  dirmngr                           2.2.19-3                       arm64        GNU privacy guard - network certificate management service
 ii  distro-info-data                  0.43                           all          information about the distributions' releases (data files)
 ii  dmidecode                         3.2-3                          arm64        SMBIOS/DMI table decoder
 ii  dmsetup                           2:1.02.167-1+b1                arm64        Linux Kernel Device Mapper userspace library
@@ -56,23 +56,23 @@ ii  fontconfig                        2.13.1-2+b1                    arm64      
 ii  fontconfig-config                 2.13.1-2                       all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-1                         all          Vera font family derivate with additional characters
 ii  gcc-10-base:arm64                 10-20200304-1                  arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9-base:arm64                  9.2.1-30                       arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9-base:arm64                  9.2.1-31                       arm64        GCC, the GNU Compiler Collection (base package)
 ii  gdb                               9.1-2                          arm64        GNU Debugger
 ii  gdisk                             1.0.5-1                        arm64        GPT fdisk text-mode partitioning tool
 ii  gettext-base                      0.19.8.1-10                    arm64        GNU Internationalization utilities for the base system
 ii  glib-networking:arm64             2.62.3-1                       arm64        network-related giomodules for GLib
 ii  glib-networking-common            2.62.3-1                       all          network-related giomodules for GLib - data files
 ii  glib-networking-services          2.62.3-1                       arm64        network-related giomodules for GLib - D-Bus services
-ii  gnupg                             2.2.19-2                       all          GNU privacy guard - a free PGP replacement
-ii  gnupg-l10n                        2.2.19-2                       all          GNU privacy guard - localization files
-ii  gnupg-utils                       2.2.19-2                       arm64        GNU privacy guard - utility programs
-ii  gpg                               2.2.19-2                       arm64        GNU Privacy Guard -- minimalist public key operations
-ii  gpg-agent                         2.2.19-2                       arm64        GNU privacy guard - cryptographic agent
-ii  gpg-wks-client                    2.2.19-2                       arm64        GNU privacy guard - Web Key Service client
-ii  gpg-wks-server                    2.2.19-2                       arm64        GNU privacy guard - Web Key Service server
-ii  gpgconf                           2.2.19-2                       arm64        GNU privacy guard - core configuration utilities
-ii  gpgsm                             2.2.19-2                       arm64        GNU privacy guard - S/MIME version
-ii  gpgv                              2.2.19-2                       arm64        GNU privacy guard - signature verification tool
+ii  gnupg                             2.2.19-3                       all          GNU privacy guard - a free PGP replacement
+ii  gnupg-l10n                        2.2.19-3                       all          GNU privacy guard - localization files
+ii  gnupg-utils                       2.2.19-3                       arm64        GNU privacy guard - utility programs
+ii  gpg                               2.2.19-3                       arm64        GNU Privacy Guard -- minimalist public key operations
+ii  gpg-agent                         2.2.19-3                       arm64        GNU privacy guard - cryptographic agent
+ii  gpg-wks-client                    2.2.19-3                       arm64        GNU privacy guard - Web Key Service client
+ii  gpg-wks-server                    2.2.19-3                       arm64        GNU privacy guard - Web Key Service server
+ii  gpgconf                           2.2.19-3                       arm64        GNU privacy guard - core configuration utilities
+ii  gpgsm                             2.2.19-3                       arm64        GNU privacy guard - S/MIME version
+ii  gpgv                              2.2.19-3                       arm64        GNU privacy guard - signature verification tool
 ii  grep                              3.4-1                          arm64        GNU grep, egrep and fgrep
 ii  grub-common                       2.04-5                         arm64        GRand Unified Bootloader (common files)
 ii  grub-efi-arm64                    2.04-5                         arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI version)
@@ -104,18 +104,17 @@ ii  less                              551-1                          arm64      
 ii  libacl1:arm64                     2.2.53-6                       arm64        access control list - shared library
 ii  libaom0:arm64                     1.0.0.errata1-3                arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                2.13.3-7                       arm64        changehat AppArmor library
-ii  libapt-inst2.0:arm64              1.8.4                          arm64        deb package format runtime library
-ii  libapt-pkg5.0:arm64               1.8.4                          arm64        package management runtime library
+ii  libapt-pkg6.0:arm64               2.0.0                          arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.2                 arm64        memory-hard hashing function - runtime library
-ii  libasound2:arm64                  1.2.2-2                        arm64        shared library for ALSA applications
-ii  libasound2-data                   1.2.2-2                        all          Configuration files and profiles for ALSA drivers
+ii  libasound2:arm64                  1.2.2-2.1                      arm64        shared library for ALSA applications
+ii  libasound2-data                   1.2.2-2.1                      all          Configuration files and profiles for ALSA drivers
 ii  libasound2-plugins:arm64          1.2.2-1                        arm64        ALSA library additional plugins
 ii  libassuan0:arm64                  2.5.3-7                        arm64        IPC library for the GnuPG components
 ii  libasyncns0:arm64                 0.8-6+b1                       arm64        Asynchronous name service query library
 ii  libatk-bridge2.0-0:arm64          2.34.1-2                       arm64        AT-SPI 2 toolkit bridge - shared library
 ii  libatk1.0-0:arm64                 2.34.1-1                       arm64        ATK accessibility toolkit
 ii  libatk1.0-data                    2.34.1-1                       all          Common files for the ATK accessibility toolkit
-ii  libatspi2.0-0:arm64               2.34.0-4                       arm64        Assistive Technology Service Provider Interface - shared library
+ii  libatspi2.0-0:arm64               2.36.0-1                       arm64        Assistive Technology Service Provider Interface - shared library
 ii  libattr1:arm64                    1:2.4.48-5                     arm64        extended attribute handling - shared library
 ii  libaudit-common                   1:2.8.5-2                      all          Dynamic library for security auditing - common files
 ii  libaudit1:arm64                   1:2.8.5-2+b1                   arm64        Dynamic library for security auditing
@@ -183,13 +182,13 @@ ii  libfontconfig1:arm64              2.13.1-2+b1                    arm64      
 ii  libfontenc1:arm64                 1:1.1.3-1+b2                   arm64        X11 font encoding library
 ii  libfreetype6:arm64                2.10.1-2                       arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                 1.0.8-2                        arm64        Free Implementation of the Unicode BiDi algorithm
-ii  libfuse2:arm64                    2.9.9-2                        arm64        Filesystem in Userspace (library)
+ii  libfuse2:arm64                    2.9.9-3                        arm64        Filesystem in Userspace (library)
 ii  libgbm1:arm64                     20.0.0-1                       arm64        generic buffer management API -- runtime
 ii  libgcc-s1:arm64                   10-20200304-1                  arm64        GCC support library
 ii  libgcc1                           1:10-20200304-1                arm64        GCC support library (dependency package)
 ii  libgcrypt20:arm64                 1.8.5-5                        arm64        LGPL Crypto library - runtime library
-ii  libgdk-pixbuf2.0-0:arm64          2.40.0+dfsg-2                  arm64        GDK Pixbuf library
-ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-2                  all          GDK Pixbuf library - data files
+ii  libgdk-pixbuf2.0-0:arm64          2.40.0+dfsg-3                  arm64        GDK Pixbuf library
+ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-3                  all          GDK Pixbuf library - data files
 ii  libgl1:arm64                      1.3.1-1                        arm64        Vendor neutral GL dispatch library -- legacy GL support
 ii  libgl1-mesa-dri:arm64             20.0.0-1                       arm64        free implementation of the OpenGL API -- DRI modules
 ii  libgl1-mesa-glx:arm64             20.0.0-1                       arm64        transitional dummy package
@@ -216,8 +215,8 @@ ii  libice6:arm64                     2:1.0.9-2                      arm64      
 ii  libicu63:arm64                    63.2-2                         arm64        International Components for Unicode
 ii  libidn2-0:arm64                   2.3.0-1                        arm64        Internationalized domain names (IDNA2008/TR46) library
 ii  libindicator3-7:arm64             0.5.0-4                        arm64        panel indicator applet - shared library
-ii  libinput-bin                      1.15.2-1                       arm64        input device management and event handling library - udev quirks
-ii  libinput10:arm64                  1.15.2-1                       arm64        input device management and event handling library - shared library
+ii  libinput-bin                      1.15.3-1                       arm64        input device management and event handling library - udev quirks
+ii  libinput10:arm64                  1.15.3-1                       arm64        input device management and event handling library - shared library
 ii  libip4tc2:arm64                   1.8.4-3                        arm64        netfilter libip4tc library
 ii  libip6tc2:arm64                   1.8.4-3                        arm64        netfilter libip6tc library
 ii  libisc-export1105:arm64           1:9.11.16+dfsg-2               arm64        Exported ISC Shared Library
@@ -240,7 +239,7 @@ ii  liblcms2-2:arm64                  2.9-4                          arm64      
 ii  libldap-2.4-2:arm64               2.4.49+dfsg-2                  arm64        OpenLDAP libraries
 ii  libldap-common                    2.4.49+dfsg-2                  all          OpenLDAP common files for libraries
 ii  liblightdm-gobject-1-0:arm64      1.26.0-7                       arm64        simple display manager (GObject library)
-ii  libllvm9:arm64                    1:9.0.1-8+b1                   arm64        Modular compiler and toolchain technologies, runtime library
+ii  libllvm9:arm64                    1:9.0.1-9                      arm64        Modular compiler and toolchain technologies, runtime library
 ii  liblocale-gettext-perl            1.07-4                         arm64        module using libc functions for internationalization in Perl
 ii  liblognorm5:arm64                 2.0.5-1+b1                     arm64        log normalizing library
 ii  libltdl7:arm64                    2.4.6-14                       arm64        System independent dlopen wrapper for GNU libtool
@@ -295,7 +294,7 @@ ii  libpng16-16:arm64                 1.6.37-2                       arm64      
 ii  libpolkit-agent-1-0:arm64         0.105-26                       arm64        PolicyKit Authentication Agent API
 ii  libpolkit-gobject-1-0:arm64       0.105-26                       arm64        PolicyKit Authorization API
 ii  libpopt0:arm64                    1.16-14                        arm64        lib for parsing cmdline parameters
-ii  libprocps8:arm64                  2:3.3.16-3                     arm64        library for accessing process information from /proc
+ii  libprocps8:arm64                  2:3.3.16-4                     arm64        library for accessing process information from /proc
 ii  libproxy1v5:arm64                 0.4.15-9                       arm64        automatic proxy configuration management library (shared)
 ii  libpsl5:arm64                     0.21.0-1                       arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                   13.0-5                         arm64        PulseAudio client libraries
@@ -449,7 +448,7 @@ ii  lightdm                           1.26.0-7                       arm64      
 ii  lightdm-gtk-greeter               2.0.7-1                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.4.0-qcomlt-arm64    5.4.17-00250-g447814278e3f-90  arm64        Linux kernel, version 5.4.0-qcomlt-arm64
+ii  linux-image-5.4.0-qcomlt-arm64    5.4.23-00253-g8c79b3d12355-93  arm64        Linux kernel, version 5.4.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.15.1-2                       arm64        Log rotation utility
 ii  logsave                           1.45.5-2                       arm64        save the output of a command in a log file
@@ -466,7 +465,7 @@ ii  ncurses-bin                       6.2-1                          arm64      
 ii  net-tools                         1.60+git20180626.aebd88e-1     arm64        NET-3 networking toolkit
 ii  netbase                           6.1                            all          Basic TCP/IP networking system
 ii  network-manager                   1.22.8-1                       arm64        network management framework (daemon and userspace tools)
-ii  ntpdate                           1:4.2.8p13+dfsg-2+b1           arm64        client for setting system time from NTP servers (deprecated)
+ii  ntpdate                           1:4.2.8p14+dfsg-2              arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64          2.2.12-3                       arm64        Generic OpenCL ICD Loader
 ii  openssh-client                    1:8.2p1-4                      arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                    1:8.2p1-4                      arm64        secure shell (SSH) server, for secure access from remote machines
@@ -477,7 +476,7 @@ ii  passwd                            1:4.8.1-1                      arm64      
 ii  perl-base                         5.30.0-9                       arm64        minimal Perl system
 ii  pinentry-curses                   1.1.0-3+b1                     arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  policykit-1                       0.105-26                       arm64        framework for managing administrative policies and privileges
-ii  procps                            2:3.3.16-3                     arm64        /proc file system utilities
+ii  procps                            2:3.3.16-4                     arm64        /proc file system utilities
 ii  pulseaudio                        13.0-5                         arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth       13.0-5                         arm64        Bluetooth module for PulseAudio sound server
 ii  pulseaudio-utils                  13.0-5                         arm64        Command line tools for the PulseAudio sound server
@@ -485,7 +484,7 @@ ii  python                            2.7.17-2                       arm64      
 ii  python-minimal                    2.7.17-2                       arm64        minimal subset of the Python2 language
 ii  python-pexpect                    4.6.0-1                        all          Python module for automating interactive applications
 ii  python-ptyprocess                 0.6.0-1                        all          Run a subprocess in a pseudo terminal from Python 2
-ii  python-yaml                       5.3-1                          arm64        YAML parser and emitter for Python
+ii  python-yaml                       5.3-2                          arm64        YAML parser and emitter for Python
 ii  python2                           2.7.17-2                       arm64        interactive high-level object-oriented language (Python2 version)
 ii  python2-minimal                   2.7.17-2                       arm64        minimal subset of the Python2 language
 ii  python2.7                         2.7.17-1+b1                    arm64        Interactive high-level object-oriented language (version 2.7)
@@ -493,6 +492,7 @@ ii  python2.7-minimal                 2.7.17-1+b1                    arm64      
 ii  python3                           3.8.2-1                        arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-certifi                   2019.11.28-1                   all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                   3.0.4-4                        all          universal character encoding detector for Python3
+ii  python3-distro                    1.4.0-1                        all          Linux OS platform information API
 ii  python3-idna                      2.6-2                          all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                   3.8.2-1                        arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources             44.0.0-1                       all          Package Discovery and Resource Access using pkg_resources
@@ -513,7 +513,7 @@ ii  sed                               4.7-1                          arm64      
 ii  sensible-utils                    0.0.12+nmu1                    all          Utilities for sensible alternative selection
 ii  shared-mime-info                  1.10-1                         arm64        FreeDesktop.org shared MIME database and spec
 ii  simg2img                          1:8.1.0+r23-5                  all          Transitional package
-ii  ssh-import-id                     5.7-1                          all          securely retrieve an SSH public key and install it locally
+ii  ssh-import-id                     5.10-1                         all          securely retrieve an SSH public key and install it locally
 ii  startpar                          0.64-3                         arm64        run processes in parallel and multiplex their output
 ii  sudo                              1.8.31-1                       arm64        Provide limited super user privileges to specific users
 ii  systemd                           244.3-1                        arm64        system and service manager
@@ -521,8 +521,8 @@ ii  systemd-sysv                      244.3-1                        arm64      
 ii  sysv-rc                           2.96-2.1                       all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                    2.96-2.1                       arm64        System-V-like utilities
 ii  tar                               1.30+dfsg-6                    arm64        GNU version of the tar archiving utility
-ii  tasksel                           3.58                           all          tool for selecting tasks for installation on Debian systems
-ii  tasksel-data                      3.58                           all          official tasks used for installation of Debian systems
+ii  tasksel                           3.59                           all          tool for selecting tasks for installation on Debian systems
+ii  tasksel-data                      3.59                           all          official tasks used for installation of Debian systems
 ii  tzdata                            2019c-3                        all          time zone and daylight-saving time data
 ii  ucf                               3.0038+nmu1                    all          Update Configuration File(s): preserve user changes to config files
 ii  udev                              244.3-1                        arm64        /dev/ and hotplug management daemon
@@ -535,7 +535,7 @@ ii  vim-common                        2:8.1.2269-1                   all        
 ii  vim-tiny                          2:8.1.2269-1+b2                arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wget                              1.20.3-1+b1                    arm64        retrieves files from the web
 ii  whiptail                          0.52.21-4                      arm64        Displays user-friendly dialog boxes from shell scripts
-ii  wpasupplicant                     2:2.9.0-8                      arm64        client support for WPA and WPA2 (IEEE 802.11i)
+ii  wpasupplicant                     2:2.9.0-11                     arm64        client support for WPA and WPA2 (IEEE 802.11i)
 ii  x11-common                        1:7.7+20                       all          X Window System (X.Org) infrastructure
 ii  x11-utils                         7.7+5                          arm64        X11 utilities
 ii  x11-xkb-utils                     7.7+5                          arm64        X11 XKB utilities

@@ -1,10 +1,10 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/arm64 5.4.17 Kernel Configuration
+# Linux/arm64 5.4.23 Kernel Configuration
 #
 
 #
-# Compiler: gcc (Debian 9.2.1-28) 9.2.1 20200203
+# Compiler: gcc (Debian 9.2.1-31) 9.2.1 20200306
 #
 CONFIG_CC_IS_GCC=y
 CONFIG_GCC_VERSION=90201
