@@ -56,7 +56,7 @@ ii  default-jre                                   2:1.11-72                     
 ii  default-jre-headless                          2:1.11-72                             arm64        Standard Java or Java compatible Runtime (headless)
 ii  desktop-file-utils                            0.24-1                                arm64        Utilities for .desktop files
 ii  diffutils                                     1:3.7-3                               arm64        File comparison utilities
-ii  dirmngr                                       2.2.19-2                              arm64        GNU privacy guard - network certificate management service
+ii  dirmngr                                       2.2.19-3                              arm64        GNU privacy guard - network certificate management service
 ii  distro-info-data                              0.43                                  all          information about the distributions' releases (data files)
 ii  dmidecode                                     3.2-3                                 arm64        SMBIOS/DMI table decoder
 ii  dmsetup                                       2:1.02.167-1+b1                       arm64        Linux Kernel Device Mapper userspace library
@@ -110,16 +110,16 @@ ii  glmark2-data                                  2014.03+git20150611.fa71af2d-1
 ii  glshim                                        0.42-0linarostretch1                  arm64        Shim that translates OpenGL 1.x into OpenGL ES.
 ii  gnome-icon-theme                              3.12.0-3                              all          GNOME Desktop icon theme
 ii  gnome-keyring                                 3.34.0-1                              arm64        GNOME keyring services (daemon and tools)
-ii  gnupg                                         2.2.19-2                              all          GNU privacy guard - a free PGP replacement
-ii  gnupg-l10n                                    2.2.19-2                              all          GNU privacy guard - localization files
-ii  gnupg-utils                                   2.2.19-2                              arm64        GNU privacy guard - utility programs
-ii  gpg                                           2.2.19-2                              arm64        GNU Privacy Guard -- minimalist public key operations
-ii  gpg-agent                                     2.2.19-2                              arm64        GNU privacy guard - cryptographic agent
-ii  gpg-wks-client                                2.2.19-2                              arm64        GNU privacy guard - Web Key Service client
-ii  gpg-wks-server                                2.2.19-2                              arm64        GNU privacy guard - Web Key Service server
-ii  gpgconf                                       2.2.19-2                              arm64        GNU privacy guard - core configuration utilities
-ii  gpgsm                                         2.2.19-2                              arm64        GNU privacy guard - S/MIME version
-ii  gpgv                                          2.2.19-2                              arm64        GNU privacy guard - signature verification tool
+ii  gnupg                                         2.2.19-3                              all          GNU privacy guard - a free PGP replacement
+ii  gnupg-l10n                                    2.2.19-3                              all          GNU privacy guard - localization files
+ii  gnupg-utils                                   2.2.19-3                              arm64        GNU privacy guard - utility programs
+ii  gpg                                           2.2.19-3                              arm64        GNU Privacy Guard -- minimalist public key operations
+ii  gpg-agent                                     2.2.19-3                              arm64        GNU privacy guard - cryptographic agent
+ii  gpg-wks-client                                2.2.19-3                              arm64        GNU privacy guard - Web Key Service client
+ii  gpg-wks-server                                2.2.19-3                              arm64        GNU privacy guard - Web Key Service server
+ii  gpgconf                                       2.2.19-3                              arm64        GNU privacy guard - core configuration utilities
+ii  gpgsm                                         2.2.19-3                              arm64        GNU privacy guard - S/MIME version
+ii  gpgv                                          2.2.19-3                              arm64        GNU privacy guard - signature verification tool
 ii  gpsd                                          3.20-4                                arm64        Global Positioning System - daemon
 ii  gpsd-clients                                  3.20-4                                arm64        Global Positioning System - clients
 ii  grep                                          3.4-1                                 arm64        GNU grep, egrep and fgrep
@@ -355,8 +355,8 @@ ii  libgmp10:arm64                                2:6.2.0+dfsg-4                
 ii  libgnutls30:arm64                             3.6.12-2                              arm64        GNU TLS library - main runtime library
 ii  libgomp1:arm64                                10-20200304-1                         arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64                           1.37-1                                arm64        GnuPG development runtime library
-ii  libgpgme11:arm64                              1.13.1-6                              arm64        GPGME - GnuPG Made Easy (library)
-ii  libgpgmepp6:arm64                             1.13.1-6                              arm64        C++ wrapper library for GPGME
+ii  libgpgme11:arm64                              1.13.1-7                              arm64        GPGME - GnuPG Made Easy (library)
+ii  libgpgmepp6:arm64                             1.13.1-7                              arm64        C++ wrapper library for GPGME
 ii  libgpm2:arm64                                 1.20.7-5+b1                           arm64        General Purpose Mouse - shared library
 ii  libgps26:arm64                                3.20-4                                arm64        Global Positioning System - library
 ii  libgraphene-1.0-0:arm64                       1.10.0-1                              arm64        library of graphic data types
@@ -647,7 +647,7 @@ ii  libpopt0:arm64                                1.16-14                       
 ii  libpostproc55:arm64                           7:4.2.2-1+b1                          arm64        FFmpeg library for post processing - runtime files
 ii  libprocesscore7                               4:5.17.5-2                            arm64        library for monitoring your system - shared library
 ii  libprocessui7                                 4:5.17.5-2                            arm64        library for monitoring your system - shared library
-ii  libprocps8:arm64                              2:3.3.16-3                            arm64        library for accessing process information from /proc
+ii  libprocps8:arm64                              2:3.3.16-4                            arm64        library for accessing process information from /proc
 ii  libproxy1v5:arm64                             0.4.15-9                              arm64        automatic proxy configuration management library (shared)
 ii  libpsl5:arm64                                 0.21.0-1                              arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse-mainloop-glib0:arm64                 13.0-5                                arm64        PulseAudio client libraries (glib support)
@@ -895,8 +895,8 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.4.0-qcomlt-arm64                5.4.23-00253-g8c79b3d12355-92         arm64        Linux kernel, version 5.4.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                          5.4.23-00253-g8c79b3d12355-92         arm64        Linux support headers for userspace development
+ii  linux-image-5.4.0-qcomlt-arm64                5.4.23-00253-g8c79b3d12355-93         arm64        Linux kernel, version 5.4.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                          5.4.23-00253-g8c79b3d12355-93         arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.29-10                               all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
@@ -976,7 +976,7 @@ ii  policykit-1-gnome                             0.105-7                       
 ii  powerdebug                                    0.7.0-2013.08-1+b3                    arm64        tool to display regulator, sensor and clock information
 ii  powertop                                      2.11-1                                arm64        diagnose issues with power consumption and management
 ii  ppp                                           2.4.7-2+4.1                           arm64        Point-to-Point Protocol (PPP) - daemon
-ii  procps                                        2:3.3.16-3                            arm64        /proc file system utilities
+ii  procps                                        2:3.3.16-4                            arm64        /proc file system utilities
 ii  psmisc                                        23.3-1                                arm64        utilities that use the proc file system
 ii  pulseaudio                                    13.0-5                                arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth                   13.0-5                                arm64        Bluetooth module for PulseAudio sound server
