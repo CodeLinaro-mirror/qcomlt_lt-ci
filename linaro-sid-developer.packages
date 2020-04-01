@@ -57,7 +57,7 @@ ii  fbset                                  2.1-31                         arm64 
 ii  fdisk                                  2.34-0.1                       arm64        collection of partitioning utilities
 ii  file                                   1:5.38-4                       arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                              4.7.0-1                        arm64        utilities for finding files--find, xargs
-ii  firmware-atheros                       20190717-2                     all          Binary firmware for Qualcomm Atheros wireless cards
+ii  firmware-atheros                       20200122-1+linaro1             all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard845c          20190529180356-v4+linaro2      all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
 ii  fontconfig                             2.13.1-3                       arm64        generic font configuration library - support binaries
 ii  fontconfig-config                      2.13.1-3                       all          generic font configuration library - configuration
@@ -299,9 +299,9 @@ ii  libpython2.7:arm64                     2.7.17-1+b1                    arm64 
 ii  libpython2.7-minimal:arm64             2.7.17-1+b1                    arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64              2.7.17-1+b1                    arm64        Interactive high-level object-oriented language (standard library, version 2.7)
 ii  libpython3-stdlib:arm64                3.8.2-2                        arm64        interactive high-level object-oriented language (default python3 version)
-ii  libpython3.8:arm64                     3.8.2-1                        arm64        Shared Python runtime library (version 3.8)
-ii  libpython3.8-minimal:arm64             3.8.2-1                        arm64        Minimal subset of the Python language (version 3.8)
-ii  libpython3.8-stdlib:arm64              3.8.2-1                        arm64        Interactive high-level object-oriented language (standard library, version 3.8)
+ii  libpython3.8:arm64                     3.8.2-1+b1                     arm64        Shared Python runtime library (version 3.8)
+ii  libpython3.8-minimal:arm64             3.8.2-1+b1                     arm64        Minimal subset of the Python language (version 3.8)
+ii  libpython3.8-stdlib:arm64              3.8.2-1+b1                     arm64        Interactive high-level object-oriented language (standard library, version 3.8)
 ii  libqrtr1                               0.5+7bd5cf30243775-1           arm64        QRTR library
 ii  libreadline8:arm64                     8.0-4                          arm64        GNU readline and history libraries, run-time libraries
 ii  librsvg2-2:arm64                       2.48.0-2                       arm64        SAX-based renderer library for SVG files (runtime)
@@ -459,11 +459,11 @@ ii  python3-distro                         1.4.0-1                        all   
 ii  python3-idna                           2.8-1                          all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                        3.8.2-2                        arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources                  44.0.0-1                       all          Package Discovery and Resource Access using pkg_resources
-ii  python3-requests                       2.23.0+dfsg-1                  all          elegant and simple HTTP library for Python3, built for human beings
+ii  python3-requests                       2.23.0+dfsg-2                  all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                            1.14.0-2                       all          Python 2 and 3 compatibility library (Python 3 interface)
-ii  python3-urllib3                        1.25.8-1                       all          HTTP library with thread-safe connection pooling for Python3
-ii  python3.8                              3.8.2-1                        arm64        Interactive high-level object-oriented language (version 3.8)
-ii  python3.8-minimal                      3.8.2-1                        arm64        Minimal subset of the Python language (version 3.8)
+ii  python3-urllib3                        1.25.8-2                       all          HTTP library with thread-safe connection pooling for Python3
+ii  python3.8                              3.8.2-1+b1                     arm64        Interactive high-level object-oriented language (version 3.8)
+ii  python3.8-minimal                      3.8.2-1+b1                     arm64        Minimal subset of the Python language (version 3.8)
 ii  qrtr                                   0.5+7bd5cf30243775-1           arm64        QRTR applications
 ii  read-edid                              3.0.2-1+b1                     arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                        8.0-4                          all          GNU readline and history libraries, common files
