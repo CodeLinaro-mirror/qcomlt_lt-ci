@@ -30,8 +30,8 @@ ii  build-essential                               12.8                          
 ii  bzip2                                         1.0.8-2                               arm64        high-quality block-sorting file compressor - utilities
 ii  ca-certificates                               20190110                              all          Common CA certificates
 ii  ca-certificates-java                          20190909                              all          Common CA certificates (JKS keystore)
-ii  chromium                                      80.0.3987.149-1                       arm64        web browser
-ii  chromium-common                               80.0.3987.149-1                       arm64        web browser - common resources used by the chromium packages
+ii  chromium                                      80.0.3987.162-1                       arm64        web browser
+ii  chromium-common                               80.0.3987.162-1                       arm64        web browser - common resources used by the chromium packages
 ii  console-setup                                 1.195                                 all          console font and keymap setup program
 ii  console-setup-linux                           1.195                                 all          Linux specific part of console-setup
 ii  coreutils                                     8.30-3                                arm64        GNU core utilities
@@ -697,7 +697,6 @@ ii  libqt5xdgiconloader3:arm64                    3.4.0-1                       
 ii  libqt5xml5:arm64                              5.12.5+dfsg-9                         arm64        Qt 5 XML module
 ii  libqtermwidget5-0:arm64                       0.14.1-3                              arm64        Terminal emulator widget for Qt 5 (shared libraries)
 ii  libraw1394-11:arm64                           2.1.2-1+b1                            arm64        library for direct access to IEEE 1394 bus (aka FireWire)
-ii  libre2-5:arm64                                20200101+dfsg-1                       arm64        efficient, principled regular expression library
 ii  libre2-6:arm64                                20200303+dfsg-2                       arm64        efficient, principled regular expression library
 ii  libreadline8:arm64                            8.0-4                                 arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64                           0.8.1-1+b1                            arm64        REST service access library
@@ -992,7 +991,7 @@ ii  python2.7                                     2.7.17-1+b1                   
 ii  python2.7-minimal                             2.7.17-1+b1                           arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                                       3.8.2-2                               arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-cairo:arm64                           1.16.2-2                              arm64        Python3 bindings for the Cairo vector graphics library
-ii  python3-certifi                               2019.11.28-1                          all          root certificates for validating SSL certs and verifying TLS hosts (python3)
+ii  python3-certifi                               2019.11.28-2                          all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                               3.0.4-4                               all          universal character encoding detector for Python3
 ii  python3-distro                                1.4.0-1                               all          Linux OS platform information API
 ii  python3-gi                                    3.36.0-1                              arm64        Python 3 bindings for gobject-introspection libraries
