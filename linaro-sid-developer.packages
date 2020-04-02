@@ -251,11 +251,11 @@ ii  libmraa1                          1.9.0-1                        arm64      
 ii  libncurses6:arm64                 6.2-1                          arm64        shared libraries for terminal handling
 ii  libncursesw6:arm64                6.2-1                          arm64        shared libraries for terminal handling (wide character support)
 ii  libndp0:arm64                     1.6-1+b1                       arm64        Library for Neighbor Discovery Protocol
-ii  libnetfilter-conntrack3:arm64     1.0.7-2                        arm64        Netfilter netlink-conntrack library
+ii  libnetfilter-conntrack3:arm64     1.0.8-1                        arm64        Netfilter netlink-conntrack library
 ii  libnettle7:arm64                  3.5.1+really3.5.1-2            arm64        low level cryptographic library (symmetric and one-way cryptos)
 ii  libnewt0.52:arm64                 0.52.21-4                      arm64        Not Erik's Windowing Toolkit - text mode windowing with slang
 ii  libnfnetlink0:arm64               1.0.1-3+b1                     arm64        Netfilter netlink library
-ii  libnftnl11:arm64                  1.1.5-1                        arm64        Netfilter nftables userspace API library
+ii  libnftnl11:arm64                  1.1.6-1                        arm64        Netfilter nftables userspace API library
 ii  libnghttp2-14:arm64               1.40.0-1                       arm64        library implementing HTTP/2 protocol (shared library)
 ii  libnl-3-200:arm64                 3.4.0-1+b1                     arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64            3.4.0-1+b1                     arm64        library for dealing with netlink sockets - generic netlink
@@ -273,11 +273,11 @@ ii  libp11-kit0:arm64                 0.23.20-1                      arm64      
 ii  libpam-modules:arm64              1.3.1-5                        arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                1.3.1-5                        arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                    1.3.1-5                        all          Runtime support for the PAM library
-ii  libpam-systemd:arm64              245.2-1                        arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64              245.4-1                        arm64        system and service manager - PAM module
 ii  libpam0g:arm64                    1.3.1-5                        arm64        Pluggable Authentication Modules library
-ii  libpango-1.0-0:arm64              1.42.4-8                       arm64        Layout and rendering of internationalized text
-ii  libpangocairo-1.0-0:arm64         1.42.4-8                       arm64        Layout and rendering of internationalized text
-ii  libpangoft2-1.0-0:arm64           1.42.4-8                       arm64        Layout and rendering of internationalized text
+ii  libpango-1.0-0:arm64              1.44.7-3                       arm64        Layout and rendering of internationalized text
+ii  libpangocairo-1.0-0:arm64         1.44.7-3                       arm64        Layout and rendering of internationalized text
+ii  libpangoft2-1.0-0:arm64           1.44.7-3                       arm64        Layout and rendering of internationalized text
 ii  libparted2:arm64                  3.3-4                          arm64        disk partition manipulator - shared library
 ii  libpci3:arm64                     1:3.6.4-1                      arm64        PCI utilities (shared library)
 ii  libpcre2-8-0:arm64                10.34-7                        arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
@@ -336,7 +336,7 @@ ii  libssl1.1:arm64                   1.1.1f-1                       arm64      
 ii  libstdc++-9-dev:arm64             9.3.0-8                        arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                  10-20200324-1                  arm64        GNU Standard C++ Library v3
 ii  libswresample3:arm64              7:4.2.2-1+b1                   arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
-ii  libsystemd0:arm64                 245.2-1                        arm64        systemd utility library
+ii  libsystemd0:arm64                 245.4-1                        arm64        systemd utility library
 ii  libtasn1-6:arm64                  4.16.0-2                       arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                     1.4.2-3+b1                     arm64        Trivial Database - shared library
 ii  libteamdctl0:arm64                1.30-1                         arm64        library for communication with `teamd` process
@@ -351,14 +351,14 @@ ii  libtinfo6:arm64                   6.2-1                          arm64      
 ii  libtsan0:arm64                    10-20200324-1                  arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
 ii  libtwolame0:arm64                 0.4.0-2                        arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                   10-20200324-1                  arm64        UBSan -- undefined behaviour sanitizer (runtime)
-ii  libudev1:arm64                    245.2-1                        arm64        libudev shared library
+ii  libudev1:arm64                    245.4-1                        arm64        libudev shared library
 ii  libunistring2:arm64               0.9.10-2                       arm64        Unicode string library for C
 ii  libupm0                           1.6.0-2                        arm64        Sensor/Actuator repository for MRAA (runtime)
 ii  libusb-1.0-0:arm64                2:1.0.23-2                     arm64        userspace USB programming library
 ii  libuuid1:arm64                    2.34-0.1                       arm64        Universally Unique ID library
-ii  libva-drm2:arm64                  2.7.0~pre1-1                   arm64        Video Acceleration (VA) API for Linux -- DRM runtime
-ii  libva-x11-2:arm64                 2.7.0~pre1-1                   arm64        Video Acceleration (VA) API for Linux -- X11 runtime
-ii  libva2:arm64                      2.7.0~pre1-1                   arm64        Video Acceleration (VA) API for Linux -- runtime
+ii  libva-drm2:arm64                  2.7.0-1                        arm64        Video Acceleration (VA) API for Linux -- DRM runtime
+ii  libva-x11-2:arm64                 2.7.0-1                        arm64        Video Acceleration (VA) API for Linux -- X11 runtime
+ii  libva2:arm64                      2.7.0-1                        arm64        Video Acceleration (VA) API for Linux -- runtime
 ii  libvdpau1:arm64                   1.3-1                          arm64        Video Decode and Presentation API for Unix (libraries)
 ii  libvorbis0a:arm64                 1.3.6-2                        arm64        decoder library for Vorbis General Audio Compression Codec
 ii  libvorbisenc2:arm64               1.3.6-2                        arm64        encoder library for Vorbis General Audio Compression Codec
@@ -479,8 +479,8 @@ ii  ssh-import-id                     5.10-1                         all        
 ii  startpar                          0.64-3                         arm64        run processes in parallel and multiplex their output
 ii  strace                            5.5-1                          arm64        System call tracer
 ii  sudo                              1.8.31p1-1                     arm64        Provide limited super user privileges to specific users
-ii  systemd                           245.2-1                        arm64        system and service manager
-ii  systemd-sysv                      245.2-1                        arm64        system and service manager - SysV links
+ii  systemd                           245.4-1                        arm64        system and service manager
+ii  systemd-sysv                      245.4-1                        arm64        system and service manager - SysV links
 ii  sysv-rc                           2.96-3                         all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                    2.96-3                         arm64        System-V-like utilities
 ii  tar                               1.30+dfsg-7                    arm64        GNU version of the tar archiving utility
@@ -489,7 +489,7 @@ ii  tasksel-data                      3.59                           all        
 ii  trace-cmd                         2.8.3-5                        arm64        Utility for retrieving and analyzing function tracing in the kernel
 ii  tzdata                            2019c-3                        all          time zone and daylight-saving time data
 ii  ucf                               3.0038+nmu1                    all          Update Configuration File(s): preserve user changes to config files
-ii  udev                              245.2-1                        arm64        /dev/ and hotplug management daemon
+ii  udev                              245.4-1                        arm64        /dev/ and hotplug management daemon
 ii  unzip                             6.0-25                         arm64        De-archiver for .zip files
 ii  usb.ids                           2020.03.28-1                   all          USB ID Repository
 ii  usbutils                          1:012-2                        arm64        Linux USB utilities
