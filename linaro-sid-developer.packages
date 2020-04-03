@@ -28,7 +28,7 @@ ii  console-setup-linux               1.195                          all        
 ii  coreutils                         8.30-3                         arm64        GNU core utilities
 ii  cpio                              2.13+dfsg-2                    arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                               4:9.2.1-3.1                    arm64        GNU C preprocessor (cpp)
-ii  cpp-9                             9.3.0-8                        arm64        GNU C preprocessor
+ii  cpp-9                             9.3.0-9                        arm64        GNU C preprocessor
 ii  cpufrequtils                      008-1.1                        arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  crda                              4.14+git20191112.9856751-1     arm64        wireless Central Regulatory Domain Agent
 ii  cron                              3.0pl1-136                     arm64        process scheduling daemon
@@ -63,11 +63,11 @@ ii  fontconfig                        2.13.1-3                       arm64      
 ii  fontconfig-config                 2.13.1-3                       all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-1                         all          Vera font family derivate with additional characters
 ii  g++                               4:9.2.1-3.1                    arm64        GNU C++ compiler
-ii  g++-9                             9.3.0-8                        arm64        GNU C++ compiler
+ii  g++-9                             9.3.0-9                        arm64        GNU C++ compiler
 ii  gcc                               4:9.2.1-3.1                    arm64        GNU C compiler
 ii  gcc-10-base:arm64                 10-20200402-1                  arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9                             9.3.0-8                        arm64        GNU C compiler
-ii  gcc-9-base:arm64                  9.3.0-8                        arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9                             9.3.0-9                        arm64        GNU C compiler
+ii  gcc-9-base:arm64                  9.3.0-9                        arm64        GCC, the GNU Compiler Collection (base package)
 ii  gdb                               9.1-2                          arm64        GNU Debugger
 ii  gdbserver                         9.1-2                          arm64        GNU Debugger (remote server)
 ii  gdisk                             1.0.5-1                        arm64        GPT fdisk text-mode partitioning tool
@@ -117,7 +117,7 @@ ii  libaom0:arm64                     1.0.0.errata1-3                arm64      
 ii  libapparmor1:arm64                2.13.4-1                       arm64        changehat AppArmor library
 ii  libapt-pkg6.0:arm64               2.0.1                          arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.2                 arm64        memory-hard hashing function - runtime library
-ii  libasan5:arm64                    9.3.0-8                        arm64        AddressSanitizer -- a fast memory error detector
+ii  libasan5:arm64                    9.3.0-9                        arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                  1.2.2-2.1                      arm64        shared library for ALSA applications
 ii  libasound2-data                   1.2.2-2.1                      all          Configuration files and profiles for ALSA drivers
 ii  libasound2-plugins:arm64          1.2.2-1                        arm64        ALSA library additional plugins
@@ -188,7 +188,7 @@ ii  libflac8:arm64                    1.3.3-1                        arm64      
 ii  libfontconfig1:arm64              2.13.1-3                       arm64        generic font configuration library - runtime
 ii  libfreetype6:arm64                2.10.1-2                       arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                 1.0.8-2                        arm64        Free Implementation of the Unicode BiDi algorithm
-ii  libgcc-9-dev:arm64                9.3.0-8                        arm64        GCC support library (development files)
+ii  libgcc-9-dev:arm64                9.3.0-9                        arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                   10-20200402-1                  arm64        GCC support library
 ii  libgcrypt20:arm64                 1.8.5-5                        arm64        LGPL Crypto library - runtime library
 ii  libgdbm-compat4:arm64             1.18.1-5                       arm64        GNU dbm database routines (legacy support runtime version) 
@@ -333,7 +333,7 @@ ii  libsqlite3-0:arm64                3.31.1-4                       arm64      
 ii  libss2:arm64                      1.45.6-1                       arm64        command-line interface parsing library
 ii  libssh2-1:arm64                   1.8.0-2.1                      arm64        SSH2 client-side library
 ii  libssl1.1:arm64                   1.1.1f-1                       arm64        Secure Sockets Layer toolkit - shared libraries
-ii  libstdc++-9-dev:arm64             9.3.0-8                        arm64        GNU Standard C++ Library v3 (development files)
+ii  libstdc++-9-dev:arm64             9.3.0-9                        arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                  10-20200402-1                  arm64        GNU Standard C++ Library v3
 ii  libswresample3:arm64              7:4.2.2-1+b1                   arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd0:arm64                 245.4-1                        arm64        systemd utility library
