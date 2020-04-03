@@ -90,7 +90,7 @@ ii  initramfs-tools                   0.136                          all        
 ii  initramfs-tools-core              0.136                          all          generic modular initramfs generator (core tools)
 ii  initscripts                       2.96-3                         all          scripts for initializing and shutting down the system
 ii  insserv                           1.21.0-1                       arm64        boot sequence organizer using LSB init.d script dependency information
-ii  iproute2                          5.5.0-1                        arm64        networking and traffic control tools
+ii  iproute2                          5.6.0-1                        arm64        networking and traffic control tools
 ii  iptables                          1.8.4-3                        arm64        administration tools for packet filtering and NAT
 ii  iputils-ping                      3:20190709-3                   arm64        Tools to test the reachability of network hosts
 ii  isc-dhcp-client                   4.4.1-2.1+b2                   arm64        DHCP client for automatically obtaining an IP address
