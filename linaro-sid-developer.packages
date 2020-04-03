@@ -100,7 +100,7 @@ ii  input-utils                            1.0-1.1+b1                     arm64 
 ii  insserv                                1.21.0-1                       arm64        boot sequence organizer using LSB init.d script dependency information
 ii  iotop                                  0.6-24-g733f3f8-1              arm64        simple top-like I/O monitor
 ii  iperf                                  2.0.13+dfsg1-1                 arm64        Internet Protocol bandwidth measuring tool
-ii  iproute2                               5.5.0-1                        arm64        networking and traffic control tools
+ii  iproute2                               5.6.0-1                        arm64        networking and traffic control tools
 ii  iptables                               1.8.4-3                        arm64        administration tools for packet filtering and NAT
 ii  iputils-ping                           3:20190709-3                   arm64        Tools to test the reachability of network hosts
 ii  isc-dhcp-client                        4.4.1-2.1+b2                   arm64        DHCP client for automatically obtaining an IP address
