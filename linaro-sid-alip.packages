@@ -97,7 +97,7 @@ ii  gir1.2-atk-1.0:arm64                          2.34.1-1                      
 ii  gir1.2-freedesktop:arm64                      1.64.0-2                              arm64        Introspection data for some FreeDesktop components
 ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-3                         arm64        GDK Pixbuf library - GObject-Introspection
 ii  gir1.2-glib-2.0:arm64                         1.64.0-2                              arm64        Introspection data for GLib, GObject, Gio and GModule
-ii  gir1.2-gtk-3.0:arm64                          3.24.16-1                             arm64        GTK graphical user interface library -- gir bindings
+ii  gir1.2-gtk-3.0:arm64                          3.24.17-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-3                              arm64        Layout and rendering of internationalized text - gir bindings
 ii  git                                           1:2.26.0-1                            arm64        fast, scalable, distributed revision control system
 ii  git-man                                       1:2.26.0-1                            all          fast, scalable, distributed revision control system (manual pages)
@@ -132,7 +132,7 @@ ii  gstreamer1.0-plugins-base-apps                1.16.2-4                      
 ii  gstreamer1.0-plugins-good:arm64               1.16.2-3                              arm64        GStreamer plugins from the "good" set
 ii  gstreamer1.0-pulseaudio:arm64                 1.16.2-3                              arm64        GStreamer plugin for PulseAudio
 ii  gstreamer1.0-tools                            1.16.2-2                              arm64        Tools for use with GStreamer
-ii  gtk-update-icon-cache                         3.24.16-1                             arm64        icon theme caching utility
+ii  gtk-update-icon-cache                         3.24.17-1                             arm64        icon theme caching utility
 ii  gtk2-engines:arm64                            1:2.20.2-5                            arm64        theme engines for GTK+ 2.x
 ii  gtk2-engines-murrine:arm64                    0.98.2-3                              arm64        cairo-based gtk+-2.0 theme engine
 ii  gtk2-engines-pixbuf:arm64                     2.24.32-4                             arm64        pixbuf-based theme for GTK 2
@@ -286,7 +286,7 @@ ii  libdrm-radeon1:arm64                          2.4.101-1                     
 ii  libdrm2:arm64                                 2.4.101-1                             arm64        Userspace interface to kernel DRM services -- runtime
 ii  libdv4:arm64                                  1.0.0-12                              arm64        software library for DV format digital video (runtime lib)
 ii  libdvdnav4:arm64                              6.1.0-1                               arm64        DVD navigation library
-ii  libdvdread7:arm64                             6.1.0-1                               arm64        library for reading DVDs
+ii  libdvdread7:arm64                             6.1.0+really6.0.2-1                   arm64        library for reading DVDs
 ii  libdw1:arm64                                  0.176-1.1                             arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                                3.1-20191231-1                        arm64        BSD editline and history libraries
 ii  libeditorconfig0:arm64                        0.12.1-1.1                            arm64        coding style indenter across editors - library
@@ -365,8 +365,8 @@ ii  libgstreamer-gl1.0-0:arm64                    1.16.2-4                      
 ii  libgstreamer-plugins-bad1.0-0:arm64           1.16.2-2.1                            arm64        GStreamer libraries from the "bad" set
 ii  libgstreamer-plugins-base1.0-0:arm64          1.16.2-4                              arm64        GStreamer libraries from the "base" set
 ii  libgstreamer1.0-0:arm64                       1.16.2-2                              arm64        Core GStreamer libraries and elements
-ii  libgtk-3-0:arm64                              3.24.16-1                             arm64        GTK graphical user interface library
-ii  libgtk-3-common                               3.24.16-1                             all          common files for the GTK graphical user interface library
+ii  libgtk-3-0:arm64                              3.24.17-1                             arm64        GTK graphical user interface library
+ii  libgtk-3-common                               3.24.17-1                             all          common files for the GTK graphical user interface library
 ii  libgudev-1.0-0:arm64                          233-1                                 arm64        GObject-based wrapper library for libudev
 ii  libgupnp-1.2-0:arm64                          1.2.2-1                               arm64        GObject-based library for UPnP
 ii  libgupnp-igd-1.0-4:arm64                      0.2.5-5                               arm64        library to handle UPnP IGD port mapping
