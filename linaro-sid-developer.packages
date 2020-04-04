@@ -53,7 +53,7 @@ ii  e2fsprogs                         1.45.6-1                       arm64      
 ii  eject                             2.1.5+deb1+cvs20081104-14      arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                            1:1.34-1                       arm64        utility to monitor Linux input device events
 ii  fastrpc                           0.0+a28fcb0f24-1               arm64        Qualcomm FastRPC applications and library
-ii  fbset                             2.1-31                         arm64        framebuffer device maintenance program
+ii  fbset                             2.1-32                         arm64        framebuffer device maintenance program
 ii  fdisk                             2.34-0.1                       arm64        collection of partitioning utilities
 ii  file                              1:5.38-4                       arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                         4.7.0-1                        arm64        utilities for finding files--find, xargs
