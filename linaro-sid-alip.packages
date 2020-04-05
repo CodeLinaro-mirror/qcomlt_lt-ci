@@ -37,7 +37,7 @@ ii  console-setup-linux                           1.195                         
 ii  coreutils                                     8.30-3                                arm64        GNU core utilities
 ii  cpio                                          2.13+dfsg-2                           arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                                           4:9.2.1-3.1                           arm64        GNU C preprocessor (cpp)
-ii  cpp-9                                         9.3.0-9                               arm64        GNU C preprocessor
+ii  cpp-9                                         9.3.0-10                              arm64        GNU C preprocessor
 ii  cpufrequtils                                  008-1.1                               arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                          3.0pl1-136                            arm64        process scheduling daemon
 ii  curl                                          7.68.0-1                              arm64        command line tool for transferring data with URL syntax
@@ -84,11 +84,11 @@ ii  fonts-ipafont-mincho                          00303-20                      
 ii  fonts-unfonts-core                            1:1.0.2-080608-16                     all          Un series Korean TrueType fonts
 ii  frameworkintegration                          5.62.0-1+b1                           arm64        KF5 cross-framework integration plugins
 ii  g++                                           4:9.2.1-3.1                           arm64        GNU C++ compiler
-ii  g++-9                                         9.3.0-9                               arm64        GNU C++ compiler
+ii  g++-9                                         9.3.0-10                              arm64        GNU C++ compiler
 ii  gcc                                           4:9.2.1-3.1                           arm64        GNU C compiler
 ii  gcc-10-base:arm64                             10-20200402-1                         arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9                                         9.3.0-9                               arm64        GNU C compiler
-ii  gcc-9-base:arm64                              9.3.0-9                               arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9                                         9.3.0-10                              arm64        GNU C compiler
+ii  gcc-9-base:arm64                              9.3.0-10                              arm64        GCC, the GNU Compiler Collection (base package)
 ii  gcr                                           3.36.0-2                              arm64        GNOME crypto services (daemon and tools)
 ii  gdb                                           9.1-3                                 arm64        GNU Debugger
 ii  gdbserver                                     9.1-3                                 arm64        GNU Debugger (remote server)
@@ -190,7 +190,7 @@ ii  libappstream4:arm64                           0.12.10-2                     
 ii  libappstreamqt2:arm64                         0.12.10-2                             arm64        Qt5 library to access AppStream services
 ii  libapt-pkg6.0:arm64                           2.0.1                                 arm64        package management runtime library
 ii  libargon2-1:arm64                             0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
-ii  libasan5:arm64                                9.3.0-9                               arm64        AddressSanitizer -- a fast memory error detector
+ii  libasan5:arm64                                9.3.0-10                              arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                              1.2.2-2.1                             arm64        shared library for ALSA applications
 ii  libasound2-data                               1.2.2-2.1                             all          Configuration files and profiles for ALSA drivers
 ii  libasound2-plugins:arm64                      1.2.2-1                               arm64        ALSA library additional plugins
@@ -255,8 +255,8 @@ ii  libcolorcorrect5                              4:5.17.5-4                    
 ii  libcolord2:arm64                              1.4.4-2                               arm64        system service to manage device colour profiles -- runtime
 ii  libcom-err2:arm64                             1.45.6-1                              arm64        common error description library
 ii  libcpufreq0                                   008-1.1                               arm64        shared library to deal with the cpufreq Linux kernel feature
-ii  libcrypt-dev:arm64                            1:4.4.15-1                            arm64        libcrypt development files
-ii  libcrypt1:arm64                               1:4.4.15-1                            arm64        libcrypt shared library
+ii  libcrypt-dev:arm64                            1:4.4.16-1                            arm64        libcrypt development files
+ii  libcrypt1:arm64                               1:4.4.16-1                            arm64        libcrypt shared library
 ii  libcryptsetup12:arm64                         2:2.3.1-1                             arm64        disk encryption support - shared library
 ii  libctf-nobfd0:arm64                           2.34-5                                arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                                 2.34-5                                arm64        Compact C Type Format library (runtime, BFD dependency)
@@ -322,7 +322,7 @@ ii  libfontenc1:arm64                             1:1.1.3-1+b2                  
 ii  libfreetype6:arm64                            2.10.1-2                              arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                             1.0.8-2                               arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libgbm1:arm64                                 20.0.2-1                              arm64        generic buffer management API -- runtime
-ii  libgcc-9-dev:arm64                            9.3.0-9                               arm64        GCC support library (development files)
+ii  libgcc-9-dev:arm64                            9.3.0-10                              arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                               10-20200402-1                         arm64        GCC support library
 ii  libgck-1-0:arm64                              3.36.0-2                              arm64        Glib wrapper library for PKCS#11 - runtime
 ii  libgcr-base-3-1:arm64                         3.36.0-2                              arm64        Library for Crypto related tasks
@@ -534,8 +534,8 @@ ii  libkwinglutils12                              4:5.17.5-2                    
 ii  libkwinxrenderutils12                         4:5.17.5-2                            arm64        KDE window manager render utils library
 ii  libkworkspace5-5                              4:5.17.5-4                            arm64        Plasma Workspace for KF5 library
 ii  liblcms2-2:arm64                              2.9-4+b1                              arm64        Little CMS 2 color management library
-ii  libldap-2.4-2:arm64                           2.4.49+dfsg-2                         arm64        OpenLDAP libraries
-ii  libldap-common                                2.4.49+dfsg-2                         all          OpenLDAP common files for libraries
+ii  libldap-2.4-2:arm64                           2.4.49+dfsg-3                         arm64        OpenLDAP libraries
+ii  libldap-common                                2.4.49+dfsg-3                         all          OpenLDAP common files for libraries
 ii  liblilv-0-0:arm64                             0.24.6-1                              arm64        library for simple use of LV2 plugins
 ii  libllvm9:arm64                                1:9.0.1-11                            arm64        Modular compiler and toolchain technologies, runtime library
 ii  liblmdb0:arm64                                0.9.24-1                              arm64        Lightning Memory-Mapped Database shared library
@@ -748,7 +748,7 @@ ii  libssh-gcrypt-4:arm64                         0.9.3-2                       
 ii  libssh2-1:arm64                               1.8.0-2.1                             arm64        SSH2 client-side library
 ii  libssl1.1:arm64                               1.1.1f-1                              arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstatgrab10                                 0.92-2                                arm64        library being useful interface to system statistics
-ii  libstdc++-9-dev:arm64                         9.3.0-9                               arm64        GNU Standard C++ Library v3 (development files)
+ii  libstdc++-9-dev:arm64                         9.3.0-10                              arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                              10-20200402-1                         arm64        GNU Standard C++ Library v3
 ii  libstemmer0d:arm64                            0+svn585-2                            arm64        Snowball stemming algorithms for use in Information Retrieval
 ii  libstoken1:arm64                              0.92-1                                arm64        Software Token for cryptographic authentication - shared library
@@ -999,7 +999,7 @@ ii  python3-distro                                1.4.0-1                       
 ii  python3-gi                                    3.36.0-1                              arm64        Python 3 bindings for gobject-introspection libraries
 ii  python3-gi-cairo                              3.36.0-1                              arm64        Python 3 Cairo bindings for the GObject library
 ii  python3-gps                                   3.20-6                                arm64        Global Positioning System - Python 3 libraries
-ii  python3-idna                                  2.8-1                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
+ii  python3-idna                                  2.8-2                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                               3.8.2-2                               arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources                         44.0.0-1                              all          Package Discovery and Resource Access using pkg_resources
 ii  python3-requests                              2.23.0+dfsg-2                         all          elegant and simple HTTP library for Python3, built for human beings
