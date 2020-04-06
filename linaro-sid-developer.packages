@@ -390,8 +390,8 @@ ii  libxvidcore4:arm64                     2:1.3.7-1                      arm64 
 ii  libxxhash0:arm64                       0.7.3-1                        arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                      0.2.2-1                        arm64        Fast YAML 1.1 parser and emitter library
 ii  libzstd1:arm64                         1.4.4+dfsg-3                   arm64        fast lossless compression algorithm
-ii  libzvbi-common                         0.2.35-17                      all          Vertical Blanking Interval decoder (VBI) - common files
-ii  libzvbi0:arm64                         0.2.35-17                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
+ii  libzvbi-common                         0.2.35-18                      all          Vertical Blanking Interval decoder (VBI) - common files
+ii  libzvbi0:arm64                         0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal                 1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                            all          Linux image base package
 ii  linux-image-5.4.0-qcomlt-arm64         5.4.28-00255-g51ca02ab1dbe-95  arm64        Linux kernel, version 5.4.0-qcomlt-arm64
