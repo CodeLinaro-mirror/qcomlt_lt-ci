@@ -97,7 +97,7 @@ ii  gir1.2-atk-1.0:arm64                          2.34.1-1                      
 ii  gir1.2-freedesktop:arm64                      1.64.0-2                              arm64        Introspection data for some FreeDesktop components
 ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-3                         arm64        GDK Pixbuf library - GObject-Introspection
 ii  gir1.2-glib-2.0:arm64                         1.64.0-2                              arm64        Introspection data for GLib, GObject, Gio and GModule
-ii  gir1.2-gtk-3.0:arm64                          3.24.17-1                             arm64        GTK graphical user interface library -- gir bindings
+ii  gir1.2-gtk-3.0:arm64                          3.24.17-2                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-3                              arm64        Layout and rendering of internationalized text - gir bindings
 ii  git                                           1:2.26.0-1                            arm64        fast, scalable, distributed revision control system
 ii  git-man                                       1:2.26.0-1                            all          fast, scalable, distributed revision control system (manual pages)
@@ -119,8 +119,8 @@ ii  gpg-wks-server                                2.2.20-1                      
 ii  gpgconf                                       2.2.20-1                              arm64        GNU privacy guard - core configuration utilities
 ii  gpgsm                                         2.2.20-1                              arm64        GNU privacy guard - S/MIME version
 ii  gpgv                                          2.2.20-1                              arm64        GNU privacy guard - signature verification tool
-ii  gpsd                                          3.20-6                                arm64        Global Positioning System - daemon
-ii  gpsd-clients                                  3.20-6                                arm64        Global Positioning System - clients
+ii  gpsd                                          3.20-7                                arm64        Global Positioning System - daemon
+ii  gpsd-clients                                  3.20-7                                arm64        Global Positioning System - clients
 ii  grep                                          3.4-1                                 arm64        GNU grep, egrep and fgrep
 ii  gsettings-desktop-schemas                     3.36.0-1                              all          GSettings desktop-wide schemas
 ii  gstreamer1.0-alsa:arm64                       1.16.2-4                              arm64        GStreamer plugin for ALSA
@@ -132,7 +132,7 @@ ii  gstreamer1.0-plugins-base-apps                1.16.2-4                      
 ii  gstreamer1.0-plugins-good:arm64               1.16.2-3                              arm64        GStreamer plugins from the "good" set
 ii  gstreamer1.0-pulseaudio:arm64                 1.16.2-3                              arm64        GStreamer plugin for PulseAudio
 ii  gstreamer1.0-tools                            1.16.2-2                              arm64        Tools for use with GStreamer
-ii  gtk-update-icon-cache                         3.24.17-1                             arm64        icon theme caching utility
+ii  gtk-update-icon-cache                         3.24.17-2                             arm64        icon theme caching utility
 ii  gtk2-engines:arm64                            1:2.20.2-5                            arm64        theme engines for GTK+ 2.x
 ii  gtk2-engines-murrine:arm64                    0.98.2-3                              arm64        cairo-based gtk+-2.0 theme engine
 ii  gtk2-engines-pixbuf:arm64                     2.24.32-4                             arm64        pixbuf-based theme for GTK 2
@@ -290,7 +290,7 @@ ii  libdvdread7:arm64                             6.1.0+really6.0.2-1           
 ii  libdw1:arm64                                  0.176-1.1                             arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                                3.1-20191231-1                        arm64        BSD editline and history libraries
 ii  libeditorconfig0:arm64                        0.12.1-1.1                            arm64        coding style indenter across editors - library
-ii  libegl-mesa0:arm64                            20.0.2-1                              arm64        free implementation of the EGL API -- Mesa vendor library
+ii  libegl-mesa0:arm64                            20.0.4-1                              arm64        free implementation of the EGL API -- Mesa vendor library
 ii  libegl1:arm64                                 1.3.1-1                               arm64        Vendor neutral GL dispatch library -- EGL support
 ii  libelf1:arm64                                 0.176-1.1                             arm64        library to read and write ELF files
 ii  libepoxy0:arm64                               1.5.4-1                               arm64        OpenGL function pointer management library
@@ -321,7 +321,7 @@ ii  libfontconfig1:arm64                          2.13.1-3                      
 ii  libfontenc1:arm64                             1:1.1.3-1+b2                          arm64        X11 font encoding library
 ii  libfreetype6:arm64                            2.10.1-2                              arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                             1.0.8-2                               arm64        Free Implementation of the Unicode BiDi algorithm
-ii  libgbm1:arm64                                 20.0.2-1                              arm64        generic buffer management API -- runtime
+ii  libgbm1:arm64                                 20.0.4-1                              arm64        generic buffer management API -- runtime
 ii  libgcc-9-dev:arm64                            9.3.0-10                              arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                               10-20200402-1                         arm64        GCC support library
 ii  libgck-1-0:arm64                              3.36.0-2                              arm64        Glib wrapper library for PKCS#11 - runtime
@@ -336,8 +336,8 @@ ii  libgif7:arm64                                 5.1.9-1                       
 ii  libgirepository-1.0-1:arm64                   1.64.0-2                              arm64        Library for handling GObject introspection data (runtime library)
 ii  libgit2-28:arm64                              0.28.4+dfsg.1-4                       arm64        low-level Git library
 ii  libgl1:arm64                                  1.3.1-1                               arm64        Vendor neutral GL dispatch library -- legacy GL support
-ii  libgl1-mesa-dri:arm64                         20.0.2-1                              arm64        free implementation of the OpenGL API -- DRI modules
-ii  libglapi-mesa:arm64                           20.0.2-1                              arm64        free implementation of the GL API -- shared library
+ii  libgl1-mesa-dri:arm64                         20.0.4-1                              arm64        free implementation of the OpenGL API -- DRI modules
+ii  libglapi-mesa:arm64                           20.0.4-1                              arm64        free implementation of the GL API -- shared library
 ii  libgles2:arm64                                1.3.1-1                               arm64        Vendor neutral GL dispatch library -- GLESv2 support
 ii  libglew2.1:arm64                              2.1.0-4+b1                            arm64        OpenGL Extension Wrangler - runtime environment
 ii  libglib2.0-0:arm64                            2.64.1-1                              arm64        GLib library of C routines
@@ -345,7 +345,7 @@ ii  libglib2.0-bin                                2.64.1-1                      
 ii  libglib2.0-data                               2.64.1-1                              all          Common files for GLib library
 ii  libglu1-mesa:arm64                            9.0.1-1                               arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                               1.3.1-1                               arm64        Vendor neutral GL dispatch library
-ii  libglx-mesa0:arm64                            20.0.2-1                              arm64        free implementation of the OpenGL API -- GLX vendor library
+ii  libglx-mesa0:arm64                            20.0.4-1                              arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                                 1.3.1-1                               arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgme0:arm64                                 0.6.2-1+b1                            arm64        Playback library for video game music files - shared library
 ii  libgmp10:arm64                                2:6.2.0+dfsg-4                        arm64        Multiprecision arithmetic library
@@ -355,7 +355,7 @@ ii  libgpg-error0:arm64                           1.37-1                        
 ii  libgpgme11:arm64                              1.13.1-7                              arm64        GPGME - GnuPG Made Easy (library)
 ii  libgpgmepp6:arm64                             1.13.1-7                              arm64        C++ wrapper library for GPGME
 ii  libgpm2:arm64                                 1.20.7-5+b1                           arm64        General Purpose Mouse - shared library
-ii  libgps26:arm64                                3.20-6                                arm64        Global Positioning System - library
+ii  libgps26:arm64                                3.20-7                                arm64        Global Positioning System - library
 ii  libgraphene-1.0-0:arm64                       1.10.0-1                              arm64        library of graphic data types
 ii  libgraphite2-3:arm64                          1.3.14-1                              arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                                 1.0.18-2                              arm64        Shared libraries for GSM speech compressor
@@ -365,8 +365,8 @@ ii  libgstreamer-gl1.0-0:arm64                    1.16.2-4                      
 ii  libgstreamer-plugins-bad1.0-0:arm64           1.16.2-2.1                            arm64        GStreamer libraries from the "bad" set
 ii  libgstreamer-plugins-base1.0-0:arm64          1.16.2-4                              arm64        GStreamer libraries from the "base" set
 ii  libgstreamer1.0-0:arm64                       1.16.2-2                              arm64        Core GStreamer libraries and elements
-ii  libgtk-3-0:arm64                              3.24.17-1                             arm64        GTK graphical user interface library
-ii  libgtk-3-common                               3.24.17-1                             all          common files for the GTK graphical user interface library
+ii  libgtk-3-0:arm64                              3.24.17-2                             arm64        GTK graphical user interface library
+ii  libgtk-3-common                               3.24.17-2                             all          common files for the GTK graphical user interface library
 ii  libgudev-1.0-0:arm64                          233-1                                 arm64        GObject-based wrapper library for libudev
 ii  libgupnp-1.2-0:arm64                          1.2.2-1                               arm64        GObject-based library for UPnP
 ii  libgupnp-igd-1.0-4:arm64                      0.2.5-5                               arm64        library to handle UPnP IGD port mapping
@@ -998,7 +998,7 @@ ii  python3-chardet                               3.0.4-4                       
 ii  python3-distro                                1.4.0-1                               all          Linux OS platform information API
 ii  python3-gi                                    3.36.0-1                              arm64        Python 3 bindings for gobject-introspection libraries
 ii  python3-gi-cairo                              3.36.0-1                              arm64        Python 3 Cairo bindings for the GObject library
-ii  python3-gps                                   3.20-6                                arm64        Global Positioning System - Python 3 libraries
+ii  python3-gps                                   3.20-7                                arm64        Global Positioning System - Python 3 libraries
 ii  python3-idna                                  2.8-2                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                               3.8.2-2                               arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources                         44.0.0-1                              all          Package Discovery and Resource Access using pkg_resources
