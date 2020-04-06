@@ -602,7 +602,7 @@ ii  libofa0:arm64                                 0.9.3-21                      
 ii  libogg0:arm64                                 1.3.2-1+b1                            arm64        Ogg bitstream library
 ii  libopenal-data                                1:1.19.1-1                            all          Software implementation of the OpenAL audio API (data files)
 ii  libopenal1:arm64                              1:1.19.1-1+b1                         arm64        Software implementation of the OpenAL audio API (shared library)
-ii  libopenconnect5:arm64                         8.05-1                                arm64        open client for Cisco AnyConnect, Pulse, GlobalProtect VPN - shared library
+ii  libopenconnect5:arm64                         8.08-1                                arm64        open client for Cisco AnyConnect, Pulse, GlobalProtect VPN - shared library
 ii  libopenexr24:arm64                            2.3.0-6                               arm64        runtime files for the OpenEXR image library
 ii  libopenjp2-7:arm64                            2.3.1-1                               arm64        JPEG 2000 image compression/decompression library
 ii  libopenmpt0:arm64                             0.4.11-1                              arm64        module music library based on OpenMPT -- shared library
@@ -741,7 +741,7 @@ ii  libspeexdsp1:arm64                            1.2~rc1.2-1.1                 
 ii  libsqlite3-0:arm64                            3.31.1-4                              arm64        SQLite 3 shared library
 ii  libsratom-0-0:arm64                           0.6.4-1                               arm64        library for serialising LV2 atoms to/from Turtle
 ii  libsrt1:arm64                                 1.4.0-1                               arm64        Secure Reliable Transport UDP streaming library
-ii  libsrtp2-1:arm64                              2.3.0-3                               arm64        Secure RTP (SRTP) and UST Reference Implementations - shared library
+ii  libsrtp2-1:arm64                              2.3.0-4                               arm64        Secure RTP (SRTP) and UST Reference Implementations - shared library
 ii  libss2:arm64                                  1.45.6-1                              arm64        command-line interface parsing library
 ii  libssh-gcrypt-4:arm64                         0.9.3-2                               arm64        tiny C SSH library (gcrypt flavor)
 ii  libssh2-1:arm64                               1.8.0-2.1                             arm64        SSH2 client-side library
@@ -884,8 +884,8 @@ ii  libz3-4:arm64                                 4.8.7-4                       
 ii  libzbar0:arm64                                0.23-1.3+b1                           arm64        QR code / bar code scanner and decoder (library)
 ii  libzmq5:arm64                                 4.3.2-2                               arm64        lightweight messaging kernel (shared library)
 ii  libzstd1:arm64                                1.4.4+dfsg-3                          arm64        fast lossless compression algorithm
-ii  libzvbi-common                                0.2.35-17                             all          Vertical Blanking Interval decoder (VBI) - common files
-ii  libzvbi0:arm64                                0.2.35-17                             arm64        Vertical Blanking Interval decoder (VBI) - runtime files
+ii  libzvbi-common                                0.2.35-18                             all          Vertical Blanking Interval decoder (VBI) - common files
+ii  libzvbi0:arm64                                0.2.35-18                             arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-artwork                                0.6-0linaro1                          all          artwork for Linaro
 ii  linaro-icon-theme                             0.6-0linaro1                          all          icon theme for Linaro
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
