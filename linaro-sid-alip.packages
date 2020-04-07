@@ -93,7 +93,7 @@ ii  gcr                                           3.36.0-2                      
 ii  gdb                                           9.1-3                                 arm64        GNU Debugger
 ii  gdbserver                                     9.1-3                                 arm64        GNU Debugger (remote server)
 ii  gdisk                                         1.0.5-1                               arm64        GPT fdisk text-mode partitioning tool
-ii  gir1.2-atk-1.0:arm64                          2.34.1-1                              arm64        ATK accessibility toolkit (GObject introspection)
+ii  gir1.2-atk-1.0:arm64                          2.36.0-2                              arm64        ATK accessibility toolkit (GObject introspection)
 ii  gir1.2-freedesktop:arm64                      1.64.0-2                              arm64        Introspection data for some FreeDesktop components
 ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-3                         arm64        GDK Pixbuf library - GObject-Introspection
 ii  gir1.2-glib-2.0:arm64                         1.64.0-2                              arm64        Introspection data for GLib, GObject, Gio and GModule
@@ -199,8 +199,8 @@ ii  libassuan0:arm64                              2.5.3-7                       
 ii  libasyncns0:arm64                             0.8-6+b1                              arm64        Asynchronous name service query library
 ii  libatasmart4:arm64                            0.19-5                                arm64        ATA S.M.A.R.T. reading and parsing library
 ii  libatk-bridge2.0-0:arm64                      2.34.1-3                              arm64        AT-SPI 2 toolkit bridge - shared library
-ii  libatk1.0-0:arm64                             2.34.1-1                              arm64        ATK accessibility toolkit
-ii  libatk1.0-data                                2.34.1-1                              all          Common files for the ATK accessibility toolkit
+ii  libatk1.0-0:arm64                             2.36.0-2                              arm64        ATK accessibility toolkit
+ii  libatk1.0-data                                2.36.0-2                              all          Common files for the ATK accessibility toolkit
 ii  libatomic1:arm64                              10-20200402-1                         arm64        support library providing __atomic built-in functions
 ii  libatopology2:arm64                           1.2.2-2.1                             arm64        shared library for handling ALSA topology definitions
 ii  libatspi2.0-0:arm64                           2.36.0-2                              arm64        Assistive Technology Service Provider Interface - shared library
