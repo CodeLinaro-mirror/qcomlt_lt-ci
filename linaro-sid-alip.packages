@@ -1054,7 +1054,7 @@ ii  shared-mime-info                              1.15-1                        
 ii  sound-theme-freedesktop                       0.8-2                                 all          freedesktop.org sound theme
 ii  ssh-import-id                                 5.10-1                                all          securely retrieve an SSH public key and install it locally
 ii  startpar                                      0.64-3                                arm64        run processes in parallel and multiplex their output
-ii  strace                                        5.5-1                                 arm64        System call tracer
+ii  strace                                        5.5-2                                 arm64        System call tracer
 ii  sudo                                          1.8.31p1-1                            arm64        Provide limited super user privileges to specific users
 ii  systemd                                       245.4-2                               arm64        system and service manager
 ii  systemd-sysv                                  245.4-2                               arm64        system and service manager - SysV links
