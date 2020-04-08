@@ -263,7 +263,7 @@ ii  libnl-route-3-200:arm64                3.4.0-1+b1                     arm64 
 ii  libnm0:arm64                           1.22.10-1                      arm64        GObject-based client library for NetworkManager
 ii  libnpth0:arm64                         1.6-1                          arm64        replacement for GNU Pth using system threads
 ii  libnspr4:arm64                         2:4.25-1                       arm64        NetScape Portable Runtime Library
-ii  libnss3:arm64                          2:3.50-1                       arm64        Network Security Service libraries
+ii  libnss3:arm64                          2:3.51-1                       arm64        Network Security Service libraries
 ii  libnuma1:arm64                         2.0.12-1+b1                    arm64        Libraries for controlling NUMA policy
 ii  libogg0:arm64                          1.3.2-1+b1                     arm64        Ogg bitstream library
 ii  libopenjp2-7:arm64                     2.3.1-1                        arm64        JPEG 2000 image compression/decompression library
