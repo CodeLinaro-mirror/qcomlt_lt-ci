@@ -95,7 +95,7 @@ ii  gdbserver                                     9.1-3                         
 ii  gdisk                                         1.0.5-1                               arm64        GPT fdisk text-mode partitioning tool
 ii  gir1.2-atk-1.0:arm64                          2.36.0-2                              arm64        ATK accessibility toolkit (GObject introspection)
 ii  gir1.2-freedesktop:arm64                      1.64.0-2                              arm64        Introspection data for some FreeDesktop components
-ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-3                         arm64        GDK Pixbuf library - GObject-Introspection
+ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-4                         arm64        GDK Pixbuf library - GObject-Introspection
 ii  gir1.2-glib-2.0:arm64                         1.64.0-2                              arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gtk-3.0:arm64                          3.24.17-3                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-3                              arm64        Layout and rendering of internationalized text - gir bindings
@@ -330,8 +330,8 @@ ii  libgcr-ui-3-1:arm64                           3.36.0-2                      
 ii  libgcrypt20:arm64                             1.8.5-5                               arm64        LGPL Crypto library - runtime library
 ii  libgdbm-compat4:arm64                         1.18.1-5                              arm64        GNU dbm database routines (legacy support runtime version) 
 ii  libgdbm6:arm64                                1.18.1-5                              arm64        GNU dbm database routines (runtime version) 
-ii  libgdk-pixbuf2.0-0:arm64                      2.40.0+dfsg-3                         arm64        GDK Pixbuf library
-ii  libgdk-pixbuf2.0-common                       2.40.0+dfsg-3                         all          GDK Pixbuf library - data files
+ii  libgdk-pixbuf2.0-0:arm64                      2.40.0+dfsg-4                         arm64        GDK Pixbuf library
+ii  libgdk-pixbuf2.0-common                       2.40.0+dfsg-4                         all          GDK Pixbuf library - data files
 ii  libgif7:arm64                                 5.1.9-1                               arm64        library for GIF images (library)
 ii  libgirepository-1.0-1:arm64                   1.64.0-2                              arm64        Library for handling GObject introspection data (runtime library)
 ii  libgit2-28:arm64                              0.28.4+dfsg.1-4                       arm64        low-level Git library

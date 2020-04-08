@@ -193,8 +193,8 @@ ii  libgcc-s1:arm64                        10-20200402-1                  arm64 
 ii  libgcrypt20:arm64                      1.8.5-5                        arm64        LGPL Crypto library - runtime library
 ii  libgdbm-compat4:arm64                  1.18.1-5                       arm64        GNU dbm database routines (legacy support runtime version) 
 ii  libgdbm6:arm64                         1.18.1-5                       arm64        GNU dbm database routines (runtime version) 
-ii  libgdk-pixbuf2.0-0:arm64               2.40.0+dfsg-3                  arm64        GDK Pixbuf library
-ii  libgdk-pixbuf2.0-common                2.40.0+dfsg-3                  all          GDK Pixbuf library - data files
+ii  libgdk-pixbuf2.0-0:arm64               2.40.0+dfsg-4                  arm64        GDK Pixbuf library
+ii  libgdk-pixbuf2.0-common                2.40.0+dfsg-4                  all          GDK Pixbuf library - data files
 ii  libglib2.0-0:arm64                     2.64.1-1                       arm64        GLib library of C routines
 ii  libgmp10:arm64                         2:6.2.0+dfsg-4                 arm64        Multiprecision arithmetic library
 ii  libgnutls30:arm64                      3.6.13-2                       arm64        GNU TLS library - main runtime library
