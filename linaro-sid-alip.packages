@@ -30,8 +30,8 @@ ii  build-essential                               12.8                          
 ii  bzip2                                         1.0.8-2                               arm64        high-quality block-sorting file compressor - utilities
 ii  ca-certificates                               20190110                              all          Common CA certificates
 ii  ca-certificates-java                          20190909                              all          Common CA certificates (JKS keystore)
-ii  chromium                                      80.0.3987.162-1                       arm64        web browser
-ii  chromium-common                               80.0.3987.162-1                       arm64        web browser - common resources used by the chromium packages
+ii  chromium                                      81.0.4044.92-1                        arm64        web browser
+ii  chromium-common                               81.0.4044.92-1                        arm64        web browser - common resources used by the chromium packages
 ii  console-setup                                 1.195                                 all          console font and keymap setup program
 ii  console-setup-linux                           1.195                                 all          Linux specific part of console-setup
 ii  coreutils                                     8.30-3                                arm64        GNU core utilities
