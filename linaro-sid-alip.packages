@@ -744,7 +744,7 @@ ii  libsratom-0-0:arm64                           0.6.4-1                       
 ii  libsrt1:arm64                                 1.4.0-1                               arm64        Secure Reliable Transport UDP streaming library
 ii  libsrtp2-1:arm64                              2.3.0-4                               arm64        Secure RTP (SRTP) and UST Reference Implementations - shared library
 ii  libss2:arm64                                  1.45.6-1                              arm64        command-line interface parsing library
-ii  libssh-gcrypt-4:arm64                         0.9.3-2                               arm64        tiny C SSH library (gcrypt flavor)
+ii  libssh-gcrypt-4:arm64                         0.9.4-1                               arm64        tiny C SSH library (gcrypt flavor)
 ii  libssh2-1:arm64                               1.8.0-2.1                             arm64        SSH2 client-side library
 ii  libssl1.1:arm64                               1.1.1f-1                              arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstatgrab10                                 0.92-2                                arm64        library being useful interface to system statistics
