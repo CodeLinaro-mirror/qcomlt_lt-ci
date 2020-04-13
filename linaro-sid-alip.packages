@@ -613,7 +613,7 @@ ii  libpackagekitqt5-1:arm64                      1.0.2-1                       
 ii  libpam-modules:arm64                          1.3.1-5                               arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                            1.3.1-5                               arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                                1.3.1-5                               all          Runtime support for the PAM library
-ii  libpam-systemd:arm64                          245.4-3                               arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64                          245.4-4                               arm64        system and service manager - PAM module
 ii  libpam0g:arm64                                1.3.1-5                               arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                          1.44.7-3                              arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64                     1.44.7-3                              arm64        Layout and rendering of internationalized text
@@ -708,7 +708,7 @@ ii  libsasl2-2:arm64                              2.1.27+dfsg-2                 
 ii  libsasl2-modules-db:arm64                     2.1.27+dfsg-2                         arm64        Cyrus SASL - pluggable authentication modules (DB)
 ii  libsbc1:arm64                                 1.4-1+b1                              arm64        Sub Band CODEC library - runtime
 ii  libsdl2-2.0-0:arm64                           2.0.10+dfsg1-2                        arm64        Simple DirectMedia Layer
-ii  libseccomp2:arm64                             2.4.3-1                               arm64        high level interface to Linux seccomp filter
+ii  libseccomp2:arm64                             2.4.3-1+b1                            arm64        high level interface to Linux seccomp filter
 ii  libsecret-1-0:arm64                           0.20.2-1                              arm64        Secret store
 ii  libsecret-common                              0.20.2-1                              all          Secret store (common files)
 ii  libselinux1:arm64                             3.0-1+b3                              arm64        SELinux runtime shared libraries
@@ -738,7 +738,7 @@ ii  libsoxr0:arm64                                0.1.3-2                       
 ii  libspandsp2:arm64                             0.0.6+dfsg-2                          arm64        Telephony signal processing library
 ii  libspeex1:arm64                               1.2~rc1.2-1.1                         arm64        The Speex codec runtime library
 ii  libspeexdsp1:arm64                            1.2~rc1.2-1.1                         arm64        The Speex extended runtime library
-ii  libsqlite3-0:arm64                            3.31.1-4                              arm64        SQLite 3 shared library
+ii  libsqlite3-0:arm64                            3.31.1-5                              arm64        SQLite 3 shared library
 ii  libsratom-0-0:arm64                           0.6.4-1                               arm64        library for serialising LV2 atoms to/from Turtle
 ii  libsrt1:arm64                                 1.4.0-1                               arm64        Secure Reliable Transport UDP streaming library
 ii  libsrtp2-1:arm64                              2.3.0-4                               arm64        Secure RTP (SRTP) and UST Reference Implementations - shared library
@@ -754,7 +754,7 @@ ii  libstoken1:arm64                              0.92-1                        
 ii  libswresample3:arm64                          7:4.2.2-1+b1                          arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libswscale5:arm64                             7:4.2.2-1+b1                          arm64        FFmpeg library for image scaling and various conversions - runtime files
 ii  libsysstat-qt5-0:arm64                        0.4.2-1                               arm64        Qt-based interface to system statistics
-ii  libsystemd0:arm64                             245.4-3                               arm64        systemd utility library
+ii  libsystemd0:arm64                             245.4-4                               arm64        systemd utility library
 ii  libtag1v5:arm64                               1.11.1+dfsg.1-0.3+b1                  arm64        audio meta-data library
 ii  libtag1v5-vanilla:arm64                       1.11.1+dfsg.1-0.3+b1                  arm64        audio meta-data library - vanilla flavour
 ii  libtaskmanager6abi1                           4:5.17.5-4                            arm64        Plasma Workspace for KF5 library
@@ -775,7 +775,7 @@ ii  libtsan0:arm64                                10-20200411-1                 
 ii  libtss2-esys0                                 2.4.0-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
 ii  libtwolame0:arm64                             0.4.0-2                               arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                               10-20200411-1                         arm64        UBSan -- undefined behaviour sanitizer (runtime)
-ii  libudev1:arm64                                245.4-3                               arm64        libudev shared library
+ii  libudev1:arm64                                245.4-4                               arm64        libudev shared library
 ii  libudisks2-0:arm64                            2.8.4-1                               arm64        GObject based library to access udisks2
 ii  libunistring2:arm64                           0.9.10-2                              arm64        Unicode string library for C
 ii  libunwind8:arm64                              1.2.1-9                               arm64        library to determine the call-chain of a program - runtime
@@ -878,7 +878,7 @@ ii  libxv1:arm64                                  2:1.0.11-1                    
 ii  libxvidcore4:arm64                            2:1.3.7-1                             arm64        Open source MPEG-4 video codec (library)
 ii  libxxf86dga1:arm64                            2:1.1.4-1+b3                          arm64        X11 Direct Graphics Access extension library
 ii  libxxf86vm1:arm64                             1:1.1.4-1+b2                          arm64        X11 XFree86 video mode extension library
-ii  libxxhash0:arm64                              0.7.3-1                               arm64        shared library for xxhash
+ii  libxxhash0:arm64                              0.7.3-2                               arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                             0.2.2-1                               arm64        Fast YAML 1.1 parser and emitter library
 ii  libz3-4:arm64                                 4.8.7-4                               arm64        theorem prover from Microsoft Research - runtime libraries
 ii  libzbar0:arm64                                0.23-1.3+b1                           arm64        QR code / bar code scanner and decoder (library)
@@ -1053,9 +1053,9 @@ ii  ssh-import-id                                 5.10-1                        
 ii  startpar                                      0.64-3                                arm64        run processes in parallel and multiplex their output
 ii  strace                                        5.5-3                                 arm64        System call tracer
 ii  sudo                                          1.8.31p1-1                            arm64        Provide limited super user privileges to specific users
-ii  systemd                                       245.4-3                               arm64        system and service manager
-ii  systemd-sysv                                  245.4-3                               arm64        system and service manager - SysV links
-ii  systemd-timesyncd                             245.4-3                               arm64        minimalistic service to synchronize local time with NTP servers
+ii  systemd                                       245.4-4                               arm64        system and service manager
+ii  systemd-sysv                                  245.4-4                               arm64        system and service manager - SysV links
+ii  systemd-timesyncd                             245.4-4                               arm64        minimalistic service to synchronize local time with NTP servers
 ii  systemsettings                                4:5.17.5-2                            arm64        System Settings interface
 ii  sysv-rc                                       2.96-3                                all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                                2.96-3                                arm64        System-V-like utilities
@@ -1066,7 +1066,7 @@ ii  timgm6mb-soundfont                            1.3-3                         
 ii  tpm-udev                                      0.4                                   all          udev rules for TPM modules
 ii  tzdata                                        2019c-3                               all          time zone and daylight-saving time data
 ii  ucf                                           3.0038+nmu1                           all          Update Configuration File(s): preserve user changes to config files
-ii  udev                                          245.4-3                               arm64        /dev/ and hotplug management daemon
+ii  udev                                          245.4-4                               arm64        /dev/ and hotplug management daemon
 ii  udisks2                                       2.8.4-1                               arm64        D-Bus service to access and manipulate storage devices
 ii  unzip                                         6.0-25                                arm64        De-archiver for .zip files
 ii  upower                                        0.99.11-1                             arm64        abstraction for power management
