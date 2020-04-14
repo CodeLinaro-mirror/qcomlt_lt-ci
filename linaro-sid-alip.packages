@@ -99,8 +99,8 @@ ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-4                 
 ii  gir1.2-glib-2.0:arm64                         1.64.1-1                              arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gtk-3.0:arm64                          3.24.18-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-3                              arm64        Layout and rendering of internationalized text - gir bindings
-ii  git                                           1:2.26.0-1                            arm64        fast, scalable, distributed revision control system
-ii  git-man                                       1:2.26.0-1                            all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                           1:2.26.1-1                            arm64        fast, scalable, distributed revision control system
+ii  git-man                                       1:2.26.1-1                            all          fast, scalable, distributed revision control system (manual pages)
 ii  glib-networking:arm64                         2.64.1-1                              arm64        network-related giomodules for GLib
 ii  glib-networking-common                        2.64.1-1                              all          network-related giomodules for GLib - data files
 ii  glib-networking-services                      2.64.1-1                              arm64        network-related giomodules for GLib - D-Bus services
@@ -279,11 +279,11 @@ ii  libdmtx0b:arm64                               0.7.5-3+b1                    
 ii  libdns-export1110                             1:9.11.17+dfsg-4                      arm64        Exported DNS Shared Library
 ii  libdouble-conversion3:arm64                   3.1.5-5                               arm64        routines to convert IEEE floats to and from strings
 ii  libdpkg-perl                                  1.19.7                                all          Dpkg perl modules
-ii  libdrm-amdgpu1:arm64                          2.4.101-1                             arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
-ii  libdrm-common                                 2.4.101-1                             all          Userspace interface to kernel DRM services -- common files
-ii  libdrm-nouveau2:arm64                         2.4.101-1                             arm64        Userspace interface to nouveau-specific kernel DRM services -- runtime
-ii  libdrm-radeon1:arm64                          2.4.101-1                             arm64        Userspace interface to radeon-specific kernel DRM services -- runtime
-ii  libdrm2:arm64                                 2.4.101-1                             arm64        Userspace interface to kernel DRM services -- runtime
+ii  libdrm-amdgpu1:arm64                          2.4.101-2                             arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
+ii  libdrm-common                                 2.4.101-2                             all          Userspace interface to kernel DRM services -- common files
+ii  libdrm-nouveau2:arm64                         2.4.101-2                             arm64        Userspace interface to nouveau-specific kernel DRM services -- runtime
+ii  libdrm-radeon1:arm64                          2.4.101-2                             arm64        Userspace interface to radeon-specific kernel DRM services -- runtime
+ii  libdrm2:arm64                                 2.4.101-2                             arm64        Userspace interface to kernel DRM services -- runtime
 ii  libdv4:arm64                                  1.0.0-12                              arm64        software library for DV format digital video (runtime lib)
 ii  libdvdnav4:arm64                              6.1.0-1+b1                            arm64        DVD navigation library
 ii  libdvdread8:arm64                             6.1.1-2                               arm64        library for reading DVDs
@@ -368,7 +368,7 @@ ii  libgstreamer1.0-0:arm64                       1.16.2-2                      
 ii  libgtk-3-0:arm64                              3.24.18-1                             arm64        GTK graphical user interface library
 ii  libgtk-3-common                               3.24.18-1                             all          common files for the GTK graphical user interface library
 ii  libgudev-1.0-0:arm64                          233-1                                 arm64        GObject-based wrapper library for libudev
-ii  libgupnp-1.2-0:arm64                          1.2.2-1                               arm64        GObject-based library for UPnP
+ii  libgupnp-1.2-0:arm64                          1.2.2-2                               arm64        GObject-based library for UPnP
 ii  libgupnp-igd-1.0-4:arm64                      0.2.5-5                               arm64        library to handle UPnP IGD port mapping
 ii  libharfbuzz0b:arm64                           2.6.4-1                               arm64        OpenType text shaping engine (shared library)
 ii  libhogweed5:arm64                             3.5.1+really3.5.1-2                   arm64        low level cryptographic library (public-key cryptos)
@@ -381,8 +381,8 @@ ii  libidn2-0:arm64                               2.3.0-1                       
 ii  libiec61883-0:arm64                           1.2.0-3                               arm64        partial implementation of IEC 61883 (shared lib)
 ii  libilmbase24:arm64                            2.3.0-6                               arm64        several utility libraries from ILM used by OpenEXR
 ii  libimobiledevice6:arm64                       1.2.1~git20191129.9f79242-1+b1        arm64        Library for communicating with iPhone and other Apple devices
-ii  libinput-bin                                  1.15.4-1                              arm64        input device management and event handling library - udev quirks
-ii  libinput10:arm64                              1.15.4-1                              arm64        input device management and event handling library - shared library
+ii  libinput-bin                                  1.15.5-1                              arm64        input device management and event handling library - udev quirks
+ii  libinput10:arm64                              1.15.5-1                              arm64        input device management and event handling library - shared library
 ii  libinstpatch-1.0-2:arm64                      1.1.4-1                               arm64        MIDI instrument editing library
 ii  libip4tc2:arm64                               1.8.4-3                               arm64        netfilter libip4tc library
 ii  libip6tc2:arm64                               1.8.4-3                               arm64        netfilter libip6tc library
@@ -847,12 +847,12 @@ ii  libxcb-xinerama0:arm64                        1.14-2                        
 ii  libxcb-xinput0:arm64                          1.14-2                                arm64        X C Binding, xinput extension
 ii  libxcb-xkb1:arm64                             1.14-2                                arm64        X C Binding, XKEYBOARD extension
 ii  libxcb1:arm64                                 1.14-2                                arm64        X C Binding
-ii  libxcomposite1:arm64                          1:0.4.4-2                             arm64        X11 Composite extension library
+ii  libxcomposite1:arm64                          1:0.4.5-1                             arm64        X11 Composite extension library
 ii  libxcursor1:arm64                             1:1.2.0-2                             arm64        X cursor management library
 ii  libxdamage1:arm64                             1:1.1.5-1                             arm64        X11 damaged region extension library
 ii  libxdmcp6:arm64                               1:1.1.2-3                             arm64        X11 Display Manager Control Protocol library
 ii  libxext6:arm64                                2:1.3.3-1+b2                          arm64        X11 miscellaneous extension library
-ii  libxfixes3:arm64                              1:5.0.3-1                             arm64        X11 miscellaneous 'fixes' extension library
+ii  libxfixes3:arm64                              1:5.0.3-2                             arm64        X11 miscellaneous 'fixes' extension library
 ii  libxfont2:arm64                               1:2.0.3-1                             arm64        X11 font rasterisation library
 ii  libxft2:arm64                                 2.3.2-2                               arm64        FreeType-based font drawing library for X
 ii  libxi6:arm64                                  2:1.7.9-1                             arm64        X11 Input extension library
@@ -970,7 +970,7 @@ ii  policykit-1                                   0.105-26                      
 ii  policykit-1-gnome                             0.105-7                               arm64        authentication agent for PolicyKit
 ii  powerdebug                                    0.7.0-2013.08-1+b3                    arm64        tool to display regulator, sensor and clock information
 ii  powertop                                      2.11-1                                arm64        diagnose issues with power consumption and management
-ii  ppp                                           2.4.7-2+4.1                           arm64        Point-to-Point Protocol (PPP) - daemon
+ii  ppp                                           2.4.7-2+4.1+deb10u1                   arm64        Point-to-Point Protocol (PPP) - daemon
 ii  procps                                        2:3.3.16-4                            arm64        /proc file system utilities
 ii  psmisc                                        23.3-1                                arm64        utilities that use the proc file system
 ii  pulseaudio                                    13.0-5                                arm64        PulseAudio sound server
@@ -1103,7 +1103,7 @@ ii  xmms2-plugin-vorbis                           0.8+dfsg-18.2+b4              
 ii  xserver-common                                2:1.20.8-2                            all          common files used by various X servers
 ii  xserver-xorg                                  1:7.7+20                              arm64        X.Org X server
 ii  xserver-xorg-core                             2:1.20.8-2                            arm64        Xorg X server - core server
-ii  xserver-xorg-input-evdev                      1:2.10.6-1                            arm64        X.Org X server -- evdev input driver
+ii  xserver-xorg-input-evdev                      1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
 ii  xterm                                         353-1                                 arm64        X terminal emulator
 ii  xxd                                           2:8.2.0510-1                          arm64        tool to make (or reverse) a hex dump
