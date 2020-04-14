@@ -993,8 +993,8 @@ ii  python3-cairo:arm64                           1.16.2-3                      
 ii  python3-certifi                               2019.11.28-2                          all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                               3.0.4-5                               all          universal character encoding detector for Python3
 ii  python3-distro                                1.4.0-1                               all          Linux OS platform information API
-ii  python3-gi                                    3.36.0-1+b1                           arm64        Python 3 bindings for gobject-introspection libraries
-ii  python3-gi-cairo                              3.36.0-1+b1                           arm64        Python 3 Cairo bindings for the GObject library
+ii  python3-gi                                    3.36.0-2                              arm64        Python 3 bindings for gobject-introspection libraries
+ii  python3-gi-cairo                              3.36.0-2                              arm64        Python 3 Cairo bindings for the GObject library
 ii  python3-gps                                   3.20-8                                arm64        Global Positioning System - Python 3 libraries
 ii  python3-idna                                  2.8-2                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                               3.8.2-3                               arm64        minimal subset of the Python language (default python3 version)
