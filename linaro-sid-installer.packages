@@ -410,7 +410,7 @@ ii  libxcb-xkb1:arm64                 1.14-2                         arm64      
 ii  libxcb1:arm64                     1.14-2                         arm64        X C Binding
 ii  libxcomposite1:arm64              1:0.4.5-1                      arm64        X11 Composite extension library
 ii  libxcursor1:arm64                 1:1.2.0-2                      arm64        X cursor management library
-ii  libxdamage1:arm64                 1:1.1.5-1                      arm64        X11 damaged region extension library
+ii  libxdamage1:arm64                 1:1.1.5-2                      arm64        X11 damaged region extension library
 ii  libxdmcp6:arm64                   1:1.1.2-3                      arm64        X11 Display Manager Control Protocol library
 ii  libxext6:arm64                    2:1.3.3-1+b2                   arm64        X11 miscellaneous extension library
 ii  libxfixes3:arm64                  1:5.0.3-2                      arm64        X11 miscellaneous 'fixes' extension library
