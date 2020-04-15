@@ -238,7 +238,7 @@ ii  liblz4-1:arm64                    1.9.2-2                        arm64      
 ii  liblzma5:arm64                    5.2.4-1+b1                     arm64        XZ-format compression library
 ii  libmagic-mgc                      1:5.38-4                       arm64        File type determination library using "magic" numbers (compiled magic file)
 ii  libmagic1:arm64                   1:5.38-4                       arm64        Recognize the type of data in a file using "magic" numbers - library
-ii  libmm-glib0:arm64                 1.12.6-1                       arm64        D-Bus service for managing modems - shared libraries
+ii  libmm-glib0:arm64                 1.12.8-1                       arm64        D-Bus service for managing modems - shared libraries
 ii  libmnl0:arm64                     1.0.4-3                        arm64        minimalistic Netlink communication library
 ii  libmount1:arm64                   2.34-0.1                       arm64        device mounting library
 ii  libmp3lame0:arm64                 3.100-3                        arm64        MP3 encoding library
@@ -354,9 +354,9 @@ ii  libunistring2:arm64               0.9.10-2                       arm64      
 ii  libupm0                           1.6.0-2                        arm64        Sensor/Actuator repository for MRAA (runtime)
 ii  libusb-1.0-0:arm64                2:1.0.23-2                     arm64        userspace USB programming library
 ii  libuuid1:arm64                    2.34-0.1                       arm64        Universally Unique ID library
-ii  libva-drm2:arm64                  2.7.0-1                        arm64        Video Acceleration (VA) API for Linux -- DRM runtime
-ii  libva-x11-2:arm64                 2.7.0-1                        arm64        Video Acceleration (VA) API for Linux -- X11 runtime
-ii  libva2:arm64                      2.7.0-1                        arm64        Video Acceleration (VA) API for Linux -- runtime
+ii  libva-drm2:arm64                  2.7.0-2                        arm64        Video Acceleration (VA) API for Linux -- DRM runtime
+ii  libva-x11-2:arm64                 2.7.0-2                        arm64        Video Acceleration (VA) API for Linux -- X11 runtime
+ii  libva2:arm64                      2.7.0-2                        arm64        Video Acceleration (VA) API for Linux -- runtime
 ii  libvdpau1:arm64                   1.3-1                          arm64        Video Decode and Presentation API for Unix (libraries)
 ii  libvorbis0a:arm64                 1.3.6-2                        arm64        decoder library for Vorbis General Audio Compression Codec
 ii  libvorbisenc2:arm64               1.3.6-2                        arm64        encoder library for Vorbis General Audio Compression Codec
