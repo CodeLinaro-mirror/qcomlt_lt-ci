@@ -74,10 +74,10 @@ ii  gpgconf                           2.2.20-1                       arm64      
 ii  gpgsm                             2.2.20-1                       arm64        GNU privacy guard - S/MIME version
 ii  gpgv                              2.2.20-1                       arm64        GNU privacy guard - signature verification tool
 ii  grep                              3.4-1                          arm64        GNU grep, egrep and fgrep
-ii  grub-common                       2.04-5                         arm64        GRand Unified Bootloader (common files)
-ii  grub-efi-arm64                    2.04-5                         arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI version)
-ii  grub-efi-arm64-bin                2.04-5                         arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI modules)
-ii  grub2-common                      2.04-5                         arm64        GRand Unified Bootloader (common files for version 2)
+ii  grub-common                       2.04-6                         arm64        GRand Unified Bootloader (common files)
+ii  grub-efi-arm64                    2.04-6                         arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI version)
+ii  grub-efi-arm64-bin                2.04-6                         arm64        GRand Unified Bootloader, version 2 (ARM64 UEFI modules)
+ii  grub2-common                      2.04-6                         arm64        GRand Unified Bootloader (common files for version 2)
 ii  gsettings-desktop-schemas         3.36.0-1                       all          GSettings desktop-wide schemas
 ii  gtk-update-icon-cache             3.24.18-1                      arm64        icon theme caching utility
 ii  gzip                              1.10-2                         arm64        GNU compression utilities

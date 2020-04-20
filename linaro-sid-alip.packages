@@ -60,7 +60,7 @@ ii  distro-info-data                              0.43                          
 ii  dmidecode                                     3.2-3                                 arm64        SMBIOS/DMI table decoder
 ii  dmsetup                                       2:1.02.167-1+b1                       arm64        Linux Kernel Device Mapper userspace library
 ii  dmz-cursor-theme                              0.4.5                                 all          Style neutral, scalable cursor theme
-ii  dnsmasq-base                                  2.81-2                                arm64        Small caching DNS proxy and DHCP/TFTP server
+ii  dnsmasq-base                                  2.81-3                                arm64        Small caching DNS proxy and DHCP/TFTP server
 ii  dpkg                                          1.19.7                                arm64        Debian package management system
 ii  dpkg-dev                                      1.19.7                                all          Debian package development tools
 ii  drkonqi                                       5.17.5-2                              arm64        Crash handler for Qt applications
