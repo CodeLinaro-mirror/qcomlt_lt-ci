@@ -99,8 +99,8 @@ ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-4                 
 ii  gir1.2-glib-2.0:arm64                         1.64.1-1                              arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gtk-3.0:arm64                          3.24.18-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-4                              arm64        Layout and rendering of internationalized text - gir bindings
-ii  git                                           1:2.26.1-1                            arm64        fast, scalable, distributed revision control system
-ii  git-man                                       1:2.26.1-1                            all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                           1:2.26.2-1                            arm64        fast, scalable, distributed revision control system
+ii  git-man                                       1:2.26.2-1                            all          fast, scalable, distributed revision control system (manual pages)
 ii  glib-networking:arm64                         2.64.2-1                              arm64        network-related giomodules for GLib
 ii  glib-networking-common                        2.64.2-1                              all          network-related giomodules for GLib - data files
 ii  glib-networking-services                      2.64.2-1                              arm64        network-related giomodules for GLib - D-Bus services
@@ -996,7 +996,7 @@ ii  python3-gi-cairo                              3.36.0-3                      
 ii  python3-gps                                   3.20-8                                arm64        Global Positioning System - Python 3 libraries
 ii  python3-idna                                  2.8-2                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                               3.8.2-3                               arm64        minimal subset of the Python language (default python3 version)
-ii  python3-pkg-resources                         44.0.0-1                              all          Package Discovery and Resource Access using pkg_resources
+ii  python3-pkg-resources                         45.2.0-1                              all          Package Discovery and Resource Access using pkg_resources
 ii  python3-requests                              2.23.0+dfsg-2                         all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-serial                                3.4-5.1                               all          pyserial - module encapsulating access for the serial port
 ii  python3-six                                   1.14.0-3                              all          Python 2 and 3 compatibility library (Python 3 interface)
