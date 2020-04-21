@@ -59,8 +59,8 @@ ii  file                              1:5.38-4                         arm64    
 ii  findutils                         4.7.0-1                          arm64        utilities for finding files--find, xargs
 ii  firmware-atheros                  20200122-1+linaro1               all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard820c     01700.1-3                        all          Binary firmware for various Qualcomm drivers used on Dragonboard 820c
-ii  fontconfig                        2.13.1-3                         arm64        generic font configuration library - support binaries
-ii  fontconfig-config                 2.13.1-3                         all          generic font configuration library - configuration
+ii  fontconfig                        2.13.1-4                         arm64        generic font configuration library - support binaries
+ii  fontconfig-config                 2.13.1-4                         all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-1                           all          Vera font family derivate with additional characters
 ii  g++                               4:9.2.1-3.1                      arm64        GNU C++ compiler
 ii  g++-9                             9.3.0-10                         arm64        GNU C++ compiler
@@ -185,7 +185,7 @@ ii  libfdisk1:arm64                   2.34-0.1                         arm64    
 ii  libffi7:arm64                     3.3-4                            arm64        Foreign Function Interface library runtime
 ii  libfido2-1:arm64                  1.4.0-1                          arm64        library for generating and verifying FIDO 2.0 objects
 ii  libflac8:arm64                    1.3.3-1                          arm64        Free Lossless Audio Codec - runtime C library
-ii  libfontconfig1:arm64              2.13.1-3                         arm64        generic font configuration library - runtime
+ii  libfontconfig1:arm64              2.13.1-4                         arm64        generic font configuration library - runtime
 ii  libfreetype6:arm64                2.10.1-2                         arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                 1.0.8-2                          arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libgcc-9-dev:arm64                9.3.0-10                         arm64        GCC support library (development files)
@@ -302,7 +302,7 @@ ii  libpython3.8-minimal:arm64        3.8.2-1+b1                       arm64    
 ii  libpython3.8-stdlib:arm64         3.8.2-1+b1                       arm64        Interactive high-level object-oriented language (standard library, version 3.8)
 ii  libqrtr1                          0.5+7bd5cf30243775-1             arm64        QRTR library
 ii  libreadline8:arm64                8.0-4                            arm64        GNU readline and history libraries, run-time libraries
-ii  librsvg2-2:arm64                  2.48.2-1                         arm64        SAX-based renderer library for SVG files (runtime)
+ii  librsvg2-2:arm64                  2.48.3-1                         arm64        SAX-based renderer library for SVG files (runtime)
 ii  librtmp1:arm64                    2.4+20151223.gitfa8646d.1-2+b1   arm64        toolkit for RTMP streams (shared library)
 ii  libsamplerate0:arm64              0.1.9-2                          arm64        Audio sample rate conversion library
 ii  libsasl2-2:arm64                  2.1.27+dfsg-2                    arm64        Cyrus SASL - authentication abstraction library
