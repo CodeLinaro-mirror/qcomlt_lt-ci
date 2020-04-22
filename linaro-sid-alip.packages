@@ -183,7 +183,7 @@ ii  kwin-style-breeze                             4:5.17.5-2                    
 ii  kwin-x11                                      4:5.17.5-2                            arm64        KDE window manager, X11 version
 ii  less                                          551-1                                 arm64        pager program similar to more
 ii  libaa1:arm64                                  1.4p5-46+b1                           arm64        ASCII art library
-ii  libacl1:arm64                                 2.2.53-6                              arm64        access control list - shared library
+ii  libacl1:arm64                                 2.2.53-7                              arm64        access control list - shared library
 ii  libaom0:arm64                                 1.0.0.errata1-3                       arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                            2.13.4-1+b1                           arm64        changehat AppArmor library
 ii  libappstream4:arm64                           0.12.10-2                             arm64        Library to access AppStream services
@@ -590,7 +590,8 @@ ii  libnl-3-200:arm64                             3.4.0-1+b1                    
 ii  libnl-genl-3-200:arm64                        3.4.0-1+b1                            arm64        library for dealing with netlink sockets - generic netlink
 ii  libnl-route-3-200:arm64                       3.4.0-1+b1                            arm64        library for dealing with netlink sockets - route interface
 ii  libnm0:arm64                                  1.23.90-1                             arm64        GObject-based client library for NetworkManager
-ii  libnma0:arm64                                 1.8.24-1                              arm64        library for wireless and mobile dialogs (libnm version)
+ii  libnma-common                                 1.8.28-2                              all          NetworkManager GUI library - translations
+ii  libnma0:arm64                                 1.8.28-2                              arm64        NetworkManager GUI library
 ii  libnorm1:arm64                                1.5.8+dfsg2-2                         arm64        NACK-Oriented Reliable Multicast (NORM) library
 ii  libnotificationmanager1                       4:5.17.5-4                            arm64        Plasma Workspace for KF5 library
 ii  libnotify4:arm64                              0.7.9-1                               arm64        sends desktop notifications to a notification daemon
@@ -880,7 +881,7 @@ ii  libxxf86vm1:arm64                             1:1.1.4-1+b2                  
 ii  libxxhash0:arm64                              0.7.3-2                               arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                             0.2.2-1                               arm64        Fast YAML 1.1 parser and emitter library
 ii  libz3-4:arm64                                 4.8.7-4                               arm64        theorem prover from Microsoft Research - runtime libraries
-ii  libzbar0:arm64                                0.23-1.3+b1                           arm64        QR code / bar code scanner and decoder (library)
+ii  libzbar0:arm64                                0.23.1-1                              arm64        QR code / bar code scanner and decoder (library)
 ii  libzmq5:arm64                                 4.3.2-2                               arm64        lightweight messaging kernel (shared library)
 ii  libzstd1:arm64                                1.4.4+dfsg-3                          arm64        fast lossless compression algorithm
 ii  libzvbi-common                                0.2.35-18                             all          Vertical Blanking Interval decoder (VBI) - common files
@@ -934,7 +935,7 @@ ii  ncurses-bin                                   6.2-1                         
 ii  net-tools                                     1.60+git20180626.aebd88e-1            arm64        NET-3 networking toolkit
 ii  netbase                                       6.1                                   all          Basic TCP/IP networking system
 ii  network-manager                               1.23.90-1                             arm64        network management framework (daemon and userspace tools)
-ii  network-manager-gnome                         1.8.24-1                              arm64        network management framework (GNOME frontend)
+ii  network-manager-gnome                         1.16.0-1                              arm64        network management framework (GNOME frontend)
 ii  ntpdate                                       1:4.2.8p14+dfsg-2                     arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64                      2.2.12-4                              arm64        Generic OpenCL ICD Loader
 ii  openjdk-11-jre:arm64                          11.0.7+10-3                           arm64        OpenJDK Java runtime, using Hotspot JIT
@@ -989,7 +990,7 @@ ii  python2.7-minimal                             2.7.18-1                      
 ii  python3                                       3.8.2-3                               arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-cairo:arm64                           1.16.2-3                              arm64        Python3 bindings for the Cairo vector graphics library
 ii  python3-certifi                               2019.11.28-2                          all          root certificates for validating SSL certs and verifying TLS hosts (python3)
-ii  python3-chardet                               3.0.4-5                               all          universal character encoding detector for Python3
+ii  python3-chardet                               3.0.4-6                               all          universal character encoding detector for Python3
 ii  python3-distro                                1.4.0-1                               all          Linux OS platform information API
 ii  python3-gi                                    3.36.0-3                              arm64        Python 3 bindings for gobject-introspection libraries
 ii  python3-gi-cairo                              3.36.0-3                              arm64        Python 3 Cairo bindings for the GObject library
