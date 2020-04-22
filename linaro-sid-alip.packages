@@ -743,7 +743,7 @@ ii  libsrtp2-1:arm64                              2.3.0-4                       
 ii  libss2:arm64                                  1.45.6-1                              arm64        command-line interface parsing library
 ii  libssh-gcrypt-4:arm64                         0.9.4-1                               arm64        tiny C SSH library (gcrypt flavor)
 ii  libssh2-1:arm64                               1.8.0-2.1                             arm64        SSH2 client-side library
-ii  libssl1.1:arm64                               1.1.1f-1                              arm64        Secure Sockets Layer toolkit - shared libraries
+ii  libssl1.1:arm64                               1.1.1g-1                              arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstatgrab10                                 0.92-2                                arm64        library being useful interface to system statistics
 ii  libstdc++-9-dev:arm64                         9.3.0-10                              arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                              10-20200418-1                         arm64        GNU Standard C++ Library v3
@@ -788,9 +788,9 @@ ii  libutf8proc2:arm64                            2.5.0-1                       
 ii  libuuid1:arm64                                2.34-0.1                              arm64        Universally Unique ID library
 ii  libv4l-0:arm64                                1.18.0-2                              arm64        Collection of video4linux support libraries
 ii  libv4lconvert0:arm64                          1.18.0-2                              arm64        Video4linux frame format conversion library
-ii  libva-drm2:arm64                              2.7.0-2                               arm64        Video Acceleration (VA) API for Linux -- DRM runtime
-ii  libva-x11-2:arm64                             2.7.0-2                               arm64        Video Acceleration (VA) API for Linux -- X11 runtime
-ii  libva2:arm64                                  2.7.0-2                               arm64        Video Acceleration (VA) API for Linux -- runtime
+ii  libva-drm2:arm64                              2.7.1-1                               arm64        Video Acceleration (VA) API for Linux -- DRM runtime
+ii  libva-x11-2:arm64                             2.7.1-1                               arm64        Video Acceleration (VA) API for Linux -- X11 runtime
+ii  libva2:arm64                                  2.7.1-1                               arm64        Video Acceleration (VA) API for Linux -- runtime
 ii  libvdpau1:arm64                               1.4-1                                 arm64        Video Decode and Presentation API for Unix (libraries)
 ii  libvidstab1.1:arm64                           1.1.0-2+b1                            arm64        video stabilization library (shared library)
 ii  libvisual-0.4-0:arm64                         0.4.0-17                              arm64        audio visualization framework
@@ -803,7 +803,7 @@ ii  libvpx6:arm64                                 1.8.2-1                       
 ii  libvulkan1:arm64                              1.2.135.0-2                           arm64        Vulkan loader library
 ii  libwacom-common                               1.3-2                                 all          Wacom model feature query library (common files)
 ii  libwacom2:arm64                               1.3-2                                 arm64        Wacom model feature query library
-ii  libwavpack1:arm64                             5.2.0-1                               arm64        audio codec (lossy and lossless) - library
+ii  libwavpack1:arm64                             5.3.0-1                               arm64        audio codec (lossy and lossless) - library
 ii  libwayland-client0:arm64                      1.18.0-1                              arm64        wayland compositor infrastructure - client library
 ii  libwayland-cursor0:arm64                      1.18.0-1                              arm64        wayland compositor infrastructure - cursor library
 ii  libwayland-egl1:arm64                         1.18.0-1                              arm64        wayland compositor infrastructure - EGL library
@@ -941,7 +941,7 @@ ii  openjdk-11-jre-headless:arm64                 11.0.7+10-3                   
 ii  openssh-client                                1:8.2p1-4                             arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                                1:8.2p1-4                             arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server                           1:8.2p1-4                             arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
-ii  openssl                                       1.1.1f-1                              arm64        Secure Sockets Layer toolkit - cryptographic utility
+ii  openssl                                       1.1.1g-1                              arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  p11-kit                                       0.23.20-1                             arm64        p11-glue utilities
 ii  p11-kit-modules:arm64                         0.23.20-1                             arm64        p11-glue proxy and trust modules
 ii  parted                                        3.3-4                                 arm64        disk partition manipulator
