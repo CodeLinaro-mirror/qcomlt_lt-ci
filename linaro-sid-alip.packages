@@ -709,8 +709,8 @@ ii  libsasl2-modules-db:arm64                     2.1.27+dfsg-2                 
 ii  libsbc1:arm64                                 1.4-1+b1                              arm64        Sub Band CODEC library - runtime
 ii  libsdl2-2.0-0:arm64                           2.0.10+dfsg1-3                        arm64        Simple DirectMedia Layer
 ii  libseccomp2:arm64                             2.4.3-1+b1                            arm64        high level interface to Linux seccomp filter
-ii  libsecret-1-0:arm64                           0.20.2-1                              arm64        Secret store
-ii  libsecret-common                              0.20.2-1                              all          Secret store (common files)
+ii  libsecret-1-0:arm64                           0.20.2-2                              arm64        Secret store
+ii  libsecret-common                              0.20.2-2                              all          Secret store (common files)
 ii  libselinux1:arm64                             3.0-1+b3                              arm64        SELinux runtime shared libraries
 ii  libsemanage-common                            3.0-1                                 all          Common files for SELinux policy management libraries
 ii  libsemanage1:arm64                            3.0-1+b3                              arm64        SELinux policy management library
