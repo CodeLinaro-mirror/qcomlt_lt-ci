@@ -138,7 +138,7 @@ ii  libbinutils:arm64                 2.34-5                           arm64    
 ii  libblkid1:arm64                   2.34-0.1                         arm64        block device ID library
 ii  libbluetooth3:arm64               5.50-1.2                         arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libboost-regex1.67.0:arm64        1.67.0-17+b1                     arm64        regular expression library for C++
-ii  libbrotli1:arm64                  1.0.7-6+b1                       arm64        library implementing brotli encoder and decoder (shared libraries)
+ii  libbrotli1:arm64                  1.0.7-6.1                        arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                     0.10.0-1                         arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                  1.0.8-2                          arm64        high-quality block-sorting file compressor library - runtime
 ii  libc-bin                          2.30-4                           arm64        GNU C Library: Binaries
@@ -161,7 +161,7 @@ ii  libcrypt1:arm64                   1:4.4.16-1                       arm64    
 ii  libcryptsetup12:arm64             2:2.3.1-1                        arm64        disk encryption support - shared library
 ii  libctf-nobfd0:arm64               2.34-5                           arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                     2.34-5                           arm64        Compact C Type Format library (runtime, BFD dependency)
-ii  libcups2:arm64                    2.3.1-11                         arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.3.1-12                         arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.68.0-1                         arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.68.0-1                         arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-3                         arm64        Double-array trie library
