@@ -484,7 +484,7 @@ ii  tar                               1.30+dfsg-7                      arm64    
 ii  tasksel                           3.59                             all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                      3.59                             all          official tasks used for installation of Debian systems
 ii  trace-cmd                         2.8.3-6                          arm64        Utility for retrieving and analyzing function tracing in the kernel
-ii  tzdata                            2019c-3                          all          time zone and daylight-saving time data
+ii  tzdata                            2020a-1                          all          time zone and daylight-saving time data
 ii  ucf                               3.0038+nmu1                      all          Update Configuration File(s): preserve user changes to config files
 ii  udev                              245.5-1                          arm64        /dev/ and hotplug management daemon
 ii  unzip                             6.0-25                           arm64        De-archiver for .zip files
