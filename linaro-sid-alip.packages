@@ -696,7 +696,7 @@ ii  libqt5xdg3:arm64                              3.4.0-1                       
 ii  libqt5xdgiconloader3:arm64                    3.4.0-1                               arm64        Implementation of the XDG Iconloader for Qt (shared lib)
 ii  libqt5xml5:arm64                              5.12.5+dfsg-10                        arm64        Qt 5 XML module
 ii  libqtermwidget5-0:arm64                       0.14.1-3                              arm64        Terminal emulator widget for Qt 5 (shared libraries)
-ii  libraw1394-11:arm64                           2.1.2-1+b1                            arm64        library for direct access to IEEE 1394 bus (aka FireWire)
+ii  libraw1394-11:arm64                           2.1.2-2                               arm64        library for direct access to IEEE 1394 bus (aka FireWire)
 ii  libre2-6:arm64                                20200401+dfsg-1                       arm64        efficient, principled regular expression library
 ii  libreadline8:arm64                            8.0-4                                 arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64                           0.8.1-1+b1                            arm64        REST service access library
@@ -756,8 +756,8 @@ ii  libswresample3:arm64                          7:4.2.2-1+b1                  
 ii  libswscale5:arm64                             7:4.2.2-1+b1                          arm64        FFmpeg library for image scaling and various conversions - runtime files
 ii  libsysstat-qt5-0:arm64                        0.4.2-1                               arm64        Qt-based interface to system statistics
 ii  libsystemd0:arm64                             245.5-1                               arm64        systemd utility library
-ii  libtag1v5:arm64                               1.11.1+dfsg.1-1                       arm64        audio meta-data library
-ii  libtag1v5-vanilla:arm64                       1.11.1+dfsg.1-1                       arm64        audio meta-data library - vanilla flavour
+ii  libtag1v5:arm64                               1.11.1+dfsg.1-2                       arm64        audio meta-data library
+ii  libtag1v5-vanilla:arm64                       1.11.1+dfsg.1-2                       arm64        audio meta-data library - vanilla flavour
 ii  libtaskmanager6abi1                           4:5.17.5-4                            arm64        Plasma Workspace for KF5 library
 ii  libtasn1-6:arm64                              4.16.0-2                              arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                                 1.4.2-3+b1                            arm64        Trivial Database - shared library
