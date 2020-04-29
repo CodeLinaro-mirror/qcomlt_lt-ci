@@ -532,8 +532,8 @@ ii  libkwinglutils12                              4:5.17.5-2                    
 ii  libkwinxrenderutils12                         4:5.17.5-2                            arm64        KDE window manager render utils library
 ii  libkworkspace5-5                              4:5.17.5-4                            arm64        Plasma Workspace for KF5 library
 ii  liblcms2-2:arm64                              2.9-4+b1                              arm64        Little CMS 2 color management library
-ii  libldap-2.4-2:arm64                           2.4.49+dfsg-4                         arm64        OpenLDAP libraries
-ii  libldap-common                                2.4.49+dfsg-4                         all          OpenLDAP common files for libraries
+ii  libldap-2.4-2:arm64                           2.4.50+dfsg-1                         arm64        OpenLDAP libraries
+ii  libldap-common                                2.4.50+dfsg-1                         all          OpenLDAP common files for libraries
 ii  liblilv-0-0:arm64                             0.24.6-1                              arm64        library for simple use of LV2 plugins
 ii  libllvm10:arm64                               1:10.0.0-4                            arm64        Modular compiler and toolchain technologies, runtime library
 ii  liblmdb0:arm64                                0.9.24-1                              arm64        Lightning Memory-Mapped Database shared library
@@ -644,7 +644,7 @@ ii  libpostproc55:arm64                           7:4.2.2-1+b1                  
 ii  libprocesscore7                               4:5.17.5-2                            arm64        library for monitoring your system - shared library
 ii  libprocessui7                                 4:5.17.5-2                            arm64        library for monitoring your system - shared library
 ii  libprocps8:arm64                              2:3.3.16-4                            arm64        library for accessing process information from /proc
-ii  libproxy1v5:arm64                             0.4.15-9                              arm64        automatic proxy configuration management library (shared)
+ii  libproxy1v5:arm64                             0.4.15-12                             arm64        automatic proxy configuration management library (shared)
 ii  libpsl5:arm64                                 0.21.0-1                              arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse-mainloop-glib0:arm64                 13.0-5                                arm64        PulseAudio client libraries (glib support)
 ii  libpulse0:arm64                               13.0-5                                arm64        PulseAudio client libraries
