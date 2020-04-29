@@ -1108,7 +1108,7 @@ ii  xserver-xorg                                  1:7.7+20                      
 ii  xserver-xorg-core                             2:1.20.8-2                            arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev                      1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
-ii  xterm                                         353-1                                 arm64        X terminal emulator
+ii  xterm                                         354-1                                 arm64        X terminal emulator
 ii  xxd                                           2:8.2.0510-1                          arm64        tool to make (or reverse) a hex dump
 ii  xz-utils                                      5.2.4-1+b1                            arm64        XZ-format compression utilities
 ii  zip                                           3.0-11+b1                             arm64        Archiver for .zip files
