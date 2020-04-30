@@ -553,8 +553,8 @@ ii  libmagic1:arm64                               1:5.38-4                      
 ii  libmbedcrypto3:arm64                          2.16.5-1                              arm64        lightweight crypto and SSL/TLS library - crypto library
 ii  libmbedtls12:arm64                            2.16.5-1                              arm64        lightweight crypto and SSL/TLS library - tls library
 ii  libmbedx509-0:arm64                           2.16.5-1                              arm64        lightweight crypto and SSL/TLS library - x509 certificate library
-ii  libmbim-glib4:arm64                           1.22.0-2                              arm64        Support library to use the MBIM protocol
-ii  libmbim-proxy                                 1.22.0-2                              arm64        Proxy to communicate with MBIM ports
+ii  libmbim-glib4:arm64                           1.22.0-2.1                            arm64        Support library to use the MBIM protocol
+ii  libmbim-proxy                                 1.22.0-2.1                            arm64        Proxy to communicate with MBIM ports
 ii  libmenu-cache-bin                             1.1.0-1+b1                            arm64        LXDE implementation of the freedesktop Menu's cache (libexec)
 ii  libmenu-cache3:arm64                          1.1.0-1+b1                            arm64        LXDE implementation of the freedesktop Menu's cache
 ii  libminizip1:arm64                             1.1-8+b1                              arm64        compression library - minizip library
@@ -661,8 +661,8 @@ ii  libpython3.8-stdlib:arm64                     3.8.2-1+b1                    
 ii  libqalculate20:arm64                          2.8.2-1+b1                            arm64        Powerful and easy to use desktop calculator - library
 ii  libqalculate20-data                           2.8.2-1                               all          Powerful and easy to use desktop calculator - data
 ii  libqca-qt5-2:arm64                            2.2.1-2                               arm64        libraries for the Qt Cryptographic Architecture
-ii  libqmi-glib5:arm64                            1.24.8-1                              arm64        Support library to use the Qualcomm MSM Interface (QMI) protocol
-ii  libqmi-proxy                                  1.24.8-1                              arm64        Proxy to communicate with QMI ports
+ii  libqmi-glib5:arm64                            1.24.8-1.1                            arm64        Support library to use the Qualcomm MSM Interface (QMI) protocol
+ii  libqmi-proxy                                  1.24.8-1.1                            arm64        Proxy to communicate with QMI ports
 ii  libqrencode4:arm64                            4.0.2-2                               arm64        QR Code encoding library
 ii  libqrtr1                                      0.5+7bd5cf30243775-1                  arm64        QRTR library
 ii  libqt5core5a:arm64                            5.12.5+dfsg-10                        arm64        Qt 5 core module
