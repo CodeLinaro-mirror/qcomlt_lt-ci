@@ -558,7 +558,7 @@ ii  libmenu-cache-bin                             1.1.0-1+b1                    
 ii  libmenu-cache3:arm64                          1.1.0-1+b1                            arm64        LXDE implementation of the freedesktop Menu's cache
 ii  libminizip1:arm64                             1.1-8+b1                              arm64        compression library - minizip library
 ii  libmjpegutils-2.1-0:arm64                     1:2.1.0+debian-6                      arm64        MJPEG capture/editing/replay and MPEG encoding toolset (library)
-ii  libmm-glib0:arm64                             1.12.8-1                              arm64        D-Bus service for managing modems - shared libraries
+ii  libmm-glib0:arm64                             1.12.8-1.1                            arm64        D-Bus service for managing modems - shared libraries
 ii  libmms0:arm64                                 0.6.4-3                               arm64        MMS stream protocol library - shared library
 ii  libmnl0:arm64                                 1.0.4-3                               arm64        minimalistic Netlink communication library
 ii  libmodplug1:arm64                             1:0.8.9.0-2                           arm64        shared libraries for mod music based on ModPlug
@@ -926,7 +926,7 @@ ii  mesa-utils-extra                              8.4.0-1+b1                    
 ii  milou                                         4:5.17.5-2                            arm64        Dedicated search plasmoid.
 ii  mime-support                                  3.64                                  all          MIME files 'mime.types' & 'mailcap', and support programs
 ii  mobile-broadband-provider-info                20190618-3                            all          database of mobile broadband service providers
-ii  modemmanager                                  1.12.8-1                              arm64        D-Bus service for managing modems
+ii  modemmanager                                  1.12.8-1.1                            arm64        D-Bus service for managing modems
 ii  mount                                         2.34-0.1                              arm64        tools for mounting and manipulating filesystems
 ii  nano                                          4.9.2-1                               arm64        small, friendly text editor inspired by Pico
 ii  ncurses-base                                  6.2-1                                 all          basic terminal type definitions
