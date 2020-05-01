@@ -160,7 +160,7 @@ ii  libcrypt1:arm64                   1:4.4.16-1                       arm64    
 ii  libcryptsetup12:arm64             2:2.3.1-1                        arm64        disk encryption support - shared library
 ii  libctf-nobfd0:arm64               2.34-5                           arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                     2.34-5                           arm64        Compact C Type Format library (runtime, BFD dependency)
-ii  libcups2:arm64                    2.3.1-12                         arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.3.3-1                          arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.68.0-1                         arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.68.0-1                         arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-3                         arm64        Double-array trie library

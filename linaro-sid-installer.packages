@@ -144,7 +144,7 @@ ii  libcom-err2:arm64                 1.45.6-1                       arm64      
 ii  libcpufreq0                       008-1.1                        arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcrypt1:arm64                   1:4.4.16-1                     arm64        libcrypt shared library
 ii  libcryptsetup12:arm64             2:2.3.1-1                      arm64        disk encryption support - shared library
-ii  libcups2:arm64                    2.3.1-12                       arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.3.3-1                        arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.68.0-1                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.68.0-1                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-3                       arm64        Double-array trie library
@@ -293,7 +293,7 @@ ii  libpolkit-agent-1-0:arm64         0.105-26                       arm64      
 ii  libpolkit-gobject-1-0:arm64       0.105-26                       arm64        PolicyKit Authorization API
 ii  libpopt0:arm64                    1.16-14                        arm64        lib for parsing cmdline parameters
 ii  libprocps8:arm64                  2:3.3.16-4                     arm64        library for accessing process information from /proc
-ii  libproxy1v5:arm64                 0.4.15-12                      arm64        automatic proxy configuration management library (shared)
+ii  libproxy1v5:arm64                 0.4.15-13                      arm64        automatic proxy configuration management library (shared)
 ii  libpsl5:arm64                     0.21.0-1                       arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                   13.0-5                         arm64        PulseAudio client libraries
 ii  libpulsedsp:arm64                 13.0-5                         arm64        PulseAudio OSS pre-load library

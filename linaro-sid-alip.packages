@@ -259,7 +259,7 @@ ii  libcrypt1:arm64                               1:4.4.16-1                    
 ii  libcryptsetup12:arm64                         2:2.3.1-1                             arm64        disk encryption support - shared library
 ii  libctf-nobfd0:arm64                           2.34-5                                arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                                 2.34-5                                arm64        Compact C Type Format library (runtime, BFD dependency)
-ii  libcups2:arm64                                2.3.1-12                              arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                                2.3.3-1                               arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64                         7.68.0-1                              arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                                7.68.0-1                              arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                              0.2.12-3                              arm64        Double-array trie library
@@ -644,7 +644,7 @@ ii  libpostproc55:arm64                           7:4.2.2-1+b1                  
 ii  libprocesscore7                               4:5.17.5-2                            arm64        library for monitoring your system - shared library
 ii  libprocessui7                                 4:5.17.5-2                            arm64        library for monitoring your system - shared library
 ii  libprocps8:arm64                              2:3.3.16-4                            arm64        library for accessing process information from /proc
-ii  libproxy1v5:arm64                             0.4.15-12                             arm64        automatic proxy configuration management library (shared)
+ii  libproxy1v5:arm64                             0.4.15-13                             arm64        automatic proxy configuration management library (shared)
 ii  libpsl5:arm64                                 0.21.0-1                              arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse-mainloop-glib0:arm64                 13.0-5                                arm64        PulseAudio client libraries (glib support)
 ii  libpulse0:arm64                               13.0-5                                arm64        PulseAudio client libraries
