@@ -182,7 +182,7 @@ ii  kwin-style-breeze                             4:5.17.5-2                    
 ii  kwin-x11                                      4:5.17.5-2                            arm64        KDE window manager, X11 version
 ii  less                                          551-1                                 arm64        pager program similar to more
 ii  libaa1:arm64                                  1.4p5-46+b1                           arm64        ASCII art library
-ii  libacl1:arm64                                 2.2.53-7                              arm64        access control list - shared library
+ii  libacl1:arm64                                 2.2.53-8                              arm64        access control list - shared library
 ii  libaom0:arm64                                 1.0.0.errata1-3                       arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                            2.13.4-1+b1                           arm64        changehat AppArmor library
 ii  libappstream4:arm64                           0.12.10-2                             arm64        Library to access AppStream services
