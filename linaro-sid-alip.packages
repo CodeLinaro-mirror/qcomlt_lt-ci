@@ -122,7 +122,7 @@ ii  gpgv                                          2.2.20-1                      
 ii  gpsd                                          3.20-8                                arm64        Global Positioning System - daemon
 ii  gpsd-clients                                  3.20-8                                arm64        Global Positioning System - clients
 ii  grep                                          3.4-1                                 arm64        GNU grep, egrep and fgrep
-ii  gsettings-desktop-schemas                     3.36.0-1                              all          GSettings desktop-wide schemas
+ii  gsettings-desktop-schemas                     3.36.1-1                              all          GSettings desktop-wide schemas
 ii  gstreamer1.0-alsa:arm64                       1.16.2-4                              arm64        GStreamer plugin for ALSA
 ii  gstreamer1.0-gl:arm64                         1.16.2-4                              arm64        GStreamer plugins for GL
 ii  gstreamer1.0-libav:arm64                      1.16.2-2                              arm64        ffmpeg plugin for GStreamer
@@ -603,7 +603,7 @@ ii  libofa0:arm64                                 0.9.3-21                      
 ii  libogg0:arm64                                 1.3.2-1+b1                            arm64        Ogg bitstream library
 ii  libopenal-data                                1:1.19.1-1                            all          Software implementation of the OpenAL audio API (data files)
 ii  libopenal1:arm64                              1:1.19.1-1+b1                         arm64        Software implementation of the OpenAL audio API (shared library)
-ii  libopenconnect5:arm64                         8.08-1                                arm64        open client for Cisco AnyConnect, Pulse, GlobalProtect VPN - shared library
+ii  libopenconnect5:arm64                         8.09-1                                arm64        open client for Cisco AnyConnect, Pulse, GlobalProtect VPN - shared library
 ii  libopenexr24:arm64                            2.3.0-6                               arm64        runtime files for the OpenEXR image library
 ii  libopenjp2-7:arm64                            2.3.1-1                               arm64        JPEG 2000 image compression/decompression library
 ii  libopenmpt0:arm64                             0.4.11-1                              arm64        module music library based on OpenMPT -- shared library
@@ -788,8 +788,8 @@ ii  libusrsctp1:arm64                             0.9.3.0+20200422-1            
 ii  libutempter0:arm64                            1.1.6-6                               arm64        privileged helper for utmp/wtmp updates (runtime)
 ii  libutf8proc2:arm64                            2.5.0-1                               arm64        C library for processing UTF-8 Unicode data (shared library)
 ii  libuuid1:arm64                                2.34-0.1                              arm64        Universally Unique ID library
-ii  libv4l-0:arm64                                1.18.0-2                              arm64        Collection of video4linux support libraries
-ii  libv4lconvert0:arm64                          1.18.0-2                              arm64        Video4linux frame format conversion library
+ii  libv4l-0:arm64                                1.18.1-1                              arm64        Collection of video4linux support libraries
+ii  libv4lconvert0:arm64                          1.18.1-1                              arm64        Video4linux frame format conversion library
 ii  libva-drm2:arm64                              2.7.1-1                               arm64        Video Acceleration (VA) API for Linux -- DRM runtime
 ii  libva-x11-2:arm64                             2.7.1-1                               arm64        Video Acceleration (VA) API for Linux -- X11 runtime
 ii  libva2:arm64                                  2.7.1-1                               arm64        Video Acceleration (VA) API for Linux -- runtime
@@ -991,17 +991,17 @@ ii  python3                                       3.8.2-3                       
 ii  python3-cairo:arm64                           1.16.2-3                              arm64        Python3 bindings for the Cairo vector graphics library
 ii  python3-certifi                               2019.11.28-2                          all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                               3.0.4-7                               all          universal character encoding detector for Python3
-ii  python3-distro                                1.4.0-1                               all          Linux OS platform information API
+ii  python3-distro                                1.5.0-1                               all          Linux OS platform information API
 ii  python3-gi                                    3.36.0-3                              arm64        Python 3 bindings for gobject-introspection libraries
 ii  python3-gi-cairo                              3.36.0-3                              arm64        Python 3 Cairo bindings for the GObject library
 ii  python3-gps                                   3.20-8                                arm64        Global Positioning System - Python 3 libraries
-ii  python3-idna                                  2.8-2                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
+ii  python3-idna                                  2.9-1                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                               3.8.2-3                               arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources                         46.1.3-1                              all          Package Discovery and Resource Access using pkg_resources
 ii  python3-requests                              2.23.0+dfsg-2                         all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-serial                                3.4-5.1                               all          pyserial - module encapsulating access for the serial port
 ii  python3-six                                   1.14.0-3                              all          Python 2 and 3 compatibility library (Python 3 interface)
-ii  python3-urllib3                               1.25.8-2                              all          HTTP library with thread-safe connection pooling for Python3
+ii  python3-urllib3                               1.25.9-1                              all          HTTP library with thread-safe connection pooling for Python3
 ii  python3.8                                     3.8.3~rc1-1                           arm64        Interactive high-level object-oriented language (version 3.8)
 ii  python3.8-minimal                             3.8.3~rc1-1                           arm64        Minimal subset of the Python language (version 3.8)
 ii  qdbus-qt5                                     5.12.5-2+b2                           arm64        Qt 5 D-Bus tool
@@ -1104,7 +1104,7 @@ ii  xserver-xorg                                  1:7.7+20                      
 ii  xserver-xorg-core                             2:1.20.8-2                            arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev                      1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
-ii  xterm                                         354-1                                 arm64        X terminal emulator
+ii  xterm                                         355-1                                 arm64        X terminal emulator
 ii  xxd                                           2:8.2.0510-1                          arm64        tool to make (or reverse) a hex dump
 ii  xz-utils                                      5.2.4-1+b1                            arm64        XZ-format compression utilities
 ii  zip                                           3.0-11+b1                             arm64        Archiver for .zip files
