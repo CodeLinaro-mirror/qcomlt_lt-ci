@@ -55,7 +55,7 @@ ii  firmware-qcom-dragonboard410c     1034.2.1-4                     all        
 ii  fontconfig                        2.13.1-4                       arm64        generic font configuration library - support binaries
 ii  fontconfig-config                 2.13.1-4                       all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-1                         all          Vera font family derivate with additional characters
-ii  gcc-10-base:arm64                 10-20200425-1                  arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-10-base:arm64                 10-20200502-1                  arm64        GCC, the GNU Compiler Collection (base package)
 ii  gcc-9-base:arm64                  9.3.0-11                       arm64        GCC, the GNU Compiler Collection (base package)
 ii  gdb                               9.1-3                          arm64        GNU Debugger
 ii  gdisk                             1.0.5-1                        arm64        GPT fdisk text-mode partitioning tool
@@ -183,7 +183,7 @@ ii  libfreetype6:arm64                2.10.1-2                       arm64      
 ii  libfribidi0:arm64                 1.0.8-2                        arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libfuse2:arm64                    2.9.9-3                        arm64        Filesystem in Userspace (library)
 ii  libgbm1:arm64                     20.0.4-2                       arm64        generic buffer management API -- runtime
-ii  libgcc-s1:arm64                   10-20200425-1                  arm64        GCC support library
+ii  libgcc-s1:arm64                   10-20200502-1                  arm64        GCC support library
 ii  libgcrypt20:arm64                 1.8.5-5                        arm64        LGPL Crypto library - runtime library
 ii  libgdk-pixbuf2.0-0:arm64          2.40.0+dfsg-4                  arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-4                  all          GDK Pixbuf library - data files
@@ -199,7 +199,7 @@ ii  libglx-mesa0:arm64                20.0.4-2                       arm64      
 ii  libglx0:arm64                     1.3.1-1                        arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgmp10:arm64                    2:6.2.0+dfsg-4                 arm64        Multiprecision arithmetic library
 ii  libgnutls30:arm64                 3.6.13-2                       arm64        GNU TLS library - main runtime library
-ii  libgomp1:arm64                    10-20200425-1                  arm64        GCC OpenMP (GOMP) support library
+ii  libgomp1:arm64                    10-20200502-1                  arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64               1.37-1                         arm64        GnuPG development runtime library
 ii  libgraphite2-3:arm64              1.3.14-1                       arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                     1.0.18-2                       arm64        Shared libraries for GSM speech compressor
@@ -343,7 +343,7 @@ ii  libsqlite3-0:arm64                3.31.1-5                       arm64      
 ii  libss2:arm64                      1.45.6-1                       arm64        command-line interface parsing library
 ii  libssh2-1:arm64                   1.8.0-2.1                      arm64        SSH2 client-side library
 ii  libssl1.1:arm64                   1.1.1g-1                       arm64        Secure Sockets Layer toolkit - shared libraries
-ii  libstdc++6:arm64                  10-20200425-1                  arm64        GNU Standard C++ Library v3
+ii  libstdc++6:arm64                  10-20200502-1                  arm64        GNU Standard C++ Library v3
 ii  libswresample3:arm64              7:4.2.2-1+b1                   arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd0:arm64                 245.5-2                        arm64        systemd utility library
 ii  libtasn1-6:arm64                  4.16.0-2                       arm64        Manage ASN.1 structures (runtime)
