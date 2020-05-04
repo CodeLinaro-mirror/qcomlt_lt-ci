@@ -366,9 +366,9 @@ ii  libwebp6:arm64                    0.6.1-2+b1                       arm64    
 ii  libwebpmux3:arm64                 0.6.1-2+b1                       arm64        Lossy compression of digital photographic images.
 ii  libwebrtc-audio-processing1:arm64 0.3-1+b1                         arm64        AudioProcessing module from the WebRTC project.
 ii  libwrap0:arm64                    7.6.q-30                         arm64        Wietse Venema's TCP wrappers library
-ii  libx11-6:arm64                    2:1.6.9-2                        arm64        X11 client-side library
+ii  libx11-6:arm64                    2:1.6.9-2+b1                     arm64        X11 client-side library
 ii  libx11-data                       2:1.6.9-2                        all          X11 client-side library
-ii  libx11-xcb1:arm64                 2:1.6.9-2                        arm64        Xlib/XCB interface library
+ii  libx11-xcb1:arm64                 2:1.6.9-2+b1                     arm64        Xlib/XCB interface library
 ii  libx264-155:arm64                 2:0.155.2917+git0a84d98-2        arm64        x264 video coding library
 ii  libx265-179:arm64                 3.2.1-1                          arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                     1:1.0.8-1+b2                     arm64        X11 authorisation library
