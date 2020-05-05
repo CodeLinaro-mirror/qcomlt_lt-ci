@@ -28,7 +28,7 @@ ii  coreutils                         8.30-3                         arm64      
 ii  cpio                              2.13+dfsg-2                    arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                               4:9.2.1-3.1                    arm64        GNU C preprocessor (cpp)
 ii  cpp-9                             9.3.0-11                       arm64        GNU C preprocessor
-ii  cpufrequtils                      008-1.1                        arm64        utilities to deal with the cpufreq Linux kernel feature
+ii  cpufrequtils                      008-2                          arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                              3.0pl1-136                     arm64        process scheduling daemon
 ii  curl                              7.68.0-1                       arm64        command line tool for transferring data with URL syntax
 ii  dash                              0.5.10.2-7                     arm64        POSIX-compliant shell
@@ -130,8 +130,8 @@ ii  libboost-regex1.67.0:arm64        1.67.0-17+b1                   arm64      
 ii  libbrotli1:arm64                  1.0.7-6.1                      arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                     0.10.0-1                       arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                  1.0.8-2                        arm64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                          2.30-6                         arm64        GNU C Library: Binaries
-ii  libc6:arm64                       2.30-6                         arm64        GNU C Library: Shared libraries
+ii  libc-bin                          2.30-7                         arm64        GNU C Library: Binaries
+ii  libc6:arm64                       2.30-7                         arm64        GNU C Library: Shared libraries
 ii  libcairo-gobject2:arm64           1.16.0-4                       arm64        Cairo 2D vector graphics library (GObject library)
 ii  libcairo2:arm64                   1.16.0-4                       arm64        Cairo 2D vector graphics library
 ii  libcap-ng0:arm64                  0.7.9-2.1+b2                   arm64        An alternate POSIX capabilities library
@@ -141,7 +141,7 @@ ii  libcbor0:arm64                    0.5.0+dfsg-2                   arm64      
 ii  libcodec2-0.9:arm64               0.9.2-2                        arm64        Codec2 runtime library
 ii  libcolord2:arm64                  1.4.4-2                        arm64        system service to manage device colour profiles -- runtime
 ii  libcom-err2:arm64                 1.45.6-1                       arm64        common error description library
-ii  libcpufreq0                       008-1.1                        arm64        shared library to deal with the cpufreq Linux kernel feature
+ii  libcpufreq0                       008-2                          arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcrypt1:arm64                   1:4.4.16-1                     arm64        libcrypt shared library
 ii  libcryptsetup12:arm64             2:2.3.1-1                      arm64        disk encryption support - shared library
 ii  libcups2:arm64                    2.3.3-1                        arm64        Common UNIX Printing System(tm) - Core library
@@ -313,7 +313,7 @@ ii  libqt5network5:arm64              5.12.5+dfsg-10                 arm64      
 ii  libqt5widgets5:arm64              5.12.5+dfsg-10                 arm64        Qt 5 widgets module
 ii  libreadline8:arm64                8.0-4                          arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64               0.8.1-1+b1                     arm64        REST service access library
-ii  librsvg2-2:arm64                  2.48.3-1                       arm64        SAX-based renderer library for SVG files (runtime)
+ii  librsvg2-2:arm64                  2.48.4-1                       arm64        SAX-based renderer library for SVG files (runtime)
 ii  librtmp1:arm64                    2.4+20151223.gitfa8646d.1-2+b1 arm64        toolkit for RTMP streams (shared library)
 ii  libsamplerate0:arm64              0.1.9-2                        arm64        Audio sample rate conversion library
 ii  libsasl2-2:arm64                  2.1.27+dfsg-2                  arm64        Cyrus SASL - authentication abstraction library
