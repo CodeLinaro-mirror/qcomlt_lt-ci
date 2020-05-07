@@ -6,7 +6,7 @@ Desired=Unknown/Install/Remove/Purge/Hold
 ii  96boards-artwork                              0.6-0linaro1                          all          artwork for 96Boards
 ii  96boards-tools-common                         0.9                                   all          common files used by 96boards
 ii  adduser                                       3.118                                 all          add and remove users and groups
-ii  adwaita-icon-theme                            3.36.1-1                              all          default icon theme of GNOME
+ii  adwaita-icon-theme                            3.36.1-2                              all          default icon theme of GNOME
 ii  alsa-utils                                    1.2.2-1                               arm64        Utilities for configuring and using ALSA
 ii  anacron                                       2.3-29                                arm64        cron-like program that doesn't go by time
 ii  apt                                           2.1.0                                 arm64        commandline package manager
@@ -248,7 +248,7 @@ ii  libcap2-bin                                   1:2.33-1                      
 ii  libcbor0:arm64                                0.5.0+dfsg-2                          arm64        library for parsing and generating CBOR (RFC 7049)
 ii  libcc1-0:arm64                                10-20200502-1                         arm64        GCC cc1 plugin for GDB
 ii  libcdparanoia0:arm64                          3.10.2+debian-13+b1                   arm64        audio extraction tool for sampling CDs (library)
-ii  libchromaprint1:arm64                         1.4.3-3                               arm64        audio fingerprint library
+ii  libchromaprint1:arm64                         1.5.0-1                               arm64        audio fingerprint library
 ii  libcodec2-0.9:arm64                           0.9.2-2                               arm64        Codec2 runtime library
 ii  libcolorcorrect5                              4:5.17.5-4                            arm64        Plasma Workspace for KF5 library
 ii  libcolord2:arm64                              1.4.4-2                               arm64        system service to manage device colour profiles -- runtime
