@@ -9,8 +9,8 @@ ii  adduser                                       3.118                         
 ii  adwaita-icon-theme                            3.36.1-2                              all          default icon theme of GNOME
 ii  alsa-utils                                    1.2.2-1                               arm64        Utilities for configuring and using ALSA
 ii  anacron                                       2.3-29                                arm64        cron-like program that doesn't go by time
-ii  apt                                           2.1.0                                 arm64        commandline package manager
-ii  apt-utils                                     2.1.0                                 arm64        package management related utility programs
+ii  apt                                           2.1.1                                 arm64        commandline package manager
+ii  apt-utils                                     2.1.1                                 arm64        package management related utility programs
 ii  base-files                                    11                                    arm64        Debian base system miscellaneous files
 ii  base-passwd                                   3.5.47                                arm64        Debian base system master password and group files
 ii  bash                                          5.0-6                                 arm64        GNU Bourne Again SHell
@@ -98,7 +98,7 @@ ii  gir1.2-atk-1.0:arm64                          2.36.0-2                      
 ii  gir1.2-freedesktop:arm64                      1.64.1-1                              arm64        Introspection data for some FreeDesktop components
 ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-4                         arm64        GDK Pixbuf library - GObject-Introspection
 ii  gir1.2-glib-2.0:arm64                         1.64.1-1                              arm64        Introspection data for GLib, GObject, Gio and GModule
-ii  gir1.2-gtk-3.0:arm64                          3.24.18-1                             arm64        GTK graphical user interface library -- gir bindings
+ii  gir1.2-gtk-3.0:arm64                          3.24.20-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-4                              arm64        Layout and rendering of internationalized text - gir bindings
 ii  git                                           1:2.26.2-1                            arm64        fast, scalable, distributed revision control system
 ii  git-man                                       1:2.26.2-1                            all          fast, scalable, distributed revision control system (manual pages)
@@ -133,7 +133,7 @@ ii  gstreamer1.0-plugins-base-apps                1.16.2-4                      
 ii  gstreamer1.0-plugins-good:arm64               1.16.2-3                              arm64        GStreamer plugins from the "good" set
 ii  gstreamer1.0-pulseaudio:arm64                 1.16.2-3                              arm64        GStreamer plugin for PulseAudio
 ii  gstreamer1.0-tools                            1.16.2-2                              arm64        Tools for use with GStreamer
-ii  gtk-update-icon-cache                         3.24.18-1                             arm64        icon theme caching utility
+ii  gtk-update-icon-cache                         3.24.20-1                             arm64        icon theme caching utility
 ii  gtk2-engines:arm64                            1:2.20.2-5                            arm64        theme engines for GTK+ 2.x
 ii  gtk2-engines-murrine:arm64                    0.98.2-3                              arm64        cairo-based gtk+-2.0 theme engine
 ii  gtk2-engines-pixbuf:arm64                     2.24.32-4                             arm64        pixbuf-based theme for GTK 2
@@ -189,7 +189,7 @@ ii  libaom0:arm64                                 1.0.0.errata1-3               
 ii  libapparmor1:arm64                            2.13.4-1+b1                           arm64        changehat AppArmor library
 ii  libappstream4:arm64                           0.12.10-2                             arm64        Library to access AppStream services
 ii  libappstreamqt2:arm64                         0.12.10-2                             arm64        Qt5 library to access AppStream services
-ii  libapt-pkg6.0:arm64                           2.1.0                                 arm64        package management runtime library
+ii  libapt-pkg6.0:arm64                           2.1.1                                 arm64        package management runtime library
 ii  libargon2-1:arm64                             0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
 ii  libasan5:arm64                                9.3.0-12                              arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                              1.2.2-2.1                             arm64        shared library for ALSA applications
@@ -366,8 +366,8 @@ ii  libgstreamer-gl1.0-0:arm64                    1.16.2-4                      
 ii  libgstreamer-plugins-bad1.0-0:arm64           1.16.2-2.1+b1                         arm64        GStreamer libraries from the "bad" set
 ii  libgstreamer-plugins-base1.0-0:arm64          1.16.2-4                              arm64        GStreamer libraries from the "base" set
 ii  libgstreamer1.0-0:arm64                       1.16.2-2                              arm64        Core GStreamer libraries and elements
-ii  libgtk-3-0:arm64                              3.24.18-1                             arm64        GTK graphical user interface library
-ii  libgtk-3-common                               3.24.18-1                             all          common files for the GTK graphical user interface library
+ii  libgtk-3-0:arm64                              3.24.20-1                             arm64        GTK graphical user interface library
+ii  libgtk-3-common                               3.24.20-1                             all          common files for the GTK graphical user interface library
 ii  libgudev-1.0-0:arm64                          233-1                                 arm64        GObject-based wrapper library for libudev
 ii  libgupnp-1.2-0:arm64                          1.2.2-2                               arm64        GObject-based library for UPnP
 ii  libgupnp-igd-1.0-4:arm64                      0.2.5-5                               arm64        library to handle UPnP IGD port mapping
