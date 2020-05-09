@@ -493,10 +493,10 @@ ii  usbutils                          1:012-2                          arm64    
 ii  user-setup                        1.83                             all          Set up initial user and password
 ii  util-linux                        2.35.1-2                         arm64        miscellaneous system utilities
 ii  valgrind                          1:3.15.0-1                       arm64        instrumentation framework for building dynamic analysis tools
-ii  vim                               2:8.2.0510-1                     arm64        Vi IMproved - enhanced vi editor
-ii  vim-common                        2:8.2.0510-1                     all          Vi IMproved - Common files
-ii  vim-runtime                       2:8.2.0510-1                     all          Vi IMproved - Runtime files
-ii  vim-tiny                          2:8.2.0510-1                     arm64        Vi IMproved - enhanced vi editor - compact version
+ii  vim                               2:8.2.0716-2                     arm64        Vi IMproved - enhanced vi editor
+ii  vim-common                        2:8.2.0716-2                     all          Vi IMproved - Common files
+ii  vim-runtime                       2:8.2.0716-2                     all          Vi IMproved - Runtime files
+ii  vim-tiny                          2:8.2.0716-2                     arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wget                              1.20.3-1+b1                      arm64        retrieves files from the web
 ii  whiptail                          0.52.21-4+b1                     arm64        Displays user-friendly dialog boxes from shell scripts
 ii  wireless-regdb                    2019.06.03-3                     all          wireless regulatory database for Linux
@@ -504,7 +504,7 @@ ii  wireless-tools                    30~pre9-13.1                     arm64    
 ii  wpasupplicant                     2:2.9.0-12                       arm64        client support for WPA and WPA2 (IEEE 802.11i)
 ii  x11-common                        1:7.7+20                         all          X Window System (X.Org) infrastructure
 ii  xkb-data                          2.29-2                           all          X Keyboard Extension (XKB) configuration data
-ii  xxd                               2:8.2.0510-1                     arm64        tool to make (or reverse) a hex dump
+ii  xxd                               2:8.2.0716-2                     arm64        tool to make (or reverse) a hex dump
 ii  xz-utils                          5.2.4-1+b1                       arm64        XZ-format compression utilities
 ii  zip                               3.0-11+b1                        arm64        Archiver for .zip files
 ii  zlib1g:arm64                      1:1.2.11.dfsg-2                  arm64        compression library - runtime

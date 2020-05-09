@@ -9,10 +9,10 @@ ii  96boards-tools-common             0.9                            all        
 ii  adduser                           3.118                          all          add and remove users and groups
 ii  adwaita-icon-theme                3.36.1-2                       all          default icon theme of GNOME
 ii  anacron                           2.3-29                         arm64        cron-like program that doesn't go by time
-ii  android-libbase                   1:8.1.0+r23-5                  arm64        Android base library
-ii  android-liblog                    1:8.1.0+r23-5                  arm64        Android NDK logger interfaces
-ii  android-libsparse                 1:8.1.0+r23-5                  arm64        Library for sparse files
-ii  android-sdk-libsparse-utils       1:8.1.0+r23-5                  arm64        Android sparse image creation tool
+ii  android-libbase                   1:8.1.0+r23-6                  arm64        Android base library
+ii  android-liblog                    1:8.1.0+r23-6                  arm64        Android NDK logger interfaces
+ii  android-libsparse                 1:8.1.0+r23-6                  arm64        Library for sparse files
+ii  android-sdk-libsparse-utils       1:8.1.0+r23-6                  arm64        Android sparse image creation tool
 ii  apt                               2.1.1                          arm64        commandline package manager
 ii  apt-utils                         2.1.1                          arm64        package management related utility programs
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
@@ -297,7 +297,6 @@ ii  libproxy1v5:arm64                 0.4.15-13                      arm64      
 ii  libpsl5:arm64                     0.21.0-1                       arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                   13.0-5                         arm64        PulseAudio client libraries
 ii  libpulsedsp:arm64                 13.0-5                         arm64        PulseAudio OSS pre-load library
-ii  libpython-stdlib:arm64            2.7.17-2                       arm64        interactive high-level object-oriented language (Python2)
 ii  libpython2-stdlib:arm64           2.7.17-2                       arm64        interactive high-level object-oriented language (Python2)
 ii  libpython2.7-minimal:arm64        2.7.18-1                       arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64         2.7.18-1                       arm64        Interactive high-level object-oriented language (standard library, version 2.7)
@@ -477,7 +476,6 @@ ii  procps                            2:3.3.16-4                     arm64      
 ii  pulseaudio                        13.0-5                         arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth       13.0-5                         arm64        Bluetooth module for PulseAudio sound server
 ii  pulseaudio-utils                  13.0-5                         arm64        Command line tools for the PulseAudio sound server
-ii  python                            2.7.17-2                       arm64        interactive high-level object-oriented language (Python2 version)
 ii  python-minimal                    2.7.17-2                       arm64        minimal subset of the Python2 language
 ii  python-pexpect                    4.6.0-2+linaro1                all          Python module for automating interactive applications
 ii  python-ptyprocess                 0.6.0-1                        all          Run a subprocess in a pseudo terminal from Python 2
@@ -509,7 +507,7 @@ ii  runit-helper                      2.8.15                         all        
 ii  sed                               4.7-1                          arm64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                    0.0.12+nmu1                    all          Utilities for sensible alternative selection
 ii  shared-mime-info                  1.15-1                         arm64        FreeDesktop.org shared MIME database and spec
-ii  simg2img                          1:8.1.0+r23-5                  all          Transitional package
+ii  simg2img                          1:8.1.0+r23-6                  all          Transitional package
 ii  ssh-import-id                     5.10-1                         all          securely retrieve an SSH public key and install it locally
 ii  startpar                          0.64-3                         arm64        run processes in parallel and multiplex their output
 ii  sudo                              1.8.31p1-1                     arm64        Provide limited super user privileges to specific users
@@ -529,8 +527,8 @@ ii  usb.ids                           2020.03.28-1                   all        
 ii  usbutils                          1:012-2                        arm64        Linux USB utilities
 ii  user-setup                        1.83                           all          Set up initial user and password
 ii  util-linux                        2.35.1-2                       arm64        miscellaneous system utilities
-ii  vim-common                        2:8.2.0510-1                   all          Vi IMproved - Common files
-ii  vim-tiny                          2:8.2.0510-1                   arm64        Vi IMproved - enhanced vi editor - compact version
+ii  vim-common                        2:8.2.0716-2                   all          Vi IMproved - Common files
+ii  vim-tiny                          2:8.2.0716-2                   arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wget                              1.20.3-1+b1                    arm64        retrieves files from the web
 ii  whiptail                          0.52.21-4+b1                   arm64        Displays user-friendly dialog boxes from shell scripts
 ii  wpasupplicant                     2:2.9.0-12                     arm64        client support for WPA and WPA2 (IEEE 802.11i)
@@ -546,5 +544,5 @@ ii  xserver-xorg                      1:7.7+20                       arm64      
 ii  xserver-xorg-core                 2:1.20.8-2                     arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev          1:2.10.6-2                     arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev          1:0.5.0-1                      arm64        X.Org X server -- fbdev display driver
-ii  xxd                               2:8.2.0510-1                   arm64        tool to make (or reverse) a hex dump
+ii  xxd                               2:8.2.0716-2                   arm64        tool to make (or reverse) a hex dump
 ii  zlib1g:arm64                      1:1.2.11.dfsg-2                arm64        compression library - runtime
