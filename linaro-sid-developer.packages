@@ -426,7 +426,7 @@ ii  pci.ids                           0.0~2020.04.08-1                 all      
 ii  perl                              5.30.0-10                        arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                         5.30.0-10                        arm64        minimal Perl system
 ii  perl-modules-5.30                 5.30.0-10                        all          Core Perl modules
-ii  pinentry-curses                   1.1.0-3+b1                       arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
+ii  pinentry-curses                   1.1.0-4                          arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  policykit-1                       0.105-26                         arm64        framework for managing administrative policies and privileges
 ii  powerdebug                        0.7.0-2013.08-1+b3               arm64        tool to display regulator, sensor and clock information
 ii  powertop                          2.11-1                           arm64        diagnose issues with power consumption and management

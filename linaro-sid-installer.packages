@@ -471,7 +471,7 @@ ii  openssl                           1.1.1g-1                       arm64      
 ii  parted                            3.3-4                          arm64        disk partition manipulator
 ii  passwd                            1:4.8.1-1                      arm64        change and administer password and group data
 ii  perl-base                         5.30.0-10                      arm64        minimal Perl system
-ii  pinentry-curses                   1.1.0-3+b1                     arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
+ii  pinentry-curses                   1.1.0-4                        arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  policykit-1                       0.105-26                       arm64        framework for managing administrative policies and privileges
 ii  procps                            2:3.3.16-4                     arm64        /proc file system utilities
 ii  pulseaudio                        13.0-5                         arm64        PulseAudio sound server
