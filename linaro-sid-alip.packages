@@ -273,7 +273,7 @@ ii  libdc1394-22:arm64                            2.2.5-2.1                     
 ii  libdca0:arm64                                 0.0.7-1                               arm64        decoding library for DTS Coherent Acoustics streams
 ii  libdconf1:arm64                               0.36.0-1                              arm64        simple configuration storage system - runtime library
 ii  libde265-0:arm64                              1.0.4-1                               arm64        Open H.265 video codec implementation
-ii  libdebconfclient0:arm64                       0.251                                 arm64        Debian Configuration Management System (C-implementation library)
+ii  libdebconfclient0:arm64                       0.252                                 arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64                      2:1.02.167-1+b1                       arm64        Linux Kernel Device Mapper userspace library
 ii  libdmtx0b:arm64                               0.7.5-3+b1                            arm64        Data Matrix barcodes (runtime library)
 ii  libdns-export1110                             1:9.11.18+dfsg-1                      arm64        Exported DNS Shared Library
