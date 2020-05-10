@@ -259,7 +259,7 @@ ii  libnghttp2-14:arm64               1.40.0-1                         arm64    
 ii  libnl-3-200:arm64                 3.4.0-1+b1                       arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64            3.4.0-1+b1                       arm64        library for dealing with netlink sockets - generic netlink
 ii  libnl-route-3-200:arm64           3.4.0-1+b1                       arm64        library for dealing with netlink sockets - route interface
-ii  libnm0:arm64                      1.23.90-1                        arm64        GObject-based client library for NetworkManager
+ii  libnm0:arm64                      1.24.0-1                         arm64        GObject-based client library for NetworkManager
 ii  libnpth0:arm64                    1.6-1                            arm64        replacement for GNU Pth using system threads
 ii  libnspr4:arm64                    2:4.25-1                         arm64        NetScape Portable Runtime Library
 ii  libnss3:arm64                     2:3.52-1                         arm64        Network Security Service libraries
@@ -412,7 +412,7 @@ ii  ncurses-bin                       6.2-1                            arm64    
 ii  net-tools                         1.60+git20180626.aebd88e-1       arm64        NET-3 networking toolkit
 ii  netbase                           6.1                              all          Basic TCP/IP networking system
 ii  netcat-openbsd                    1.206-1                          arm64        TCP/IP swiss army knife
-ii  network-manager                   1.23.90-1                        arm64        network management framework (daemon and userspace tools)
+ii  network-manager                   1.24.0-1                         arm64        network management framework (daemon and userspace tools)
 ii  ntpdate                           1:4.2.8p14+dfsg-2                arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64          2.2.12-4                         arm64        Generic OpenCL ICD Loader
 ii  openjdk-11-jre-headless:arm64     11.0.7+10-3                      arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
