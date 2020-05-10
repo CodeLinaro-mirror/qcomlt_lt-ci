@@ -168,7 +168,7 @@ ii  libcurl4:arm64                         7.68.0-1                         arm6
 ii  libdatrie1:arm64                       0.2.12-3                         arm64        Double-array trie library
 ii  libdb5.3:arm64                         5.3.28+dfsg1-0.6                 arm64        Berkeley v5.3 Database Libraries [runtime]
 ii  libdbus-1-3:arm64                      1.12.16-2                        arm64        simple interprocess messaging system (library)
-ii  libdebconfclient0:arm64                0.251                            arm64        Debian Configuration Management System (C-implementation library)
+ii  libdebconfclient0:arm64                0.252                            arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64               2:1.02.167-1+b1                  arm64        Linux Kernel Device Mapper userspace library
 ii  libdns-export1110                      1:9.11.18+dfsg-1                 arm64        Exported DNS Shared Library
 ii  libdpkg-perl                           1.19.7                           all          Dpkg perl modules
