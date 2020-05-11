@@ -142,11 +142,11 @@ ii  libboost-regex1.67.0:arm64             1.67.0-17+b1                     arm6
 ii  libbrotli1:arm64                       1.0.7-6.1                        arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                          0.10.0-1                         arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                       1.0.8-2                          arm64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                               2.30-7                           arm64        GNU C Library: Binaries
-ii  libc-dev-bin                           2.30-7                           arm64        GNU C Library: Development binaries
-ii  libc6:arm64                            2.30-7                           arm64        GNU C Library: Shared libraries
-ii  libc6-dbg:arm64                        2.30-7                           arm64        GNU C Library: detached debugging symbols
-ii  libc6-dev:arm64                        2.30-7                           arm64        GNU C Library: Development Libraries and Header Files
+ii  libc-bin                               2.30-8                           arm64        GNU C Library: Binaries
+ii  libc-dev-bin                           2.30-8                           arm64        GNU C Library: Development binaries
+ii  libc6:arm64                            2.30-8                           arm64        GNU C Library: Shared libraries
+ii  libc6-dbg:arm64                        2.30-8                           arm64        GNU C Library: detached debugging symbols
+ii  libc6-dev:arm64                        2.30-8                           arm64        GNU C Library: Development Libraries and Header Files
 ii  libcairo2:arm64                        1.16.0-4                         arm64        Cairo 2D vector graphics library
 ii  libcanberra0:arm64                     0.30-7                           arm64        simple abstract interface for playing event sounds
 ii  libcap-ng0:arm64                       0.7.9-2.1+b2                     arm64        An alternate POSIX capabilities library
