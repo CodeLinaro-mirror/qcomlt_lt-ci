@@ -1069,7 +1069,7 @@ ii  timgm6mb-soundfont                            1.3-3                         
 ii  tpm-udev                                      0.4                                   all          udev rules for TPM modules
 ii  tqftpserv                                     0.0+0+fe53d2a-1                       arm64        tqftpserv QMI service
 ii  tzdata                                        2020a-1                               all          time zone and daylight-saving time data
-ii  ucf                                           3.0038+nmu1                           all          Update Configuration File(s): preserve user changes to config files
+ii  ucf                                           3.0039                                all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                          245.5-2                               arm64        /dev/ and hotplug management daemon
 ii  udisks2                                       2.8.4-1                               arm64        D-Bus service to access and manipulate storage devices
 ii  unzip                                         6.0-25                                arm64        De-archiver for .zip files
@@ -1080,10 +1080,10 @@ ii  usb.ids                                       2020.03.28-1                  
 ii  usbutils                                      1:012-2                               arm64        Linux USB utilities
 ii  user-setup                                    1.83                                  all          Set up initial user and password
 ii  util-linux                                    2.35.1-3                              arm64        miscellaneous system utilities
-ii  vim                                           2:8.2.0716-2                          arm64        Vi IMproved - enhanced vi editor
-ii  vim-common                                    2:8.2.0716-2                          all          Vi IMproved - Common files
-ii  vim-runtime                                   2:8.2.0716-2                          all          Vi IMproved - Runtime files
-ii  vim-tiny                                      2:8.2.0716-2                          arm64        Vi IMproved - enhanced vi editor - compact version
+ii  vim                                           2:8.2.0716-3                          arm64        Vi IMproved - enhanced vi editor
+ii  vim-common                                    2:8.2.0716-3                          all          Vi IMproved - Common files
+ii  vim-runtime                                   2:8.2.0716-3                          all          Vi IMproved - Runtime files
+ii  vim-tiny                                      2:8.2.0716-3                          arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wamerican                                     2019.10.06-1                          all          American English dictionary words for /usr/share/dict
 ii  wget                                          1.20.3-1+b1                           arm64        retrieves files from the web
 ii  whiptail                                      0.52.21-4+b1                          arm64        Displays user-friendly dialog boxes from shell scripts
@@ -1110,7 +1110,7 @@ ii  xserver-xorg-core                             2:1.20.8-2                    
 ii  xserver-xorg-input-evdev                      1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
 ii  xterm                                         356-1                                 arm64        X terminal emulator
-ii  xxd                                           2:8.2.0716-2                          arm64        tool to make (or reverse) a hex dump
+ii  xxd                                           2:8.2.0716-3                          arm64        tool to make (or reverse) a hex dump
 ii  xz-utils                                      5.2.4-1+b1                            arm64        XZ-format compression utilities
 ii  zip                                           3.0-11+b1                             arm64        Archiver for .zip files
 ii  zlib1g:arm64                                  1:1.2.11.dfsg-2                       arm64        compression library - runtime
