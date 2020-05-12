@@ -699,8 +699,8 @@ ii  libraw1394-11:arm64                           2.1.2-2                       
 ii  libre2-6:arm64                                20200401+dfsg-1                       arm64        efficient, principled regular expression library
 ii  libreadline8:arm64                            8.0-4                                 arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64                           0.8.1-1+b1                            arm64        REST service access library
-ii  librsvg2-2:arm64                              2.48.4-1                              arm64        SAX-based renderer library for SVG files (runtime)
-ii  librsvg2-common:arm64                         2.48.4-1                              arm64        SAX-based renderer library for SVG files (extra runtime)
+ii  librsvg2-2:arm64                              2.48.4+dfsg-1                         arm64        SAX-based renderer library for SVG files (runtime)
+ii  librsvg2-common:arm64                         2.48.4+dfsg-1                         arm64        SAX-based renderer library for SVG files (extra runtime)
 ii  librtmp1:arm64                                2.4+20151223.gitfa8646d.1-2+b1        arm64        toolkit for RTMP streams (shared library)
 ii  librubberband2:arm64                          1.8.2-1                               arm64        audio time-stretching and pitch-shifting library
 ii  libsamplerate0:arm64                          0.1.9-2                               arm64        Audio sample rate conversion library

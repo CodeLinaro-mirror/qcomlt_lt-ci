@@ -301,7 +301,7 @@ ii  libpython3.8-minimal:arm64        3.8.3~rc1-1                      arm64    
 ii  libpython3.8-stdlib:arm64         3.8.3~rc1-1                      arm64        Interactive high-level object-oriented language (standard library, version 3.8)
 ii  libqrtr1                          0.5+7bd5cf30243775-1             arm64        QRTR library
 ii  libreadline8:arm64                8.0-4                            arm64        GNU readline and history libraries, run-time libraries
-ii  librsvg2-2:arm64                  2.48.4-1                         arm64        SAX-based renderer library for SVG files (runtime)
+ii  librsvg2-2:arm64                  2.48.4+dfsg-1                    arm64        SAX-based renderer library for SVG files (runtime)
 ii  librtmp1:arm64                    2.4+20151223.gitfa8646d.1-2+b1   arm64        toolkit for RTMP streams (shared library)
 ii  libsamplerate0:arm64              0.1.9-2                          arm64        Audio sample rate conversion library
 ii  libsasl2-2:arm64                  2.1.27+dfsg-2                    arm64        Cyrus SASL - authentication abstraction library
