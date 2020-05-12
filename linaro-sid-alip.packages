@@ -25,7 +25,7 @@ ii  breeze                                        4:5.17.5-2                    
 ii  breeze-cursor-theme                           4:5.17.5-2                            all          Default Plasma cursor theme.
 ii  breeze-icon-theme                             4:5.62.0-1                            all          Default Plasma icon theme
 ii  bsdmainutils                                  11.1.2+b1                             arm64        collection of more utilities from FreeBSD
-ii  bsdutils                                      1:2.35.1-3                            arm64        basic utilities from 4.4BSD-Lite
+ii  bsdutils                                      1:2.35.1-4                            arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                               12.8                                  arm64        Informational list of build-essential packages
 ii  bzip2                                         1.0.8-2                               arm64        high-quality block-sorting file compressor - utilities
 ii  ca-certificates                               20190110                              all          Common CA certificates
@@ -65,11 +65,11 @@ ii  dpkg                                          1.19.7                        
 ii  dpkg-dev                                      1.19.7                                all          Debian package development tools
 ii  drkonqi                                       5.17.5-2                              arm64        Crash handler for Qt applications
 ii  e2fsprogs                                     1.45.6-1                              arm64        ext2/ext3/ext4 file system utilities
-ii  eject                                         2.35.1-3                              arm64        ejects CDs and operates CD-Changers under Linux
+ii  eject                                         2.35.1-4                              arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                                        1:1.34-1                              arm64        utility to monitor Linux input device events
 ii  fastrpc                                       0.0+a28fcb0f24-1                      arm64        Qualcomm FastRPC applications and library
 ii  fbset                                         2.1-32                                arm64        framebuffer device maintenance program
-ii  fdisk                                         2.35.1-3                              arm64        collection of partitioning utilities
+ii  fdisk                                         2.35.1-4                              arm64        collection of partitioning utilities
 ii  file                                          1:5.38-4                              arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                                     4.7.0-1                               arm64        utilities for finding files--find, xargs
 ii  firmware-atheros                              20200122-1+linaro1                    all          Binary firmware for Qualcomm Atheros wireless cards
@@ -119,9 +119,9 @@ ii  gpg-wks-server                                2.2.20-1                      
 ii  gpgconf                                       2.2.20-1                              arm64        GNU privacy guard - core configuration utilities
 ii  gpgsm                                         2.2.20-1                              arm64        GNU privacy guard - S/MIME version
 ii  gpgv                                          2.2.20-1                              arm64        GNU privacy guard - signature verification tool
-ii  gpsd                                          3.20-10                               arm64        Global Positioning System - daemon
-ii  gpsd-clients                                  3.20-10                               arm64        Global Positioning System - clients
-ii  gpsd-tools                                    3.20-10                               arm64        Global Positioning System - tools
+ii  gpsd                                          3.20-11                               arm64        Global Positioning System - daemon
+ii  gpsd-clients                                  3.20-11                               arm64        Global Positioning System - clients
+ii  gpsd-tools                                    3.20-11                               arm64        Global Positioning System - tools
 ii  grep                                          3.4-1                                 arm64        GNU grep, egrep and fgrep
 ii  gsettings-desktop-schemas                     3.36.1-1                              all          GSettings desktop-wide schemas
 ii  gstreamer1.0-alsa:arm64                       1.16.2-4                              arm64        GStreamer plugin for ALSA
@@ -220,7 +220,7 @@ ii  libavutil56:arm64                             7:4.2.2-1+b1                  
 ii  libayatana-appindicator3-1                    0.5.4-2                               arm64        Ayatana Application Indicators (GTK-3+ version)
 ii  libayatana-indicator3-7:arm64                 0.6.3-1                               arm64        panel indicator applet - shared library (GTK-3+ variant)
 ii  libbinutils:arm64                             2.34-5                                arm64        GNU binary utilities (private shared library)
-ii  libblkid1:arm64                               2.35.1-3                              arm64        block device ID library
+ii  libblkid1:arm64                               2.35.1-4                              arm64        block device ID library
 ii  libblockdev-fs2:arm64                         2.23-2                                arm64        file system plugin for libblockdev
 ii  libblockdev-loop2:arm64                       2.23-2                                arm64        Loop device plugin for libblockdev
 ii  libblockdev-part-err2:arm64                   2.23-2                                arm64        Partition error utility functions for libblockdev
@@ -305,7 +305,7 @@ ii  libext2fs2:arm64                              1.45.6-1                      
 ii  libfaad2:arm64                                2.9.2-1                               arm64        freeware Advanced Audio Decoder - runtime files
 ii  libfam0:arm64                                 2.7.0-17.3                            arm64        Client library to control the FAM daemon
 ii  libfastjson4:arm64                            0.99.8-2                              arm64        fast json library for C
-ii  libfdisk1:arm64                               2.35.1-3                              arm64        fdisk partitioning library
+ii  libfdisk1:arm64                               2.35.1-4                              arm64        fdisk partitioning library
 ii  libffi7:arm64                                 3.3-4                                 arm64        Foreign Function Interface library runtime
 ii  libfftw3-double3:arm64                        3.3.8-2                               arm64        Library for computing Fast Fourier Transforms - Double precision
 ii  libfftw3-single3:arm64                        3.3.8-2                               arm64        Library for computing Fast Fourier Transforms - Single precision
@@ -356,7 +356,7 @@ ii  libgpg-error0:arm64                           1.37-1                        
 ii  libgpgme11:arm64                              1.13.1-7+b1                           arm64        GPGME - GnuPG Made Easy (library)
 ii  libgpgmepp6:arm64                             1.13.1-7+b1                           arm64        C++ wrapper library for GPGME
 ii  libgpm2:arm64                                 1.20.7-6                              arm64        General Purpose Mouse - shared library
-ii  libgps26:arm64                                3.20-10                               arm64        Global Positioning System - library
+ii  libgps26:arm64                                3.20-11                               arm64        Global Positioning System - library
 ii  libgraphene-1.0-0:arm64                       1.10.0-1                              arm64        library of graphic data types
 ii  libgraphite2-3:arm64                          1.3.14-1                              arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                                 1.0.18-2                              arm64        Shared libraries for GSM speech compressor
@@ -564,7 +564,7 @@ ii  libmm-glib0:arm64                             1.12.8-1.1                    
 ii  libmms0:arm64                                 0.6.4-3                               arm64        MMS stream protocol library - shared library
 ii  libmnl0:arm64                                 1.0.4-3                               arm64        minimalistic Netlink communication library
 ii  libmodplug1:arm64                             1:0.8.9.0-2                           arm64        shared libraries for mod music based on ModPlug
-ii  libmount1:arm64                               2.35.1-3                              arm64        device mounting library
+ii  libmount1:arm64                               2.35.1-4                              arm64        device mounting library
 ii  libmp3lame0:arm64                             3.100-3                               arm64        MP3 encoding library
 ii  libmpc3:arm64                                 1.1.0-1                               arm64        multiple precision complex floating-point library
 ii  libmpcdec6:arm64                              2:0.1~r495-2                          arm64        MusePack decoder - library
@@ -723,7 +723,7 @@ ii  libshine3:arm64                               3.1.1-2                       
 ii  libshout3:arm64                               2.4.3-1                               arm64        MP3/Ogg Vorbis broadcast streaming library
 ii  libslang2:arm64                               2.3.2-4                               arm64        S-Lang programming library - runtime version
 ii  libsm6:arm64                                  2:1.2.3-1                             arm64        X11 Session Management library
-ii  libsmartcols1:arm64                           2.35.1-3                              arm64        smart column output alignment library
+ii  libsmartcols1:arm64                           2.35.1-4                              arm64        smart column output alignment library
 ii  libsnappy1v5:arm64                            1.1.8-1                               arm64        fast compression/decompression library
 ii  libsndfile1:arm64                             1.0.28-7                              arm64        Library for reading/writing audio files
 ii  libsndio7.0:arm64                             1.5.0-3                               arm64        Small audio and MIDI framework from OpenBSD, runtime libraries
@@ -788,7 +788,7 @@ ii  libusbmuxd6:arm64                             2.0.1-2                       
 ii  libusrsctp1:arm64                             0.9.3.0+20200422-1                    arm64        portable SCTP userland stack - shared library
 ii  libutempter0:arm64                            1.1.6-6                               arm64        privileged helper for utmp/wtmp updates (runtime)
 ii  libutf8proc2:arm64                            2.5.0-1                               arm64        C library for processing UTF-8 Unicode data (shared library)
-ii  libuuid1:arm64                                2.35.1-3                              arm64        Universally Unique ID library
+ii  libuuid1:arm64                                2.35.1-4                              arm64        Universally Unique ID library
 ii  libv4l-0:arm64                                1.18.1-1                              arm64        Collection of video4linux support libraries
 ii  libv4lconvert0:arm64                          1.18.1-1                              arm64        Video4linux frame format conversion library
 ii  libva-drm2:arm64                              2.7.1-1                               arm64        Video Acceleration (VA) API for Linux -- DRM runtime
@@ -929,7 +929,7 @@ ii  milou                                         4:5.17.5-2                    
 ii  mime-support                                  3.64                                  all          MIME files 'mime.types' & 'mailcap', and support programs
 ii  mobile-broadband-provider-info                20190618-3                            all          database of mobile broadband service providers
 ii  modemmanager                                  1.12.8-1.1                            arm64        D-Bus service for managing modems
-ii  mount                                         2.35.1-3                              arm64        tools for mounting and manipulating filesystems
+ii  mount                                         2.35.1-4                              arm64        tools for mounting and manipulating filesystems
 ii  nano                                          4.9.2-1                               arm64        small, friendly text editor inspired by Pico
 ii  ncurses-base                                  6.2-1                                 all          basic terminal type definitions
 ii  ncurses-bin                                   6.2-1                                 arm64        terminal-related programs and man pages
@@ -995,7 +995,7 @@ ii  python3-chardet                               3.0.4-7                       
 ii  python3-distro                                1.5.0-1                               all          Linux OS platform information API
 ii  python3-gi                                    3.36.0-3                              arm64        Python 3 bindings for gobject-introspection libraries
 ii  python3-gi-cairo                              3.36.0-3                              arm64        Python 3 Cairo bindings for the GObject library
-ii  python3-gps                                   3.20-10                               arm64        Global Positioning System - Python 3 libraries
+ii  python3-gps                                   3.20-11                               arm64        Global Positioning System - Python 3 libraries
 ii  python3-idna                                  2.9-1                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                               3.8.2-3                               arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources                         46.1.3-1                              all          Package Discovery and Resource Access using pkg_resources
@@ -1038,7 +1038,7 @@ ii  qtermwidget5-data                             0.14.1-3                      
 ii  read-edid                                     3.0.2-1+b1                            arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                               8.0-4                                 all          GNU readline and history libraries, common files
 ii  resolvconf                                    1.82                                  all          name server information handler
-ii  rfkill                                        2.35.1-3                              arm64        tool for enabling and disabling wireless devices
+ii  rfkill                                        2.35.1-4                              arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                                         0.0+dfb8f3ed1c-4                      arm64        RMTFS QMI service
 ii  rsync                                         3.1.3-8                               arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                                       8.2004.0-1                            arm64        reliable system and kernel logging daemon
@@ -1075,7 +1075,7 @@ ii  usb-modeswitch-data                           20191128-3                    
 ii  usb.ids                                       2020.03.28-1                          all          USB ID Repository
 ii  usbutils                                      1:012-2                               arm64        Linux USB utilities
 ii  user-setup                                    1.83                                  all          Set up initial user and password
-ii  util-linux                                    2.35.1-3                              arm64        miscellaneous system utilities
+ii  util-linux                                    2.35.1-4                              arm64        miscellaneous system utilities
 ii  vim                                           2:8.2.0716-3                          arm64        Vi IMproved - enhanced vi editor
 ii  vim-common                                    2:8.2.0716-3                          all          Vi IMproved - Common files
 ii  vim-runtime                                   2:8.2.0716-3                          all          Vi IMproved - Runtime files
