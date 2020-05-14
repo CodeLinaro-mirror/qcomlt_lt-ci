@@ -9,8 +9,8 @@ ii  adduser                                       3.118                         
 ii  adwaita-icon-theme                            3.36.1-2                              all          default icon theme of GNOME
 ii  alsa-utils                                    1.2.2-1                               arm64        Utilities for configuring and using ALSA
 ii  anacron                                       2.3-29                                arm64        cron-like program that doesn't go by time
-ii  apt                                           2.1.1                                 arm64        commandline package manager
-ii  apt-utils                                     2.1.1                                 arm64        package management related utility programs
+ii  apt                                           2.1.2                                 arm64        commandline package manager
+ii  apt-utils                                     2.1.2                                 arm64        package management related utility programs
 ii  base-files                                    11                                    arm64        Debian base system miscellaneous files
 ii  base-passwd                                   3.5.47                                arm64        Debian base system master password and group files
 ii  bash                                          5.0-6                                 arm64        GNU Bourne Again SHell
@@ -188,7 +188,7 @@ ii  libaom0:arm64                                 1.0.0.errata1-3               
 ii  libapparmor1:arm64                            2.13.4-1+b1                           arm64        changehat AppArmor library
 ii  libappstream4:arm64                           0.12.11-1                             arm64        Library to access AppStream services
 ii  libappstreamqt2:arm64                         0.12.11-1                             arm64        Qt5 library to access AppStream services
-ii  libapt-pkg6.0:arm64                           2.1.1                                 arm64        package management runtime library
+ii  libapt-pkg6.0:arm64                           2.1.2                                 arm64        package management runtime library
 ii  libargon2-1:arm64                             0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
 ii  libasan5:arm64                                9.3.0-12                              arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                              1.2.2-2.1                             arm64        shared library for ALSA applications
@@ -1051,7 +1051,7 @@ ii  sound-theme-freedesktop                       0.8-2                         
 ii  ssh-import-id                                 5.10-1                                all          securely retrieve an SSH public key and install it locally
 ii  startpar                                      0.64-3                                arm64        run processes in parallel and multiplex their output
 ii  strace                                        5.5-3                                 arm64        System call tracer
-ii  sudo                                          1.8.31p1-1                            arm64        Provide limited super user privileges to specific users
+ii  sudo                                          1.9.0-1                               arm64        Provide limited super user privileges to specific users
 ii  systemd                                       245.5-2                               arm64        system and service manager
 ii  systemd-sysv                                  245.5-2                               arm64        system and service manager - SysV links
 ii  systemd-timesyncd                             245.5-2                               arm64        minimalistic service to synchronize local time with NTP servers
