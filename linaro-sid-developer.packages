@@ -13,9 +13,9 @@ ii  base-files                             11                               arm6
 ii  base-passwd                            3.5.47                           arm64        Debian base system master password and group files
 ii  bash                                   5.0-6                            arm64        GNU Bourne Again SHell
 ii  bc                                     1.07.1-2+b2                      arm64        GNU bc arbitrary precision calculator language
-ii  binutils                               2.34-5                           arm64        GNU assembler, linker and binary utilities
-ii  binutils-aarch64-linux-gnu             2.34-5                           arm64        GNU binary utilities, for aarch64-linux-gnu target
-ii  binutils-common:arm64                  2.34-5                           arm64        Common files for the GNU assembler, linker and binary utilities
+ii  binutils                               2.34-8                           arm64        GNU assembler, linker and binary utilities
+ii  binutils-aarch64-linux-gnu             2.34-8                           arm64        GNU binary utilities, for aarch64-linux-gnu target
+ii  binutils-common:arm64                  2.34-8                           arm64        Common files for the GNU assembler, linker and binary utilities
 ii  bluez                                  5.50-1.2                         arm64        Bluetooth tools and daemons
 ii  bsdmainutils                           11.1.2+b1                        arm64        collection of more utilities from FreeBSD
 ii  bsdutils                               1:2.35.1-5                       arm64        basic utilities from 4.4BSD-Lite
@@ -60,8 +60,8 @@ ii  findutils                              4.7.0-1                          arm6
 ii  firmware-atheros                       20200122-1+linaro1               all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard845c          20190529180356-v4+linaro2        all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
 ii  firmware-qcom-sdm845                   20200122-1+linaro1               all          Binary firmware for Qualcomm SDM845 firmware
-ii  fontconfig                             2.13.1-4.1                       arm64        generic font configuration library - support binaries
-ii  fontconfig-config                      2.13.1-4.1                       all          generic font configuration library - configuration
+ii  fontconfig                             2.13.1-4.2                       arm64        generic font configuration library - support binaries
+ii  fontconfig-config                      2.13.1-4.2                       all          generic font configuration library - configuration
 ii  fonts-dejavu-core                      2.37-1                           all          Vera font family derivate with additional characters
 ii  g++                                    4:9.2.1-3.1                      arm64        GNU C++ compiler
 ii  g++-9                                  9.3.0-12                         arm64        GNU C++ compiler
@@ -135,7 +135,7 @@ ii  libavcodec58:arm64                     7:4.2.2-1+b1                     arm6
 ii  libavresample4:arm64                   7:4.2.2-1+b1                     arm64        FFmpeg compatibility library for resampling - runtime files
 ii  libavutil56:arm64                      7:4.2.2-1+b1                     arm64        FFmpeg library with functions for simplifying programming - runtime files
 ii  libbabeltrace1:arm64                   1.5.8-1+b1                       arm64        Babeltrace conversion libraries
-ii  libbinutils:arm64                      2.34-5                           arm64        GNU binary utilities (private shared library)
+ii  libbinutils:arm64                      2.34-8                           arm64        GNU binary utilities (private shared library)
 ii  libblkid1:arm64                        2.35.1-5                         arm64        block device ID library
 ii  libbluetooth3:arm64                    5.50-1.2                         arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libboost-regex1.67.0:arm64             1.67.0-17+b1                     arm64        regular expression library for C++
@@ -160,8 +160,8 @@ ii  libcpufreq0                            008-2                            arm6
 ii  libcrypt-dev:arm64                     1:4.4.16-1                       arm64        libcrypt development files
 ii  libcrypt1:arm64                        1:4.4.16-1                       arm64        libcrypt shared library
 ii  libcryptsetup12:arm64                  2:2.3.2-1                        arm64        disk encryption support - shared library
-ii  libctf-nobfd0:arm64                    2.34-5                           arm64        Compact C Type Format library (runtime, no BFD dependency)
-ii  libctf0:arm64                          2.34-5                           arm64        Compact C Type Format library (runtime, BFD dependency)
+ii  libctf-nobfd0:arm64                    2.34-8                           arm64        Compact C Type Format library (runtime, no BFD dependency)
+ii  libctf0:arm64                          2.34-8                           arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcups2:arm64                         2.3.3-1                          arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64                  7.68.0-1                         arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                         7.68.0-1                         arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
@@ -186,7 +186,7 @@ ii  libfdisk1:arm64                        2.35.1-5                         arm6
 ii  libffi7:arm64                          3.3-4                            arm64        Foreign Function Interface library runtime
 ii  libfido2-1:arm64                       1.4.0-1                          arm64        library for generating and verifying FIDO 2.0 objects
 ii  libflac8:arm64                         1.3.3-1                          arm64        Free Lossless Audio Codec - runtime C library
-ii  libfontconfig1:arm64                   2.13.1-4.1                       arm64        generic font configuration library - runtime
+ii  libfontconfig1:arm64                   2.13.1-4.2                       arm64        generic font configuration library - runtime
 ii  libfreetype6:arm64                     2.10.1-2                         arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                      1.0.8-2                          arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libgcc-9-dev:arm64                     9.3.0-12                         arm64        GCC support library (development files)
