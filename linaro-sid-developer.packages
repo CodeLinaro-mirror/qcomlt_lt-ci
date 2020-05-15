@@ -60,8 +60,8 @@ ii  findutils                              4.7.0-1                          arm6
 ii  firmware-atheros                       20200122-1+linaro1               all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard845c          20190529180356-v4+linaro2        all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
 ii  firmware-qcom-sdm845                   20200122-1+linaro1               all          Binary firmware for Qualcomm SDM845 firmware
-ii  fontconfig                             2.13.1-4                         arm64        generic font configuration library - support binaries
-ii  fontconfig-config                      2.13.1-4                         all          generic font configuration library - configuration
+ii  fontconfig                             2.13.1-4.1                       arm64        generic font configuration library - support binaries
+ii  fontconfig-config                      2.13.1-4.1                       all          generic font configuration library - configuration
 ii  fonts-dejavu-core                      2.37-1                           all          Vera font family derivate with additional characters
 ii  g++                                    4:9.2.1-3.1                      arm64        GNU C++ compiler
 ii  g++-9                                  9.3.0-12                         arm64        GNU C++ compiler
@@ -186,7 +186,7 @@ ii  libfdisk1:arm64                        2.35.1-5                         arm6
 ii  libffi7:arm64                          3.3-4                            arm64        Foreign Function Interface library runtime
 ii  libfido2-1:arm64                       1.4.0-1                          arm64        library for generating and verifying FIDO 2.0 objects
 ii  libflac8:arm64                         1.3.3-1                          arm64        Free Lossless Audio Codec - runtime C library
-ii  libfontconfig1:arm64                   2.13.1-4                         arm64        generic font configuration library - runtime
+ii  libfontconfig1:arm64                   2.13.1-4.1                       arm64        generic font configuration library - runtime
 ii  libfreetype6:arm64                     2.10.1-2                         arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                      1.0.8-2                          arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libgcc-9-dev:arm64                     9.3.0-12                         arm64        GCC support library (development files)
@@ -298,9 +298,9 @@ ii  libpython2.7:arm64                     2.7.18-1                         arm6
 ii  libpython2.7-minimal:arm64             2.7.18-1                         arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64              2.7.18-1                         arm64        Interactive high-level object-oriented language (standard library, version 2.7)
 ii  libpython3-stdlib:arm64                3.8.2-3                          arm64        interactive high-level object-oriented language (default python3 version)
-ii  libpython3.8:arm64                     3.8.3~rc1-1                      arm64        Shared Python runtime library (version 3.8)
-ii  libpython3.8-minimal:arm64             3.8.3~rc1-1                      arm64        Minimal subset of the Python language (version 3.8)
-ii  libpython3.8-stdlib:arm64              3.8.3~rc1-1                      arm64        Interactive high-level object-oriented language (standard library, version 3.8)
+ii  libpython3.8:arm64                     3.8.3-1                          arm64        Shared Python runtime library (version 3.8)
+ii  libpython3.8-minimal:arm64             3.8.3-1                          arm64        Minimal subset of the Python language (version 3.8)
+ii  libpython3.8-stdlib:arm64              3.8.3-1                          arm64        Interactive high-level object-oriented language (standard library, version 3.8)
 ii  libqrtr1                               0.5+7bd5cf30243775-1             arm64        QRTR library
 ii  libreadline8:arm64                     8.0-4                            arm64        GNU readline and history libraries, run-time libraries
 ii  librsvg2-2:arm64                       2.48.4+dfsg-1                    arm64        SAX-based renderer library for SVG files (runtime)
@@ -460,8 +460,8 @@ ii  python3-pkg-resources                  46.1.3-1                         all 
 ii  python3-requests                       2.23.0+dfsg-2                    all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                            1.14.0-3                         all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                        1.25.9-1                         all          HTTP library with thread-safe connection pooling for Python3
-ii  python3.8                              3.8.3~rc1-1                      arm64        Interactive high-level object-oriented language (version 3.8)
-ii  python3.8-minimal                      3.8.3~rc1-1                      arm64        Minimal subset of the Python language (version 3.8)
+ii  python3.8                              3.8.3-1                          arm64        Interactive high-level object-oriented language (version 3.8)
+ii  python3.8-minimal                      3.8.3-1                          arm64        Minimal subset of the Python language (version 3.8)
 ii  qrtr                                   0.5+7bd5cf30243775-1             arm64        QRTR applications
 ii  read-edid                              3.0.2-1+b1                       arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                        8.0-4                            all          GNU readline and history libraries, common files
