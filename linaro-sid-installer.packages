@@ -9,10 +9,10 @@ ii  96boards-tools-common             0.9                            all        
 ii  adduser                           3.118                          all          add and remove users and groups
 ii  adwaita-icon-theme                3.36.1-2                       all          default icon theme of GNOME
 ii  anacron                           2.3-29                         arm64        cron-like program that doesn't go by time
-ii  android-libbase                   1:8.1.0+r23-6                  arm64        Android base library
-ii  android-liblog                    1:8.1.0+r23-6                  arm64        Android NDK logger interfaces
-ii  android-libsparse                 1:8.1.0+r23-6                  arm64        Library for sparse files
-ii  android-sdk-libsparse-utils       1:8.1.0+r23-6                  arm64        Android sparse image creation tool
+ii  android-libbase                   1:8.1.0+r23-7                  arm64        Android base library
+ii  android-liblog                    1:8.1.0+r23-7                  arm64        Android NDK logger interfaces
+ii  android-libsparse                 1:8.1.0+r23-7                  arm64        Library for sparse files
+ii  android-sdk-libsparse-utils       1:8.1.0+r23-7                  arm64        Android sparse image creation tool
 ii  apt                               2.1.2                          arm64        commandline package manager
 ii  apt-utils                         2.1.2                          arm64        package management related utility programs
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
@@ -507,7 +507,7 @@ ii  runit-helper                      2.8.15                         all        
 ii  sed                               4.7-1                          arm64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                    0.0.12+nmu1                    all          Utilities for sensible alternative selection
 ii  shared-mime-info                  1.15-1                         arm64        FreeDesktop.org shared MIME database and spec
-ii  simg2img                          1:8.1.0+r23-6                  all          Transitional package
+ii  simg2img                          1:8.1.0+r23-7                  all          Transitional package
 ii  ssh-import-id                     5.10-1                         all          securely retrieve an SSH public key and install it locally
 ii  startpar                          0.64-3                         arm64        run processes in parallel and multiplex their output
 ii  sudo                              1.9.0-1                        arm64        Provide limited super user privileges to specific users
