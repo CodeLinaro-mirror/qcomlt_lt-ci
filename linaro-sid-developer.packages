@@ -149,8 +149,8 @@ ii  libc6-dev:arm64                   2.30-8                           arm64    
 ii  libcairo2:arm64                   1.16.0-4                         arm64        Cairo 2D vector graphics library
 ii  libcanberra0:arm64                0.30-7                           arm64        simple abstract interface for playing event sounds
 ii  libcap-ng0:arm64                  0.7.9-2.1+b2                     arm64        An alternate POSIX capabilities library
-ii  libcap2:arm64                     1:2.34-1                         arm64        POSIX 1003.1e capabilities (library)
-ii  libcap2-bin                       1:2.34-1                         arm64        POSIX 1003.1e capabilities (utilities)
+ii  libcap2:arm64                     1:2.34-2                         arm64        POSIX 1003.1e capabilities (library)
+ii  libcap2-bin                       1:2.34-2                         arm64        POSIX 1003.1e capabilities (utilities)
 ii  libcbor0:arm64                    0.5.0+dfsg-2                     arm64        library for parsing and generating CBOR (RFC 7049)
 ii  libcc1-0:arm64                    10.1.0-1                         arm64        GCC cc1 plugin for GDB
 ii  libcodec2-0.9:arm64               0.9.2-2                          arm64        Codec2 runtime library
