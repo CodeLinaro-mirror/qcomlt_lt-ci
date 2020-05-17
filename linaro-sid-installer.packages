@@ -469,7 +469,7 @@ ii  openssh-sftp-server               1:8.2p1-4                      arm64      
 ii  openssl                           1.1.1g-1                       arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  parted                            3.3-4                          arm64        disk partition manipulator
 ii  passwd                            1:4.8.1-1                      arm64        change and administer password and group data
-ii  perl-base                         5.30.0-10                      arm64        minimal Perl system
+ii  perl-base                         5.30.2-1                       arm64        minimal Perl system
 ii  pinentry-curses                   1.1.0-4                        arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  policykit-1                       0.105-26                       arm64        framework for managing administrative policies and privileges
 ii  procps                            2:3.3.16-5                     arm64        /proc file system utilities
@@ -479,7 +479,7 @@ ii  pulseaudio-utils                  13.0-5                         arm64      
 ii  python-minimal                    2.7.17-2                       arm64        minimal subset of the Python2 language
 ii  python-pexpect                    4.6.0-2+linaro1                all          Python module for automating interactive applications
 ii  python-ptyprocess                 0.6.0-1                        all          Run a subprocess in a pseudo terminal from Python 2
-ii  python-yaml                       5.3.1-1+b1                     arm64        YAML parser and emitter for Python
+ii  python-yaml                       5.3.1-1                        arm64        YAML parser and emitter for Python
 ii  python2                           2.7.17-2                       arm64        interactive high-level object-oriented language (Python2 version)
 ii  python2-minimal                   2.7.17-2                       arm64        minimal subset of the Python2 language
 ii  python2.7                         2.7.18-1                       arm64        Interactive high-level object-oriented language (version 2.7)
