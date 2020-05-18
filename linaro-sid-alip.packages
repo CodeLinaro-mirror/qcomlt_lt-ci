@@ -73,7 +73,7 @@ ii  fdisk                                         2.35.1-5                      
 ii  file                                          1:5.38-5                              arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                                     4.7.0-1                               arm64        utilities for finding files--find, xargs
 ii  firmware-atheros                              20200421-1+linaro1                    all          Binary firmware for Qualcomm Atheros wireless cards
-ii  firmware-qcom-dragonboard845c                 20190529180356-v4+linaro3             all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
+ii  firmware-qcom-dragonboard845c                 20190529180356-v4+linaro4             all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
 ii  firmware-qcom-soc                             20200421-1+linaro1                    all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                                    2.13.1-4.2                            arm64        generic font configuration library - support binaries
 ii  fontconfig-config                             2.13.1-4.2                            all          generic font configuration library - configuration
@@ -937,7 +937,7 @@ ii  ncurses-bin                                   6.2-1                         
 ii  net-tools                                     1.60+git20180626.aebd88e-1            arm64        NET-3 networking toolkit
 ii  netbase                                       6.1                                   all          Basic TCP/IP networking system
 ii  network-manager                               1.24.0-1                              arm64        network management framework (daemon and userspace tools)
-ii  network-manager-config-dragonboard845c        20190529180356-v4+linaro3             all          Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.
+ii  network-manager-config-dragonboard845c        20190529180356-v4+linaro4             all          Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.
 ii  network-manager-gnome                         1.16.0-1                              arm64        network management framework (GNOME frontend)
 ii  ntpdate                                       1:4.2.8p14+dfsg-2                     arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64                      2.2.12-4                              arm64        Generic OpenCL ICD Loader
