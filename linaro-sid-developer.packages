@@ -59,6 +59,7 @@ ii  file                              1:5.38-5                         arm64    
 ii  findutils                         4.7.0-1                          arm64        utilities for finding files--find, xargs
 ii  firmware-atheros                  20200421-1+linaro1               all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard820c     01700.1-4                        all          Binary firmware for various Qualcomm drivers used on Dragonboard 820c
+ii  firmware-qcom-soc                 20200421-1+linaro1               all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                        2.13.1-4.2                       arm64        generic font configuration library - support binaries
 ii  fontconfig-config                 2.13.1-4.2                       all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-1                           all          Vera font family derivate with additional characters
