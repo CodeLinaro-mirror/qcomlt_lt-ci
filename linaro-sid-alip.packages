@@ -9,8 +9,8 @@ ii  adduser                                       3.118                         
 ii  adwaita-icon-theme                            3.36.1-2                              all          default icon theme of GNOME
 ii  alsa-utils                                    1.2.2-1                               arm64        Utilities for configuring and using ALSA
 ii  anacron                                       2.3-29                                arm64        cron-like program that doesn't go by time
-ii  apt                                           2.1.2                                 arm64        commandline package manager
-ii  apt-utils                                     2.1.2                                 arm64        package management related utility programs
+ii  apt                                           2.1.3                                 arm64        commandline package manager
+ii  apt-utils                                     2.1.3                                 arm64        package management related utility programs
 ii  base-files                                    11                                    arm64        Debian base system miscellaneous files
 ii  base-passwd                                   3.5.47                                arm64        Debian base system master password and group files
 ii  bash                                          5.0-6                                 arm64        GNU Bourne Again SHell
@@ -99,8 +99,8 @@ ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-4                 
 ii  gir1.2-glib-2.0:arm64                         1.64.1-1                              arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gtk-3.0:arm64                          3.24.20-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-4                              arm64        Layout and rendering of internationalized text - gir bindings
-ii  git                                           1:2.26.2-1                            arm64        fast, scalable, distributed revision control system
-ii  git-man                                       1:2.26.2-1                            all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                           1:2.27.0~rc0-1                        arm64        fast, scalable, distributed revision control system
+ii  git-man                                       1:2.27.0~rc0-1                        all          fast, scalable, distributed revision control system (manual pages)
 ii  glib-networking:arm64                         2.64.2-1                              arm64        network-related giomodules for GLib
 ii  glib-networking-common                        2.64.2-1                              all          network-related giomodules for GLib - data files
 ii  glib-networking-services                      2.64.2-1                              arm64        network-related giomodules for GLib - D-Bus services
@@ -189,7 +189,7 @@ ii  libaom0:arm64                                 1.0.0.errata1-3               
 ii  libapparmor1:arm64                            2.13.4-1+b1                           arm64        changehat AppArmor library
 ii  libappstream4:arm64                           0.12.11-1                             arm64        Library to access AppStream services
 ii  libappstreamqt2:arm64                         0.12.11-1                             arm64        Qt5 library to access AppStream services
-ii  libapt-pkg6.0:arm64                           2.1.2                                 arm64        package management runtime library
+ii  libapt-pkg6.0:arm64                           2.1.3                                 arm64        package management runtime library
 ii  libargon2-1:arm64                             0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
 ii  libasan5:arm64                                9.3.0-12                              arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                              1.2.2-2.1                             arm64        shared library for ALSA applications
@@ -893,7 +893,7 @@ ii  linaro-lxpanel-icons                          0.6-0linaro1                  
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
 ii  linux-image-5.4.0-qcomlt-arm64                5.4.41-00256-ge2db8e82634b-98         arm64        Linux kernel, version 5.4.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                          5.7.0~rc3-00119-g02fa061f232d-97      arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64                          5.7.0~rc6-00083-g0ce8e10a7879-99      arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.30-8                                all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
