@@ -37,7 +37,7 @@ ii  console-setup-linux                           1.195                         
 ii  coreutils                                     8.30-3                                arm64        GNU core utilities
 ii  cpio                                          2.13+dfsg-2                           arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                                           4:9.2.1-3.1                           arm64        GNU C preprocessor (cpp)
-ii  cpp-9                                         9.3.0-12                              arm64        GNU C preprocessor
+ii  cpp-9                                         9.3.0-13                              arm64        GNU C preprocessor
 ii  cpufrequtils                                  008-2                                 arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                          3.0pl1-136                            arm64        process scheduling daemon
 ii  curl                                          7.68.0-1                              arm64        command line tool for transferring data with URL syntax
@@ -85,11 +85,11 @@ ii  fonts-ipafont-mincho                          00303-20                      
 ii  fonts-unfonts-core                            1:1.0.2-080608-16                     all          Un series Korean TrueType fonts
 ii  frameworkintegration                          5.62.0-1+b1                           arm64        KF5 cross-framework integration plugins
 ii  g++                                           4:9.2.1-3.1                           arm64        GNU C++ compiler
-ii  g++-9                                         9.3.0-12                              arm64        GNU C++ compiler
+ii  g++-9                                         9.3.0-13                              arm64        GNU C++ compiler
 ii  gcc                                           4:9.2.1-3.1                           arm64        GNU C compiler
 ii  gcc-10-base:arm64                             10.1.0-1                              arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9                                         9.3.0-12                              arm64        GNU C compiler
-ii  gcc-9-base:arm64                              9.3.0-12                              arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9                                         9.3.0-13                              arm64        GNU C compiler
+ii  gcc-9-base:arm64                              9.3.0-13                              arm64        GCC, the GNU Compiler Collection (base package)
 ii  gcr                                           3.36.0-2                              arm64        GNOME crypto services (daemon and tools)
 ii  gdb                                           9.1-3                                 arm64        GNU Debugger
 ii  gdbserver                                     9.1-3                                 arm64        GNU Debugger (remote server)
@@ -120,9 +120,9 @@ ii  gpg-wks-server                                2.2.20-1                      
 ii  gpgconf                                       2.2.20-1                              arm64        GNU privacy guard - core configuration utilities
 ii  gpgsm                                         2.2.20-1                              arm64        GNU privacy guard - S/MIME version
 ii  gpgv                                          2.2.20-1                              arm64        GNU privacy guard - signature verification tool
-ii  gpsd                                          3.20-11+linaro1                       arm64        Global Positioning System - daemon
-ii  gpsd-clients                                  3.20-11+linaro1                       arm64        Global Positioning System - clients
-ii  gpsd-tools                                    3.20-11+linaro1                       arm64        Global Positioning System - tools
+ii  gpsd                                          3.20-12                               arm64        Global Positioning System - daemon
+ii  gpsd-clients                                  3.20-12                               arm64        Global Positioning System - clients
+ii  gpsd-tools                                    3.20-12                               arm64        Global Positioning System - tools
 ii  grep                                          3.4-1                                 arm64        GNU grep, egrep and fgrep
 ii  gsettings-desktop-schemas                     3.36.1-1                              all          GSettings desktop-wide schemas
 ii  gstreamer1.0-alsa:arm64                       1.16.2-4                              arm64        GStreamer plugin for ALSA
@@ -162,7 +162,7 @@ ii  iptables                                      1.8.4-3                       
 ii  iputils-ping                                  3:20190709-3                          arm64        Tools to test the reachability of network hosts
 ii  isc-dhcp-client                               4.4.1-2.1+b2                          arm64        DHCP client for automatically obtaining an IP address
 ii  isc-dhcp-common                               4.4.1-2.1+b2                          arm64        common manpages relevant to all of the isc-dhcp packages
-ii  iso-codes                                     4.4-1                                 all          ISO language, territory, currency, script codes and their translations
+ii  iso-codes                                     4.5.0-1                               all          ISO language, territory, currency, script codes and their translations
 ii  iw                                            5.4-1                                 arm64        tool for configuring Linux wireless devices
 ii  java-common                                   0.72                                  all          Base package for Java runtimes
 ii  kactivitymanagerd                             5.17.5-2                              arm64        System service to manage user's activities
@@ -192,7 +192,7 @@ ii  libappstream4:arm64                           0.12.11-1                     
 ii  libappstreamqt2:arm64                         0.12.11-1                             arm64        Qt5 library to access AppStream services
 ii  libapt-pkg6.0:arm64                           2.1.4                                 arm64        package management runtime library
 ii  libargon2-1:arm64                             0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
-ii  libasan5:arm64                                9.3.0-12                              arm64        AddressSanitizer -- a fast memory error detector
+ii  libasan5:arm64                                9.3.0-13                              arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                              1.2.2-2.1                             arm64        shared library for ALSA applications
 ii  libasound2-data                               1.2.2-2.1                             all          Configuration files and profiles for ALSA drivers
 ii  libasound2-plugins:arm64                      1.2.2-1                               arm64        ALSA library additional plugins
@@ -278,7 +278,7 @@ ii  libde265-0:arm64                              1.0.4-1                       
 ii  libdebconfclient0:arm64                       0.252                                 arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64                      2:1.02.167-1+b1                       arm64        Linux Kernel Device Mapper userspace library
 ii  libdmtx0b:arm64                               0.7.5-3+b1                            arm64        Data Matrix barcodes (runtime library)
-ii  libdns-export1110                             1:9.11.18+dfsg-1                      arm64        Exported DNS Shared Library
+ii  libdns-export1110                             1:9.11.19+dfsg-1                      arm64        Exported DNS Shared Library
 ii  libdouble-conversion3:arm64                   3.1.5-5                               arm64        routines to convert IEEE floats to and from strings
 ii  libdpkg-perl                                  1.19.7                                all          Dpkg perl modules
 ii  libdrm-amdgpu1:arm64                          2.4.101-2                             arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
@@ -324,7 +324,7 @@ ii  libfontenc1:arm64                             1:1.1.3-1+b2                  
 ii  libfreetype6:arm64                            2.10.1-2                              arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                             1.0.8-2                               arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libgbm1:arm64                                 20.0.6-3                              arm64        generic buffer management API -- runtime
-ii  libgcc-9-dev:arm64                            9.3.0-12                              arm64        GCC support library (development files)
+ii  libgcc-9-dev:arm64                            9.3.0-13                              arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                               10.1.0-1                              arm64        GCC support library
 ii  libgck-1-0:arm64                              3.36.0-2                              arm64        Glib wrapper library for PKCS#11 - runtime
 ii  libgcr-base-3-1:arm64                         3.36.0-2                              arm64        Library for Crypto related tasks
@@ -357,7 +357,7 @@ ii  libgpg-error0:arm64                           1.37-1                        
 ii  libgpgme11:arm64                              1.13.1-7+b1                           arm64        GPGME - GnuPG Made Easy (library)
 ii  libgpgmepp6:arm64                             1.13.1-7+b1                           arm64        C++ wrapper library for GPGME
 ii  libgpm2:arm64                                 1.20.7-6                              arm64        General Purpose Mouse - shared library
-ii  libgps26:arm64                                3.20-11+linaro1                       arm64        Global Positioning System - library
+ii  libgps26:arm64                                3.20-12                               arm64        Global Positioning System - library
 ii  libgraphene-1.0-0:arm64                       1.10.0-1                              arm64        library of graphic data types
 ii  libgraphite2-3:arm64                          1.3.14-1                              arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                                 1.0.18-2                              arm64        Shared libraries for GSM speech compressor
@@ -389,7 +389,7 @@ ii  libinstpatch-1.0-2:arm64                      1.1.4-1                       
 ii  libip4tc2:arm64                               1.8.4-3                               arm64        netfilter libip4tc library
 ii  libip6tc2:arm64                               1.8.4-3                               arm64        netfilter libip6tc library
 ii  libipc-system-simple-perl                     1.30-1                                all          Perl module to run commands simply, with detailed diagnostics
-ii  libisc-export1105:arm64                       1:9.11.18+dfsg-1                      arm64        Exported ISC Shared Library
+ii  libisc-export1105:arm64                       1:9.11.19+dfsg-1                      arm64        Exported ISC Shared Library
 ii  libisl22:arm64                                0.22.1-1                              arm64        manipulating sets and relations of integer points bounded by linear constraints
 ii  libitm1:arm64                                 10.1.0-1                              arm64        GNU Transactional Memory Library
 ii  libiw30:arm64                                 30~pre9-13.1                          arm64        Wireless tools - library
@@ -749,7 +749,7 @@ ii  libssh-gcrypt-4:arm64                         0.9.4-1                       
 ii  libssh2-1:arm64                               1.8.0-2.1                             arm64        SSH2 client-side library
 ii  libssl1.1:arm64                               1.1.1g-1                              arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstatgrab10                                 0.92-2                                arm64        library being useful interface to system statistics
-ii  libstdc++-9-dev:arm64                         9.3.0-12                              arm64        GNU Standard C++ Library v3 (development files)
+ii  libstdc++-9-dev:arm64                         9.3.0-13                              arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                              10.1.0-1                              arm64        GNU Standard C++ Library v3
 ii  libstemmer0d:arm64                            0+svn585-2                            arm64        Snowball stemming algorithms for use in Information Retrieval
 ii  libstoken1:arm64                              0.92-1                                arm64        Software Token for cryptographic authentication - shared library
@@ -774,7 +774,7 @@ ii  libtinfo6:arm64                               6.2-1                         
 ii  libtomcrypt1:arm64                            1.18.2-3                              arm64        public domain open source cryptographic toolkit
 ii  libtommath1:arm64                             1.2.0-3                               arm64        multiple-precision integer library [runtime]
 ii  libtsan0:arm64                                10.1.0-1                              arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
-ii  libtss2-esys0                                 2.4.0-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-esys0                                 2.4.1-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
 ii  libtwolame0:arm64                             0.4.0-2                               arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                               10.1.0-1                              arm64        UBSan -- undefined behaviour sanitizer (runtime)
 ii  libudev1:arm64                                245.5-3                               arm64        libudev shared library
@@ -893,8 +893,8 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.7.0-qcomlt-arm64                5.7.0~rc6-00083-g0ce8e10a7879-99      arm64        Linux kernel, version 5.7.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                          5.7.0~rc6-00083-g0ce8e10a7879-99      arm64        Linux support headers for userspace development
+ii  linux-image-5.7.0-qcomlt-arm64                5.7.0~rc6-00117-ga3de32693e22-100     arm64        Linux kernel, version 5.7.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                          5.7.0~rc6-00117-ga3de32693e22-100     arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.30-8                                all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
@@ -996,7 +996,7 @@ ii  python3-chardet                               3.0.4-7                       
 ii  python3-distro                                1.5.0-1                               all          Linux OS platform information API
 ii  python3-gi                                    3.36.0-3                              arm64        Python 3 bindings for gobject-introspection libraries
 ii  python3-gi-cairo                              3.36.0-3                              arm64        Python 3 Cairo bindings for the GObject library
-ii  python3-gps                                   3.20-11+linaro1                       arm64        Global Positioning System - Python 3 libraries
+ii  python3-gps                                   3.20-12                               arm64        Global Positioning System - Python 3 libraries
 ii  python3-idna                                  2.9-1                                 all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                               3.8.2-3                               arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources                         46.1.3-1                              all          Package Discovery and Resource Access using pkg_resources
@@ -1066,7 +1066,7 @@ ii  tasksel-data                                  3.59                          
 ii  timgm6mb-soundfont                            1.3-3                                 all          TimGM6mb SoundFont from MuseScore 1.3
 ii  tpm-udev                                      0.4                                   all          udev rules for TPM modules
 ii  tzdata                                        2020a-1                               all          time zone and daylight-saving time data
-ii  ucf                                           3.0039                                all          Update Configuration File(s): preserve user changes to config files
+ii  ucf                                           3.0040                                all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                          245.5-3                               arm64        /dev/ and hotplug management daemon
 ii  udisks2                                       2.8.4-2                               arm64        D-Bus service to access and manipulate storage devices
 ii  unzip                                         6.0-25                                arm64        De-archiver for .zip files
