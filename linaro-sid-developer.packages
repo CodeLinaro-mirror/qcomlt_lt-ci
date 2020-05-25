@@ -39,7 +39,7 @@ ii  debconf                                1.5.74                            all
 ii  debconf-i18n                           1.5.74                            all          full internationalization support for debconf
 ii  debian-archive-keyring                 2019.1                            all          GnuPG archive keys of the Debian archive
 ii  debian-keyring                         2020.03.24                        all          GnuPG keys of Debian Developers and Maintainers
-ii  debianutils                            4.9.3                             arm64        Miscellaneous utilities specific to Debian
+ii  debianutils                            4.10                              arm64        Miscellaneous utilities specific to Debian
 ii  default-jre-headless                   2:1.11-72                         arm64        Standard Java or Java compatible Runtime (headless)
 ii  diffutils                              1:3.7-3                           arm64        File comparison utilities
 ii  dirmngr                                2.2.20-1                          arm64        GNU privacy guard - network certificate management service
@@ -328,7 +328,7 @@ ii  libsource-highlight4v5                 3.1.9-1.2                         arm
 ii  libsoxr0:arm64                         0.1.3-4                           arm64        High quality 1D sample-rate conversion library
 ii  libspeex1:arm64                        1.2~rc1.2-1.1                     arm64        The Speex codec runtime library
 ii  libspeexdsp1:arm64                     1.2~rc1.2-1.1                     arm64        The Speex extended runtime library
-ii  libsqlite3-0:arm64                     3.32.0-1                          arm64        SQLite 3 shared library
+ii  libsqlite3-0:arm64                     3.32.0-2                          arm64        SQLite 3 shared library
 ii  libss2:arm64                           1.45.6-1                          arm64        command-line interface parsing library
 ii  libssh2-1:arm64                        1.8.0-2.1                         arm64        SSH2 client-side library
 ii  libssl1.1:arm64                        1.1.1g-1                          arm64        Secure Sockets Layer toolkit - shared libraries
