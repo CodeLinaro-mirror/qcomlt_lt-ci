@@ -130,7 +130,7 @@ ii  libbluetooth3:arm64               5.50-1.2                       arm64      
 ii  libboost-regex1.67.0:arm64        1.67.0-18                      arm64        regular expression library for C++
 ii  libbrotli1:arm64                  1.0.7-6.1                      arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                     0.10.0-1                       arm64        utility functions from BSD systems - shared library
-ii  libbz2-1.0:arm64                  1.0.8-2                        arm64        high-quality block-sorting file compressor library - runtime
+ii  libbz2-1.0:arm64                  1.0.8-3                        arm64        high-quality block-sorting file compressor library - runtime
 ii  libc-bin                          2.30-8                         arm64        GNU C Library: Binaries
 ii  libc6:arm64                       2.30-8                         arm64        GNU C Library: Shared libraries
 ii  libcairo-gobject2:arm64           1.16.0-4                       arm64        Cairo 2D vector graphics library (GObject library)
@@ -165,7 +165,7 @@ ii  libdw1:arm64                      0.176-1.1                      arm64      
 ii  libedit2:arm64                    3.1-20191231-1                 arm64        BSD editline and history libraries
 ii  libefiboot1:arm64                 37-2                           arm64        Library to manage UEFI variables
 ii  libefivar1:arm64                  37-2                           arm64        Library to manage UEFI variables
-ii  libegl-mesa0:arm64                20.0.7-1                       arm64        free implementation of the EGL API -- Mesa vendor library
+ii  libegl-mesa0:arm64                20.0.7-1+linaro1               arm64        free implementation of the EGL API -- Mesa vendor library
 ii  libegl1:arm64                     1.3.1-1                        arm64        Vendor neutral GL dispatch library -- EGL support
 ii  libelf1:arm64                     0.176-1.1                      arm64        library to read and write ELF files
 ii  libepoxy0:arm64                   1.5.4-1                        arm64        OpenGL function pointer management library
@@ -183,20 +183,20 @@ ii  libfontenc1:arm64                 1:1.1.3-1+b2                   arm64      
 ii  libfreetype6:arm64                2.10.1-2                       arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                 1.0.8-2                        arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libfuse2:arm64                    2.9.9-3                        arm64        Filesystem in Userspace (library)
-ii  libgbm1:arm64                     20.0.7-1                       arm64        generic buffer management API -- runtime
+ii  libgbm1:arm64                     20.0.7-1+linaro1               arm64        generic buffer management API -- runtime
 ii  libgcc-s1:arm64                   10.1.0-3                       arm64        GCC support library
 ii  libgcrypt20:arm64                 1.8.5-5                        arm64        LGPL Crypto library - runtime library
 ii  libgdk-pixbuf2.0-0:arm64          2.40.0+dfsg-4                  arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-4                  all          GDK Pixbuf library - data files
 ii  libgl1:arm64                      1.3.1-1                        arm64        Vendor neutral GL dispatch library -- legacy GL support
-ii  libgl1-mesa-dri:arm64             20.0.7-1                       arm64        free implementation of the OpenGL API -- DRI modules
-ii  libgl1-mesa-glx:arm64             20.0.7-1                       arm64        transitional dummy package
-ii  libglapi-mesa:arm64               20.0.7-1                       arm64        free implementation of the GL API -- shared library
+ii  libgl1-mesa-dri:arm64             20.0.7-1+linaro1               arm64        free implementation of the OpenGL API -- DRI modules
+ii  libgl1-mesa-glx:arm64             20.0.7-1+linaro1               arm64        transitional dummy package
+ii  libglapi-mesa:arm64               20.0.7-1+linaro1               arm64        free implementation of the GL API -- shared library
 ii  libglew2.1:arm64                  2.1.0-4+b1                     arm64        OpenGL Extension Wrangler - runtime environment
 ii  libglib2.0-0:arm64                2.64.2-1                       arm64        GLib library of C routines
 ii  libglu1-mesa:arm64                9.0.1-1                        arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                   1.3.1-1                        arm64        Vendor neutral GL dispatch library
-ii  libglx-mesa0:arm64                20.0.7-1                       arm64        free implementation of the OpenGL API -- GLX vendor library
+ii  libglx-mesa0:arm64                20.0.7-1+linaro1               arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                     1.3.1-1                        arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgmp10:arm64                    2:6.2.0+dfsg-4                 arm64        Multiprecision arithmetic library
 ii  libgnutls30:arm64                 3.6.13-2                       arm64        GNU TLS library - main runtime library
