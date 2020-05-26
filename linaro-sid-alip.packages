@@ -28,7 +28,7 @@ ii  breeze-icon-theme                             4:5.62.0-1                    
 ii  bsdmainutils                                  11.1.2+b1                             arm64        collection of more utilities from FreeBSD
 ii  bsdutils                                      1:2.35.2-2                            arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                               12.8                                  arm64        Informational list of build-essential packages
-ii  bzip2                                         1.0.8-2                               arm64        high-quality block-sorting file compressor - utilities
+ii  bzip2                                         1.0.8-3                               arm64        high-quality block-sorting file compressor - utilities
 ii  ca-certificates                               20190110                              all          Common CA certificates
 ii  ca-certificates-java                          20190909                              all          Common CA certificates (JKS keystore)
 ii  chromium                                      81.0.4044.92-1                        arm64        web browser
@@ -236,7 +236,7 @@ ii  libboost-regex1.67.0:arm64                    1.67.0-18                     
 ii  libbrotli1:arm64                              1.0.7-6.1                             arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbs2b0:arm64                                3.1.0+dfsg-2.2+b1                     arm64        Bauer stereophonic-to-binaural DSP library
 ii  libbsd0:arm64                                 0.10.0-1                              arm64        utility functions from BSD systems - shared library
-ii  libbz2-1.0:arm64                              1.0.8-2                               arm64        high-quality block-sorting file compressor library - runtime
+ii  libbz2-1.0:arm64                              1.0.8-3                               arm64        high-quality block-sorting file compressor library - runtime
 ii  libc-bin                                      2.30-8                                arm64        GNU C Library: Binaries
 ii  libc-dev-bin                                  2.30-8                                arm64        GNU C Library: Development binaries
 ii  libc-l10n                                     2.30-8                                all          GNU C Library: localization files
@@ -293,7 +293,7 @@ ii  libdvdread8:arm64                             6.1.1-2                       
 ii  libdw1:arm64                                  0.176-1.1                             arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                                3.1-20191231-1                        arm64        BSD editline and history libraries
 ii  libeditorconfig0:arm64                        0.12.1-1.1                            arm64        coding style indenter across editors - library
-ii  libegl-mesa0:arm64                            20.0.7-1                              arm64        free implementation of the EGL API -- Mesa vendor library
+ii  libegl-mesa0:arm64                            20.0.7-1+linaro1                      arm64        free implementation of the EGL API -- Mesa vendor library
 ii  libegl1:arm64                                 1.3.1-1                               arm64        Vendor neutral GL dispatch library -- EGL support
 ii  libelf1:arm64                                 0.176-1.1                             arm64        library to read and write ELF files
 ii  libepoxy0:arm64                               1.5.4-1                               arm64        OpenGL function pointer management library
@@ -324,7 +324,7 @@ ii  libfontconfig1:arm64                          2.13.1-4.2                    
 ii  libfontenc1:arm64                             1:1.1.3-1+b2                          arm64        X11 font encoding library
 ii  libfreetype6:arm64                            2.10.1-2                              arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                             1.0.8-2                               arm64        Free Implementation of the Unicode BiDi algorithm
-ii  libgbm1:arm64                                 20.0.7-1                              arm64        generic buffer management API -- runtime
+ii  libgbm1:arm64                                 20.0.7-1+linaro1                      arm64        generic buffer management API -- runtime
 ii  libgcc-9-dev:arm64                            9.3.0-13                              arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                               10.1.0-3                              arm64        GCC support library
 ii  libgck-1-0:arm64                              3.36.0-2                              arm64        Glib wrapper library for PKCS#11 - runtime
@@ -339,8 +339,8 @@ ii  libgif7:arm64                                 5.1.9-1                       
 ii  libgirepository-1.0-1:arm64                   1.64.1-1                              arm64        Library for handling GObject introspection data (runtime library)
 ii  libgit2-28:arm64                              0.28.5+dfsg.1-1                       arm64        low-level Git library
 ii  libgl1:arm64                                  1.3.1-1                               arm64        Vendor neutral GL dispatch library -- legacy GL support
-ii  libgl1-mesa-dri:arm64                         20.0.7-1                              arm64        free implementation of the OpenGL API -- DRI modules
-ii  libglapi-mesa:arm64                           20.0.7-1                              arm64        free implementation of the GL API -- shared library
+ii  libgl1-mesa-dri:arm64                         20.0.7-1+linaro1                      arm64        free implementation of the OpenGL API -- DRI modules
+ii  libglapi-mesa:arm64                           20.0.7-1+linaro1                      arm64        free implementation of the GL API -- shared library
 ii  libgles2:arm64                                1.3.1-1                               arm64        Vendor neutral GL dispatch library -- GLESv2 support
 ii  libglew2.1:arm64                              2.1.0-4+b1                            arm64        OpenGL Extension Wrangler - runtime environment
 ii  libglib2.0-0:arm64                            2.64.2-1                              arm64        GLib library of C routines
@@ -348,7 +348,7 @@ ii  libglib2.0-bin                                2.64.2-1                      
 ii  libglib2.0-data                               2.64.2-1                              all          Common files for GLib library
 ii  libglu1-mesa:arm64                            9.0.1-1                               arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                               1.3.1-1                               arm64        Vendor neutral GL dispatch library
-ii  libglx-mesa0:arm64                            20.0.7-1                              arm64        free implementation of the OpenGL API -- GLX vendor library
+ii  libglx-mesa0:arm64                            20.0.7-1+linaro1                      arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                                 1.3.1-1                               arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgme0:arm64                                 0.6.3-2                               arm64        Playback library for video game music files - shared library
 ii  libgmp10:arm64                                2:6.2.0+dfsg-4                        arm64        Multiprecision arithmetic library
@@ -711,7 +711,7 @@ ii  libsamplerate0:arm64                          0.1.9-2                       
 ii  libsasl2-2:arm64                              2.1.27+dfsg-2                         arm64        Cyrus SASL - authentication abstraction library
 ii  libsasl2-modules-db:arm64                     2.1.27+dfsg-2                         arm64        Cyrus SASL - pluggable authentication modules (DB)
 ii  libsbc1:arm64                                 1.4-1+b1                              arm64        Sub Band CODEC library - runtime
-ii  libsdl2-2.0-0:arm64                           2.0.10+dfsg1-3                        arm64        Simple DirectMedia Layer
+ii  libsdl2-2.0-0:arm64                           2.0.12+dfsg1-1                        arm64        Simple DirectMedia Layer
 ii  libseccomp2:arm64                             2.4.3-1+b1                            arm64        high level interface to Linux seccomp filter
 ii  libsecret-1-0:arm64                           0.20.3-1                              arm64        Secret store
 ii  libsecret-common                              0.20.3-1                              all          Secret store (common files)
