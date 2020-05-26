@@ -20,7 +20,7 @@ ii  bluez                                  5.50-1.2                          arm
 ii  bsdmainutils                           11.1.2+b1                         arm64        collection of more utilities from FreeBSD
 ii  bsdutils                               1:2.35.2-2                        arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                        12.8                              arm64        Informational list of build-essential packages
-ii  bzip2                                  1.0.8-2                           arm64        high-quality block-sorting file compressor - utilities
+ii  bzip2                                  1.0.8-3                           arm64        high-quality block-sorting file compressor - utilities
 ii  ca-certificates                        20190110                          all          Common CA certificates
 ii  ca-certificates-java                   20190909                          all          Common CA certificates (JKS keystore)
 ii  console-setup                          1.195                             all          console font and keymap setup program
@@ -141,7 +141,7 @@ ii  libbluetooth3:arm64                    5.50-1.2                          arm
 ii  libboost-regex1.67.0:arm64             1.67.0-18                         arm64        regular expression library for C++
 ii  libbrotli1:arm64                       1.0.7-6.1                         arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                          0.10.0-1                          arm64        utility functions from BSD systems - shared library
-ii  libbz2-1.0:arm64                       1.0.8-2                           arm64        high-quality block-sorting file compressor library - runtime
+ii  libbz2-1.0:arm64                       1.0.8-3                           arm64        high-quality block-sorting file compressor library - runtime
 ii  libc-bin                               2.30-8                            arm64        GNU C Library: Binaries
 ii  libc-dev-bin                           2.30-8                            arm64        GNU C Library: Development binaries
 ii  libc6:arm64                            2.30-8                            arm64        GNU C Library: Shared libraries
@@ -393,7 +393,7 @@ ii  libzvbi-common                         0.2.35-18                         all
 ii  libzvbi0:arm64                         0.2.35-18                         arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal                 1112.14                           all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                               all          Linux image base package
-ii  linux-image-5.7.0-qcomlt-arm64         5.7.0~rc7-00133-gc674fac09be6-105 arm64        Linux kernel, version 5.7.0-qcomlt-arm64
+ii  linux-image-5.4.0-qcomlt-arm64         5.4.41-00256-ge2db8e82634b-98     arm64        Linux kernel, version 5.4.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                   5.7.0~rc7-00133-gc674fac09be6-105 arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-2                         arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                         arm64        system login tools
