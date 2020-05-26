@@ -13,8 +13,8 @@ ii  android-libbase                   1:8.1.0+r23-7                  arm64      
 ii  android-liblog                    1:8.1.0+r23-7                  arm64        Android NDK logger interfaces
 ii  android-libsparse                 1:8.1.0+r23-7                  arm64        Library for sparse files
 ii  android-sdk-libsparse-utils       1:8.1.0+r23-7                  arm64        Android sparse image creation tool
-ii  apt                               2.1.4                          arm64        commandline package manager
-ii  apt-utils                         2.1.4                          arm64        package management related utility programs
+ii  apt                               2.1.5                          arm64        commandline package manager
+ii  apt-utils                         2.1.5                          arm64        package management related utility programs
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.47                         arm64        Debian base system master password and group files
 ii  bash                              5.0-6                          arm64        GNU Bourne Again SHell
@@ -56,7 +56,7 @@ ii  firmware-qcom-soc                 20200421-1+linaro1             all        
 ii  fontconfig                        2.13.1-4.2                     arm64        generic font configuration library - support binaries
 ii  fontconfig-config                 2.13.1-4.2                     all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-2                         all          Vera font family derivate with additional characters
-ii  gcc-10-base:arm64                 10.1.0-2                       arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-10-base:arm64                 10.1.0-3                       arm64        GCC, the GNU Compiler Collection (base package)
 ii  gcc-9-base:arm64                  9.3.0-13                       arm64        GCC, the GNU Compiler Collection (base package)
 ii  gdb                               9.1-3                          arm64        GNU Debugger
 ii  gdisk                             1.0.5-1                        arm64        GPT fdisk text-mode partitioning tool
@@ -105,7 +105,7 @@ ii  less                              551-1                          arm64      
 ii  libacl1:arm64                     2.2.53-8                       arm64        access control list - shared library
 ii  libaom0:arm64                     1.0.0.errata1-3                arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                2.13.4-2                       arm64        changehat AppArmor library
-ii  libapt-pkg6.0:arm64               2.1.4                          arm64        package management runtime library
+ii  libapt-pkg6.0:arm64               2.1.5                          arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.2                 arm64        memory-hard hashing function - runtime library
 ii  libasound2:arm64                  1.2.2-2.1                      arm64        shared library for ALSA applications
 ii  libasound2-data                   1.2.2-2.1                      all          Configuration files and profiles for ALSA drivers
@@ -119,9 +119,9 @@ ii  libatspi2.0-0:arm64               2.36.0-2                       arm64      
 ii  libattr1:arm64                    1:2.4.48-5                     arm64        extended attribute handling - shared library
 ii  libaudit-common                   1:2.8.5-3                      all          Dynamic library for security auditing - common files
 ii  libaudit1:arm64                   1:2.8.5-3+b1                   arm64        Dynamic library for security auditing
-ii  libavahi-client3:arm64            0.8-1                          arm64        Avahi client library
-ii  libavahi-common-data:arm64        0.8-1                          arm64        Avahi common data files
-ii  libavahi-common3:arm64            0.8-1                          arm64        Avahi common library
+ii  libavahi-client3:arm64            0.8-3                          arm64        Avahi client library
+ii  libavahi-common-data:arm64        0.8-3                          arm64        Avahi common data files
+ii  libavahi-common3:arm64            0.8-3                          arm64        Avahi common library
 ii  libavcodec58:arm64                7:4.2.2-1+b1                   arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
 ii  libavresample4:arm64              7:4.2.2-1+b1                   arm64        FFmpeg compatibility library for resampling - runtime files
 ii  libavutil56:arm64                 7:4.2.2-1+b1                   arm64        FFmpeg library with functions for simplifying programming - runtime files
@@ -184,7 +184,7 @@ ii  libfreetype6:arm64                2.10.1-2                       arm64      
 ii  libfribidi0:arm64                 1.0.8-2                        arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libfuse2:arm64                    2.9.9-3                        arm64        Filesystem in Userspace (library)
 ii  libgbm1:arm64                     20.0.7-1                       arm64        generic buffer management API -- runtime
-ii  libgcc-s1:arm64                   10.1.0-2                       arm64        GCC support library
+ii  libgcc-s1:arm64                   10.1.0-3                       arm64        GCC support library
 ii  libgcrypt20:arm64                 1.8.5-5                        arm64        LGPL Crypto library - runtime library
 ii  libgdk-pixbuf2.0-0:arm64          2.40.0+dfsg-4                  arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-4                  all          GDK Pixbuf library - data files
@@ -200,7 +200,7 @@ ii  libglx-mesa0:arm64                20.0.7-1                       arm64      
 ii  libglx0:arm64                     1.3.1-1                        arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgmp10:arm64                    2:6.2.0+dfsg-4                 arm64        Multiprecision arithmetic library
 ii  libgnutls30:arm64                 3.6.13-2                       arm64        GNU TLS library - main runtime library
-ii  libgomp1:arm64                    10.1.0-2                       arm64        GCC OpenMP (GOMP) support library
+ii  libgomp1:arm64                    10.1.0-3                       arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64               1.37-1                         arm64        GnuPG development runtime library
 ii  libgraphite2-3:arm64              1.3.14-1                       arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                     1.0.18-2                       arm64        Shared libraries for GSM speech compressor
@@ -327,11 +327,11 @@ ii  libsensors-config                 1:3.6.0-2                      all        
 ii  libsensors5:arm64                 1:3.6.0-2                      arm64        library to read temperature/voltage/fan sensors
 ii  libsepol1:arm64                   3.0-1                          arm64        SELinux library for manipulating binary security policies
 ii  libshine3:arm64                   3.1.1-2                        arm64        Fixed-point MP3 encoding library - runtime files
-ii  libslang2:arm64                   2.3.2-4                        arm64        S-Lang programming library - runtime version
+ii  libslang2:arm64                   2.3.2-5                        arm64        S-Lang programming library - runtime version
 ii  libsm6:arm64                      2:1.2.3-1                      arm64        X11 Session Management library
 ii  libsmartcols1:arm64               2.35.2-2                       arm64        smart column output alignment library
 ii  libsnappy1v5:arm64                1.1.8-1                        arm64        fast compression/decompression library
-ii  libsndfile1:arm64                 1.0.28-7                       arm64        Library for reading/writing audio files
+ii  libsndfile1:arm64                 1.0.28-8                       arm64        Library for reading/writing audio files
 ii  libsoup-gnome2.4-1:arm64          2.70.0-1                       arm64        HTTP library implementation in C -- GNOME support library
 ii  libsoup2.4-1:arm64                2.70.0-1                       arm64        HTTP library implementation in C -- Shared library
 ii  libsource-highlight-common        3.1.9-1.2                      all          architecture-independent files for source highlighting library
@@ -339,11 +339,11 @@ ii  libsource-highlight4v5            3.1.9-1.2                      arm64      
 ii  libsoxr0:arm64                    0.1.3-4                        arm64        High quality 1D sample-rate conversion library
 ii  libspeex1:arm64                   1.2~rc1.2-1.1                  arm64        The Speex codec runtime library
 ii  libspeexdsp1:arm64                1.2~rc1.2-1.1                  arm64        The Speex extended runtime library
-ii  libsqlite3-0:arm64                3.32.0-2                       arm64        SQLite 3 shared library
+ii  libsqlite3-0:arm64                3.32.1-1                       arm64        SQLite 3 shared library
 ii  libss2:arm64                      1.45.6-1                       arm64        command-line interface parsing library
 ii  libssh2-1:arm64                   1.8.0-2.1                      arm64        SSH2 client-side library
 ii  libssl1.1:arm64                   1.1.1g-1                       arm64        Secure Sockets Layer toolkit - shared libraries
-ii  libstdc++6:arm64                  10.1.0-2                       arm64        GNU Standard C++ Library v3
+ii  libstdc++6:arm64                  10.1.0-3                       arm64        GNU Standard C++ Library v3
 ii  libswresample3:arm64              7:4.2.2-1+b1                   arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd0:arm64                 245.5-3                        arm64        systemd utility library
 ii  libtasn1-6:arm64                  4.16.0-2                       arm64        Manage ASN.1 structures (runtime)
