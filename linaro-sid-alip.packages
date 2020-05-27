@@ -24,7 +24,7 @@ ii  bluez                                         5.50-1.2                      
 ii  bluez-obexd                                   5.50-1.2                              arm64        bluez obex daemon
 ii  breeze                                        4:5.17.5-2                            arm64        Default Plasma theme (meta-package).
 ii  breeze-cursor-theme                           4:5.17.5-2                            all          Default Plasma cursor theme.
-ii  breeze-icon-theme                             4:5.62.0-1                            all          Default Plasma icon theme
+ii  breeze-icon-theme                             4:5.70.0-1                            all          Default Plasma icon theme
 ii  bsdmainutils                                  11.1.2+b1                             arm64        collection of more utilities from FreeBSD
 ii  bsdutils                                      1:2.35.2-2                            arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                               12.8                                  arm64        Informational list of build-essential packages
@@ -84,7 +84,7 @@ ii  fonts-freefont-ttf                            20120503-10                   
 ii  fonts-ipafont-gothic                          00303-20                              all          Japanese OpenType font set, IPA Gothic and IPA P Gothic Fonts
 ii  fonts-ipafont-mincho                          00303-20                              all          Japanese OpenType font set, IPA Mincho and IPA P Mincho Fonts
 ii  fonts-unfonts-core                            1:1.0.2-080608-16                     all          Un series Korean TrueType fonts
-ii  frameworkintegration                          5.62.0-1+b1                           arm64        KF5 cross-framework integration plugins
+ii  frameworkintegration                          5.70.0-1                              arm64        KF5 cross-framework integration plugins
 ii  g++                                           4:9.2.1-3.1                           arm64        GNU C++ compiler
 ii  g++-9                                         9.3.0-13                              arm64        GNU C++ compiler
 ii  gcc                                           4:9.2.1-3.1                           arm64        GNU C compiler
@@ -101,8 +101,8 @@ ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-4                 
 ii  gir1.2-glib-2.0:arm64                         1.64.1-1                              arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gtk-3.0:arm64                          3.24.20-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-4                              arm64        Layout and rendering of internationalized text - gir bindings
-ii  git                                           1:2.27.0~rc0-1                        arm64        fast, scalable, distributed revision control system
-ii  git-man                                       1:2.27.0~rc0-1                        all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                           1:2.27.0~rc2-1                        arm64        fast, scalable, distributed revision control system
+ii  git-man                                       1:2.27.0~rc2-1                        all          fast, scalable, distributed revision control system (manual pages)
 ii  glib-networking:arm64                         2.64.2-1                              arm64        network-related giomodules for GLib
 ii  glib-networking-common                        2.64.2-1                              all          network-related giomodules for GLib - data files
 ii  glib-networking-services                      2.64.2-1                              arm64        network-related giomodules for GLib - D-Bus services
@@ -170,16 +170,16 @@ ii  kactivitymanagerd                             5.17.5-2                      
 ii  kbd                                           2.0.4-4                               arm64        Linux console font and keytable utilities
 ii  kde-config-sddm                               4:5.17.5-2                            arm64        KCM module for SDDM
 ii  kde-style-breeze                              4:5.17.5-2                            arm64        Widget style for Qt and KDE Software
-ii  kded5                                         5.62.0-1+b1                           arm64        Extensible daemon for providing session services
+ii  kded5                                         5.70.0-1                              arm64        Extensible daemon for providing session services
 ii  keyboard-configuration                        1.195                                 all          system-wide keyboard preferences
-ii  kinit                                         5.62.0-1+b1                           arm64        process launcher to speed up launching KDE applications
-ii  kio                                           5.62.1-2+b1                           arm64        resource and network access abstraction
+ii  kinit                                         5.70.0-1                              arm64        process launcher to speed up launching KDE applications
+ii  kio                                           5.70.1-1                              arm64        resource and network access abstraction
 ii  klibc-utils                                   2.0.7-1                               arm64        small utilities built with klibc for early boot
 ii  kmod                                          27+20200310-2                         arm64        tools for managing Linux kernel modules
 ii  kmscube                                       0.0.0~git20180627-1~linaro1           arm64        Example KMS/GBM/EGL application
-ii  kpackagetool5                                 5.62.0-1                              arm64        command line kpackage tool
-ii  ktexteditor-data                              5.62.0-1                              all          provide advanced plain text editing services
-ii  kwayland-data                                 4:5.62.0-2                            all          Qt library wrapper for Wayland libraries - data files
+ii  kpackagetool5                                 5.70.0-1                              arm64        command line kpackage tool
+ii  ktexteditor-data                              5.70.1-1                              all          provide advanced plain text editing services
+ii  kwayland-data                                 4:5.70.0-1                            all          Qt library wrapper for Wayland libraries - data files
 ii  kwin-common                                   4:5.17.5-2                            arm64        KDE window manager, common files
 ii  kwin-data                                     4:5.17.5-2                            all          KDE window manager data files
 ii  kwin-style-breeze                             4:5.17.5-2                            arm64        KWin Breeze Style
@@ -311,7 +311,7 @@ ii  libfdisk1:arm64                               2.35.2-2                      
 ii  libffi7:arm64                                 3.3-4                                 arm64        Foreign Function Interface library runtime
 ii  libfftw3-double3:arm64                        3.3.8-2                               arm64        Library for computing Fast Fourier Transforms - Double precision
 ii  libfftw3-single3:arm64                        3.3.8-2                               arm64        Library for computing Fast Fourier Transforms - Single precision
-ii  libfido2-1:arm64                              1.4.0-1                               arm64        library for generating and verifying FIDO 2.0 objects
+ii  libfido2-1:arm64                              1.4.0-2                               arm64        library for generating and verifying FIDO 2.0 objects
 ii  libfile-basedir-perl                          0.08-1                                all          Perl module to use the freedesktop basedir specification
 ii  libfile-desktopentry-perl                     0.22-2                                all          Perl module to handle freedesktop .desktop files
 ii  libfile-mimeinfo-perl                         0.29-1                                all          Perl module to determine file types
@@ -409,119 +409,119 @@ ii  libkate1:arm64                                0.4.1-11                      
 ii  libkdecorations2-5v5                          4:5.17.5-2                            arm64        library to create window decorations
 ii  libkdecorations2private6                      4:5.17.5-2                            arm64        library to create window decorations - private library
 ii  libkeyutils1:arm64                            1.6.1-2                               arm64        Linux Key Management Utilities (library)
-ii  libkf5activities5:arm64                       5.62.0-1+b2                           arm64        Library to organize the user work in separate activities.
-ii  libkf5activitiesstats1:arm64                  5.62.0-1                              arm64        usage data collected by the activities system
-ii  libkf5archive5:arm64                          5.62.0-1                              arm64        Qt 5 addon providing access to numerous types of archives
-ii  libkf5attica5:arm64                           5.62.0-1                              arm64        Qt library that implements the Open Collaboration Services API
-ii  libkf5auth-data                               5.62.0-1                              all          Abstraction to system policy and authentication features
-ii  libkf5auth5:arm64                             5.62.0-1+b1                           arm64        Abstraction to system policy and authentication features
-ii  libkf5authcore5:arm64                         5.62.0-1+b1                           arm64        Abstraction to system policy and authentication features
-ii  libkf5baloo5                                  5.62.0-2+b1                           arm64        framework for searching and managing metadata core lib.
-ii  libkf5balooengine5                            5.62.0-2+b1                           arm64        framework for searching and managing metadata plugins
-ii  libkf5bluezqt-data                            5.62.0-1                              all          data files for bluez-qt
-ii  libkf5bluezqt6:arm64                          5.62.0-1                              arm64        Qt wrapper for bluez
-ii  libkf5bookmarks-data                          5.62.0-1                              all          Qt library with support for bookmarks and the XBEL format.
-ii  libkf5bookmarks5:arm64                        5.62.0-1+b1                           arm64        Qt library with support for bookmarks and the XBEL format.
-ii  libkf5calendarevents5:arm64                   5.62.0-1+b2                           arm64        provides integration of QML and KDE frameworks -- calendarevents
-ii  libkf5codecs-data                             5.62.0-1                              all          collection of methods to manipulate strings
-ii  libkf5codecs5:arm64                           5.62.0-1                              arm64        collection of methods to manipulate strings
-ii  libkf5completion-data                         5.62.0-1                              all          Widgets with advanced auto-completion features.
-ii  libkf5completion5:arm64                       5.62.0-1+b1                           arm64        Widgets with advanced auto-completion features.
-ii  libkf5config-bin                              5.62.0-1+b1                           arm64        configuration settings framework for Qt
-ii  libkf5config-data                             5.62.0-1                              all          configuration settings framework for Qt
-ii  libkf5configcore5:arm64                       5.62.0-1+b1                           arm64        configuration settings framework for Qt
-ii  libkf5configgui5:arm64                        5.62.0-1+b1                           arm64        configuration settings framework for Qt
-ii  libkf5configwidgets-data                      5.62.0-1                              all          Extra widgets for easier configuration support.
-ii  libkf5configwidgets5:arm64                    5.62.0-1+b1                           arm64        Extra widgets for easier configuration support.
-ii  libkf5coreaddons-data                         5.62.0-1                              all          KDE Frameworks 5 addons to QtCore - data files
-ii  libkf5coreaddons5:arm64                       5.62.0-1                              arm64        KDE Frameworks 5 addons to QtCore
-ii  libkf5crash5:arm64                            5.62.0-1+b1                           arm64        Support for application crash analysis and bug report from apps
-ii  libkf5dbusaddons-data                         5.62.0-1                              all          class library for qtdbus
-ii  libkf5dbusaddons5:arm64                       5.62.0-1                              arm64        class library for qtdbus
-ii  libkf5declarative-data                        5.62.0-1                              all          provides integration of QML and KDE frameworks
-ii  libkf5declarative5:arm64                      5.62.0-1+b2                           arm64        provides integration of QML and KDE frameworks
-ii  libkf5doctools5:arm64                         5.62.0-1                              arm64        Tools to generate documentation in various formats from DocBook
-ii  libkf5filemetadata-data                       5.62.0-1                              all          library for extracting file metadata
-ii  libkf5filemetadata3:arm64                     5.62.0-1+b1                           arm64        library for extracting file metadata
-ii  libkf5globalaccel-bin                         5.62.0-1+b1                           arm64        Configurable global shortcut support.
-ii  libkf5globalaccel-data                        5.62.0-1                              all          Configurable global shortcut support.
-ii  libkf5globalaccel5:arm64                      5.62.0-1+b1                           arm64        Configurable global shortcut support.
-ii  libkf5globalaccelprivate5:arm64               5.62.0-1+b1                           arm64        Configurable global shortcut support - private runtime library
-ii  libkf5guiaddons5:arm64                        5.62.0-2                              arm64        additional addons for QtGui
-ii  libkf5holidays-data                           1:5.62.0-1                            all          holidays calculation library
-ii  libkf5holidays5:arm64                         1:5.62.0-1                            arm64        holidays calculation library
-ii  libkf5i18n-data                               5.62.0-1                              all          Advanced internationalization framework.
-ii  libkf5i18n5:arm64                             5.62.0-1                              arm64        Advanced internationalization framework.
-ii  libkf5iconthemes-data                         5.62.0-1                              all          Support for icon themes.
-ii  libkf5iconthemes5:arm64                       5.62.0-1+b1                           arm64        Support for icon themes.
-ii  libkf5idletime5:arm64                         5.62.0-1+b1                           arm64        library to provide information about idle time
-ii  libkf5itemmodels5:arm64                       5.62.0-1                              arm64        additional item/view models for Qt Itemview
-ii  libkf5itemviews-data                          5.62.0-1                              all          Qt library with additional widgets for ItemModels
-ii  libkf5itemviews5:arm64                        5.62.0-1+b1                           arm64        Qt library with additional widgets for ItemModels
-ii  libkf5jobwidgets-data                         5.62.0-1                              all          Widgets for tracking KJob instances
-ii  libkf5jobwidgets5:arm64                       5.62.0-1+b1                           arm64        Widgets for tracking KJob instances
-ii  libkf5kcmutils-data                           5.62.0-1                              all          Extra APIs to write KConfig modules.
-ii  libkf5kcmutils5:arm64                         5.62.0-1+b2                           arm64        Extra APIs to write KConfig modules.
-ii  libkf5kdelibs4support-data                    5.62.0-2                              all          Porting aid from KDELibs4.
-ii  libkf5kdelibs4support5:arm64                  5.62.0-2                              arm64        Porting aid from KDELibs4.
-ii  libkf5kiocore5:arm64                          5.62.1-2+b1                           arm64        resource and network access abstraction (KIO core library)
-ii  libkf5kiofilewidgets5:arm64                   5.62.1-2+b1                           arm64        resource and network access abstraction (KIO file widgets library)
-ii  libkf5kiogui5:arm64                           5.62.1-2+b1                           arm64        resource and network access abstraction (KIO gui library)
-ii  libkf5kiontlm5:arm64                          5.62.1-2+b1                           arm64        resource and network access abstraction (KIO NTLM library)
-ii  libkf5kiowidgets5:arm64                       5.62.1-2+b1                           arm64        resource and network access abstraction (KIO widgets library)
-ii  libkf5kirigami2-5                             5.62.0-2+b2                           arm64        set of QtQuick components targeted for mobile use
-ii  libkf5modemmanagerqt6:arm64                   5.62.0-1                              arm64        Qt wrapper library for ModemManager
-ii  libkf5networkmanagerqt6                       5.62.0-1                              arm64        Qt wrapper for NetworkManager - library
-ii  libkf5newstuff-data                           5.62.0-1                              all          Support for downloading application assets from the network.
-ii  libkf5newstuff5:arm64                         5.62.0-1+b1                           arm64        Support for downloading application assets from the network.
-ii  libkf5newstuffcore5:arm64                     5.62.0-1+b1                           arm64        Support for downloading application assets from the network.
-ii  libkf5notifications-data                      5.62.0-1                              all          Framework for desktop notifications
-ii  libkf5notifications5:arm64                    5.62.0-1+b1                           arm64        Framework for desktop notifications
-ii  libkf5notifyconfig-data                       5.62.0-1                              all          Configuration system for KNotify.
-ii  libkf5notifyconfig5:arm64                     5.62.0-1+b1                           arm64        Configuration system for KNotify.
-ii  libkf5package-data                            5.62.0-1                              all          non-binary asset management framework
-ii  libkf5package5:arm64                          5.62.0-1                              arm64        non-binary asset management framework
-ii  libkf5parts-data                              5.62.0-1                              all          Document centric plugin system.
-ii  libkf5parts5:arm64                            5.62.0-1+b1                           arm64        Document centric plugin system.
-ii  libkf5people-data                             5.62.0-1                              all          data files for kpeople
-ii  libkf5people5:arm64                           5.62.0-1+b1                           arm64        framework providing unified access to contacts aggregated by person
-ii  libkf5peoplebackend5:arm64                    5.62.0-1+b1                           arm64        framework providing unified access to contacts aggregated by person
-ii  libkf5peoplewidgets5:arm64                    5.62.0-1+b1                           arm64        framework providing unified access to contacts aggregated by person
-ii  libkf5plasma5:arm64                           5.62.0-2                              arm64        Plasma Runtime components
-ii  libkf5plasmaquick5:arm64                      5.62.0-2                              arm64        Plasma Runtime components
-ii  libkf5prison5:arm64                           5.62.0-1+b1                           arm64        barcode API for Qt
-ii  libkf5quickaddons5:arm64                      5.62.0-1+b2                           arm64        provides integration of QML and KDE frameworks -- quickaddons
-ii  libkf5runner5:arm64                           5.62.0-1+b1                           arm64        Used to write plugins loaded at runtime called "Runners".
+ii  libkf5activities5:arm64                       5.70.0-1                              arm64        Library to organize the user work in separate activities.
+ii  libkf5activitiesstats1:arm64                  5.70.0-1                              arm64        usage data collected by the activities system
+ii  libkf5archive5:arm64                          5.70.0-1                              arm64        Qt 5 addon providing access to numerous types of archives
+ii  libkf5attica5:arm64                           5.70.0-1                              arm64        Qt library that implements the Open Collaboration Services API
+ii  libkf5auth-data                               5.70.0-1                              all          Abstraction to system policy and authentication features
+ii  libkf5auth5:arm64                             5.70.0-1                              arm64        Abstraction to system policy and authentication features
+ii  libkf5authcore5:arm64                         5.70.0-1                              arm64        Abstraction to system policy and authentication features
+ii  libkf5baloo5                                  5.70.0-1                              arm64        framework for searching and managing metadata core lib.
+ii  libkf5balooengine5                            5.70.0-1                              arm64        framework for searching and managing metadata plugins
+ii  libkf5bluezqt-data                            5.70.0-1                              all          data files for bluez-qt
+ii  libkf5bluezqt6:arm64                          5.70.0-1                              arm64        Qt wrapper for bluez
+ii  libkf5bookmarks-data                          5.70.0-1                              all          Qt library with support for bookmarks and the XBEL format.
+ii  libkf5bookmarks5:arm64                        5.70.0-1                              arm64        Qt library with support for bookmarks and the XBEL format.
+ii  libkf5calendarevents5:arm64                   5.70.0-1                              arm64        provides integration of QML and KDE frameworks -- calendarevents
+ii  libkf5codecs-data                             5.70.0-1                              all          collection of methods to manipulate strings
+ii  libkf5codecs5:arm64                           5.70.0-1                              arm64        collection of methods to manipulate strings
+ii  libkf5completion-data                         5.70.0-1                              all          Widgets with advanced auto-completion features.
+ii  libkf5completion5:arm64                       5.70.0-1                              arm64        Widgets with advanced auto-completion features.
+ii  libkf5config-bin                              5.70.0-1                              arm64        configuration settings framework for Qt
+ii  libkf5config-data                             5.70.0-1                              all          configuration settings framework for Qt
+ii  libkf5configcore5:arm64                       5.70.0-1                              arm64        configuration settings framework for Qt
+ii  libkf5configgui5:arm64                        5.70.0-1                              arm64        configuration settings framework for Qt
+ii  libkf5configwidgets-data                      5.70.0-1                              all          Extra widgets for easier configuration support.
+ii  libkf5configwidgets5:arm64                    5.70.0-1                              arm64        Extra widgets for easier configuration support.
+ii  libkf5coreaddons-data                         5.70.0-1                              all          KDE Frameworks 5 addons to QtCore - data files
+ii  libkf5coreaddons5:arm64                       5.70.0-1                              arm64        KDE Frameworks 5 addons to QtCore
+ii  libkf5crash5:arm64                            5.70.0-1                              arm64        Support for application crash analysis and bug report from apps
+ii  libkf5dbusaddons-data                         5.70.0-1                              all          class library for qtdbus
+ii  libkf5dbusaddons5:arm64                       5.70.0-1                              arm64        class library for qtdbus
+ii  libkf5declarative-data                        5.70.0-1                              all          provides integration of QML and KDE frameworks
+ii  libkf5declarative5:arm64                      5.70.0-1                              arm64        provides integration of QML and KDE frameworks
+ii  libkf5doctools5:arm64                         5.70.0-1                              arm64        Tools to generate documentation in various formats from DocBook
+ii  libkf5filemetadata-data                       5.70.0-1                              all          library for extracting file metadata
+ii  libkf5filemetadata3:arm64                     5.70.0-1                              arm64        library for extracting file metadata
+ii  libkf5globalaccel-bin                         5.70.0-1                              arm64        Configurable global shortcut support.
+ii  libkf5globalaccel-data                        5.70.0-1                              all          Configurable global shortcut support.
+ii  libkf5globalaccel5:arm64                      5.70.0-1                              arm64        Configurable global shortcut support.
+ii  libkf5globalaccelprivate5:arm64               5.70.0-1                              arm64        Configurable global shortcut support - private runtime library
+ii  libkf5guiaddons5:arm64                        5.70.0-1                              arm64        additional addons for QtGui
+ii  libkf5holidays-data                           1:5.70.0-1                            all          holidays calculation library
+ii  libkf5holidays5:arm64                         1:5.70.0-1                            arm64        holidays calculation library
+ii  libkf5i18n-data                               5.70.0-1                              all          Advanced internationalization framework.
+ii  libkf5i18n5:arm64                             5.70.0-1                              arm64        Advanced internationalization framework.
+ii  libkf5iconthemes-data                         5.70.0-1                              all          Support for icon themes.
+ii  libkf5iconthemes5:arm64                       5.70.0-1                              arm64        Support for icon themes.
+ii  libkf5idletime5:arm64                         5.70.0-1                              arm64        library to provide information about idle time
+ii  libkf5itemmodels5:arm64                       5.70.0-1                              arm64        additional item/view models for Qt Itemview
+ii  libkf5itemviews-data                          5.70.0-1                              all          Qt library with additional widgets for ItemModels
+ii  libkf5itemviews5:arm64                        5.70.0-1                              arm64        Qt library with additional widgets for ItemModels
+ii  libkf5jobwidgets-data                         5.70.0-1                              all          Widgets for tracking KJob instances
+ii  libkf5jobwidgets5:arm64                       5.70.0-1                              arm64        Widgets for tracking KJob instances
+ii  libkf5kcmutils-data                           5.70.0-1                              all          Extra APIs to write KConfig modules.
+ii  libkf5kcmutils5:arm64                         5.70.0-1                              arm64        Extra APIs to write KConfig modules.
+ii  libkf5kdelibs4support-data                    5.70.0-1                              all          Porting aid from KDELibs4.
+ii  libkf5kdelibs4support5:arm64                  5.70.0-1                              arm64        Porting aid from KDELibs4.
+ii  libkf5kiocore5:arm64                          5.70.1-1                              arm64        resource and network access abstraction (KIO core library)
+ii  libkf5kiofilewidgets5:arm64                   5.70.1-1                              arm64        resource and network access abstraction (KIO file widgets library)
+ii  libkf5kiogui5:arm64                           5.70.1-1                              arm64        resource and network access abstraction (KIO gui library)
+ii  libkf5kiontlm5:arm64                          5.70.1-1                              arm64        resource and network access abstraction (KIO NTLM library)
+ii  libkf5kiowidgets5:arm64                       5.70.1-1                              arm64        resource and network access abstraction (KIO widgets library)
+ii  libkf5kirigami2-5                             5.70.0-1                              arm64        set of QtQuick components targeted for mobile use
+ii  libkf5modemmanagerqt6:arm64                   5.70.0-1                              arm64        Qt wrapper library for ModemManager
+ii  libkf5networkmanagerqt6                       5.70.0-1                              arm64        Qt wrapper for NetworkManager - library
+ii  libkf5newstuff-data                           5.70.0-1                              all          Support for downloading application assets from the network.
+ii  libkf5newstuff5:arm64                         5.70.0-1                              arm64        Support for downloading application assets from the network.
+ii  libkf5newstuffcore5:arm64                     5.70.0-1                              arm64        Support for downloading application assets from the network.
+ii  libkf5notifications-data                      5.70.0-1                              all          Framework for desktop notifications
+ii  libkf5notifications5:arm64                    5.70.0-1                              arm64        Framework for desktop notifications
+ii  libkf5notifyconfig-data                       5.70.0-1                              all          Configuration system for KNotify.
+ii  libkf5notifyconfig5:arm64                     5.70.0-1                              arm64        Configuration system for KNotify.
+ii  libkf5package-data                            5.70.0-1                              all          non-binary asset management framework
+ii  libkf5package5:arm64                          5.70.0-1                              arm64        non-binary asset management framework
+ii  libkf5parts-data                              5.70.0-1                              all          Document centric plugin system.
+ii  libkf5parts5:arm64                            5.70.0-1                              arm64        Document centric plugin system.
+ii  libkf5people-data                             5.70.0-1                              all          data files for kpeople
+ii  libkf5people5:arm64                           5.70.0-1                              arm64        framework providing unified access to contacts aggregated by person
+ii  libkf5peoplebackend5:arm64                    5.70.0-1                              arm64        framework providing unified access to contacts aggregated by person
+ii  libkf5peoplewidgets5:arm64                    5.70.0-1                              arm64        framework providing unified access to contacts aggregated by person
+ii  libkf5plasma5:arm64                           5.70.1-1                              arm64        Plasma Runtime components
+ii  libkf5plasmaquick5:arm64                      5.70.1-1                              arm64        Plasma Runtime components
+ii  libkf5prison5:arm64                           5.70.0-1                              arm64        barcode API for Qt
+ii  libkf5quickaddons5:arm64                      5.70.0-1                              arm64        provides integration of QML and KDE frameworks -- quickaddons
+ii  libkf5runner5:arm64                           5.70.0-1                              arm64        Used to write plugins loaded at runtime called "Runners".
 ii  libkf5screen-bin                              4:5.17.5-3                            arm64        library for screen management - helpers
 ii  libkf5screen7:arm64                           4:5.17.5-3                            arm64        library for screen management - shared library
-ii  libkf5service-bin                             5.62.0-1                              arm64        Advanced plugin and service introspection
-ii  libkf5service-data                            5.62.0-1                              all          Advanced plugin and service introspection
-ii  libkf5service5:arm64                          5.62.0-1                              arm64        Advanced plugin and service introspection
-ii  libkf5solid5:arm64                            5.62.0-2                              arm64        Qt library to query and control hardware
-ii  libkf5solid5-data                             5.62.0-2                              all          Qt library to query and control hardware
-ii  libkf5sonnet5-data                            5.62.0-1                              all          spell checking library for Qt, data files
-ii  libkf5sonnetcore5:arm64                       5.62.0-1+b1                           arm64        spell checking library for Qt, core lib
-ii  libkf5sonnetui5:arm64                         5.62.0-1+b1                           arm64        spell checking library for Qt, ui lib
-ii  libkf5style5:arm64                            5.62.0-1+b1                           arm64        KF5 cross-framework integration plugins - KStyle
-ii  libkf5syntaxhighlighting-data                 5.62.0-3                              all          Syntax highlighting Engine - translations
-ii  libkf5syntaxhighlighting5:arm64               5.62.0-3                              arm64        Syntax highlighting Engine
+ii  libkf5service-bin                             5.70.0-1                              arm64        Advanced plugin and service introspection
+ii  libkf5service-data                            5.70.0-1                              all          Advanced plugin and service introspection
+ii  libkf5service5:arm64                          5.70.0-1                              arm64        Advanced plugin and service introspection
+ii  libkf5solid5:arm64                            5.70.0-1                              arm64        Qt library to query and control hardware
+ii  libkf5solid5-data                             5.70.0-1                              all          Qt library to query and control hardware
+ii  libkf5sonnet5-data                            5.70.0-1                              all          spell checking library for Qt, data files
+ii  libkf5sonnetcore5:arm64                       5.70.0-1                              arm64        spell checking library for Qt, core lib
+ii  libkf5sonnetui5:arm64                         5.70.0-1                              arm64        spell checking library for Qt, ui lib
+ii  libkf5style5:arm64                            5.70.0-1                              arm64        KF5 cross-framework integration plugins - KStyle
+ii  libkf5syntaxhighlighting-data                 5.70.0-1                              all          Syntax highlighting Engine - translations
+ii  libkf5syntaxhighlighting5:arm64               5.70.0-1                              arm64        Syntax highlighting Engine
 ii  libkf5sysguard-data                           4:5.17.5-2                            all          library for monitoring your system - shared library
-ii  libkf5texteditor-bin                          5.62.0-1+b1                           arm64        provide advanced plain text editing services (binaries)
-ii  libkf5texteditor5:arm64                       5.62.0-1+b1                           arm64        provide advanced plain text editing services
-ii  libkf5textwidgets-data                        5.62.0-1                              all          Advanced text editing widgets.
-ii  libkf5textwidgets5:arm64                      5.62.0-1+b1                           arm64        Advanced text editing widgets.
-ii  libkf5threadweaver5:arm64                     5.62.0-1                              arm64        ThreadWeaver library to help multithreaded programming in Qt
-ii  libkf5wallet-bin                              5.62.0-1+b1                           arm64        Secure and unified container for user passwords.
-ii  libkf5wallet-data                             5.62.0-1                              all          Secure and unified container for user passwords.
-ii  libkf5wallet5:arm64                           5.62.0-1+b1                           arm64        Secure and unified container for user passwords.
-ii  libkf5waylandclient5:arm64                    4:5.62.0-2+b1                         arm64        Qt library wrapper for Wayland libraries
-ii  libkf5waylandserver5:arm64                    4:5.62.0-2+b1                         arm64        Qt library wrapper for Wayland libraries
-ii  libkf5widgetsaddons-data                      5.62.0-1                              all          add-on widgets and classes for applications that use the Qt Widgets module
-ii  libkf5widgetsaddons5:arm64                    5.62.0-1+b1                           arm64        add-on widgets and classes for applications that use the Qt Widgets module
-ii  libkf5windowsystem-data                       5.62.0-3                              all          Convenience access to certain properties and features of the window manager
-ii  libkf5windowsystem5:arm64                     5.62.0-3                              arm64        Convenience access to certain properties and features of the window manager
-ii  libkf5xmlgui-data                             5.62.0-1                              all          User configurable main windows.
-ii  libkf5xmlgui5:arm64                           5.62.0-1+b1                           arm64        User configurable main windows.
+ii  libkf5texteditor-bin                          5.70.1-1                              arm64        provide advanced plain text editing services (binaries)
+ii  libkf5texteditor5:arm64                       5.70.1-1                              arm64        provide advanced plain text editing services
+ii  libkf5textwidgets-data                        5.70.0-1                              all          Advanced text editing widgets.
+ii  libkf5textwidgets5:arm64                      5.70.0-1                              arm64        Advanced text editing widgets.
+ii  libkf5threadweaver5:arm64                     5.70.0-1                              arm64        ThreadWeaver library to help multithreaded programming in Qt
+ii  libkf5wallet-bin                              5.70.0-1                              arm64        Secure and unified container for user passwords.
+ii  libkf5wallet-data                             5.70.0-1                              all          Secure and unified container for user passwords.
+ii  libkf5wallet5:arm64                           5.70.0-1                              arm64        Secure and unified container for user passwords.
+ii  libkf5waylandclient5:arm64                    4:5.70.0-1                            arm64        Qt library wrapper for Wayland libraries
+ii  libkf5waylandserver5:arm64                    4:5.70.0-1                            arm64        Qt library wrapper for Wayland libraries
+ii  libkf5widgetsaddons-data                      5.70.0-1                              all          add-on widgets and classes for applications that use the Qt Widgets module
+ii  libkf5widgetsaddons5:arm64                    5.70.0-1                              arm64        add-on widgets and classes for applications that use the Qt Widgets module
+ii  libkf5windowsystem-data                       5.70.0-1                              all          Convenience access to certain properties and features of the window manager
+ii  libkf5windowsystem5:arm64                     5.70.0-1                              arm64        Convenience access to certain properties and features of the window manager
+ii  libkf5xmlgui-data                             5.70.0-1                              all          User configurable main windows.
+ii  libkf5xmlgui5:arm64                           5.70.0-1                              arm64        User configurable main windows.
 ii  libklibc:arm64                                2.0.7-1                               arm64        minimal libc subset for use with initramfs
 ii  libkmod2:arm64                                27+20200310-2                         arm64        libkmod shared library
 ii  libkrb5-3:arm64                               1.17-7                                arm64        MIT Kerberos runtime libraries
@@ -529,7 +529,7 @@ ii  libkrb5support0:arm64                         1.17-7                        
 ii  libksba8:arm64                                1.4.0-2                               arm64        X.509 and CMS support library
 ii  libkscreenlocker5:arm64                       5.17.5-2                              arm64        Secure lock screen architecture
 ii  libksgrd7                                     4:5.17.5-2                            arm64        library for monitoring your system - shared library
-ii  libkwalletbackend5-5:arm64                    5.62.0-1+b1                           arm64        Secure and unified container for user passwords.
+ii  libkwalletbackend5-5:arm64                    5.70.0-1                              arm64        Secure and unified container for user passwords.
 ii  libkwin4-effect-builtins1                     4:5.17.5-2                            arm64        KDE window manager effect builtins library
 ii  libkwineffects12                              4:5.17.5-2                            arm64        KDE window manager effects library
 ii  libkwinglutils12                              4:5.17.5-2                            arm64        KDE window manager gl utils library
@@ -562,7 +562,7 @@ ii  libmenu-cache-bin                             1.1.0-1+b1                    
 ii  libmenu-cache3:arm64                          1.1.0-1+b1                            arm64        LXDE implementation of the freedesktop Menu's cache
 ii  libminizip1:arm64                             1.1-8+b1                              arm64        compression library - minizip library
 ii  libmjpegutils-2.1-0:arm64                     1:2.1.0+debian-6                      arm64        MJPEG capture/editing/replay and MPEG encoding toolset (library)
-ii  libmm-glib0:arm64                             1.12.8-1.1                            arm64        D-Bus service for managing modems - shared libraries
+ii  libmm-glib0:arm64                             1.12.10-0.1                           arm64        D-Bus service for managing modems - shared libraries
 ii  libmms0:arm64                                 0.6.4-3                               arm64        MMS stream protocol library - shared library
 ii  libmnl0:arm64                                 1.0.4-3                               arm64        minimalistic Netlink communication library
 ii  libmodplug1:arm64                             1:0.8.9.0-2                           arm64        shared libraries for mod music based on ModPlug
@@ -664,8 +664,8 @@ ii  libpython3.8-stdlib:arm64                     3.8.3-1                       
 ii  libqalculate20:arm64                          2.8.2-1+b1                            arm64        Powerful and easy to use desktop calculator - library
 ii  libqalculate20-data                           2.8.2-1                               all          Powerful and easy to use desktop calculator - data
 ii  libqca-qt5-2:arm64                            2.2.1-2                               arm64        libraries for the Qt Cryptographic Architecture
-ii  libqmi-glib5:arm64                            1.24.8-1.2                            arm64        Support library to use the Qualcomm MSM Interface (QMI) protocol
-ii  libqmi-proxy                                  1.24.8-1.2                            arm64        Proxy to communicate with QMI ports
+ii  libqmi-glib5:arm64                            1.24.12-0.1                           arm64        Support library to use the Qualcomm MSM Interface (QMI) protocol
+ii  libqmi-proxy                                  1.24.12-0.1                           arm64        Proxy to communicate with QMI ports
 ii  libqrencode4:arm64                            4.0.2-2                               arm64        QR Code encoding library
 ii  libqrtr1                                      0.5+7bd5cf30243775-1                  arm64        QRTR library
 ii  libqt5core5a:arm64                            5.12.5+dfsg-10                        arm64        Qt 5 core module
@@ -895,7 +895,7 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.4.0-qcomlt-arm64                5.4.41-00256-ge2db8e82634b-98         arm64        Linux kernel, version 5.4.0-qcomlt-arm64
+ii  linux-image-5.7.0-qcomlt-arm64                5.7.0~rc7-00133-gc674fac09be6-105     arm64        Linux kernel, version 5.7.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                          5.7.0~rc7-00133-gc674fac09be6-105     arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.30-8                                all          GNU C Library: National Language (locale) data [support]
@@ -931,7 +931,7 @@ ii  mesa-utils-extra                              8.4.0-1+b1                    
 ii  milou                                         4:5.17.5-2                            arm64        Dedicated search plasmoid.
 ii  mime-support                                  3.64                                  all          MIME files 'mime.types' & 'mailcap', and support programs
 ii  mobile-broadband-provider-info                20190618-3                            all          database of mobile broadband service providers
-ii  modemmanager                                  1.12.8-1.1                            arm64        D-Bus service for managing modems
+ii  modemmanager                                  1.12.10-0.1                           arm64        D-Bus service for managing modems
 ii  mount                                         2.35.2-2                              arm64        tools for mounting and manipulating filesystems
 ii  nano                                          4.9.2-1                               arm64        small, friendly text editor inspired by Pico
 ii  ncurses-base                                  6.2-1                                 all          basic terminal type definitions
@@ -965,7 +965,7 @@ ii  phonon4qt5-backend-gstreamer:arm64            4:4.10.0-1                    
 ii  pinentry-curses                               1.1.0-4                               arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  pinentry-gnome3                               1.1.0-4                               arm64        GNOME 3 PIN or pass-phrase entry dialog for GnuPG
 ii  pinentry-qt                                   1.1.0-4                               arm64        Qt-based PIN or pass-phrase entry dialog for GnuPG
-ii  plasma-framework                              5.62.0-2                              arm64        Plasma Runtime components
+ii  plasma-framework                              5.70.1-1                              arm64        Plasma Runtime components
 ii  plasma-integration                            5.17.5-2                              arm64        Qt Platform Theme integration plugins for KDE Plasma
 ii  plasma-nm                                     4:5.17.5-2                            arm64        Plasma5 networkmanager library.
 ii  plasma-workspace                              4:5.17.5-4                            arm64        Plasma Workspace for KF5
@@ -1009,19 +1009,19 @@ ii  python3-urllib3                               1.25.9-1                      
 ii  python3.8                                     3.8.3-1                               arm64        Interactive high-level object-oriented language (version 3.8)
 ii  python3.8-minimal                             3.8.3-1                               arm64        Minimal subset of the Python language (version 3.8)
 ii  qdbus-qt5                                     5.12.5-2+b2                           arm64        Qt 5 D-Bus tool
-ii  qml-module-org-kde-bluezqt:arm64              5.62.0-1                              arm64        QML wrapper for bluez
-ii  qml-module-org-kde-draganddrop:arm64          5.62.0-1+b2                           arm64        provides integration of QML and KDE frameworks - draganddrop
-ii  qml-module-org-kde-kcm:arm64                  5.62.0-1+b2                           arm64        provides integration of QML and KDE Frameworks - kcm
-ii  qml-module-org-kde-kconfig:arm64              5.62.0-1+b2                           arm64        provides integration of QML and KDE Frameworks - kconfig
-ii  qml-module-org-kde-kcoreaddons:arm64          5.62.0-1+b2                           arm64        provides integration of QML and KDE frameworks - kcoreaddons
-ii  qml-module-org-kde-kholidays:arm64            1:5.62.0-1                            arm64        holidays calculation library - qml files
-ii  qml-module-org-kde-kio:arm64                  5.62.0-1+b2                           arm64        provides integration of QML and KDE Frameworks - kio
-ii  qml-module-org-kde-kirigami2                  5.62.0-2+b2                           arm64        set of QtQuick components targeted for mobile use
-ii  qml-module-org-kde-kquickcontrols:arm64       5.62.0-1+b2                           arm64        provides integration of QML and KDE frameworks - kquickcontrols
-ii  qml-module-org-kde-kquickcontrolsaddons:arm64 5.62.0-1+b2                           arm64        provides integration of QML and KDE Frameworks - kquickcontrolsaddons
-ii  qml-module-org-kde-kwindowsystem:arm64        5.62.0-1+b2                           arm64        provides integration of QML and KDE frameworks - kwindowsystem
-ii  qml-module-org-kde-qqc2desktopstyle           5.62.0-1+b2                           arm64        Qt Quick Controls 2: Desktop Style
-ii  qml-module-org-kde-solid:arm64                5.62.0-2                              arm64        Qt library to query and control hardware plugin
+ii  qml-module-org-kde-bluezqt:arm64              5.70.0-1                              arm64        QML wrapper for bluez
+ii  qml-module-org-kde-draganddrop:arm64          5.70.0-1                              arm64        provides integration of QML and KDE frameworks - draganddrop
+ii  qml-module-org-kde-kcm:arm64                  5.70.0-1                              arm64        provides integration of QML and KDE Frameworks - kcm
+ii  qml-module-org-kde-kconfig:arm64              5.70.0-1                              arm64        provides integration of QML and KDE Frameworks - kconfig
+ii  qml-module-org-kde-kcoreaddons:arm64          5.70.0-1                              arm64        provides integration of QML and KDE frameworks - kcoreaddons
+ii  qml-module-org-kde-kholidays:arm64            1:5.70.0-1                            arm64        holidays calculation library - qml files
+ii  qml-module-org-kde-kio:arm64                  5.70.0-1                              arm64        provides integration of QML and KDE Frameworks - kio
+ii  qml-module-org-kde-kirigami2                  5.70.0-1                              arm64        set of QtQuick components targeted for mobile use
+ii  qml-module-org-kde-kquickcontrols:arm64       5.70.0-1                              arm64        provides integration of QML and KDE frameworks - kquickcontrols
+ii  qml-module-org-kde-kquickcontrolsaddons:arm64 5.70.0-1                              arm64        provides integration of QML and KDE Frameworks - kquickcontrolsaddons
+ii  qml-module-org-kde-kwindowsystem:arm64        5.70.0-1                              arm64        provides integration of QML and KDE frameworks - kwindowsystem
+ii  qml-module-org-kde-qqc2desktopstyle           5.70.0-1                              arm64        Qt Quick Controls 2: Desktop Style
+ii  qml-module-org-kde-solid:arm64                5.70.0-1                              arm64        Qt library to query and control hardware plugin
 ii  qml-module-qt-labs-folderlistmodel:arm64      5.12.5-5                              arm64        Qt 5 folderlistmodel QML module
 ii  qml-module-qtgraphicaleffects:arm64           5.12.5-2+b1                           arm64        Qt 5 Graphical Effects module
 ii  qml-module-qtmultimedia:arm64                 5.12.5-1+b1                           arm64        Qt 5 Multimedia QML module
