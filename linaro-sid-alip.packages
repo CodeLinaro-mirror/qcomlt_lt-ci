@@ -79,6 +79,7 @@ ii  fontconfig                                    2.13.1-4.2                    
 ii  fontconfig-config                             2.13.1-4.2                            all          generic font configuration library - configuration
 ii  fonts-arphic-ukai                             0.2.20080216.2-5                      all          "AR PL UKai" Chinese Unicode TrueType font collection Kaiti style
 ii  fonts-arphic-uming                            0.2.20080216.2-11                     all          "AR PL UMing" Chinese Unicode TrueType font collection Mingti style
+ii  fonts-dejavu-core                             2.37-2                                all          Vera font family derivate with additional characters
 ii  fonts-freefont-ttf                            20120503-10                           all          Freefont Serif, Sans and Mono Truetype fonts
 ii  fonts-ipafont-gothic                          00303-20                              all          Japanese OpenType font set, IPA Gothic and IPA P Gothic Fonts
 ii  fonts-ipafont-mincho                          00303-20                              all          Japanese OpenType font set, IPA Mincho and IPA P Mincho Fonts
