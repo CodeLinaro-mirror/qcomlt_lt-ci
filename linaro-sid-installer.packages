@@ -186,8 +186,8 @@ ii  libfuse2:arm64                    2.9.9-3                        arm64      
 ii  libgbm1:arm64                     20.0.7-1+linaro1               arm64        generic buffer management API -- runtime
 ii  libgcc-s1:arm64                   10.1.0-3                       arm64        GCC support library
 ii  libgcrypt20:arm64                 1.8.5-5                        arm64        LGPL Crypto library - runtime library
-ii  libgdk-pixbuf2.0-0:arm64          2.40.0+dfsg-4                  arm64        GDK Pixbuf library
-ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-4                  all          GDK Pixbuf library - data files
+ii  libgdk-pixbuf2.0-0:arm64          2.40.0+dfsg-5                  arm64        GDK Pixbuf library
+ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-5                  all          GDK Pixbuf library - data files
 ii  libgl1:arm64                      1.3.1-1                        arm64        Vendor neutral GL dispatch library -- legacy GL support
 ii  libgl1-mesa-dri:arm64             20.0.7-1+linaro1               arm64        free implementation of the OpenGL API -- DRI modules
 ii  libgl1-mesa-glx:arm64             20.0.7-1+linaro1               arm64        transitional dummy package
@@ -456,7 +456,7 @@ ii  mawk                              1.3.4.20200120-2               arm64      
 ii  mesa-utils                        8.4.0-1+b1                     arm64        Miscellaneous Mesa GL utilities
 ii  mime-support                      3.64                           all          MIME files 'mime.types' & 'mailcap', and support programs
 ii  mount                             2.35.2-2                       arm64        tools for mounting and manipulating filesystems
-ii  nano                              4.9.2-1                        arm64        small, friendly text editor inspired by Pico
+ii  nano                              4.9.3-1                        arm64        small, friendly text editor inspired by Pico
 ii  ncurses-base                      6.2-1                          all          basic terminal type definitions
 ii  ncurses-bin                       6.2-1                          arm64        terminal-related programs and man pages
 ii  net-tools                         1.60+git20180626.aebd88e-1     arm64        NET-3 networking toolkit
