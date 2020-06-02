@@ -21,7 +21,7 @@ ii  bash                              5.0-6                          arm64      
 ii  bluez                             5.50-1.2                       arm64        Bluetooth tools and daemons
 ii  bsdmainutils                      11.1.2+b1                      arm64        collection of more utilities from FreeBSD
 ii  bsdutils                          1:2.35.2-2                     arm64        basic utilities from 4.4BSD-Lite
-ii  ca-certificates                   20190110                       all          Common CA certificates
+ii  ca-certificates                   20200601                       all          Common CA certificates
 ii  console-setup                     1.195                          all          console font and keymap setup program
 ii  console-setup-linux               1.195                          all          Linux specific part of console-setup
 ii  coreutils                         8.30-3                         arm64        GNU core utilities
@@ -359,7 +359,7 @@ ii  libtiff5:arm64                    4.1.0+git191117-2              arm64      
 ii  libtinfo6:arm64                   6.2-1                          arm64        shared low-level terminfo library for terminal handling
 ii  libtwolame0:arm64                 0.4.0-2                        arm64        MPEG Audio Layer 2 encoding library
 ii  libudev1:arm64                    245.5-3                        arm64        libudev shared library
-ii  libunistring2:arm64               0.9.10-2                       arm64        Unicode string library for C
+ii  libunistring2:arm64               0.9.10-4                       arm64        Unicode string library for C
 ii  libunwind8:arm64                  1.2.1-9                        arm64        library to determine the call-chain of a program - runtime
 ii  libusb-1.0-0:arm64                2:1.0.23-2                     arm64        userspace USB programming library
 ii  libuuid1:arm64                    2.35.2-2                       arm64        Universally Unique ID library
@@ -470,7 +470,7 @@ ii  openssh-sftp-server               1:8.2p1-4                      arm64      
 ii  openssl                           1.1.1g-1                       arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  parted                            3.3-4                          arm64        disk partition manipulator
 ii  passwd                            1:4.8.1-1                      arm64        change and administer password and group data
-ii  perl-base                         5.30.2-1                       arm64        minimal Perl system
+ii  perl-base                         5.30.3-1                       arm64        minimal Perl system
 ii  pinentry-curses                   1.1.0-4                        arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  policykit-1                       0.105-26                       arm64        framework for managing administrative policies and privileges
 ii  procps                            2:3.3.16-5                     arm64        /proc file system utilities
