@@ -29,7 +29,7 @@ ii  bsdmainutils                                  11.1.2+b1                     
 ii  bsdutils                                      1:2.35.2-2                            arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                               12.8                                  arm64        Informational list of build-essential packages
 ii  bzip2                                         1.0.8-3                               arm64        high-quality block-sorting file compressor - utilities
-ii  ca-certificates                               20190110                              all          Common CA certificates
+ii  ca-certificates                               20200601                              all          Common CA certificates
 ii  ca-certificates-java                          20190909                              all          Common CA certificates (JKS keystore)
 ii  chromium                                      81.0.4044.92-1                        arm64        web browser
 ii  chromium-common                               81.0.4044.92-1                        arm64        web browser - common resources used by the chromium packages
@@ -102,8 +102,8 @@ ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-5                 
 ii  gir1.2-glib-2.0:arm64                         1.64.1-1                              arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gtk-3.0:arm64                          3.24.20-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-pango-1.0:arm64                        1.44.7-4                              arm64        Layout and rendering of internationalized text - gir bindings
-ii  git                                           1:2.27.0~rc2-1                        arm64        fast, scalable, distributed revision control system
-ii  git-man                                       1:2.27.0~rc2-1                        all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                           1:2.27.0-1                            arm64        fast, scalable, distributed revision control system
+ii  git-man                                       1:2.27.0-1                            all          fast, scalable, distributed revision control system (manual pages)
 ii  glib-networking:arm64                         2.64.2-1                              arm64        network-related giomodules for GLib
 ii  glib-networking-common                        2.64.2-1                              all          network-related giomodules for GLib - data files
 ii  glib-networking-services                      2.64.2-1                              arm64        network-related giomodules for GLib - D-Bus services
@@ -448,7 +448,7 @@ ii  libkf5globalaccel-bin                         5.70.0-1                      
 ii  libkf5globalaccel-data                        5.70.0-1                              all          Configurable global shortcut support.
 ii  libkf5globalaccel5:arm64                      5.70.0-1                              arm64        Configurable global shortcut support.
 ii  libkf5globalaccelprivate5:arm64               5.70.0-1                              arm64        Configurable global shortcut support - private runtime library
-ii  libkf5guiaddons5:arm64                        5.70.0-1                              arm64        additional addons for QtGui
+ii  libkf5guiaddons5:arm64                        5.70.0-2                              arm64        additional addons for QtGui
 ii  libkf5holidays-data                           1:5.70.0-1                            all          holidays calculation library
 ii  libkf5holidays5:arm64                         1:5.70.0-1                            arm64        holidays calculation library
 ii  libkf5i18n-data                               5.70.0-1                              all          Advanced internationalization framework.
@@ -633,7 +633,7 @@ ii  libpcre2-16-0:arm64                           10.34-7                       
 ii  libpcre2-8-0:arm64                            10.34-7                               arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
 ii  libpcre3:arm64                                2:8.39-12+b1                          arm64        Old Perl 5 Compatible Regular Expression Library - runtime files
 ii  libpcsclite1:arm64                            1.8.26-3                              arm64        Middleware to access a smart card using PC/SC (library)
-ii  libperl5.30:arm64                             5.30.2-1                              arm64        shared Perl library
+ii  libperl5.30:arm64                             5.30.3-1                              arm64        shared Perl library
 ii  libpgm-5.2-0:arm64                            5.2.122~dfsg-3                        arm64        OpenPGM shared library
 ii  libphonon4qt5-4:arm64                         4:4.11.1-3                            arm64        multimedia framework from KDE using Qt 5 - core library
 ii  libphonon4qt5-data                            4:4.11.1-3                            all          multimedia framework from KDE using Qt 5 - core library data
@@ -782,7 +782,7 @@ ii  libtwolame0:arm64                             0.4.0-2                       
 ii  libubsan1:arm64                               10.1.0-3                              arm64        UBSan -- undefined behaviour sanitizer (runtime)
 ii  libudev1:arm64                                245.5-3                               arm64        libudev shared library
 ii  libudisks2-0:arm64                            2.9.0-1                               arm64        GObject based library to access udisks2
-ii  libunistring2:arm64                           0.9.10-2                              arm64        Unicode string library for C
+ii  libunistring2:arm64                           0.9.10-4                              arm64        Unicode string library for C
 ii  libunwind8:arm64                              1.2.1-9                               arm64        library to determine the call-chain of a program - runtime
 ii  libupm0                                       1.6.0-2                               arm64        Sensor/Actuator repository for MRAA (runtime)
 ii  libupower-glib3:arm64                         0.99.11-2                             arm64        abstraction for power management - shared library
@@ -957,9 +957,9 @@ ii  patch                                         2.7.6-6                       
 ii  pavucontrol-qt                                0.14.1-1+b1                           arm64        Qt port of volume control pavucontrol
 ii  pci.ids                                       0.0~2020.04.08-1                      all          PCI ID Repository
 ii  pcmanfm-qt                                    0.14.1-3+b1                           arm64        extremely fast and lightweight file and desktop icon manager
-ii  perl                                          5.30.2-1                              arm64        Larry Wall's Practical Extraction and Report Language
-ii  perl-base                                     5.30.2-1                              arm64        minimal Perl system
-ii  perl-modules-5.30                             5.30.2-1                              all          Core Perl modules
+ii  perl                                          5.30.3-1                              arm64        Larry Wall's Practical Extraction and Report Language
+ii  perl-base                                     5.30.3-1                              arm64        minimal Perl system
+ii  perl-modules-5.30                             5.30.3-1                              all          Core Perl modules
 ii  phonon-backend-gstreamer-common:arm64         4:4.10.0-1                            arm64        Phonon GStreamer 1.0.x backend icons
 ii  phonon4qt5:arm64                              4:4.11.1-3                            arm64        multimedia framework from KDE using Qt 5 - metapackage
 ii  phonon4qt5-backend-gstreamer:arm64            4:4.10.0-1                            arm64        Phonon Qt5 GStreamer 1.0 backend
