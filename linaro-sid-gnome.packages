@@ -15,9 +15,9 @@ ii  anacron                                2.3-29                               
 ii  apache2-bin                            2.4.43-1                              arm64        Apache HTTP Server (modules and other binary files)
 ii  apg                                    2.2.3.dfsg.1-5                        arm64        Automated Password Generator - Standalone version
 ii  appstream                              0.12.11-1                             arm64        Software component metadata management
-ii  apt                                    2.1.5                                 arm64        commandline package manager
+ii  apt                                    2.1.6                                 arm64        commandline package manager
 ii  apt-config-icons                       0.12.11-1                             all          APT configuration snippet to enable icon downloads
-ii  apt-utils                              2.1.5                                 arm64        package management related utility programs
+ii  apt-utils                              2.1.6                                 arm64        package management related utility programs
 ii  at-spi2-core                           2.36.0-2                              arm64        Assistive Technology Service Provider Interface (dbus core)
 ii  avahi-daemon                           0.8-3                                 arm64        Avahi mDNS/DNS-SD daemon
 ii  baobab                                 3.34.0-1                              arm64        GNOME disk usage analyzer
@@ -141,7 +141,7 @@ ii  gir1.2-gtk-3.0:arm64                   3.24.20-1                            
 ii  gir1.2-gtksource-4:arm64               4.6.0-1                               arm64        gir files for the GTK+ syntax highlighting widget
 ii  gir1.2-gweather-3.0:arm64              3.36.0-1                              arm64        GObject introspection data for the GWeather library
 ii  gir1.2-ibus-1.0:arm64                  1.5.22-5                              arm64        Intelligent Input Bus - introspection data
-ii  gir1.2-javascriptcoregtk-4.0:arm64     2.28.2-2                              arm64        JavaScript engine library from WebKitGTK - GObject introspection data
+ii  gir1.2-javascriptcoregtk-4.0:arm64     2.28.2-2+b1                           arm64        JavaScript engine library from WebKitGTK - GObject introspection data
 ii  gir1.2-json-1.0:arm64                  1.4.4-2                               arm64        GLib JSON manipulation library (introspection data)
 ii  gir1.2-mediaart-2.0:arm64              1.9.4-2                               arm64        GObject introspection data for MediaArt library
 ii  gir1.2-mutter-6:arm64                  3.36.2-3                              arm64        GObject introspection data for Mutter
@@ -157,10 +157,10 @@ ii  gir1.2-soup-2.4:arm64                  2.70.0-1                             
 ii  gir1.2-totemplparser-1.0:arm64         3.26.5-1                              arm64        GObject introspection data for the Totem Playlist Parser library
 ii  gir1.2-tracker-2.0:arm64               2.3.4-1+b1                            arm64        GObject introspection data for Tracker
 ii  gir1.2-upowerglib-1.0:arm64            0.99.11-2                             arm64        GObject introspection data for upower
-ii  gir1.2-webkit2-4.0:arm64               2.28.2-2                              arm64        Web content engine library for GTK - GObject introspection data
+ii  gir1.2-webkit2-4.0:arm64               2.28.2-2+b1                           arm64        Web content engine library for GTK - GObject introspection data
 ii  git                                    1:2.27.0-1                            arm64        fast, scalable, distributed revision control system
 ii  git-man                                1:2.27.0-1                            all          fast, scalable, distributed revision control system (manual pages)
-ii  gjs                                    1.64.2-1                              arm64        Mozilla-based javascript bindings for the GNOME platform
+ii  gjs                                    1.64.3-1                              arm64        Mozilla-based javascript bindings for the GNOME platform
 ii  gkbd-capplet                           3.26.1-1                              arm64        GNOME control center tools for libgnomekbd
 ii  glib-networking:arm64                  2.64.2-1                              arm64        network-related giomodules for GLib
 ii  glib-networking-common                 2.64.2-1                              all          network-related giomodules for GLib - data files
@@ -288,8 +288,8 @@ ii  libapr1:arm64                          1.6.5-1+b1                           
 ii  libaprutil1:arm64                      1.6.1-4+b1                            arm64        Apache Portable Runtime Utility Library
 ii  libaprutil1-dbd-sqlite3:arm64          1.6.1-4+b1                            arm64        Apache Portable Runtime Utility Library - SQLite3 Driver
 ii  libaprutil1-ldap:arm64                 1.6.1-4+b1                            arm64        Apache Portable Runtime Utility Library - LDAP Driver
-ii  libapt-pkg6.0:arm64                    2.1.5                                 arm64        package management runtime library
-ii  libarchive13:arm64                     3.4.2-1                               arm64        Multi-format archive and compression library (shared library)
+ii  libapt-pkg6.0:arm64                    2.1.6                                 arm64        package management runtime library
+ii  libarchive13:arm64                     3.4.3-1                               arm64        Multi-format archive and compression library (shared library)
 ii  libargon2-1:arm64                      0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
 ii  libasan5:arm64                         9.3.0-13                              arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                       1.2.2-2.1                             arm64        shared library for ALSA applications
@@ -441,7 +441,7 @@ ii  libevdocument3-4:arm64                 3.36.1-1                             
 ii  libevent-2.1-7:arm64                   2.1.11-stable-1                       arm64        Asynchronous event notification library
 ii  libevview3-3:arm64                     3.36.1-1                              arm64        Document (PostScript, PDF) rendering library - Gtk+ widgets
 ii  libexempi8:arm64                       2.5.1-1                               arm64        library to parse XMP metadata (Library)
-ii  libexif12:arm64                        0.6.21-9                              arm64        library to parse EXIF files
+ii  libexif12:arm64                        0.6.22-1                              arm64        library to parse EXIF files
 ii  libexiv2-27:arm64                      0.27.2-8                              arm64        EXIF/IPTC/XMP metadata manipulation library
 ii  libexpat1:arm64                        2.2.9-1                               arm64        XML parsing C library - runtime library
 ii  libext2fs2:arm64                       1.45.6-1                              arm64        ext2/ext3/ext4 file system libraries
@@ -491,7 +491,7 @@ ii  libgfbgraph-0.2-0:arm64                0.2.3-3                              
 ii  libgfortran5:arm64                     10.1.0-3                              arm64        Runtime library for GNU Fortran applications
 ii  libgif7:arm64                          5.1.9-1                               arm64        library for GIF images (library)
 ii  libgirepository-1.0-1:arm64            1.64.1-1                              arm64        Library for handling GObject introspection data (runtime library)
-ii  libgjs0g:arm64                         1.64.2-1                              arm64        Mozilla-based javascript bindings for the GNOME platform
+ii  libgjs0g:arm64                         1.64.3-1                              arm64        Mozilla-based javascript bindings for the GNOME platform
 ii  libgl1:arm64                           1.3.1-1                               arm64        Vendor neutral GL dispatch library -- legacy GL support
 ii  libgl1-mesa-dri:arm64                  20.0.7-1+linaro1                      arm64        free implementation of the OpenGL API -- DRI modules
 ii  libglapi-mesa:arm64                    20.0.7-1+linaro1                      arm64        free implementation of the GL API -- shared library
@@ -566,7 +566,7 @@ ii  libhunspell-1.7-0:arm64                1.7.0-2+b1                           
 ii  libhyphen0:arm64                       2.8.8-7                               arm64        ALTLinux hyphenation library - shared library
 ii  libi2c0:arm64                          4.1-2+b2                              arm64        userspace I2C programming library
 ii  libibus-1.0-5:arm64                    1.5.22-5                              arm64        Intelligent Input Bus - shared library
-ii  libical3:arm64                         3.0.8-1                               arm64        iCalendar library implementation in C (runtime)
+ii  libical3:arm64                         3.0.8-1+b1                            arm64        iCalendar library implementation in C (runtime)
 ii  libice6:arm64                          2:1.0.9-2                             arm64        X11 Inter-Client Exchange library
 ii  libicu63:arm64                         63.2-3                                arm64        International Components for Unicode
 ii  libicu67:arm64                         67.1-2                                arm64        International Components for Unicode
@@ -589,7 +589,7 @@ ii  libitm1:arm64                          10.1.0-3                             
 ii  libiw30:arm64                          30~pre9-13.1                          arm64        Wireless tools - library
 ii  libjack-jackd2-0:arm64                 1.9.12~dfsg-2+b1                      arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                      2.12-1                                arm64        C library for encoding, decoding and manipulating JSON data
-ii  libjavascriptcoregtk-4.0-18:arm64      2.28.2-2                              arm64        JavaScript engine library from WebKitGTK
+ii  libjavascriptcoregtk-4.0-18:arm64      2.28.2-2+b1                           arm64        JavaScript engine library from WebKitGTK
 ii  libjbig0:arm64                         2.1-3.1+b2                            arm64        JBIGkit libraries
 ii  libjbig2dec0:arm64                     0.18+20200417-1                       arm64        JBIG2 decoder library - shared libraries
 ii  libjim0.79:arm64                       0.79+dfsg0-2                          arm64        small-footprint implementation of Tcl - shared library
@@ -603,7 +603,7 @@ ii  libkate1:arm64                         0.4.1-11                             
 ii  libkeyutils1:arm64                     1.6.1-2                               arm64        Linux Key Management Utilities (library)
 ii  libklibc:arm64                         2.0.7-1                               arm64        minimal libc subset for use with initramfs
 ii  libkmod2:arm64                         27+20200310-2                         arm64        libkmod shared library
-ii  libkpathsea6:arm64                     2020.20200327.54578-4                 arm64        TeX Live: path search library for TeX (runtime part)
+ii  libkpathsea6:arm64                     2020.20200327.54578-4+b1              arm64        TeX Live: path search library for TeX (runtime part)
 ii  libkrb5-3:arm64                        1.17-7                                arm64        MIT Kerberos runtime libraries
 ii  libkrb5support0:arm64                  1.17-7                                arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                         1.4.0-2                               arm64        X.509 and CMS support library
@@ -811,7 +811,7 @@ ii  libstemmer0d:arm64                     0+svn585-2                           
 ii  libsuitesparseconfig5:arm64            1:5.7.2+dfsg-1                        arm64        configuration routines for all SuiteSparse modules
 ii  libswresample3:arm64                   7:4.2.2-1+b1                          arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libswscale5:arm64                      7:4.2.2-1+b1                          arm64        FFmpeg library for image scaling and various conversions - runtime files
-ii  libsynctex2:arm64                      2020.20200327.54578-4                 arm64        TeX Live: SyncTeX parser library
+ii  libsynctex2:arm64                      2020.20200327.54578-4+b1              arm64        TeX Live: SyncTeX parser library
 ii  libsystemd0:arm64                      245.5-3                               arm64        systemd utility library
 ii  libtag1v5:arm64                        1.11.1+dfsg.1-2+b1                    arm64        audio meta-data library
 ii  libtag1v5-vanilla:arm64                1.11.1+dfsg.1-2+b1                    arm64        audio meta-data library - vanilla flavour
@@ -865,8 +865,8 @@ ii  libvorbis0a:arm64                      1.3.6-2                              
 ii  libvorbisenc2:arm64                    1.3.6-2                               arm64        encoder library for Vorbis General Audio Compression Codec
 ii  libvorbisfile3:arm64                   1.3.6-2                               arm64        high-level API for Vorbis General Audio Compression Codec
 ii  libvpx6:arm64                          1.8.2-1                               arm64        VP8 and VP9 video codec (shared library)
-ii  libvte-2.91-0:arm64                    0.60.2-1                              arm64        Terminal emulator widget for GTK+ 3.0 - runtime files
-ii  libvte-2.91-common                     0.60.2-1                              arm64        Terminal emulator widget for GTK+ 3.0 - common files
+ii  libvte-2.91-0:arm64                    0.60.2-1+b1                           arm64        Terminal emulator widget for GTK+ 3.0 - runtime files
+ii  libvte-2.91-common                     0.60.2-1+b1                           arm64        Terminal emulator widget for GTK+ 3.0 - common files
 ii  libvulkan1:arm64                       1.2.135.0-3                           arm64        Vulkan loader library
 ii  libwacom-common                        1.3-2                                 all          Wacom model feature query library (common files)
 ii  libwacom2:arm64                        1.3-2                                 arm64        Wacom model feature query library
@@ -876,7 +876,7 @@ ii  libwayland-cursor0:arm64               1.18.0-1                             
 ii  libwayland-egl1:arm64                  1.18.0-1                              arm64        wayland compositor infrastructure - EGL library
 ii  libwayland-server0:arm64               1.18.0-1                              arm64        wayland compositor infrastructure - server library
 ii  libwbclient0:arm64                     2:4.11.5+dfsg-1+b1                    arm64        Samba winbind client library
-ii  libwebkit2gtk-4.0-37:arm64             2.28.2-2                              arm64        Web content engine library for GTK
+ii  libwebkit2gtk-4.0-37:arm64             2.28.2-2+b1                           arm64        Web content engine library for GTK
 ii  libwebp6:arm64                         0.6.1-2+b1                            arm64        Lossy compression of digital photographic images.
 ii  libwebpdemux2:arm64                    0.6.1-2+b1                            arm64        Lossy compression of digital photographic images.
 ii  libwebpmux3:arm64                      0.6.1-2+b1                            arm64        Lossy compression of digital photographic images.
@@ -1087,8 +1087,8 @@ ii  totem                                  3.34.1-2+b1                          
 ii  totem-common                           3.34.1-2                              all          Data files for the Totem media player
 ii  tqftpserv                              0.0+0+fe53d2a-1                       arm64        tqftpserv QMI service
 ii  tracker                                2.3.4-1+b1                            arm64        metadata database, indexer and search tool
-ii  tracker-extract                        2.3.3-2                               arm64        metadata database, indexer and search tool - metadata extractors
-ii  tracker-miner-fs                       2.3.3-2                               arm64        metadata database, indexer and search tool - filesystem indexer
+ii  tracker-extract                        2.3.3-2+b1                            arm64        metadata database, indexer and search tool - metadata extractors
+ii  tracker-miner-fs                       2.3.3-2+b1                            arm64        metadata database, indexer and search tool - filesystem indexer
 ii  tzdata                                 2020a-1                               all          time zone and daylight-saving time data
 ii  ucf                                    3.0042                                all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                   245.5-3                               arm64        /dev/ and hotplug management daemon
