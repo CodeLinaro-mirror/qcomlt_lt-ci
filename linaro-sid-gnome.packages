@@ -25,8 +25,8 @@ ii  base-files                             11                                   
 ii  base-passwd                            3.5.47                                arm64        Debian base system master password and group files
 ii  bash                                   5.0-6                                 arm64        GNU Bourne Again SHell
 ii  bc                                     1.07.1-2+b2                           arm64        GNU bc arbitrary precision calculator language
-ii  bind9-host                             1:9.16.3-1                            arm64        DNS Lookup Utility
-ii  bind9-libs:arm64                       1:9.16.3-1                            arm64        Shared Libraries used by BIND 9
+ii  bind9-host                             1:9.16.4-1                            arm64        DNS Lookup Utility
+ii  bind9-libs:arm64                       1:9.16.4-1                            arm64        Shared Libraries used by BIND 9
 ii  binutils                               2.34-8                                arm64        GNU assembler, linker and binary utilities
 ii  binutils-aarch64-linux-gnu             2.34-8                                arm64        GNU binary utilities, for aarch64-linux-gnu target
 ii  binutils-common:arm64                  2.34-8                                arm64        Common files for the GNU assembler, linker and binary utilities
@@ -49,7 +49,7 @@ ii  console-setup-linux                    1.195                                
 ii  coreutils                              8.30-3                                arm64        GNU core utilities
 ii  cpio                                   2.13+dfsg-2                           arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                                    4:9.2.1-3.1                           arm64        GNU C preprocessor (cpp)
-ii  cpp-9                                  9.3.0-13                              arm64        GNU C preprocessor
+ii  cpp-9                                  9.3.0-14                              arm64        GNU C preprocessor
 ii  cpufrequtils                           008-2                                 arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                   3.0pl1-136                            arm64        process scheduling daemon
 ii  curl                                   7.68.0-1                              arm64        command line tool for transferring data with URL syntax
@@ -100,11 +100,11 @@ ii  fonts-quicksand                        0.2016-2                             
 ii  fonts-urw-base35                       20170801.1-3                          all          font set metric-compatible with the 35 PostScript Level 2 Base Fonts
 ii  fuse3                                  3.9.2-1                               arm64        Filesystem in Userspace (3.x version)
 ii  g++                                    4:9.2.1-3.1                           arm64        GNU C++ compiler
-ii  g++-9                                  9.3.0-13                              arm64        GNU C++ compiler
+ii  g++-9                                  9.3.0-14                              arm64        GNU C++ compiler
 ii  gcc                                    4:9.2.1-3.1                           arm64        GNU C compiler
 ii  gcc-10-base:arm64                      10.1.0-3                              arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9                                  9.3.0-13                              arm64        GNU C compiler
-ii  gcc-9-base:arm64                       9.3.0-13                              arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9                                  9.3.0-14                              arm64        GNU C compiler
+ii  gcc-9-base:arm64                       9.3.0-14                              arm64        GCC, the GNU Compiler Collection (base package)
 ii  gcr                                    3.36.0-2                              arm64        GNOME crypto services (daemon and tools)
 ii  gdb                                    9.2-1                                 arm64        GNU Debugger
 ii  gdbserver                              9.2-1                                 arm64        GNU Debugger (remote server)
@@ -173,8 +173,8 @@ ii  gnome-bluetooth                        3.34.1-1                             
 ii  gnome-calculator                       3.36.0-1                              arm64        GNOME desktop calculator
 ii  gnome-characters                       3.34.0-1                              arm64        character map application
 ii  gnome-contacts                         3.36.1-1                              arm64        Contacts manager for GNOME
-ii  gnome-control-center                   1:3.36.2-1                            arm64        utilities to configure the GNOME desktop
-ii  gnome-control-center-data              1:3.36.2-1                            all          configuration applets for GNOME - data files
+ii  gnome-control-center                   1:3.36.3-1                            arm64        utilities to configure the GNOME desktop
+ii  gnome-control-center-data              1:3.36.3-1                            all          configuration applets for GNOME - data files
 ii  gnome-core                             1:3.30+2                              arm64        GNOME Desktop Environment -- essential components
 ii  gnome-desktop3-data                    3.36.2-1                              all          Common files for GNOME desktop apps
 ii  gnome-disk-utility                     3.36.1-1+b1                           arm64        manage and configure disk drives and media
@@ -291,7 +291,7 @@ ii  libaprutil1-ldap:arm64                 1.6.1-4+b1                           
 ii  libapt-pkg6.0:arm64                    2.1.6                                 arm64        package management runtime library
 ii  libarchive13:arm64                     3.4.3-1                               arm64        Multi-format archive and compression library (shared library)
 ii  libargon2-1:arm64                      0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
-ii  libasan5:arm64                         9.3.0-13                              arm64        AddressSanitizer -- a fast memory error detector
+ii  libasan5:arm64                         9.3.0-14                              arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                       1.2.2-2.2                             arm64        shared library for ALSA applications
 ii  libasound2-data                        1.2.2-2.2                             all          Configuration files and profiles for ALSA drivers
 ii  libasound2-plugins:arm64               1.2.2-1                               arm64        ALSA library additional plugins
@@ -465,9 +465,9 @@ ii  libfreetype6:arm64                     2.10.1-2                             
 ii  libfribidi0:arm64                      1.0.8-2                               arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libfstrm0:arm64                        0.6.0-1+b1                            arm64        Frame Streams (fstrm) library
 ii  libfuse3-3:arm64                       3.9.2-1                               arm64        Filesystem in Userspace (library) (3.x version)
-ii  libfwupd2:arm64                        1.3.10-1                              arm64        Firmware update daemon library
+ii  libfwupd2:arm64                        1.3.11-1                              arm64        Firmware update daemon library
 ii  libgbm1:arm64                          20.1.1-1                              arm64        generic buffer management API -- runtime
-ii  libgcc-9-dev:arm64                     9.3.0-13                              arm64        GCC support library (development files)
+ii  libgcc-9-dev:arm64                     9.3.0-14                              arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                        10.1.0-3                              arm64        GCC support library
 ii  libgck-1-0:arm64                       3.36.0-2                              arm64        Glib wrapper library for PKCS#11 - runtime
 ii  libgcr-base-3-1:arm64                  3.36.0-2                              arm64        Library for Crypto related tasks
@@ -707,7 +707,7 @@ ii  libpcap0.8:arm64                       1.9.1-4                              
 ii  libpci3:arm64                          1:3.7.0-1                             arm64        PCI utilities (shared library)
 ii  libpciaccess0:arm64                    0.14-1                                arm64        Generic PCI access library for X
 ii  libpcre2-8-0:arm64                     10.34-7                               arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
-ii  libpcre3:arm64                         2:8.39-12+b1                          arm64        Old Perl 5 Compatible Regular Expression Library - runtime files
+ii  libpcre3:arm64                         2:8.39-13                             arm64        Old Perl 5 Compatible Regular Expression Library - runtime files
 ii  libpcsclite1:arm64                     1.9.0-1                               arm64        Middleware to access a smart card using PC/SC (library)
 ii  libpeas-1.0-0:arm64                    1.26.0-2                              arm64        Application plugin library
 ii  libpeas-common                         1.26.0-2                              all          Application plugin library (common files)
@@ -809,7 +809,7 @@ ii  libssh-gcrypt-4:arm64                  0.9.4-1                              
 ii  libssh2-1:arm64                        1.8.0-2.1                             arm64        SSH2 client-side library
 ii  libssl1.1:arm64                        1.1.1g-1                              arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstartup-notification0:arm64         0.12-6                                arm64        library for program launch feedback (shared library)
-ii  libstdc++-9-dev:arm64                  9.3.0-13                              arm64        GNU Standard C++ Library v3 (development files)
+ii  libstdc++-9-dev:arm64                  9.3.0-14                              arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                       10.1.0-3                              arm64        GNU Standard C++ Library v3
 ii  libstemmer0d:arm64                     0+svn585-2                            arm64        Snowball stemming algorithms for use in Information Retrieval
 ii  libsuitesparseconfig5:arm64            1:5.7.2+dfsg-1                        arm64        configuration routines for all SuiteSparse modules
