@@ -241,7 +241,7 @@ ii  liblz4-1:arm64                         1.9.2-2                        arm64 
 ii  liblzma5:arm64                         5.2.4-1+b1                     arm64        XZ-format compression library
 ii  libmagic-mgc                           1:5.38-5                       arm64        File type determination library using "magic" numbers (compiled magic file)
 ii  libmagic1:arm64                        1:5.38-5                       arm64        Recognize the type of data in a file using "magic" numbers - library
-ii  libmm-glib0:arm64                      1.12.10-0.2                    arm64        D-Bus service for managing modems - shared libraries
+ii  libmm-glib0:arm64                      1.14.0-0.1                     arm64        D-Bus service for managing modems - shared libraries
 ii  libmnl0:arm64                          1.0.4-3                        arm64        minimalistic Netlink communication library
 ii  libmount1:arm64                        2.35.2-4                       arm64        device mounting library
 ii  libmp3lame0:arm64                      3.100-3                        arm64        MP3 encoding library
@@ -469,7 +469,7 @@ ii  readline-common                        8.0-4                          all   
 ii  resolvconf                             1.82                           all          name server information handler
 ii  rfkill                                 2.35.2-4                       arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                                  0.0+dfb8f3ed1c-4               arm64        RMTFS QMI service
-ii  rsync                                  3.2.0-1                        arm64        fast, versatile, remote (and local) file-copying tool
+ii  rsync                                  3.2.1-1                        arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                                8.2004.0-1                     arm64        reliable system and kernel logging daemon
 ii  runit-helper                           2.8.15                         all          dh-runit implementation detail
 ii  sed                                    4.7-1                          arm64        GNU stream editor for filtering/transforming text
