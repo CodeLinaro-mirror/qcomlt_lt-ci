@@ -146,7 +146,7 @@ ii  gir1.2-json-1.0:arm64                  1.4.4-2                              
 ii  gir1.2-mediaart-2.0:arm64              1.9.4-2                               arm64        GObject introspection data for MediaArt library
 ii  gir1.2-mutter-6:arm64                  3.36.3-1                              arm64        GObject introspection data for Mutter
 ii  gir1.2-nm-1.0:arm64                    1.24.2-1                              arm64        GObject introspection data for the libnm library
-ii  gir1.2-nma-1.0:arm64                   1.8.28-2                              arm64        GObject introspection data for libnma
+ii  gir1.2-nma-1.0:arm64                   1.8.30-1                              arm64        GObject introspection data for libnma
 ii  gir1.2-notify-0.7:arm64                0.7.9-1                               arm64        sends desktop notifications to a notification daemon (Introspection files)
 ii  gir1.2-packagekitglib-1.0              1.1.13-2+b1                           arm64        GObject introspection data for the PackageKit GLib library
 ii  gir1.2-pango-1.0:arm64                 1.44.7-4                              arm64        Layout and rendering of internationalized text - gir bindings
@@ -261,7 +261,7 @@ ii  insserv                                1.21.0-1                             
 ii  iotop                                  0.6-24-g733f3f8-1                     arm64        simple top-like I/O monitor
 ii  iperf                                  2.0.13+dfsg1-1                        arm64        Internet Protocol bandwidth measuring tool
 ii  iproute2                               5.7.0-1                               arm64        networking and traffic control tools
-ii  iptables                               1.8.4-3                               arm64        administration tools for packet filtering and NAT
+ii  iptables                               1.8.5-2                               arm64        administration tools for packet filtering and NAT
 ii  iputils-ping                           3:20190709-3                          arm64        Tools to test the reachability of network hosts
 ii  isc-dhcp-client                        4.4.1-2.1+b2                          arm64        DHCP client for automatically obtaining an IP address
 ii  isc-dhcp-common                        4.4.1-2.1+b2                          arm64        common manpages relevant to all of the isc-dhcp packages
@@ -580,8 +580,8 @@ ii  libimobiledevice6:arm64                1.3.0-3                              
 ii  libinput-bin                           1.15.5-1                              arm64        input device management and event handling library - udev quirks
 ii  libinput10:arm64                       1.15.5-1                              arm64        input device management and event handling library - shared library
 ii  libinstpatch-1.0-2:arm64               1.1.4-1                               arm64        MIDI instrument editing library
-ii  libip4tc2:arm64                        1.8.4-3                               arm64        netfilter libip4tc library
-ii  libip6tc2:arm64                        1.8.4-3                               arm64        netfilter libip6tc library
+ii  libip4tc2:arm64                        1.8.5-2                               arm64        netfilter libip4tc library
+ii  libip6tc2:arm64                        1.8.5-2                               arm64        netfilter libip6tc library
 ii  libiptcdata0                           1.0.5-2.1                             arm64        Library to parse IPTC metadata
 ii  libisc-export1105:arm64                1:9.11.19+dfsg-1                      arm64        Exported ISC Shared Library
 ii  libisl22:arm64                         0.22.1-1                              arm64        manipulating sets and relations of integer points bounded by linear constraints
@@ -666,8 +666,8 @@ ii  libnl-3-200:arm64                      3.4.0-1+b1                           
 ii  libnl-genl-3-200:arm64                 3.4.0-1+b1                            arm64        library for dealing with netlink sockets - generic netlink
 ii  libnl-route-3-200:arm64                3.4.0-1+b1                            arm64        library for dealing with netlink sockets - route interface
 ii  libnm0:arm64                           1.24.2-1                              arm64        GObject-based client library for NetworkManager
-ii  libnma-common                          1.8.28-2                              all          NetworkManager GUI library - translations
-ii  libnma0:arm64                          1.8.28-2                              arm64        NetworkManager GUI library
+ii  libnma-common                          1.8.30-1                              all          NetworkManager GUI library - translations
+ii  libnma0:arm64                          1.8.30-1                              arm64        NetworkManager GUI library
 ii  libnorm1:arm64                         1.5.8+dfsg2-2                         arm64        NACK-Oriented Reliable Multicast (NORM) library
 ii  libnotify4:arm64                       0.7.9-1                               arm64        sends desktop notifications to a notification daemon
 ii  libnpth0:arm64                         1.6-2                                 arm64        replacement for GNU Pth using system threads
@@ -933,7 +933,7 @@ ii  libxshmfence1:arm64                    1.3-1                                
 ii  libxslt1.1:arm64                       1.1.34-4                              arm64        XSLT 1.0 processing library - runtime library
 ii  libxss1:arm64                          1:1.2.3-1                             arm64        X11 Screen Saver extension library
 ii  libxt6:arm64                           1:1.1.5-1+b3                          arm64        X11 toolkit intrinsics library
-ii  libxtables12:arm64                     1.8.4-3                               arm64        netfilter xtables library
+ii  libxtables12:arm64                     1.8.5-2                               arm64        netfilter xtables library
 ii  libxtst6:arm64                         2:1.2.3-1                             arm64        X11 Testing -- Record extension library
 ii  libxv1:arm64                           2:1.0.11-1                            arm64        X11 Video extension library
 ii  libxvidcore4:arm64                     2:1.3.7-1                             arm64        Open source MPEG-4 video codec (library)
@@ -1060,7 +1060,7 @@ ii  resolvconf                             1.82                                 
 ii  rfkill                                 2.35.2-4                              arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                                  0.0+dfb8f3ed1c-4                      arm64        RMTFS QMI service
 ii  rsync                                  3.2.1-1                               arm64        fast, versatile, remote (and local) file-copying tool
-ii  rsyslog                                8.2004.0-1                            arm64        reliable system and kernel logging daemon
+ii  rsyslog                                8.2006.0-1                            arm64        reliable system and kernel logging daemon
 ii  runit-helper                           2.8.15                                all          dh-runit implementation detail
 ii  samba-libs:arm64                       2:4.11.5+dfsg-1+b1                    arm64        Samba core libraries
 ii  sed                                    4.7-1                                 arm64        GNU stream editor for filtering/transforming text
