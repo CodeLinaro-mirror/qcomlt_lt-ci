@@ -89,10 +89,10 @@ ii  hostapd                                2:2.9.0-13                     arm64 
 ii  hostname                               3.23                           arm64        utility to set/show the host name or domain name
 ii  htop                                   2.2.0-3                        arm64        interactive processes viewer
 ii  i2c-tools                              4.1-2+b2                       arm64        heterogeneous set of I2C tools for Linux
-ii  idlestat                               0.8-3                          arm64        measure CPU time in idle and operating states
+ii  idlestat                               0.8-4                          arm64        measure CPU time in idle and operating states
 ii  ifupdown                               0.8.35                         arm64        high level tools to configure network interfaces
-ii  init                                   1.57                           arm64        metapackage ensuring an init system is installed
-ii  init-system-helpers                    1.57                           all          helper tools for all init systems
+ii  init                                   1.58                           arm64        metapackage ensuring an init system is installed
+ii  init-system-helpers                    1.58                           all          helper tools for all init systems
 ii  initramfs-tools                        0.137                          all          generic modular initramfs generator (automation)
 ii  initramfs-tools-core                   0.137                          all          generic modular initramfs generator (core tools)
 ii  initscripts                            2.96-3                         all          scripts for initializing and shutting down the system
@@ -111,7 +111,7 @@ ii  kbd                                    2.0.4-4                        arm64 
 ii  keyboard-configuration                 1.195                          all          system-wide keyboard preferences
 ii  klibc-utils                            2.0.7-1                        arm64        small utilities built with klibc for early boot
 ii  kmod                                   27+20200310-2                  arm64        tools for managing Linux kernel modules
-ii  less                                   551-1                          arm64        pager program similar to more
+ii  less                                   551-2                          arm64        pager program similar to more
 ii  libacl1:arm64                          2.2.53-8                       arm64        access control list - shared library
 ii  libaom0:arm64                          1.0.0.errata1-3                arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                     2.13.4-3                       arm64        changehat AppArmor library
@@ -166,10 +166,10 @@ ii  libcups2:arm64                         2.3.3-1                        arm64 
 ii  libcurl3-gnutls:arm64                  7.68.0-1                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                         7.68.0-1                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                       0.2.12-3                       arm64        Double-array trie library
-ii  libdav1d4:arm64                        0.7.1-1                        arm64        fast and small AV1 video stream decoder (shared library)
+ii  libdav1d4:arm64                        0.7.1-2                        arm64        fast and small AV1 video stream decoder (shared library)
 ii  libdb5.3:arm64                         5.3.28+dfsg1-0.6               arm64        Berkeley v5.3 Database Libraries [runtime]
 ii  libdbus-1-3:arm64                      1.12.20-1                      arm64        simple interprocess messaging system (library)
-ii  libdebconfclient0:arm64                0.252                          arm64        Debian Configuration Management System (C-implementation library)
+ii  libdebconfclient0:arm64                0.253                          arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64               2:1.02.167-1+b1                arm64        Linux Kernel Device Mapper userspace library
 ii  libdns-export1110                      1:9.11.19+dfsg-1               arm64        Exported DNS Shared Library
 ii  libdpkg-perl                           1.20.3                         all          Dpkg perl modules
@@ -221,7 +221,7 @@ ii  libiw30:arm64                          30~pre9-13.1                   arm64 
 ii  libjack-jackd2-0:arm64                 1.9.12~dfsg-2+b1               arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                      2.13.1-1                       arm64        C library for encoding, decoding and manipulating JSON data
 ii  libjbig0:arm64                         2.1-3.1+b2                     arm64        JBIGkit libraries
-ii  libjpeg62-turbo:arm64                  1:1.5.2-2+b1                   arm64        libjpeg-turbo JPEG runtime library
+ii  libjpeg62-turbo:arm64                  1:2.0.5-1                      arm64        libjpeg-turbo JPEG runtime library
 ii  libjson-c4:arm64                       0.13.1+dfsg-9                  arm64        JSON manipulation library - shared library
 ii  libk5crypto3:arm64                     1.17-10                        arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkeyutils1:arm64                     1.6.1-2                        arm64        Linux Key Management Utilities (library)
@@ -274,7 +274,7 @@ ii  libp11-kit0:arm64                      0.23.20-1                      arm64 
 ii  libpam-modules:arm64                   1.3.1-5                        arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                     1.3.1-5                        arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                         1.3.1-5                        all          Runtime support for the PAM library
-ii  libpam-systemd:arm64                   245.6-1                        arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64                   245.6-2                        arm64        system and service manager - PAM module
 ii  libpam0g:arm64                         1.3.1-5                        arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                   1.44.7-4                       arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64              1.44.7-4                       arm64        Layout and rendering of internationalized text
@@ -336,7 +336,7 @@ ii  libssl1.1:arm64                        1.1.1g-1                       arm64 
 ii  libstdc++-9-dev:arm64                  9.3.0-14                       arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                       10.1.0-4                       arm64        GNU Standard C++ Library v3
 ii  libswresample3:arm64                   7:4.3-3                        arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
-ii  libsystemd0:arm64                      245.6-1                        arm64        systemd utility library
+ii  libsystemd0:arm64                      245.6-2                        arm64        systemd utility library
 ii  libtasn1-6:arm64                       4.16.0-2                       arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                          1.4.3-1                        arm64        Trivial Database - shared library
 ii  libteamdctl0:arm64                     1.30-1                         arm64        library for communication with `teamd` process
@@ -351,7 +351,7 @@ ii  libtinfo6:arm64                        6.2-1                          arm64 
 ii  libtsan0:arm64                         10.1.0-4                       arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
 ii  libtwolame0:arm64                      0.4.0-2                        arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                        10.1.0-4                       arm64        UBSan -- undefined behaviour sanitizer (runtime)
-ii  libudev1:arm64                         245.6-1                        arm64        libudev shared library
+ii  libudev1:arm64                         245.6-2                        arm64        libudev shared library
 ii  libunistring2:arm64                    0.9.10-4                       arm64        Unicode string library for C
 ii  libupm0                                1.6.0-2                        arm64        Sensor/Actuator repository for MRAA (runtime)
 ii  libusb-1.0-0:arm64                     2:1.0.23-2                     arm64        userspace USB programming library
@@ -480,9 +480,9 @@ ii  ssh-import-id                          5.10-1                         all   
 ii  startpar                               0.64-3                         arm64        run processes in parallel and multiplex their output
 ii  strace                                 5.5-3                          arm64        System call tracer
 ii  sudo                                   1.9.1-1                        arm64        Provide limited super user privileges to specific users
-ii  systemd                                245.6-1                        arm64        system and service manager
-ii  systemd-sysv                           245.6-1                        arm64        system and service manager - SysV links
-ii  systemd-timesyncd                      245.6-1                        arm64        minimalistic service to synchronize local time with NTP servers
+ii  systemd                                245.6-2                        arm64        system and service manager
+ii  systemd-sysv                           245.6-2                        arm64        system and service manager - SysV links
+ii  systemd-timesyncd                      245.6-2                        arm64        minimalistic service to synchronize local time with NTP servers
 ii  sysv-rc                                2.96-3                         all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                         2.96-3                         arm64        System-V-like utilities
 ii  tar                                    1.30+dfsg-7                    arm64        GNU version of the tar archiving utility
@@ -492,11 +492,11 @@ ii  tqftpserv                              0.0+0+fe53d2a-1                arm64 
 ii  trace-cmd                              2.8.3-7                        arm64        Utility for retrieving and analyzing function tracing in the kernel
 ii  tzdata                                 2020a-1                        all          time zone and daylight-saving time data
 ii  ucf                                    3.0043                         all          Update Configuration File(s): preserve user changes to config files
-ii  udev                                   245.6-1                        arm64        /dev/ and hotplug management daemon
+ii  udev                                   245.6-2                        arm64        /dev/ and hotplug management daemon
 ii  unzip                                  6.0-25                         arm64        De-archiver for .zip files
 ii  usb.ids                                2020.06.22-1                   all          USB ID Repository
 ii  usbutils                               1:012-2                        arm64        Linux USB utilities
-ii  user-setup                             1.83                           all          Set up initial user and password
+ii  user-setup                             1.84                           all          Set up initial user and password
 ii  util-linux                             2.35.2-6                       arm64        miscellaneous system utilities
 ii  valgrind                               1:3.16.1-1                     arm64        instrumentation framework for building dynamic analysis tools
 ii  vim                                    2:8.2.0716-3                   arm64        Vi IMproved - enhanced vi editor
