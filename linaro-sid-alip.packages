@@ -75,9 +75,9 @@ ii  fbset                                         2.1-32                        
 ii  fdisk                                         2.36-3                                arm64        collection of partitioning utilities
 ii  file                                          1:5.38-5                              arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                                     4.7.0-1                               arm64        utilities for finding files--find, xargs
-ii  firmware-atheros                              20200721-1                            all          Binary firmware for Qualcomm Atheros wireless cards
+ii  firmware-atheros                              20200817-1+linaro1                    all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard820c                 01700.1-4                             all          Binary firmware for various Qualcomm drivers used on Dragonboard 820c
-ii  firmware-qcom-soc                             20200721-1                            all          Binary firmware for Qualcomm SoCs
+ii  firmware-qcom-soc                             20200817-1+linaro1                    all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                                    2.13.1-4.2                            arm64        generic font configuration library - support binaries
 ii  fontconfig-config                             2.13.1-4.2                            all          generic font configuration library - configuration
 ii  fonts-arphic-ukai                             0.2.20080216.2-5                      all          "AR PL UKai" Chinese Unicode TrueType font collection Kaiti style
@@ -300,7 +300,7 @@ ii  libdvdread8:arm64                             6.1.1-2                       
 ii  libdw1:arm64                                  0.180-1+b1                            arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                                3.1-20191231-1                        arm64        BSD editline and history libraries
 ii  libeditorconfig0:arm64                        0.12.1-1.1                            arm64        coding style indenter across editors - library
-ii  libegl-mesa0:arm64                            20.1.5-1                              arm64        free implementation of the EGL API -- Mesa vendor library
+ii  libegl-mesa0:arm64                            20.1.6-1                              arm64        free implementation of the EGL API -- Mesa vendor library
 ii  libegl1:arm64                                 1.3.2-1                               arm64        Vendor neutral GL dispatch library -- EGL support
 ii  libelf1:arm64                                 0.180-1+b1                            arm64        library to read and write ELF files
 ii  libepoxy0:arm64                               1.5.4-1                               arm64        OpenGL function pointer management library
@@ -331,7 +331,7 @@ ii  libfontconfig1:arm64                          2.13.1-4.2                    
 ii  libfontenc1:arm64                             1:1.1.3-1+b2                          arm64        X11 font encoding library
 ii  libfreetype6:arm64                            2.10.2+dfsg-3                         arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                             1.0.8-2                               arm64        Free Implementation of the Unicode BiDi algorithm
-ii  libgbm1:arm64                                 20.1.5-1                              arm64        generic buffer management API -- runtime
+ii  libgbm1:arm64                                 20.1.6-1                              arm64        generic buffer management API -- runtime
 ii  libgcc-10-dev:arm64                           10.2.0-5                              arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                               10.2.0-5                              arm64        GCC support library
 ii  libgck-1-0:arm64                              3.36.0-2                              arm64        Glib wrapper library for PKCS#11 - runtime
@@ -347,8 +347,8 @@ ii  libgif7:arm64                                 5.1.9-1                       
 ii  libgirepository-1.0-1:arm64                   1.64.1-1                              arm64        Library for handling GObject introspection data (runtime library)
 ii  libgit2-28:arm64                              0.28.5+dfsg.1-1                       arm64        low-level Git library
 ii  libgl1:arm64                                  1.3.2-1                               arm64        Vendor neutral GL dispatch library -- legacy GL support
-ii  libgl1-mesa-dri:arm64                         20.1.5-1                              arm64        free implementation of the OpenGL API -- DRI modules
-ii  libglapi-mesa:arm64                           20.1.5-1                              arm64        free implementation of the GL API -- shared library
+ii  libgl1-mesa-dri:arm64                         20.1.6-1                              arm64        free implementation of the OpenGL API -- DRI modules
+ii  libglapi-mesa:arm64                           20.1.6-1                              arm64        free implementation of the GL API -- shared library
 ii  libgles2:arm64                                1.3.2-1                               arm64        Vendor neutral GL dispatch library -- GLESv2 support
 ii  libglew2.1:arm64                              2.1.0-4+b1                            arm64        OpenGL Extension Wrangler - runtime environment
 ii  libglib2.0-0:arm64                            2.64.4-1                              arm64        GLib library of C routines
@@ -356,7 +356,7 @@ ii  libglib2.0-bin                                2.64.4-1                      
 ii  libglib2.0-data                               2.64.4-1                              all          Common files for GLib library
 ii  libglu1-mesa:arm64                            9.0.1-1                               arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                               1.3.2-1                               arm64        Vendor neutral GL dispatch library
-ii  libglx-mesa0:arm64                            20.1.5-1                              arm64        free implementation of the OpenGL API -- GLX vendor library
+ii  libglx-mesa0:arm64                            20.1.6-1                              arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                                 1.3.2-1                               arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgme0:arm64                                 0.6.3-2                               arm64        Playback library for video game music files - shared library
 ii  libgmp10:arm64                                2:6.2.0+dfsg-6                        arm64        Multiprecision arithmetic library
@@ -578,7 +578,7 @@ ii  libmnl0:arm64                                 1.0.4-3                       
 ii  libmodplug1:arm64                             1:0.8.9.0-2                           arm64        shared libraries for mod music based on ModPlug
 ii  libmount1:arm64                               2.36-3                                arm64        device mounting library
 ii  libmp3lame0:arm64                             3.100-3                               arm64        MP3 encoding library
-ii  libmpc3:arm64                                 1.2.0~rc1-1                           arm64        multiple precision complex floating-point library
+ii  libmpc3:arm64                                 1.2.0-1                               arm64        multiple precision complex floating-point library
 ii  libmpcdec6:arm64                              2:0.1~r495-2                          arm64        MusePack decoder - library
 ii  libmpeg2encpp-2.1-0:arm64                     1:2.1.0+debian-6                      arm64        MJPEG capture/editing/replay and MPEG encoding toolset (library)
 ii  libmpfr6:arm64                                4.1.0-3                               arm64        multiple precision floating-point computation
@@ -1061,7 +1061,7 @@ ii  resolvconf                                    1.84                          
 ii  rfkill                                        2.36-3                                arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                                         0.0+dfb8f3ed1c-4                      arm64        RMTFS QMI service
 ii  rsync                                         3.2.3-2                               arm64        fast, versatile, remote (and local) file-copying tool
-ii  rsyslog                                       8.2006.0-2                            arm64        reliable system and kernel logging daemon
+ii  rsyslog                                       8.2008.0-1                            arm64        reliable system and kernel logging daemon
 ii  runit-helper                                  2.9.0                                 all          dh-runit implementation detail
 ii  sddm                                          0.18.1-1                              arm64        modern display manager for X11
 ii  sddm-theme-breeze                             4:5.17.5-4                            arm64        Breeze SDDM theme
@@ -1120,9 +1120,9 @@ ii  xmms2-core                                    0.8+dfsg-20+b1                
 ii  xmms2-plugin-mad                              0.8+dfsg-20+b1                        arm64        XMMS2 - libmad based mp3 decoder
 ii  xmms2-plugin-pulse                            0.8+dfsg-20+b1                        arm64        XMMS2 - PulseAudio output plug-in
 ii  xmms2-plugin-vorbis                           0.8+dfsg-20+b1                        arm64        XMMS2 - vorbis decoder
-ii  xserver-common                                2:1.20.8-2                            all          common files used by various X servers
+ii  xserver-common                                2:1.20.9-1                            all          common files used by various X servers
 ii  xserver-xorg                                  1:7.7+20                              arm64        X.Org X server
-ii  xserver-xorg-core                             2:1.20.8-2                            arm64        Xorg X server - core server
+ii  xserver-xorg-core                             2:1.20.9-1                            arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev                      1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
 ii  xterm                                         359-1                                 arm64        X terminal emulator
