@@ -147,7 +147,7 @@ ii  gir1.2-javascriptcoregtk-4.0:arm64     2.30.1-1                             
 ii  gir1.2-json-1.0:arm64                  1.6.0-1                               arm64        GLib JSON manipulation library (introspection data)
 ii  gir1.2-mediaart-2.0:arm64              1.9.4-2                               arm64        GObject introspection data for MediaArt library
 ii  gir1.2-mutter-7:arm64                  3.38.1-1                              arm64        GObject introspection data for Mutter
-ii  gir1.2-nm-1.0:arm64                    1.27.90-3                             arm64        GObject introspection data for the libnm library
+ii  gir1.2-nm-1.0:arm64                    1.27.91-1                             arm64        GObject introspection data for the libnm library
 ii  gir1.2-nma-1.0:arm64                   1.8.30-1                              arm64        GObject introspection data for libnma
 ii  gir1.2-notify-0.7:arm64                0.7.9-1                               arm64        sends desktop notifications to a notification daemon (Introspection files)
 ii  gir1.2-packagekitglib-1.0              1.1.13-2+b1                           arm64        GObject introspection data for the PackageKit GLib library
@@ -452,7 +452,7 @@ ii  libexpat1:arm64                        2.2.10-1                             
 ii  libext2fs2:arm64                       1.45.6-1                              arm64        ext2/ext3/ext4 file system libraries
 ii  libextutils-depends-perl               0.8000-1                              all          Perl module for building extensions that depend on other extensions
 ii  libextutils-pkgconfig-perl             1.16-1                                all          Perl interface to the pkg-config utility
-ii  libfaad2:arm64                         2.9.2-1                               arm64        freeware Advanced Audio Decoder - runtime files
+ii  libfaad2:arm64                         2.10.0-1                              arm64        freeware Advanced Audio Decoder - runtime files
 ii  libfastjson4:arm64                     0.99.8-2                              arm64        fast json library for C
 ii  libfdisk1:arm64                        2.36-3+b1                             arm64        fdisk partitioning library
 ii  libffi7:arm64                          3.3-4                                 arm64        Foreign Function Interface library runtime
@@ -617,7 +617,7 @@ ii  liblcms2-2:arm64                       2.9-4+b1                             
 ii  libldap-2.4-2:arm64                    2.4.54+dfsg-1                         arm64        OpenLDAP libraries
 ii  libldb2:arm64                          2:2.1.4-2                             arm64        LDAP-like embedded database - shared library
 ii  liblilv-0-0:arm64                      0.24.10-1                             arm64        library for simple use of LV2 plugins
-ii  libllvm11:arm64                        1:11.0.0-2                            arm64        Modular compiler and toolchain technologies, runtime library
+ii  libllvm11:arm64                        1:11.0.0-3                            arm64        Modular compiler and toolchain technologies, runtime library
 ii  liblmdb0:arm64                         0.9.24-1                              arm64        Lightning Memory-Mapped Database shared library
 ii  liblocale-gettext-perl                 1.07-4                                arm64        module using libc functions for internationalization in Perl
 ii  liblognorm5:arm64                      2.0.5-1.1                             arm64        log normalizing library
@@ -671,7 +671,7 @@ ii  libnice10:arm64                        0.1.16-1                             
 ii  libnl-3-200:arm64                      3.4.0-1+b1                            arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64                 3.4.0-1+b1                            arm64        library for dealing with netlink sockets - generic netlink
 ii  libnl-route-3-200:arm64                3.4.0-1+b1                            arm64        library for dealing with netlink sockets - route interface
-ii  libnm0:arm64                           1.27.90-3                             arm64        GObject-based client library for NetworkManager
+ii  libnm0:arm64                           1.27.91-1                             arm64        GObject-based client library for NetworkManager
 ii  libnma-common                          1.8.30-1                              all          NetworkManager GUI library - translations
 ii  libnma0:arm64                          1.8.30-1                              arm64        NetworkManager GUI library
 ii  libnorm1:arm64                         1.5.8+dfsg2-2                         arm64        NACK-Oriented Reliable Multicast (NORM) library
@@ -679,10 +679,10 @@ ii  libnotify4:arm64                       0.7.9-1                              
 ii  libnpth0:arm64                         1.6-3                                 arm64        replacement for GNU Pth using system threads
 ii  libnsl-dev:arm64                       1.3.0-2                               arm64        libnsl development files
 ii  libnsl2:arm64                          1.3.0-2                               arm64        Public client interface for NIS(YP) and NIS+
-ii  libnspr4:arm64                         2:4.28-1                              arm64        NetScape Portable Runtime Library
+ii  libnspr4:arm64                         2:4.29-1                              arm64        NetScape Portable Runtime Library
 ii  libnss-nis:arm64                       3.1-4                                 arm64        NSS module for using NIS as a naming service
 ii  libnss-nisplus:arm64                   1.3-4                                 arm64        NSS module for using NIS+ as a naming service
-ii  libnss3:arm64                          2:3.56-1                              arm64        Network Security Service libraries
+ii  libnss3:arm64                          2:3.58-1                              arm64        Network Security Service libraries
 ii  libnuma1:arm64                         2.0.12-1+b1                           arm64        Libraries for controlling NUMA policy
 ii  liboauth0:arm64                        1.0.3-4                               arm64        C library implementing OAuth Core 1.0a API (runtime)
 ii  libofa0:arm64                          0.9.3-21                              arm64        library for acoustic fingerprinting
@@ -969,7 +969,7 @@ ii  linaro-icon-theme                      0.6-0linaro1                         
 ii  linaro-lxpanel-icons                   0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                 1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                                   all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64         5.9.0-00457-gb1437f4154ac-130         arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-image-5.7.0-qcomlt-arm64         5.7.19-00177-g4af49ea41ecf-127        arm64        Linux kernel, version 5.7.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                   5.9.1-1                               arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                             arm64        system login tools
@@ -1000,13 +1000,13 @@ ii  ncurses-base                           6.2+20200918-1                       
 ii  ncurses-bin                            6.2+20200918-1                        arm64        terminal-related programs and man pages
 ii  net-tools                              1.60+git20181103.0eebece-1            arm64        NET-3 networking toolkit
 ii  netbase                                6.2                                   all          Basic TCP/IP networking system
-ii  network-manager                        1.27.90-3                             arm64        network management framework (daemon and userspace tools)
+ii  network-manager                        1.27.91-1                             arm64        network management framework (daemon and userspace tools)
 ii  network-manager-config-dragonboard845c 20190529180356-v4+linaro5             all          Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.
 ii  ntpdate                                1:4.2.8p15+dfsg-1                     arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64               2.2.12-4                              arm64        Generic OpenCL ICD Loader
-ii  openssh-client                         1:8.3p1-1                             arm64        secure shell (SSH) client, for secure access to remote machines
-ii  openssh-server                         1:8.3p1-1                             arm64        secure shell (SSH) server, for secure access from remote machines
-ii  openssh-sftp-server                    1:8.3p1-1                             arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
+ii  openssh-client                         1:8.4p1-1                             arm64        secure shell (SSH) client, for secure access to remote machines
+ii  openssh-server                         1:8.4p1-1                             arm64        secure shell (SSH) server, for secure access from remote machines
+ii  openssh-sftp-server                    1:8.4p1-1                             arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
 ii  openssl                                1.1.1h-1                              arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  osinfo-db                              0.20200325-1                          all          Operating system database files
 ii  p11-kit                                0.23.21-2                             arm64        p11-glue utilities
@@ -1077,7 +1077,7 @@ ii  resolvconf                             1.84                                 
 ii  rfkill                                 2.36-3+b1                             arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                                  0.0+dfb8f3ed1c-4                      arm64        RMTFS QMI service
 ii  rsync                                  3.2.3-2                               arm64        fast, versatile, remote (and local) file-copying tool
-ii  rsyslog                                8.2008.0-1                            arm64        reliable system and kernel logging daemon
+ii  rsyslog                                8.2010.0-1                            arm64        reliable system and kernel logging daemon
 ii  runit-helper                           2.9.0                                 all          dh-runit implementation detail
 ii  samba-libs:arm64                       2:4.12.5+dfsg-3                       arm64        Samba core libraries
 ii  sed                                    4.7-1                                 arm64        GNU stream editor for filtering/transforming text
