@@ -88,7 +88,7 @@ ii  fbset                                  2.1-32                               
 ii  fdisk                                  2.36-3+b1                             arm64        collection of partitioning utilities
 ii  file                                   1:5.38-5                              arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                              4.7.0-1                               arm64        utilities for finding files--find, xargs
-ii  firefox                                81.0-2                                arm64        Mozilla Firefox web browser
+ii  firefox                                82.0-1                                arm64        Mozilla Firefox web browser
 ii  firmware-atheros                       20200918-1                            all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard845c          20190529180356-v4+linaro5             all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
 ii  firmware-qcom-soc                      20200918-1                            all          Binary firmware for Qualcomm SoCs
@@ -969,7 +969,7 @@ ii  linaro-icon-theme                      0.6-0linaro1                         
 ii  linaro-lxpanel-icons                   0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                 1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                                   all          Linux image base package
-ii  linux-image-5.7.0-qcomlt-arm64         5.7.19-00177-g4af49ea41ecf-127        arm64        Linux kernel, version 5.7.0-qcomlt-arm64
+ii  linux-image-5.9.0-qcomlt-arm64         5.9.0-00458-ge0fc9305c129-131         arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                   5.9.1-1                               arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                             arm64        system login tools
