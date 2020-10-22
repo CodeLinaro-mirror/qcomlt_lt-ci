@@ -191,7 +191,7 @@ ii  libffi7:arm64                     3.3-4                          arm64      
 ii  libfido2-1:arm64                  1.5.0-2                        arm64        library for generating and verifying FIDO 2.0 objects
 ii  libflac8:arm64                    1.3.3-1                        arm64        Free Lossless Audio Codec - runtime C library
 ii  libfontconfig1:arm64              2.13.1-4.2                     arm64        generic font configuration library - runtime
-ii  libfreetype6:arm64                2.10.2+dfsg-3                  arm64        FreeType 2 font engine, shared library files
+ii  libfreetype6:arm64                2.10.2+dfsg-4                  arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                 1.0.8-2                        arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libgcc-10-dev:arm64               10.2.0-15                      arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                   10.2.0-15                      arm64        GCC support library
@@ -427,7 +427,7 @@ ii  netcat-openbsd                    1.217-2                        arm64      
 ii  network-manager                   1.27.91-1                      arm64        network management framework (daemon and userspace tools)
 ii  ntpdate                           1:4.2.8p15+dfsg-1              arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64          2.2.12-4                       arm64        Generic OpenCL ICD Loader
-ii  openjdk-11-jre-headless:arm64     11.0.8+10-1.1                  arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
+ii  openjdk-11-jre-headless:arm64     11.0.9+11-1                    arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
 ii  openssh-client                    1:8.4p1-1                      arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                    1:8.4p1-1                      arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server               1:8.4p1-1                      arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
@@ -496,7 +496,7 @@ ii  tar                               1.30+dfsg-7                    arm64      
 ii  tasksel                           3.59                           all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                      3.59                           all          official tasks used for installation of Debian systems
 ii  trace-cmd                         2.9.1-1                        arm64        Utility for retrieving and analyzing function tracing in the kernel
-ii  tzdata                            2020c-1                        all          time zone and daylight-saving time data
+ii  tzdata                            2020d-1                        all          time zone and daylight-saving time data
 ii  ucf                               3.0043                         all          Update Configuration File(s): preserve user changes to config files
 ii  udev                              246.6-2                        arm64        /dev/ and hotplug management daemon
 ii  unzip                             6.0-25                         arm64        De-archiver for .zip files
