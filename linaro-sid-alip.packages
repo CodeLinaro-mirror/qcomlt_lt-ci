@@ -326,7 +326,7 @@ ii  libflac8:arm64                                1.3.3-1                       
 ii  libflite1:arm64                               2.2-1                                 arm64        Small run-time speech synthesis engine - shared libraries
 ii  libfluidsynth2:arm64                          2.1.5-1                               arm64        Real-time MIDI software synthesizer (runtime library)
 ii  libfm-extra4:arm64                            1.3.1-1+b1                            arm64        file management support (extra library)
-ii  libfm-qt6:arm64                               0.14.1-12+b1                          arm64        file management support for pcmanfm-qt
+ii  libfm-qt6:arm64                               0.14.1-12.1                           arm64        file management support for pcmanfm-qt
 ii  libfontconfig1:arm64                          2.13.1-4.2                            arm64        generic font configuration library - runtime
 ii  libfontenc1:arm64                             1:1.1.4-1                             arm64        X11 font encoding library
 ii  libfreetype6:arm64                            2.10.2+dfsg-4                         arm64        FreeType 2 font engine, shared library files
