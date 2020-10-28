@@ -13,8 +13,8 @@ ii  android-libbase                   1:8.1.0+r23-8                  arm64      
 ii  android-liblog                    1:8.1.0+r23-8                  arm64        Android NDK logger interfaces
 ii  android-libsparse                 1:8.1.0+r23-8                  arm64        Library for sparse files
 ii  android-sdk-libsparse-utils       1:8.1.0+r23-8                  arm64        Android sparse image creation tool
-ii  apt                               2.1.10                         arm64        commandline package manager
-ii  apt-utils                         2.1.10                         arm64        package management related utility programs
+ii  apt                               2.1.11                         arm64        commandline package manager
+ii  apt-utils                         2.1.11                         arm64        package management related utility programs
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.48                         arm64        Debian base system master password and group files
 ii  bash                              5.1~rc1-2                      arm64        GNU Bourne Again SHell
@@ -106,8 +106,8 @@ ii  kpartx                            0.8.4-4                        arm64      
 ii  less                              551-2                          arm64        pager program similar to more
 ii  libacl1:arm64                     2.2.53-8                       arm64        access control list - shared library
 ii  libaom0:arm64                     1.0.0.errata1-3                arm64        AV1 Video Codec Library
-ii  libapparmor1:arm64                2.13.4-3+b1                    arm64        changehat AppArmor library
-ii  libapt-pkg6.0:arm64               2.1.10                         arm64        package management runtime library
+ii  libapparmor1:arm64                2.13.5-1                       arm64        changehat AppArmor library
+ii  libapt-pkg6.0:arm64               2.1.11                         arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.2                 arm64        memory-hard hashing function - runtime library
 ii  libasound2:arm64                  1.2.3.2-1                      arm64        shared library for ALSA applications
 ii  libasound2-data                   1.2.3.2-1                      all          Configuration files and profiles for ALSA drivers
@@ -124,9 +124,9 @@ ii  libaudit1:arm64                   1:2.8.5-3.1                    arm64      
 ii  libavahi-client3:arm64            0.8-3                          arm64        Avahi client library
 ii  libavahi-common-data:arm64        0.8-3                          arm64        Avahi common data files
 ii  libavahi-common3:arm64            0.8-3                          arm64        Avahi common library
-ii  libavcodec58:arm64                7:4.3.1-4                      arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
-ii  libavresample4:arm64              7:4.3.1-4                      arm64        FFmpeg compatibility library for resampling - runtime files
-ii  libavutil56:arm64                 7:4.3.1-4                      arm64        FFmpeg library with functions for simplifying programming - runtime files
+ii  libavcodec58:arm64                7:4.3.1-5                      arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
+ii  libavresample4:arm64              7:4.3.1-5                      arm64        FFmpeg compatibility library for resampling - runtime files
+ii  libavutil56:arm64                 7:4.3.1-5                      arm64        FFmpeg library with functions for simplifying programming - runtime files
 ii  libblkid1:arm64                   2.36-3+b1                      arm64        block device ID library
 ii  libbluetooth3:arm64               5.55-1                         arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libboost-regex1.71.0:arm64        1.71.0-7+b1                    arm64        regular expression library for C++
@@ -168,7 +168,7 @@ ii  libdw1:arm64                      0.181-1                        arm64      
 ii  libedit2:arm64                    3.1-20191231-1                 arm64        BSD editline and history libraries
 ii  libefiboot1:arm64                 37-5                           arm64        Library to manage UEFI variables
 ii  libefivar1:arm64                  37-5                           arm64        Library to manage UEFI variables
-ii  libegl-mesa0:arm64                20.2.1-1                       arm64        free implementation of the EGL API -- Mesa vendor library
+ii  libegl-mesa0:arm64                20.2.1-1+linaro1               arm64        free implementation of the EGL API -- Mesa vendor library
 ii  libegl1:arm64                     1.3.2-1                        arm64        Vendor neutral GL dispatch library -- EGL support
 ii  libelf1:arm64                     0.181-1                        arm64        library to read and write ELF files
 ii  libepoxy0:arm64                   1.5.4-1                        arm64        OpenGL function pointer management library
@@ -186,20 +186,20 @@ ii  libfontenc1:arm64                 1:1.1.4-1                      arm64      
 ii  libfreetype6:arm64                2.10.2+dfsg-4                  arm64        FreeType 2 font engine, shared library files
 ii  libfribidi0:arm64                 1.0.8-2                        arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libfuse2:arm64                    2.9.9-3                        arm64        Filesystem in Userspace (library)
-ii  libgbm1:arm64                     20.2.1-1                       arm64        generic buffer management API -- runtime
+ii  libgbm1:arm64                     20.2.1-1+linaro1               arm64        generic buffer management API -- runtime
 ii  libgcc-s1:arm64                   10.2.0-15                      arm64        GCC support library
 ii  libgcrypt20:arm64                 1.8.6-2                        arm64        LGPL Crypto library - runtime library
 ii  libgdk-pixbuf2.0-0:arm64          2.40.0+dfsg-5                  arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-5                  all          GDK Pixbuf library - data files
 ii  libgl1:arm64                      1.3.2-1                        arm64        Vendor neutral GL dispatch library -- legacy GL support
-ii  libgl1-mesa-dri:arm64             20.2.1-1                       arm64        free implementation of the OpenGL API -- DRI modules
-ii  libgl1-mesa-glx:arm64             20.2.1-1                       arm64        transitional dummy package
-ii  libglapi-mesa:arm64               20.2.1-1                       arm64        free implementation of the GL API -- shared library
+ii  libgl1-mesa-dri:arm64             20.2.1-1+linaro1               arm64        free implementation of the OpenGL API -- DRI modules
+ii  libgl1-mesa-glx:arm64             20.2.1-1+linaro1               arm64        transitional dummy package
+ii  libglapi-mesa:arm64               20.2.1-1+linaro1               arm64        free implementation of the GL API -- shared library
 ii  libglew2.1:arm64                  2.1.0-4+b1                     arm64        OpenGL Extension Wrangler - runtime environment
 ii  libglib2.0-0:arm64                2.66.1-2                       arm64        GLib library of C routines
 ii  libglu1-mesa:arm64                9.0.1-1                        arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                   1.3.2-1                        arm64        Vendor neutral GL dispatch library
-ii  libglx-mesa0:arm64                20.2.1-1                       arm64        free implementation of the OpenGL API -- GLX vendor library
+ii  libglx-mesa0:arm64                20.2.1-1+linaro1               arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                     1.3.2-1                        arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgmp10:arm64                    2:6.2.0+dfsg-6                 arm64        Multiprecision arithmetic library
 ii  libgnutls30:arm64                 3.6.15-4                       arm64        GNU TLS library - main runtime library
@@ -349,7 +349,7 @@ ii  libss2:arm64                      1.45.6-1                       arm64      
 ii  libssh2-1:arm64                   1.8.0-2.1                      arm64        SSH2 client-side library
 ii  libssl1.1:arm64                   1.1.1h-1                       arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstdc++6:arm64                  10.2.0-15                      arm64        GNU Standard C++ Library v3
-ii  libswresample3:arm64              7:4.3.1-4                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
+ii  libswresample3:arm64              7:4.3.1-5                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd0:arm64                 246.6-2                        arm64        systemd utility library
 ii  libtasn1-6:arm64                  4.16.0-2                       arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                     1.4.3-1                        arm64        Trivial Database - shared library
@@ -454,7 +454,7 @@ ii  linaro-overlay-minimal            1112.14                        all        
 ii  linux-base                        4.6                            all          Linux image base package
 ii  linux-image-5.9.0-qcomlt-arm64    5.9.0-00479-g7dedc1e31d8b-133  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
-ii  logrotate                         3.16.0-3                       arm64        Log rotation utility
+ii  logrotate                         3.17.0-1                       arm64        Log rotation utility
 ii  logsave                           1.45.6-1                       arm64        save the output of a command in a log file
 ii  lsb-base                          11.1.0                         all          Linux Standard Base init script functionality
 ii  lsb-release                       11.1.0                         all          Linux Standard Base version reporting utility
@@ -472,9 +472,9 @@ ii  netbase                           6.2                            all        
 ii  network-manager                   1.27.91-1                      arm64        network management framework (daemon and userspace tools)
 ii  ntpdate                           1:4.2.8p15+dfsg-1              arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64          2.2.12-4                       arm64        Generic OpenCL ICD Loader
-ii  openssh-client                    1:8.4p1-1                      arm64        secure shell (SSH) client, for secure access to remote machines
-ii  openssh-server                    1:8.4p1-1                      arm64        secure shell (SSH) server, for secure access from remote machines
-ii  openssh-sftp-server               1:8.4p1-1                      arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
+ii  openssh-client                    1:8.4p1-2                      arm64        secure shell (SSH) client, for secure access to remote machines
+ii  openssh-server                    1:8.4p1-2                      arm64        secure shell (SSH) server, for secure access from remote machines
+ii  openssh-sftp-server               1:8.4p1-2                      arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
 ii  openssl                           1.1.1h-1                       arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  parted                            3.3-4                          arm64        disk partition manipulator
 ii  passwd                            1:4.8.1-1                      arm64        change and administer password and group data
@@ -499,7 +499,7 @@ ii  python3-distro                    1.5.0-1                        all        
 ii  python3-idna                      2.10-1                         all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                   3.8.6-1                        arm64        minimal subset of the Python language (default python3 version)
 ii  python3-pkg-resources             50.3.0-1                       all          Package Discovery and Resource Access using pkg_resources
-ii  python3-requests                  2.23.0+dfsg-2                  all          elegant and simple HTTP library for Python3, built for human beings
+ii  python3-requests                  2.24.0+dfsg-1                  all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.15.0-1                       all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.25.9-1                       all          HTTP library with thread-safe connection pooling for Python3
 ii  python3.8                         3.8.6-1                        arm64        Interactive high-level object-oriented language (version 3.8)
