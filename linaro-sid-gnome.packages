@@ -434,7 +434,7 @@ ii  libedata-cal-2.0-1:arm64               3.36.4-1                             
 ii  libedataserver-1.2-24:arm64            3.36.4-1                              arm64        Utility library for evolution data servers
 ii  libedataserverui-1.2-2:arm64           3.36.4-1                              arm64        Utility library for evolution data servers
 ii  libedit2:arm64                         3.1-20191231-1                        arm64        BSD editline and history libraries
-ii  libegl-mesa0:arm64                     20.2.1-1                              arm64        free implementation of the EGL API -- Mesa vendor library
+ii  libegl-mesa0:arm64                     20.2.1-1+linaro1                      arm64        free implementation of the EGL API -- Mesa vendor library
 ii  libegl1:arm64                          1.3.2-1                               arm64        Vendor neutral GL dispatch library -- EGL support
 ii  libelf1:arm64                          0.181-1                               arm64        library to read and write ELF files
 ii  libenchant-2-2:arm64                   2.2.8-1                               arm64        Wrapper library for various spell checker engines (runtime libs)
@@ -470,8 +470,8 @@ ii  libfreetype6:arm64                     2.10.2+dfsg-4                        
 ii  libfribidi0:arm64                      1.0.8-2                               arm64        Free Implementation of the Unicode BiDi algorithm
 ii  libfstrm0:arm64                        0.6.0-1+b1                            arm64        Frame Streams (fstrm) library
 ii  libfuse3-3:arm64                       3.10.0-1                              arm64        Filesystem in Userspace (library) (3.x version)
-ii  libfwupd2:arm64                        1.4.6-2                               arm64        Firmware update daemon library
-ii  libgbm1:arm64                          20.2.1-1                              arm64        generic buffer management API -- runtime
+ii  libfwupd2:arm64                        1.4.6-2+b1                            arm64        Firmware update daemon library
+ii  libgbm1:arm64                          20.2.1-1+linaro1                      arm64        generic buffer management API -- runtime
 ii  libgcc-10-dev:arm64                    10.2.0-15                             arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                        10.2.0-15                             arm64        GCC support library
 ii  libgck-1-0:arm64                       3.38.0-1                              arm64        Glib wrapper library for PKCS#11 - runtime
@@ -498,8 +498,8 @@ ii  libgif7:arm64                          5.1.9-1                              
 ii  libgirepository-1.0-1:arm64            1.66.1-1                              arm64        Library for handling GObject introspection data (runtime library)
 ii  libgjs0g:arm64                         1.66.1-1                              arm64        Mozilla-based javascript bindings for the GNOME platform
 ii  libgl1:arm64                           1.3.2-1                               arm64        Vendor neutral GL dispatch library -- legacy GL support
-ii  libgl1-mesa-dri:arm64                  20.2.1-1                              arm64        free implementation of the OpenGL API -- DRI modules
-ii  libglapi-mesa:arm64                    20.2.1-1                              arm64        free implementation of the GL API -- shared library
+ii  libgl1-mesa-dri:arm64                  20.2.1-1+linaro1                      arm64        free implementation of the OpenGL API -- DRI modules
+ii  libglapi-mesa:arm64                    20.2.1-1+linaro1                      arm64        free implementation of the GL API -- shared library
 ii  libgles2:arm64                         1.3.2-1                               arm64        Vendor neutral GL dispatch library -- GLESv2 support
 ii  libglew2.1:arm64                       2.1.0-4+b1                            arm64        OpenGL Extension Wrangler - runtime environment
 ii  libglib-object-introspection-perl      0.049-1                               arm64        Perl bindings for gobject-introspection libraries
@@ -510,7 +510,7 @@ ii  libglib2.0-data                        2.66.1-2                             
 ii  libglibmm-2.4-1v5:arm64                2.64.2-2                              arm64        C++ wrapper for the GLib toolkit (shared libraries)
 ii  libglu1-mesa:arm64                     9.0.1-1                               arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                        1.3.2-1                               arm64        Vendor neutral GL dispatch library
-ii  libglx-mesa0:arm64                     20.2.1-1                              arm64        free implementation of the OpenGL API -- GLX vendor library
+ii  libglx-mesa0:arm64                     20.2.1-1+linaro1                      arm64        free implementation of the OpenGL API -- GLX vendor library
 ii  libglx0:arm64                          1.3.2-1                               arm64        Vendor neutral GL dispatch library -- GLX support
 ii  libgme0:arm64                          0.6.3-2                               arm64        Playback library for video game music files - shared library
 ii  libgmp10:arm64                         2:6.2.0+dfsg-6                        arm64        Multiprecision arithmetic library
@@ -560,7 +560,7 @@ ii  libgtop2-common                        2.40.0-2                             
 ii  libgudev-1.0-0:arm64                   234-1                                 arm64        GObject-based wrapper library for libudev
 ii  libgupnp-1.2-0:arm64                   1.2.4-1                               arm64        GObject-based library for UPnP
 ii  libgupnp-igd-1.0-4:arm64               1.2.0-1                               arm64        library to handle UPnP IGD port mapping
-ii  libgusb2:arm64                         0.3.4-0.2                             arm64        GLib wrapper around libusb1
+ii  libgusb2:arm64                         0.3.5-1                               arm64        GLib wrapper around libusb1
 ii  libgweather-3-16:arm64                 3.36.1-1                              arm64        GWeather shared library
 ii  libgweather-common                     3.36.1-1                              all          GWeather common files
 ii  libgxps2:arm64                         0.3.1-1                               arm64        handling and rendering XPS documents (library)
@@ -1037,7 +1037,7 @@ ii  psmisc                                 23.3-1                               
 ii  pulseaudio                             13.0-5                                arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth            13.0-5                                arm64        Bluetooth module for PulseAudio sound server
 ii  pulseaudio-utils                       13.0-5                                arm64        Command line tools for the PulseAudio sound server
-ii  python-apt-common                      2.1.4                                 all          Python interface to libapt-pkg (locales)
+ii  python-apt-common                      2.1.5                                 all          Python interface to libapt-pkg (locales)
 ii  python-pexpect                         4.6.0-2+linaro1                       all          Python module for automating interactive applications
 ii  python-ptyprocess                      0.6.0-1                               all          Run a subprocess in a pseudo terminal from Python 2
 ii  python-yaml                            5.3.1-1                               arm64        YAML parser and emitter for Python
@@ -1046,7 +1046,7 @@ ii  python2-minimal                        2.7.18-2                             
 ii  python2.7                              2.7.18-1                              arm64        Interactive high-level object-oriented language (version 2.7)
 ii  python2.7-minimal                      2.7.18-1                              arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                                3.8.6-1                               arm64        interactive high-level object-oriented language (default python3 version)
-ii  python3-apt                            2.1.4                                 arm64        Python 3 interface to libapt-pkg
+ii  python3-apt                            2.1.5                                 arm64        Python 3 interface to libapt-pkg
 ii  python3-cairo:arm64                    1.16.2-4+b1                           arm64        Python3 bindings for the Cairo vector graphics library
 ii  python3-certifi                        2020.6.20-1                           all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                        3.0.4-7                               all          universal character encoding detector for Python3
