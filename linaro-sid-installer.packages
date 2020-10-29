@@ -24,8 +24,8 @@ ii  bsdmainutils                      12.1.7                         all        
 ii  bsdutils                          1:2.36-3+b1                    arm64        basic utilities from 4.4BSD-Lite
 ii  ca-certificates                   20200601                       all          Common CA certificates
 ii  calendar                          12.1.7                         arm64        display upcoming dates and provide reminders
-ii  console-setup                     1.197                          all          console font and keymap setup program
-ii  console-setup-linux               1.197                          all          Linux specific part of console-setup
+ii  console-setup                     1.198                          all          console font and keymap setup program
+ii  console-setup-linux               1.198                          all          Linux specific part of console-setup
 ii  coreutils                         8.32-4                         arm64        GNU core utilities
 ii  cpio                              2.13+dfsg-4                    arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                               4:10.2.0-1                     arm64        GNU C preprocessor (cpp)
@@ -99,7 +99,7 @@ ii  iputils-ping                      3:20200821-2                   arm64      
 ii  isc-dhcp-client                   4.4.1-2.1+b2                   arm64        DHCP client for automatically obtaining an IP address
 ii  isc-dhcp-common                   4.4.1-2.1+b2                   arm64        common manpages relevant to all of the isc-dhcp packages
 ii  kbd                               2.3.0-3                        arm64        Linux console font and keytable utilities
-ii  keyboard-configuration            1.197                          all          system-wide keyboard preferences
+ii  keyboard-configuration            1.198                          all          system-wide keyboard preferences
 ii  klibc-utils                       2.0.8-1                        arm64        small utilities built with klibc for early boot
 ii  kmod                              27+20200310-2                  arm64        tools for managing Linux kernel modules
 ii  kpartx                            0.8.4-4                        arm64        create device mappings for partitions
@@ -263,7 +263,7 @@ ii  libnetfilter-conntrack3:arm64     1.0.8-1                        arm64      
 ii  libnettle8:arm64                  3.6-2                          arm64        low level cryptographic library (symmetric and one-way cryptos)
 ii  libnewt0.52:arm64                 0.52.21-4+b2                   arm64        Not Erik's Windowing Toolkit - text mode windowing with slang
 ii  libnfnetlink0:arm64               1.0.1-3+b1                     arm64        Netfilter netlink library
-ii  libnftnl11:arm64                  1.1.7-1                        arm64        Netfilter nftables userspace API library
+ii  libnftnl11:arm64                  1.1.8-1                        arm64        Netfilter nftables userspace API library
 ii  libnghttp2-14:arm64               1.41.0-3                       arm64        library implementing HTTP/2 protocol (shared library)
 ii  libnl-3-200:arm64                 3.4.0-1+b1                     arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64            3.4.0-1+b1                     arm64        library for dealing with netlink sockets - generic netlink
@@ -452,7 +452,7 @@ ii  lightdm                           1.26.0-7                       arm64      
 ii  lightdm-gtk-greeter               2.0.8-1                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64    5.9.0-00485-gc82c1c7c55aa-134  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-image-5.9.0-qcomlt-arm64    5.9.2-00486-gcfb6da0f5abd-135  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.17.0-1                       arm64        Log rotation utility
 ii  logsave                           1.45.6-1                       arm64        save the output of a command in a log file
