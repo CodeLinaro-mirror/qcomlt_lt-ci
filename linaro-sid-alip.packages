@@ -74,7 +74,7 @@ ii  fastrpc                                       0.0+a28fcb0f24-1              
 ii  fbset                                         2.1-32                                arm64        framebuffer device maintenance program
 ii  fdisk                                         2.36-3+b1                             arm64        collection of partitioning utilities
 ii  file                                          1:5.38-5                              arm64        Recognize the type of data in a file using "magic" numbers
-ii  findutils                                     4.7.0-1                               arm64        utilities for finding files--find, xargs
+ii  findutils                                     4.7.0+git20201010-2                   arm64        utilities for finding files--find, xargs
 ii  firmware-qcom-dragonboard410c                 1034.2.1-5                            all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
 ii  firmware-qcom-soc                             20200918-1                            all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                                    2.13.1-4.2                            arm64        generic font configuration library - support binaries
@@ -282,7 +282,7 @@ ii  libdc1394-25:arm64                            2.2.6-3                       
 ii  libdca0:arm64                                 0.0.7-2                               arm64        decoding library for DTS Coherent Acoustics streams
 ii  libdconf1:arm64                               0.38.0-1                              arm64        simple configuration storage system - runtime library
 ii  libde265-0:arm64                              1.0.7-1                               arm64        Open H.265 video codec implementation
-ii  libdebconfclient0:arm64                       0.254                                 arm64        Debian Configuration Management System (C-implementation library)
+ii  libdebconfclient0:arm64                       0.255                                 arm64        Debian Configuration Management System (C-implementation library)
 ii  libdevmapper1.02.1:arm64                      2:1.02.171-3                          arm64        Linux Kernel Device Mapper userspace library
 ii  libdmtx0b:arm64                               0.7.5-3+b1                            arm64        Data Matrix barcodes (runtime library)
 ii  libdns-export1110                             1:9.11.19+dfsg-1                      arm64        Exported DNS Shared Library
@@ -336,7 +336,7 @@ ii  libgcc-s1:arm64                               10.2.0-15                     
 ii  libgck-1-0:arm64                              3.38.0-1                              arm64        Glib wrapper library for PKCS#11 - runtime
 ii  libgcr-base-3-1:arm64                         3.38.0-1                              arm64        Library for Crypto related tasks
 ii  libgcr-ui-3-1:arm64                           3.38.0-1                              arm64        Library for Crypto UI related tasks
-ii  libgcrypt20:arm64                             1.8.6-2                               arm64        LGPL Crypto library - runtime library
+ii  libgcrypt20:arm64                             1.8.7-2                               arm64        LGPL Crypto library - runtime library
 ii  libgdbm-compat4:arm64                         1.18.1-5.1                            arm64        GNU dbm database routines (legacy support runtime version) 
 ii  libgdbm6:arm64                                1.18.1-5.1                            arm64        GNU dbm database routines (runtime version) 
 ii  libgdk-pixbuf2.0-0:arm64                      2.40.0+dfsg-5                         arm64        GDK Pixbuf library
@@ -918,7 +918,7 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64                5.9.0-00479-g7dedc1e31d8b-133         arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-image-5.9.0-qcomlt-arm64                5.9.0-00485-gc82c1c7c55aa-134         arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                          5.9.1-1                               arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.31-4                                all          GNU C Library: National Language (locale) data [support]
@@ -978,7 +978,7 @@ ii  parted                                        3.3-4                         
 ii  passwd                                        1:4.8.1-1                             arm64        change and administer password and group data
 ii  patch                                         2.7.6-6                               arm64        Apply a diff file to an original
 ii  pavucontrol-qt                                0.14.1-1+b1                           arm64        Qt port of volume control pavucontrol
-ii  pci.ids                                       0.0~2020.09.21-1                      all          PCI ID Repository
+ii  pci.ids                                       0.0~2020.10.25-1                      all          PCI ID Repository
 ii  pcmanfm-qt                                    0.14.1-3+b1                           arm64        extremely fast and lightweight file and desktop icon manager
 ii  perl                                          5.30.3-4                              arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                                     5.30.3-4                              arm64        minimal Perl system
@@ -1102,13 +1102,13 @@ ii  upower                                        0.99.11-2                     
 ii  usb-modeswitch                                2.6.1-1                               arm64        mode switching tool for controlling "flip flop" USB devices
 ii  usb-modeswitch-data                           20191128-3                            all          mode switching data for usb-modeswitch
 ii  usb.ids                                       2020.08.26-1                          all          USB ID Repository
-ii  usbutils                                      1:012-2                               arm64        Linux USB utilities
+ii  usbutils                                      1:013-1                               arm64        Linux USB utilities
 ii  user-setup                                    1.85                                  all          Set up initial user and password
 ii  util-linux                                    2.36-3+b1                             arm64        miscellaneous system utilities
-ii  vim                                           2:8.2.0716-3                          arm64        Vi IMproved - enhanced vi editor
-ii  vim-common                                    2:8.2.0716-3                          all          Vi IMproved - Common files
-ii  vim-runtime                                   2:8.2.0716-3                          all          Vi IMproved - Runtime files
-ii  vim-tiny                                      2:8.2.0716-3                          arm64        Vi IMproved - enhanced vi editor - compact version
+ii  vim                                           2:8.2.1913-1                          arm64        Vi IMproved - enhanced vi editor
+ii  vim-common                                    2:8.2.1913-1                          all          Vi IMproved - Common files
+ii  vim-runtime                                   2:8.2.1913-1                          all          Vi IMproved - Runtime files
+ii  vim-tiny                                      2:8.2.1913-1                          arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wamerican                                     2019.10.06-1                          all          American English dictionary words for /usr/share/dict
 ii  wget                                          1.20.3-1+b2                           arm64        retrieves files from the web
 ii  whiptail                                      0.52.21-4+b2                          arm64        Displays user-friendly dialog boxes from shell scripts
@@ -1135,7 +1135,7 @@ ii  xserver-xorg-core                             2:1.20.9-2                    
 ii  xserver-xorg-input-evdev                      1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
 ii  xterm                                         361-1                                 arm64        X terminal emulator
-ii  xxd                                           2:8.2.0716-3                          arm64        tool to make (or reverse) a hex dump
+ii  xxd                                           2:8.2.1913-1                          arm64        tool to make (or reverse) a hex dump
 ii  xz-utils                                      5.2.4-1+b1                            arm64        XZ-format compression utilities
 ii  zip                                           3.0-11+b1                             arm64        Archiver for .zip files
 ii  zlib1g:arm64                                  1:1.2.11.dfsg-2                       arm64        compression library - runtime
