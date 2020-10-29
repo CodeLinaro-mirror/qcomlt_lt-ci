@@ -35,8 +35,8 @@ ii  ca-certificates-java                          20190909                      
 ii  calendar                                      12.1.7                                arm64        display upcoming dates and provide reminders
 ii  chromium                                      83.0.4103.116-3.1                     arm64        web browser
 ii  chromium-common                               83.0.4103.116-3.1                     arm64        web browser - common resources used by the chromium packages
-ii  console-setup                                 1.197                                 all          console font and keymap setup program
-ii  console-setup-linux                           1.197                                 all          Linux specific part of console-setup
+ii  console-setup                                 1.198                                 all          console font and keymap setup program
+ii  console-setup-linux                           1.198                                 all          Linux specific part of console-setup
 ii  coreutils                                     8.32-4                                arm64        GNU core utilities
 ii  cpio                                          2.13+dfsg-4                           arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                                           4:10.2.0-1                            arm64        GNU C preprocessor (cpp)
@@ -175,7 +175,7 @@ ii  kbd                                           2.3.0-3                       
 ii  kde-config-sddm                               4:5.17.5-2                            arm64        KCM module for SDDM
 ii  kde-style-breeze                              4:5.17.5-2                            arm64        Widget style for Qt and KDE Software
 ii  kded5                                         5.74.0-2                              arm64        Extensible daemon for providing session services
-ii  keyboard-configuration                        1.197                                 all          system-wide keyboard preferences
+ii  keyboard-configuration                        1.198                                 all          system-wide keyboard preferences
 ii  kinit                                         5.74.0-2                              arm64        process launcher to speed up launching KDE applications
 ii  kio                                           5.74.0-2                              arm64        resource and network access abstraction
 ii  klibc-utils                                   2.0.8-1                               arm64        small utilities built with klibc for early boot
@@ -596,7 +596,7 @@ ii  libnetfilter-conntrack3:arm64                 1.0.8-1                       
 ii  libnettle8:arm64                              3.6-2                                 arm64        low level cryptographic library (symmetric and one-way cryptos)
 ii  libnewt0.52:arm64                             0.52.21-4+b2                          arm64        Not Erik's Windowing Toolkit - text mode windowing with slang
 ii  libnfnetlink0:arm64                           1.0.1-3+b1                            arm64        Netfilter netlink library
-ii  libnftnl11:arm64                              1.1.7-1                               arm64        Netfilter nftables userspace API library
+ii  libnftnl11:arm64                              1.1.8-1                               arm64        Netfilter nftables userspace API library
 ii  libnghttp2-14:arm64                           1.41.0-3                              arm64        library implementing HTTP/2 protocol (shared library)
 ii  libnice10:arm64                               0.1.16-1                              arm64        ICE library (shared library)
 ii  libnl-3-200:arm64                             3.4.0-1+b1                            arm64        library for dealing with netlink sockets
@@ -620,7 +620,7 @@ ii  libofa0:arm64                                 0.9.3-21                      
 ii  libogg0:arm64                                 1.3.2-1+b1                            arm64        Ogg bitstream library
 ii  libopenal-data                                1:1.19.1-2                            all          Software implementation of the OpenAL audio API (data files)
 ii  libopenal1:arm64                              1:1.19.1-2                            arm64        Software implementation of the OpenAL audio API (shared library)
-ii  libopenconnect5:arm64                         8.10-1+b1                             arm64        open client for Cisco AnyConnect, Pulse, GlobalProtect VPN - shared library
+ii  libopenconnect5:arm64                         8.10-2                                arm64        open client for Cisco AnyConnect, Pulse, GlobalProtect VPN - shared library
 ii  libopenexr25:arm64                            2.5.3-2                               arm64        runtime files for the OpenEXR image library
 ii  libopenjp2-7:arm64                            2.3.1-1                               arm64        JPEG 2000 image compression/decompression library
 ii  libopenmpt0:arm64                             0.4.11-1                              arm64        module music library based on OpenMPT -- shared library
@@ -920,7 +920,7 @@ ii  linaro-lxpanel-icons                          0.6-0linaro1                  
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
 ii  linux-image-5.7.0-qcomlt-arm64                5.7.19-00177-g4af49ea41ecf-127        arm64        Linux kernel, version 5.7.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                          5.9.1-1                               arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64                          5.9.2-00486-gcfb6da0f5abd-135         arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.31-4                                all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
