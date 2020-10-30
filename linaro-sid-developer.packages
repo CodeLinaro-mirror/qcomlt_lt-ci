@@ -45,7 +45,7 @@ ii  debianutils                            4.11.2                         arm64 
 ii  default-jre-headless                   2:1.11-72                      arm64        Standard Java or Java compatible Runtime (headless)
 ii  diffutils                              1:3.7-3                        arm64        File comparison utilities
 ii  dirmngr                                2.2.20-1                       arm64        GNU privacy guard - network certificate management service
-ii  distro-info-data                       0.44                           all          information about the distributions' releases (data files)
+ii  distro-info-data                       0.45                           all          information about the distributions' releases (data files)
 ii  dmidecode                              3.2-4                          arm64        SMBIOS/DMI table decoder
 ii  dmsetup                                2:1.02.171-3                   arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                           2.82-1                         arm64        Small caching DNS proxy and DHCP/TFTP server
@@ -235,7 +235,7 @@ ii  libkrb5-3:arm64                        1.17-10                        arm64 
 ii  libkrb5support0:arm64                  1.17-10                        arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                         1.4.0-2                        arm64        X.509 and CMS support library
 ii  liblcms2-2:arm64                       2.9-4+b1                       arm64        Little CMS 2 color management library
-ii  libldap-2.4-2:arm64                    2.4.54+dfsg-1                  arm64        OpenLDAP libraries
+ii  libldap-2.4-2:arm64                    2.4.55+dfsg-1                  arm64        OpenLDAP libraries
 ii  liblocale-gettext-perl                 1.07-4                         arm64        module using libc functions for internationalization in Perl
 ii  liblognorm5:arm64                      2.0.5-1.1                      arm64        log normalizing library
 ii  liblsan0:arm64                         10.2.0-15                      arm64        LeakSanitizer -- a memory leak detector (runtime)
@@ -391,7 +391,7 @@ ii  libxdmcp6:arm64                        1:1.1.2-3                      arm64 
 ii  libxext6:arm64                         2:1.3.3-1+b2                   arm64        X11 miscellaneous extension library
 ii  libxfixes3:arm64                       1:5.0.3-2                      arm64        X11 miscellaneous 'fixes' extension library
 ii  libxi6:arm64                           2:1.7.10-1                     arm64        X11 Input extension library
-ii  libxml2:arm64                          2.9.10+dfsg-6.1                arm64        GNOME XML library
+ii  libxml2:arm64                          2.9.10+dfsg-6.2                arm64        GNOME XML library
 ii  libxrender1:arm64                      1:0.9.10-1                     arm64        X Rendering Extension client library
 ii  libxtables12:arm64                     1.8.5-3                        arm64        netfilter xtables library
 ii  libxtst6:arm64                         2:1.2.3-1                      arm64        X11 Testing -- Record extension library
@@ -403,8 +403,8 @@ ii  libzvbi-common                         0.2.35-18                      all   
 ii  libzvbi0:arm64                         0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal                 1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                            all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64         5.9.2-00486-gcfb6da0f5abd-135  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                   5.9.2-00486-gcfb6da0f5abd-135  arm64        Linux support headers for userspace development
+ii  linux-image-5.9.0-qcomlt-arm64         5.9.2-00487-gfca727995a68-136  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                   5.9.2-00487-gfca727995a68-136  arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-2                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                      arm64        system login tools
 ii  logrotate                              3.17.0-1                       arm64        Log rotation utility
