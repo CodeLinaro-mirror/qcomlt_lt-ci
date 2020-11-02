@@ -167,7 +167,7 @@ ii  iputils-ping                                  3:20200821-2                  
 ii  isc-dhcp-client                               4.4.1-2.1+b2                          arm64        DHCP client for automatically obtaining an IP address
 ii  isc-dhcp-common                               4.4.1-2.1+b2                          arm64        common manpages relevant to all of the isc-dhcp packages
 ii  iso-codes                                     4.5.0-1                               all          ISO language, territory, currency, script codes and their translations
-ii  iw                                            5.9-2                                 arm64        tool for configuring Linux wireless devices
+ii  iw                                            5.9-3                                 arm64        tool for configuring Linux wireless devices
 ii  java-common                                   0.72                                  all          Base package for Java runtimes
 ii  kactivitymanagerd                             5.17.5-2                              arm64        System service to manage user's activities
 ii  kbd                                           2.3.0-3                               arm64        Linux console font and keytable utilities
