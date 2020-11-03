@@ -104,8 +104,8 @@ ii  gir1.2-glib-2.0:arm64                         1.66.1-1                      
 ii  gir1.2-gtk-3.0:arm64                          3.24.23-2                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-harfbuzz-0.0:arm64                     2.6.7-1                               arm64        OpenType text shaping engine (GObject introspection data)
 ii  gir1.2-pango-1.0:arm64                        1.46.2-1                              arm64        Layout and rendering of internationalized text - gir bindings
-ii  git                                           1:2.29.1-1                            arm64        fast, scalable, distributed revision control system
-ii  git-man                                       1:2.29.1-1                            all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                           1:2.29.2-1                            arm64        fast, scalable, distributed revision control system
+ii  git-man                                       1:2.29.2-1                            all          fast, scalable, distributed revision control system (manual pages)
 ii  glib-networking:arm64                         2.66.0-2                              arm64        network-related giomodules for GLib
 ii  glib-networking-common                        2.66.0-2                              all          network-related giomodules for GLib - data files
 ii  glib-networking-services                      2.66.0-2                              arm64        network-related giomodules for GLib - D-Bus services
