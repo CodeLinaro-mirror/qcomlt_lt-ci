@@ -11,7 +11,7 @@ ii  apt-utils                              2.1.11                         arm64 
 ii  babeltrace                             1.5.8-1+b2                     arm64        Trace conversion program
 ii  base-files                             11                             arm64        Debian base system miscellaneous files
 ii  base-passwd                            3.5.48                         arm64        Debian base system master password and group files
-ii  bash                                   5.1~rc1-2                      arm64        GNU Bourne Again SHell
+ii  bash                                   5.1~rc2-1                      arm64        GNU Bourne Again SHell
 ii  bc                                     1.07.1-2+b2                    arm64        GNU bc arbitrary precision calculator language
 ii  binutils                               2.35.1-2                       arm64        GNU assembler, linker and binary utilities
 ii  binutils-aarch64-linux-gnu             2.35.1-2                       arm64        GNU binary utilities, for aarch64-linux-gnu target
@@ -93,7 +93,7 @@ ii  hostname                               3.23                           arm64 
 ii  htop                                   3.0.2-1                        arm64        interactive processes viewer
 ii  i2c-tools                              4.2-1                          arm64        heterogeneous set of I2C tools for Linux
 ii  idlestat                               0.8-4                          arm64        measure CPU time in idle and operating states
-ii  ifupdown                               0.8.35                         arm64        high level tools to configure network interfaces
+ii  ifupdown                               0.8.36                         arm64        high level tools to configure network interfaces
 ii  init                                   1.58                           arm64        metapackage ensuring an init system is installed
 ii  init-system-helpers                    1.58                           all          helper tools for all init systems
 ii  initramfs-tools                        0.139                          all          generic modular initramfs generator (automation)
@@ -282,9 +282,9 @@ ii  libpam-modules-bin                     1.3.1-5                        arm64 
 ii  libpam-runtime                         1.3.1-5                        all          Runtime support for the PAM library
 ii  libpam-systemd:arm64                   246.6-2                        arm64        system and service manager - PAM module
 ii  libpam0g:arm64                         1.3.1-5                        arm64        Pluggable Authentication Modules library
-ii  libpango-1.0-0:arm64                   1.46.2-1                       arm64        Layout and rendering of internationalized text
-ii  libpangocairo-1.0-0:arm64              1.46.2-1                       arm64        Layout and rendering of internationalized text
-ii  libpangoft2-1.0-0:arm64                1.46.2-1                       arm64        Layout and rendering of internationalized text
+ii  libpango-1.0-0:arm64                   1.46.2-2                       arm64        Layout and rendering of internationalized text
+ii  libpangocairo-1.0-0:arm64              1.46.2-2                       arm64        Layout and rendering of internationalized text
+ii  libpangoft2-1.0-0:arm64                1.46.2-2                       arm64        Layout and rendering of internationalized text
 ii  libparted2:arm64                       3.3-4                          arm64        disk partition manipulator - shared library
 ii  libpci3:arm64                          1:3.7.0-4                      arm64        PCI utilities (shared library)
 ii  libpcre2-8-0:arm64                     10.34-7                        arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
@@ -295,7 +295,7 @@ ii  libpixman-1-0:arm64                    0.36.0-1                       arm64 
 ii  libpng16-16:arm64                      1.6.37-3                       arm64        PNG library - runtime (version 1.6)
 ii  libpolkit-agent-1-0:arm64              0.105-29                       arm64        PolicyKit Authentication Agent API
 ii  libpolkit-gobject-1-0:arm64            0.105-29                       arm64        PolicyKit Authorization API
-ii  libpopt0:arm64                         1.18-1                         arm64        lib for parsing cmdline parameters
+ii  libpopt0:arm64                         1.18-2                         arm64        lib for parsing cmdline parameters
 ii  libprocps8:arm64                       2:3.3.16-5                     arm64        library for accessing process information from /proc
 ii  libpsl5:arm64                          0.21.0-1.1                     arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                        13.0-5                         arm64        PulseAudio client libraries
@@ -403,8 +403,8 @@ ii  libzvbi-common                         0.2.35-18                      all   
 ii  libzvbi0:arm64                         0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal                 1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                            all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64         5.9.2-00487-gfca727995a68-136  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                   5.9.2-00487-gfca727995a68-136  arm64        Linux support headers for userspace development
+ii  linux-image-5.9.0-qcomlt-arm64         5.9.6-00488-g690b905759f0-137  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                   5.9.6-00488-g690b905759f0-137  arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-2                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                      arm64        system login tools
 ii  logrotate                              3.17.0-1                       arm64        Log rotation utility
@@ -428,7 +428,7 @@ ii  network-manager                        1.27.91-1                      arm64 
 ii  network-manager-config-dragonboard845c 20190529180356-v4+linaro5      all          Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.
 ii  ntpdate                                1:4.2.8p15+dfsg-1              arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64               2.2.12-4                       arm64        Generic OpenCL ICD Loader
-ii  openjdk-11-jre-headless:arm64          11.0.9+11-1                    arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
+ii  openjdk-11-jre-headless:arm64          11.0.9.1+1-1                   arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
 ii  openssh-client                         1:8.4p1-2                      arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                         1:8.4p1-2                      arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server                    1:8.4p1-2                      arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
@@ -505,7 +505,7 @@ ii  udev                                   246.6-2                        arm64 
 ii  unzip                                  6.0-25                         arm64        De-archiver for .zip files
 ii  usb.ids                                2020.08.26-1                   all          USB ID Repository
 ii  usbutils                               1:013-1                        arm64        Linux USB utilities
-ii  user-setup                             1.85                           all          Set up initial user and password
+ii  user-setup                             1.86                           all          Set up initial user and password
 ii  util-linux                             2.36-3+b2                      arm64        miscellaneous system utilities
 ii  valgrind                               1:3.16.1-1                     arm64        instrumentation framework for building dynamic analysis tools
 ii  vim                                    2:8.2.1913-1                   arm64        Vi IMproved - enhanced vi editor
