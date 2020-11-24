@@ -9,7 +9,7 @@ ii  accountsservice                        0.6.55-3                             
 ii  acl                                    2.2.53-8                              arm64        access control list - utilities
 ii  adduser                                3.118                                 all          add and remove users and groups
 ii  adwaita-icon-theme                     3.38.0-1                              all          default icon theme of GNOME
-ii  alsa-ucm-conf                          1.2.3-1+linaro1                       all          ALSA Use Case Manager configuration files
+ii  alsa-ucm-conf                          1.2.3-1+linaro2                       all          ALSA Use Case Manager configuration files
 ii  alsa-utils                             1.2.3-1                               arm64        Utilities for configuring and using ALSA
 ii  anacron                                2.3-29                                arm64        cron-like program that doesn't go by time
 ii  apache2-bin                            2.4.46-2                              arm64        Apache HTTP Server (modules and other binary files)
