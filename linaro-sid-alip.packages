@@ -10,8 +10,8 @@ ii  adwaita-icon-theme                            3.38.0-1                      
 ii  alsa-ucm-conf                                 1.2.3-1+linaro1                       all          ALSA Use Case Manager configuration files
 ii  alsa-utils                                    1.2.3-1                               arm64        Utilities for configuring and using ALSA
 ii  anacron                                       2.3-29                                arm64        cron-like program that doesn't go by time
-ii  apt                                           2.1.11                                arm64        commandline package manager
-ii  apt-utils                                     2.1.11                                arm64        package management related utility programs
+ii  apt                                           2.1.12                                arm64        commandline package manager
+ii  apt-utils                                     2.1.12                                arm64        package management related utility programs
 ii  base-files                                    11                                    arm64        Debian base system miscellaneous files
 ii  base-passwd                                   3.5.48                                arm64        Debian base system master password and group files
 ii  bash                                          5.1~rc3-1                             arm64        GNU Bourne Again SHell
@@ -141,7 +141,7 @@ ii  gstreamer1.0-tools                            1.18.1-1                      
 ii  gtk-update-icon-cache                         3.24.23-2                             arm64        icon theme caching utility
 ii  gtk2-engines:arm64                            1:2.20.2-5                            arm64        theme engines for GTK+ 2.x
 ii  gtk2-engines-murrine:arm64                    0.98.2-3                              arm64        cairo-based gtk+-2.0 theme engine
-ii  gtk2-engines-pixbuf:arm64                     2.24.32-4                             arm64        pixbuf-based theme for GTK 2
+ii  gtk2-engines-pixbuf:arm64                     2.24.32-5                             arm64        pixbuf-based theme for GTK 2
 ii  gvfs:arm64                                    1.46.1-1                              arm64        userspace virtual filesystem - GIO module
 ii  gvfs-common                                   1.46.1-1                              all          userspace virtual filesystem - common data files
 ii  gvfs-daemons                                  1.46.1-1                              arm64        userspace virtual filesystem - servers
@@ -195,7 +195,7 @@ ii  libaom0:arm64                                 1.0.0.errata1-3               
 ii  libapparmor1:arm64                            2.13.5-1+b1                           arm64        changehat AppArmor library
 ii  libappstream4:arm64                           0.12.11-1                             arm64        Library to access AppStream services
 ii  libappstreamqt2:arm64                         0.12.11-1                             arm64        Qt5 library to access AppStream services
-ii  libapt-pkg6.0:arm64                           2.1.11                                arm64        package management runtime library
+ii  libapt-pkg6.0:arm64                           2.1.12                                arm64        package management runtime library
 ii  libargon2-1:arm64                             0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
 ii  libasan6:arm64                                10.2.0-18                             arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                              1.2.3.2-1+b1                          arm64        shared library for ALSA applications
@@ -269,7 +269,7 @@ ii  libcrypt1:arm64                               1:4.4.17-1                    
 ii  libcryptsetup12:arm64                         2:2.3.4-1                             arm64        disk encryption support - shared library
 ii  libctf-nobfd0:arm64                           2.35.1-3                              arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                                 2.35.1-3                              arm64        Compact C Type Format library (runtime, BFD dependency)
-ii  libcups2:arm64                                2.3.3-3                               arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                                2.3.3-4                               arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64                         7.72.0-1                              arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                                7.72.0-1                              arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                              0.2.12-3                              arm64        Double-array trie library
@@ -374,7 +374,7 @@ ii  libgps26:arm64                                3.20-12+linaro2               
 ii  libgraphene-1.0-0:arm64                       1.10.2-1                              arm64        library of graphic data types
 ii  libgraphite2-3:arm64                          1.3.14-1                              arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                                 1.0.18-2                              arm64        Shared libraries for GSM speech compressor
-ii  libgssapi-krb5-2:arm64                        1.18.3-2                              arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ii  libgssapi-krb5-2:arm64                        1.18.3-4                              arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii  libgssdp-1.2-0:arm64                          1.2.3-2                               arm64        GObject-based library for SSDP
 ii  libgstreamer-gl1.0-0:arm64                    1.18.1-1                              arm64        GStreamer GL libraries
 ii  libgstreamer-plugins-bad1.0-0:arm64           1.18.1-1                              arm64        GStreamer libraries from the "bad" set
@@ -417,7 +417,7 @@ ii  libjson-c5:arm64                              0.15-1                        
 ii  libjson-glib-1.0-0:arm64                      1.6.0-1                               arm64        GLib JSON manipulation library
 ii  libjson-glib-1.0-common                       1.6.0-1                               all          GLib JSON manipulation library (common files)
 ii  libjsoncpp1:arm64                             1.7.4-3.1                             arm64        library for reading and writing JSON for C++
-ii  libk5crypto3:arm64                            1.18.3-2                              arm64        MIT Kerberos runtime libraries - Crypto Library
+ii  libk5crypto3:arm64                            1.18.3-4                              arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkate1:arm64                                0.4.1-11                              arm64        Codec for karaoke and text encapsulation
 ii  libkdecorations2-5v5:arm64                    4:5.19.5-4                            arm64        library to create window decorations
 ii  libkdecorations2private7:arm64                4:5.19.5-4                            arm64        library to create window decorations - private library
@@ -537,8 +537,8 @@ ii  libkf5xmlgui-data                             5.74.0-2                      
 ii  libkf5xmlgui5:arm64                           5.74.0-2+b1                           arm64        User configurable main windows.
 ii  libklibc:arm64                                2.0.8-1                               arm64        minimal libc subset for use with initramfs
 ii  libkmod2:arm64                                27+20200310-2                         arm64        libkmod shared library
-ii  libkrb5-3:arm64                               1.18.3-2                              arm64        MIT Kerberos runtime libraries
-ii  libkrb5support0:arm64                         1.18.3-2                              arm64        MIT Kerberos runtime libraries - Support library
+ii  libkrb5-3:arm64                               1.18.3-4                              arm64        MIT Kerberos runtime libraries
+ii  libkrb5support0:arm64                         1.18.3-4                              arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                                1.4.0-2                               arm64        X.509 and CMS support library
 ii  libkscreenlocker5:arm64                       5.19.5-4                              arm64        Secure lock screen architecture
 ii  libksgrd9                                     4:5.19.5-4                            arm64        library for system monitoring - ksgrd shared library
@@ -693,15 +693,15 @@ ii  libqmi-glib5:arm64                            1.26.6-0.1                    
 ii  libqmi-proxy                                  1.26.6-0.1                            arm64        Proxy to communicate with QMI ports
 ii  libqrencode4:arm64                            4.0.2-2                               arm64        QR Code encoding library
 ii  libqrtr1                                      0.5+7bd5cf30243775-1                  arm64        QRTR library
-ii  libqt5core5a:arm64                            5.15.1+dfsg-3                         arm64        Qt 5 core module
-ii  libqt5dbus5:arm64                             5.15.1+dfsg-3                         arm64        Qt 5 D-Bus module
-ii  libqt5gui5:arm64                              5.15.1+dfsg-3                         arm64        Qt 5 GUI module
+ii  libqt5core5a:arm64                            5.15.1+dfsg-4                         arm64        Qt 5 core module
+ii  libqt5dbus5:arm64                             5.15.1+dfsg-4                         arm64        Qt 5 D-Bus module
+ii  libqt5gui5:arm64                              5.15.1+dfsg-4                         arm64        Qt 5 GUI module
 ii  libqt5multimedia5:arm64                       5.15.1-2                              arm64        Qt 5 Multimedia module
 ii  libqt5multimediaquick5:arm64                  5.15.1-2                              arm64        Qt 5 Multimedia Quick module
-ii  libqt5network5:arm64                          5.15.1+dfsg-3                         arm64        Qt 5 network module
-ii  libqt5opengl5:arm64                           5.15.1+dfsg-3                         arm64        Qt 5 OpenGL module
+ii  libqt5network5:arm64                          5.15.1+dfsg-4                         arm64        Qt 5 network module
+ii  libqt5opengl5:arm64                           5.15.1+dfsg-4                         arm64        Qt 5 OpenGL module
 ii  libqt5positioning5:arm64                      5.15.1+dfsg-2                         arm64        Qt Positioning module
-ii  libqt5printsupport5:arm64                     5.15.1+dfsg-3                         arm64        Qt 5 print support module
+ii  libqt5printsupport5:arm64                     5.15.1+dfsg-4                         arm64        Qt 5 print support module
 ii  libqt5qml5:arm64                              5.15.1+dfsg-3                         arm64        Qt 5 QML module
 ii  libqt5qmlmodels5:arm64                        5.15.1+dfsg-3                         arm64        Qt 5 QML Models library
 ii  libqt5qmlworkerscript5:arm64                  5.15.1+dfsg-3                         arm64        Qt 5 QML Worker Script library
@@ -710,27 +710,27 @@ ii  libqt5quickcontrols2-5:arm64                  5.15.1+dfsg-2                 
 ii  libqt5quicktemplates2-5:arm64                 5.15.1+dfsg-2                         arm64        Qt 5 Quick Templates 2 library
 ii  libqt5quickwidgets5:arm64                     5.15.1+dfsg-3                         arm64        Qt 5 Quick Widgets library
 ii  libqt5script5:arm64                           5.15.1+dfsg-2                         arm64        Qt 5 script module
-ii  libqt5sql5:arm64                              5.15.1+dfsg-3                         arm64        Qt 5 SQL module
-ii  libqt5sql5-sqlite:arm64                       5.15.1+dfsg-3                         arm64        Qt 5 SQLite 3 database driver
+ii  libqt5sql5:arm64                              5.15.1+dfsg-4                         arm64        Qt 5 SQL module
+ii  libqt5sql5-sqlite:arm64                       5.15.1+dfsg-4                         arm64        Qt 5 SQLite 3 database driver
 ii  libqt5svg5:arm64                              5.15.1-2                              arm64        Qt 5 SVG module
 ii  libqt5texttospeech5:arm64                     5.15.1-2                              arm64        Speech library for Qt - libraries
 ii  libqt5webchannel5:arm64                       5.15.1-2                              arm64        Web communication library for Qt
 ii  libqt5webengine-data                          5.15.1+dfsg-5                         all          Web content engine library for Qt - Data
 ii  libqt5webenginecore5:arm64                    5.15.1+dfsg-5                         arm64        Web content engine library for Qt - Core
 ii  libqt5webenginewidgets5:arm64                 5.15.1+dfsg-5                         arm64        Web content engine library for Qt - Widget
-ii  libqt5widgets5:arm64                          5.15.1+dfsg-3                         arm64        Qt 5 widgets module
+ii  libqt5widgets5:arm64                          5.15.1+dfsg-4                         arm64        Qt 5 widgets module
 ii  libqt5x11extras5:arm64                        5.15.1-2                              arm64        Qt 5 X11 extras
 ii  libqt5xdg3:arm64                              3.4.0-1+b2                            arm64        Implementation of the XDG Specifications for Qt (shared lib)
 ii  libqt5xdgiconloader3:arm64                    3.4.0-1+b2                            arm64        Implementation of the XDG Iconloader for Qt (shared lib)
-ii  libqt5xml5:arm64                              5.15.1+dfsg-3                         arm64        Qt 5 XML module
+ii  libqt5xml5:arm64                              5.15.1+dfsg-4                         arm64        Qt 5 XML module
 ii  libqtermwidget5-0:arm64                       0.14.1-3                              arm64        Terminal emulator widget for Qt 5 (shared libraries)
 ii  librabbitmq4:arm64                            0.10.0-1                              arm64        AMQP client library written in C
 ii  libraw1394-11:arm64                           2.1.2-2                               arm64        library for direct access to IEEE 1394 bus (aka FireWire)
 ii  libre2-8:arm64                                20201001+dfsg-1                       arm64        efficient, principled regular expression library
 ii  libreadline8:arm64                            8.1~rc3-1                             arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64                           0.8.1-1+b1                            arm64        REST service access library
-ii  librsvg2-2:arm64                              2.50.1+dfsg-1                         arm64        SAX-based renderer library for SVG files (runtime)
-ii  librsvg2-common:arm64                         2.50.1+dfsg-1                         arm64        SAX-based renderer library for SVG files (extra runtime)
+ii  librsvg2-2:arm64                              2.50.2+dfsg-1                         arm64        SAX-based renderer library for SVG files (runtime)
+ii  librsvg2-common:arm64                         2.50.2+dfsg-1                         arm64        SAX-based renderer library for SVG files (extra runtime)
 ii  librtmp1:arm64                                2.4+20151223.gitfa8646d.1-2+b2        arm64        toolkit for RTMP streams (shared library)
 ii  librubberband2:arm64                          1.9.0-1                               arm64        audio time-stretching and pitch-shifting library
 ii  libsamplerate0:arm64                          0.1.9-2                               arm64        Audio sample rate conversion library
@@ -807,8 +807,8 @@ ii  libtomcrypt1:arm64                            1.18.2-4                      
 ii  libtommath1:arm64                             1.2.0-5                               arm64        multiple-precision integer library [runtime]
 ii  libtsan0:arm64                                10.2.0-18                             arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
 ii  libtss2-esys0:arm64                           3.0.1-4                               arm64        TPM2 Software stack library - TSS and TCTI libraries
-ii  libtss2-mu0:arm64                             3.0.1-4                               arm64        TPM2 Software stack library - TSS and TCTI libraries
-ii  libtss2-sys1:arm64                            3.0.1-4                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-mu0:arm64                             3.0.2-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-sys1:arm64                            3.0.2-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
 ii  libtwolame0:arm64                             0.4.0-2                               arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                               10.2.0-18                             arm64        UBSan -- undefined behaviour sanitizer (runtime)
 ii  libudev1:arm64                                246.6-4                               arm64        libudev shared library
