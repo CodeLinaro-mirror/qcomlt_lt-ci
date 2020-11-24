@@ -15,9 +15,9 @@ ii  anacron                                2.3-29                               
 ii  apache2-bin                            2.4.46-2                              arm64        Apache HTTP Server (modules and other binary files)
 ii  apg                                    2.2.3.dfsg.1-5+b1                     arm64        Automated Password Generator - Standalone version
 ii  appstream                              0.12.11-1                             arm64        Software component metadata management
-ii  apt                                    2.1.11                                arm64        commandline package manager
+ii  apt                                    2.1.12                                arm64        commandline package manager
 ii  apt-config-icons                       0.12.11-1                             all          APT configuration snippet to enable icon downloads
-ii  apt-utils                              2.1.11                                arm64        package management related utility programs
+ii  apt-utils                              2.1.12                                arm64        package management related utility programs
 ii  at-spi2-core                           2.38.0-2                              arm64        Assistive Technology Service Provider Interface (dbus core)
 ii  avahi-daemon                           0.8-3                                 arm64        Avahi mDNS/DNS-SD daemon
 ii  baobab                                 3.38.0-1                              arm64        GNOME disk usage analyzer
@@ -41,7 +41,7 @@ ii  bzip2                                  1.0.8-4                              
 ii  ca-certificates                        20200601                              all          Common CA certificates
 ii  calendar                               12.1.7                                arm64        display upcoming dates and provide reminders
 ii  caribou                                0.4.21-7                              arm64        Configurable on screen keyboard with scanning mode
-ii  cheese-common                          3.38.0-2                              all          Common files for the Cheese tool to take pictures and videos
+ii  cheese-common                          3.38.0-3                              all          Common files for the Cheese tool to take pictures and videos
 ii  colord                                 1.4.5-1                               arm64        system service to manage device colour profiles -- system daemon
 ii  colord-data                            1.4.5-1                               all          system service to manage device colour profiles -- data files
 ii  console-setup                          1.198                                 all          console font and keymap setup program
@@ -77,7 +77,7 @@ ii  dpkg                                   1.20.5                               
 ii  dpkg-dev                               1.20.5                                all          Debian package development tools
 ii  e2fsprogs                              1.45.6-1                              arm64        ext2/ext3/ext4 file system utilities
 ii  emacsen-common                         3.0.4                                 all          Common facilities for all emacsen
-ii  eog                                    3.38.0-1                              arm64        Eye of GNOME graphics viewer program
+ii  eog                                    3.38.0-2                              arm64        Eye of GNOME graphics viewer program
 ii  evince                                 3.38.0-2                              arm64        Document (PostScript, PDF) viewer
 ii  evince-common                          3.38.0-2                              all          Document (PostScript, PDF) viewer - common files
 ii  evolution-data-server                  3.38.1-2                              arm64        evolution database backend server
@@ -154,7 +154,7 @@ ii  gir1.2-packagekitglib-1.0              1.2.1-1                              
 ii  gir1.2-pango-1.0:arm64                 1.46.2-3                              arm64        Layout and rendering of internationalized text - gir bindings
 ii  gir1.2-peas-1.0:arm64                  1.28.0-2+b1                           arm64        Application plugin library (introspection files)
 ii  gir1.2-polkit-1.0                      0.105-29                              arm64        GObject introspection data for PolicyKit
-ii  gir1.2-rsvg-2.0:arm64                  2.50.1+dfsg-1                         arm64        gir files for renderer library for SVG files
+ii  gir1.2-rsvg-2.0:arm64                  2.50.2+dfsg-1                         arm64        gir files for renderer library for SVG files
 ii  gir1.2-soup-2.4:arm64                  2.72.0-2                              arm64        GObject introspection data for the libsoup HTTP library
 ii  gir1.2-totemplparser-1.0:arm64         3.26.5-5                              arm64        GObject introspection data for the Totem Playlist Parser library
 ii  gir1.2-tracker-2.0:arm64               2.3.6-2                               arm64        GObject introspection data for Tracker
@@ -175,8 +175,8 @@ ii  gnome-bluetooth                        3.34.3-2                             
 ii  gnome-calculator                       3.38.1-1                              arm64        GNOME desktop calculator
 ii  gnome-characters                       3.34.0-1                              arm64        character map application
 ii  gnome-contacts                         3.38.1-1+b1                           arm64        Contacts manager for GNOME
-ii  gnome-control-center                   1:3.38.1-1                            arm64        utilities to configure the GNOME desktop
-ii  gnome-control-center-data              1:3.38.1-1                            all          configuration applets for GNOME - data files
+ii  gnome-control-center                   1:3.38.2-1                            arm64        utilities to configure the GNOME desktop
+ii  gnome-control-center-data              1:3.38.2-1                            all          configuration applets for GNOME - data files
 ii  gnome-core                             1:3.38+2                              arm64        GNOME Desktop Environment -- essential components
 ii  gnome-desktop3-data                    3.38.1-2                              all          Common files for GNOME desktop apps
 ii  gnome-disk-utility                     3.38.0-1                              arm64        manage and configure disk drives and media
@@ -240,7 +240,7 @@ ii  gstreamer1.0-x:arm64                   1.18.1-1                             
 ii  gtk-update-icon-cache                  3.24.23-2                             arm64        icon theme caching utility
 ii  gtk2-engines:arm64                     1:2.20.2-5                            arm64        theme engines for GTK+ 2.x
 ii  gtk2-engines-murrine:arm64             0.98.2-3                              arm64        cairo-based gtk+-2.0 theme engine
-ii  gtk2-engines-pixbuf:arm64              2.24.32-4                             arm64        pixbuf-based theme for GTK 2
+ii  gtk2-engines-pixbuf:arm64              2.24.32-5                             arm64        pixbuf-based theme for GTK 2
 ii  gvfs:arm64                             1.46.1-1                              arm64        userspace virtual filesystem - GIO module
 ii  gvfs-backends                          1.46.1-1                              arm64        userspace virtual filesystem - backends
 ii  gvfs-common                            1.46.1-1                              all          userspace virtual filesystem - common data files
@@ -291,7 +291,7 @@ ii  libapr1:arm64                          1.7.0-4                              
 ii  libaprutil1:arm64                      1.6.1-5                               arm64        Apache Portable Runtime Utility Library
 ii  libaprutil1-dbd-sqlite3:arm64          1.6.1-5                               arm64        Apache Portable Runtime Utility Library - SQLite3 Driver
 ii  libaprutil1-ldap:arm64                 1.6.1-5                               arm64        Apache Portable Runtime Utility Library - LDAP Driver
-ii  libapt-pkg6.0:arm64                    2.1.11                                arm64        package management runtime library
+ii  libapt-pkg6.0:arm64                    2.1.12                                arm64        package management runtime library
 ii  libarchive13:arm64                     3.4.3-2                               arm64        Multi-format archive and compression library (shared library)
 ii  libargon2-1:arm64                      0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
 ii  libasan6:arm64                         10.2.0-18                             arm64        AddressSanitizer -- a fast memory error detector
@@ -371,8 +371,8 @@ ii  libcdio-cdda2:arm64                    10.2+2.0.0-1+b2                      
 ii  libcdio-paranoia2:arm64                10.2+2.0.0-1+b2                       arm64        library to read digital audio CDs with error correction
 ii  libcdio19:arm64                        2.1.0-2                               arm64        library to read and control CD-ROM
 ii  libcdparanoia0:arm64                   3.10.2+debian-13+b1                   arm64        audio extraction tool for sampling CDs (library)
-ii  libcheese-gtk25:arm64                  3.38.0-2                              arm64        tool to take pictures and videos from your webcam - widgets
-ii  libcheese8:arm64                       3.38.0-2                              arm64        tool to take pictures and videos from your webcam - base library
+ii  libcheese-gtk25:arm64                  3.38.0-3                              arm64        tool to take pictures and videos from your webcam - widgets
+ii  libcheese8:arm64                       3.38.0-3                              arm64        tool to take pictures and videos from your webcam - base library
 ii  libcholmod3:arm64                      1:5.8.1+dfsg-2                        arm64        sparse Cholesky factorization library for sparse matrices
 ii  libchromaprint1:arm64                  1.5.0-1                               arm64        audio fingerprint library
 ii  libclutter-1.0-0:arm64                 1.26.4+dfsg-1                         arm64        Open GL based interactive canvas library
@@ -395,7 +395,7 @@ ii  libcryptsetup12:arm64                  2:2.3.4-1                            
 ii  libctf-nobfd0:arm64                    2.35.1-3                              arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                          2.35.1-3                              arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcue2:arm64                          2.2.1-2                               arm64        CUE Sheet Parser Library
-ii  libcups2:arm64                         2.3.3-3                               arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                         2.3.3-4                               arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64                  7.72.0-1                              arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                         7.72.0-1                              arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdaemon0:arm64                       0.14-7+b1                             arm64        lightweight C library for daemons - runtime library
@@ -412,8 +412,8 @@ ii  libde265-0:arm64                       1.0.7-1                              
 ii  libdebconfclient0:arm64                0.255                                 arm64        Debian Configuration Management System (C-implementation library)
 ii  libdebuginfod1:arm64                   0.182-1                               arm64        library to interact with debuginfod (development files)
 ii  libdevmapper1.02.1:arm64               2:1.02.173-1                          arm64        Linux Kernel Device Mapper userspace library
-ii  libdjvulibre-text                      3.5.27.1-15                           all          Linguistic support files for libdjvulibre
-ii  libdjvulibre21:arm64                   3.5.27.1-15                           arm64        Runtime support for the DjVu image format
+ii  libdjvulibre-text                      3.5.28-1                              all          Linguistic support files for libdjvulibre
+ii  libdjvulibre21:arm64                   3.5.28-1                              arm64        Runtime support for the DjVu image format
 ii  libdmapsharing-3.0-2:arm64             2.9.41-3                              arm64        DMAP client and server library - runtime
 ii  libdns-export1110                      1:9.11.19+dfsg-1                      arm64        Exported DNS Shared Library
 ii  libdpkg-perl                           1.20.5                                all          Dpkg perl modules
@@ -490,8 +490,8 @@ ii  libgdk-pixbuf2.0-0:arm64               2.40.0+dfsg-7                        
 ii  libgdk-pixbuf2.0-common                2.40.0+dfsg-7                         all          GDK Pixbuf library - data files
 ii  libgdm1                                3.38.2-1                              arm64        GNOME Display Manager (shared library)
 ii  libgee-0.8-2:arm64                     0.20.3-1                              arm64        GObject based collection and utility library
-ii  libgegl-0.4-0:arm64                    1:0.4.26-1                            arm64        Generic Graphics Library
-ii  libgegl-common                         1:0.4.26-1                            all          Generic Graphics Library - common files
+ii  libgegl-0.4-0:arm64                    1:0.4.26-2                            arm64        Generic Graphics Library
+ii  libgegl-common                         1:0.4.26-2                            all          Generic Graphics Library - common files
 ii  libgeoclue-2-0:arm64                   2.5.6-1                               arm64        convenience library to interact with geoinformation service
 ii  libgeocode-glib0:arm64                 3.26.2-2                              arm64        geocoding and reverse geocoding GLib library using Nominatim
 ii  libgexiv2-2:arm64                      0.12.1-1                              arm64        GObject-based wrapper around the Exiv2 library
@@ -546,7 +546,7 @@ ii  libgsm1:arm64                          1.0.18-2                             
 ii  libgsound0:arm64                       1.0.2-4                               arm64        small library for playing system sounds
 ii  libgspell-1-2:arm64                    1.8.4-1                               arm64        spell-checking library for GTK+ applications
 ii  libgspell-1-common                     1.8.4-1                               all          libgspell architecture-independent files
-ii  libgssapi-krb5-2:arm64                 1.18.3-2                              arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ii  libgssapi-krb5-2:arm64                 1.18.3-4                              arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii  libgssdp-1.2-0:arm64                   1.2.3-2                               arm64        GObject-based library for SSDP
 ii  libgstreamer-gl1.0-0:arm64             1.18.1-1                              arm64        GStreamer GL libraries
 ii  libgstreamer-plugins-bad1.0-0:arm64    1.18.1-1                              arm64        GStreamer libraries from the "bad" set
@@ -606,14 +606,14 @@ ii  libjpeg62-turbo:arm64                  1:2.0.5-1.1                          
 ii  libjson-c5:arm64                       0.15-1                                arm64        JSON manipulation library - shared library
 ii  libjson-glib-1.0-0:arm64               1.6.0-1                               arm64        GLib JSON manipulation library
 ii  libjson-glib-1.0-common                1.6.0-1                               all          GLib JSON manipulation library (common files)
-ii  libk5crypto3:arm64                     1.18.3-2                              arm64        MIT Kerberos runtime libraries - Crypto Library
+ii  libk5crypto3:arm64                     1.18.3-4                              arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkate1:arm64                         0.4.1-11                              arm64        Codec for karaoke and text encapsulation
 ii  libkeyutils1:arm64                     1.6.1-2                               arm64        Linux Key Management Utilities (library)
 ii  libklibc:arm64                         2.0.8-1                               arm64        minimal libc subset for use with initramfs
 ii  libkmod2:arm64                         27+20200310-2                         arm64        libkmod shared library
 ii  libkpathsea6:arm64                     2020.20200327.54578-5                 arm64        TeX Live: path search library for TeX (runtime part)
-ii  libkrb5-3:arm64                        1.18.3-2                              arm64        MIT Kerberos runtime libraries
-ii  libkrb5support0:arm64                  1.18.3-2                              arm64        MIT Kerberos runtime libraries - Support library
+ii  libkrb5-3:arm64                        1.18.3-4                              arm64        MIT Kerberos runtime libraries
+ii  libkrb5support0:arm64                  1.18.3-4                              arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                         1.4.0-2                               arm64        X.509 and CMS support library
 ii  liblapack3:arm64                       3.9.0-3                               arm64        Library of linear algebra routines 3 - shared version
 ii  liblcms2-2:arm64                       2.9-4+b1                              arm64        Little CMS 2 color management library
@@ -768,8 +768,8 @@ ii  libraw1394-11:arm64                    2.1.2-2                              
 ii  libraw20:arm64                         0.20.2-1                              arm64        raw image decoder library
 ii  libreadline8:arm64                     8.1~rc3-1                             arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64                    0.8.1-1+b1                            arm64        REST service access library
-ii  librsvg2-2:arm64                       2.50.1+dfsg-1                         arm64        SAX-based renderer library for SVG files (runtime)
-ii  librsvg2-common:arm64                  2.50.1+dfsg-1                         arm64        SAX-based renderer library for SVG files (extra runtime)
+ii  librsvg2-2:arm64                       2.50.2+dfsg-1                         arm64        SAX-based renderer library for SVG files (runtime)
+ii  librsvg2-common:arm64                  2.50.2+dfsg-1                         arm64        SAX-based renderer library for SVG files (extra runtime)
 ii  librtmp1:arm64                         2.4+20151223.gitfa8646d.1-2+b2        arm64        toolkit for RTMP streams (shared library)
 ii  librubberband2:arm64                   1.9.0-1                               arm64        audio time-stretching and pitch-shifting library
 ii  libsamplerate0:arm64                   0.1.9-2                               arm64        Audio sample rate conversion library
@@ -853,7 +853,7 @@ ii  libtirpc-dev:arm64                     1.2.6-3                              
 ii  libtirpc3:arm64                        1.2.6-3                               arm64        transport-independent RPC library
 ii  libtotem-plparser-common               3.26.5-5                              all          Totem Playlist Parser library - common files
 ii  libtotem-plparser18:arm64              3.26.5-5                              arm64        Totem Playlist Parser library - runtime files
-ii  libtotem0:arm64                        3.38.0-1                              arm64        Main library for the Totem media player
+ii  libtotem0:arm64                        3.38.0-2                              arm64        Main library for the Totem media player
 ii  libtracker-control-2.0-0:arm64         2.3.6-2                               arm64        library to control/monitor tracker miners
 ii  libtracker-miner-2.0-0:arm64           2.3.6-2                               arm64        tracker data miner library
 ii  libtracker-sparql-2.0-0:arm64          2.3.6-2                               arm64        metadata database, indexer and search tool - library
@@ -1110,8 +1110,8 @@ ii  tar                                    1.30+dfsg-7                          
 ii  tasksel                                3.61                                  all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                           3.61                                  all          official tasks used for installation of Debian systems
 ii  timgm6mb-soundfont                     1.3-4                                 all          TimGM6mb SoundFont from MuseScore 1.3
-ii  totem                                  3.38.0-1                              arm64        Simple media player for the GNOME desktop based on GStreamer
-ii  totem-common                           3.38.0-1                              all          Data files for the Totem media player
+ii  totem                                  3.38.0-2                              arm64        Simple media player for the GNOME desktop based on GStreamer
+ii  totem-common                           3.38.0-2                              all          Data files for the Totem media player
 ii  tqftpserv                              0.0+0+fe53d2a-1                       arm64        tqftpserv QMI service
 ii  tracker                                2.3.6-2                               arm64        metadata database, indexer and search tool
 ii  tracker-extract                        2.3.5-2                               arm64        metadata database, indexer and search tool - metadata extractors
