@@ -93,7 +93,7 @@ ii  g++-10                                        10.2.0-19                     
 ii  gcc                                           4:10.2.0-1                            arm64        GNU C compiler
 ii  gcc-10                                        10.2.0-19                             arm64        GNU C compiler
 ii  gcc-10-base:arm64                             10.2.0-19                             arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9-base:arm64                              9.3.0-18                              arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9-base:arm64                              9.3.0-19                              arm64        GCC, the GNU Compiler Collection (base package)
 ii  gcr                                           3.38.0-1                              arm64        GNOME crypto services (daemon and tools)
 ii  gdb                                           10.1-1+b1                             arm64        GNU Debugger
 ii  gdbserver                                     10.1-1+b1                             arm64        GNU Debugger (remote server)
@@ -540,7 +540,7 @@ ii  libklibc:arm64                                2.0.8-1                       
 ii  libkmod2:arm64                                27+20200310-2                         arm64        libkmod shared library
 ii  libkrb5-3:arm64                               1.18.3-4                              arm64        MIT Kerberos runtime libraries
 ii  libkrb5support0:arm64                         1.18.3-4                              arm64        MIT Kerberos runtime libraries - Support library
-ii  libksba8:arm64                                1.4.0-2                               arm64        X.509 and CMS support library
+ii  libksba8:arm64                                1.5.0-2                               arm64        X.509 and CMS support library
 ii  libkscreenlocker5:arm64                       5.19.5-4                              arm64        Secure lock screen architecture
 ii  libksgrd9                                     4:5.19.5-4                            arm64        library for system monitoring - ksgrd shared library
 ii  libksysguardformatter1                        4:5.19.5-4                            arm64        library for system monitoring - ksysguardformatter shared library
@@ -893,8 +893,8 @@ ii  libxfont2:arm64                               1:2.0.4-1                     
 ii  libxft2:arm64                                 2.3.2-2                               arm64        FreeType-based font drawing library for X
 ii  libxi6:arm64                                  2:1.7.10-1                            arm64        X11 Input extension library
 ii  libxinerama1:arm64                            2:1.1.4-2                             arm64        X11 Xinerama extension library
-ii  libxkbcommon-x11-0:arm64                      1.0.3-1                               arm64        library to create keymaps with the XKB X11 protocol
-ii  libxkbcommon0:arm64                           1.0.3-1                               arm64        library interface to the XKB compiler - shared library
+ii  libxkbcommon-x11-0:arm64                      1.0.3-2                               arm64        library to create keymaps with the XKB X11 protocol
+ii  libxkbcommon0:arm64                           1.0.3-2                               arm64        library interface to the XKB compiler - shared library
 ii  libxkbfile1:arm64                             1:1.1.0-1                             arm64        X11 keyboard file manipulation library
 ii  libxml2:arm64                                 2.9.10+dfsg-6.2                       arm64        GNOME XML library
 ii  libxmmsclient6                                0.8+dfsg-20+b3                        arm64        XMMS2 - client library
@@ -1078,7 +1078,7 @@ ii  qrtr                                          0.5+7bd5cf30243775-1          
 ii  qtchooser                                     66-2                                  arm64        Wrapper to select between Qt development binary versions
 ii  qterminal                                     0.14.1-1+b1                           arm64        Lightweight Qt terminal emulator
 ii  qtermwidget5-data                             0.14.1-3                              all          Terminal emulator widget for Qt 5 (data files)
-ii  read-edid                                     3.0.2-1+b1                            arm64        hardware information-gathering tool for VESA PnP monitors
+ii  read-edid                                     3.0.2-1.1                             arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                               8.1~rc3-1                             all          GNU readline and history libraries, common files
 ii  resolvconf                                    1.84                                  all          name server information handler
 ii  rfkill                                        2.36.1-2                              arm64        tool for enabling and disabling wireless devices
@@ -1102,7 +1102,7 @@ ii  systemd-timesyncd                             246.6-5                       
 ii  systemsettings                                4:5.19.5-3                            arm64        System Settings interface
 ii  sysv-rc                                       2.96-5                                all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                                2.96-5                                arm64        System-V-like utilities
-ii  tar                                           1.30+dfsg-7                           arm64        GNU version of the tar archiving utility
+ii  tar                                           1.32+dfsg-1                           arm64        GNU version of the tar archiving utility
 ii  tasksel                                       3.61                                  all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                                  3.61                                  all          official tasks used for installation of Debian systems
 ii  timgm6mb-soundfont                            1.3-4                                 all          TimGM6mb SoundFont from MuseScore 1.3
