@@ -165,7 +165,7 @@ ii  libcrypt1:arm64                   1:4.4.17-1                         arm64  
 ii  libcryptsetup12:arm64             2:2.3.4-1                          arm64        disk encryption support - shared library
 ii  libctf-nobfd0:arm64               2.35.1-3                           arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                     2.35.1-3                           arm64        Compact C Type Format library (runtime, BFD dependency)
-ii  libcups2:arm64                    2.3.3-4                            arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.3.3op1-1                         arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.72.0-1                           arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.72.0-1                           arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-3                           arm64        Double-array trie library
@@ -177,8 +177,8 @@ ii  libdebuginfod1:arm64              0.182-1                            arm64  
 ii  libdevmapper1.02.1:arm64          2:1.02.173-1                       arm64        Linux Kernel Device Mapper userspace library
 ii  libdns-export1110                 1:9.11.19+dfsg-1                   arm64        Exported DNS Shared Library
 ii  libdpkg-perl                      1.20.5                             all          Dpkg perl modules
-ii  libdrm-common                     2.4.103-1                          all          Userspace interface to kernel DRM services -- common files
-ii  libdrm2:arm64                     2.4.103-1                          arm64        Userspace interface to kernel DRM services -- runtime
+ii  libdrm-common                     2.4.103-2                          all          Userspace interface to kernel DRM services -- common files
+ii  libdrm2:arm64                     2.4.103-2                          arm64        Userspace interface to kernel DRM services -- runtime
 ii  libdw1:arm64                      0.182-1                            arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                    3.1-20191231-1                     arm64        BSD editline and history libraries
 ii  libelf1:arm64                     0.182-1                            arm64        library to read and write ELF files
@@ -306,9 +306,9 @@ ii  libpython2.7:arm64                2.7.18-1                           arm64  
 ii  libpython2.7-minimal:arm64        2.7.18-1                           arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64         2.7.18-1                           arm64        Interactive high-level object-oriented language (standard library, version 2.7)
 ii  libpython3-stdlib:arm64           3.9.0-3                            arm64        interactive high-level object-oriented language (default python3 version)
-ii  libpython3.9:arm64                3.9.0-5                            arm64        Shared Python runtime library (version 3.9)
-ii  libpython3.9-minimal:arm64        3.9.0-5                            arm64        Minimal subset of the Python language (version 3.9)
-ii  libpython3.9-stdlib:arm64         3.9.0-5                            arm64        Interactive high-level object-oriented language (standard library, version 3.9)
+ii  libpython3.9:arm64                3.9.1~rc1-2                        arm64        Shared Python runtime library (version 3.9)
+ii  libpython3.9-minimal:arm64        3.9.1~rc1-2                        arm64        Minimal subset of the Python language (version 3.9)
+ii  libpython3.9-stdlib:arm64         3.9.1~rc1-2                        arm64        Interactive high-level object-oriented language (standard library, version 3.9)
 ii  libqrtr1                          0.5+7bd5cf30243775-1               arm64        QRTR library
 ii  libreadline8:arm64                8.1~rc3-1                          arm64        GNU readline and history libraries, run-time libraries
 ii  librsvg2-2:arm64                  2.50.2+dfsg-1                      arm64        SAX-based renderer library for SVG files (runtime)
@@ -405,7 +405,7 @@ ii  libzvbi0:arm64                    0.2.35-18                          arm64  
 ii  linaro-overlay-minimal            1112.14                            all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                                all          Linux image base package
 ii  linux-image-5.7.0-qcomlt-arm64    5.7.19-00177-g4af49ea41ecf-127     arm64        Linux kernel, version 5.7.0-qcomlt-arm64
-ii  linux-libc-dev:arm64              5.10.0~rc5-00292-gd01e50246cb3-140 arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64              5.10.0~rc5-00295-gc25428281e13-144 arm64        Linux support headers for userspace development
 ii  lm-sensors                        1:3.6.0-2                          arm64        utilities to read temperature/voltage/fan sensors
 ii  login                             1:4.8.1-1                          arm64        system login tools
 ii  logrotate                         3.17.0-2                           arm64        Log rotation utility
@@ -471,8 +471,8 @@ ii  python3-pkg-resources             50.3.0-1                           all    
 ii  python3-requests                  2.24.0+dfsg-1                      all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.15.0-2                           all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.25.11-1                          all          HTTP library with thread-safe connection pooling for Python3
-ii  python3.9                         3.9.0-5                            arm64        Interactive high-level object-oriented language (version 3.9)
-ii  python3.9-minimal                 3.9.0-5                            arm64        Minimal subset of the Python language (version 3.9)
+ii  python3.9                         3.9.1~rc1-2                        arm64        Interactive high-level object-oriented language (version 3.9)
+ii  python3.9-minimal                 3.9.1~rc1-2                        arm64        Minimal subset of the Python language (version 3.9)
 ii  qrtr                              0.5+7bd5cf30243775-1               arm64        QRTR applications
 ii  read-edid                         3.0.2-1.1                          arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                   8.1~rc3-1                          all          GNU readline and history libraries, common files
