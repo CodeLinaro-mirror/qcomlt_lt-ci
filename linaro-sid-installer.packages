@@ -9,10 +9,10 @@ ii  96boards-tools-common             0.9                            all        
 ii  adduser                           3.118                          all          add and remove users and groups
 ii  adwaita-icon-theme                3.38.0-1                       all          default icon theme of GNOME
 ii  anacron                           2.3-29                         arm64        cron-like program that doesn't go by time
-ii  android-libbase                   1:10.0.0+r36-1~stage1.1        arm64        Android base library
-ii  android-liblog                    1:10.0.0+r36-1~stage1.1        arm64        Android NDK logger interfaces
-ii  android-libsparse                 1:10.0.0+r36-1~stage1.1        arm64        Library for sparse files
-ii  android-sdk-libsparse-utils       1:10.0.0+r36-1~stage1.1        arm64        Android sparse image creation tool
+ii  android-libbase                   1:10.0.0+r36-1~stage1.2        arm64        Android base library
+ii  android-liblog                    1:10.0.0+r36-1~stage1.2        arm64        Android NDK logger interfaces
+ii  android-libsparse                 1:10.0.0+r36-1~stage1.2        arm64        Library for sparse files
+ii  android-sdk-libsparse-utils       1:10.0.0+r36-1~stage1.2        arm64        Android sparse image creation tool
 ii  apt                               2.1.12                         arm64        commandline package manager
 ii  apt-utils                         2.1.12                         arm64        package management related utility programs
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
@@ -149,7 +149,7 @@ ii  libcom-err2:arm64                 1.45.6-1                       arm64      
 ii  libcpufreq0                       008-2                          arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcrypt1:arm64                   1:4.4.17-1                     arm64        libcrypt shared library
 ii  libcryptsetup12:arm64             2:2.3.4-1                      arm64        disk encryption support - shared library
-ii  libcups2:arm64                    2.3.3-4                        arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.3.3op1-1                     arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.72.0-1                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.72.0-1                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-3                       arm64        Double-array trie library
@@ -162,11 +162,11 @@ ii  libdebuginfod1:arm64              0.182-1                        arm64      
 ii  libdevmapper1.02.1:arm64          2:1.02.173-1                   arm64        Linux Kernel Device Mapper userspace library
 ii  libdns-export1110                 1:9.11.19+dfsg-1               arm64        Exported DNS Shared Library
 ii  libdouble-conversion3:arm64       3.1.5-6.1                      arm64        routines to convert IEEE floats to and from strings
-ii  libdrm-amdgpu1:arm64              2.4.103-1                      arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
-ii  libdrm-common                     2.4.103-1                      all          Userspace interface to kernel DRM services -- common files
-ii  libdrm-nouveau2:arm64             2.4.103-1                      arm64        Userspace interface to nouveau-specific kernel DRM services -- runtime
-ii  libdrm-radeon1:arm64              2.4.103-1                      arm64        Userspace interface to radeon-specific kernel DRM services -- runtime
-ii  libdrm2:arm64                     2.4.103-1                      arm64        Userspace interface to kernel DRM services -- runtime
+ii  libdrm-amdgpu1:arm64              2.4.103-2                      arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
+ii  libdrm-common                     2.4.103-2                      all          Userspace interface to kernel DRM services -- common files
+ii  libdrm-nouveau2:arm64             2.4.103-2                      arm64        Userspace interface to nouveau-specific kernel DRM services -- runtime
+ii  libdrm-radeon1:arm64              2.4.103-2                      arm64        Userspace interface to radeon-specific kernel DRM services -- runtime
+ii  libdrm2:arm64                     2.4.103-2                      arm64        Userspace interface to kernel DRM services -- runtime
 ii  libdw1:arm64                      0.182-1                        arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                    3.1-20191231-1                 arm64        BSD editline and history libraries
 ii  libefiboot1:arm64                 37-6                           arm64        Library to manage UEFI variables
@@ -223,8 +223,8 @@ ii  libhogweed6:arm64                 3.6-2                          arm64      
 ii  libice6:arm64                     2:1.0.10-1                     arm64        X11 Inter-Client Exchange library
 ii  libicu67:arm64                    67.1-4                         arm64        International Components for Unicode
 ii  libidn2-0:arm64                   2.3.0-4                        arm64        Internationalized domain names (IDNA2008/TR46) library
-ii  libinput-bin                      1.16.3-1                       arm64        input device management and event handling library - udev quirks
-ii  libinput10:arm64                  1.16.3-1                       arm64        input device management and event handling library - shared library
+ii  libinput-bin                      1.16.4-1                       arm64        input device management and event handling library - udev quirks
+ii  libinput10:arm64                  1.16.4-1                       arm64        input device management and event handling library - shared library
 ii  libip4tc2:arm64                   1.8.6-1                        arm64        netfilter libip4tc library
 ii  libip6tc2:arm64                   1.8.6-1                        arm64        netfilter libip6tc library
 ii  libisc-export1105:arm64           1:9.11.19+dfsg-1               arm64        Exported ISC Shared Library
@@ -314,9 +314,9 @@ ii  libpython2-stdlib:arm64           2.7.18-2                       arm64      
 ii  libpython2.7-minimal:arm64        2.7.18-1                       arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython2.7-stdlib:arm64         2.7.18-1                       arm64        Interactive high-level object-oriented language (standard library, version 2.7)
 ii  libpython3-stdlib:arm64           3.9.0-3                        arm64        interactive high-level object-oriented language (default python3 version)
-ii  libpython3.9:arm64                3.9.0-5                        arm64        Shared Python runtime library (version 3.9)
-ii  libpython3.9-minimal:arm64        3.9.0-5                        arm64        Minimal subset of the Python language (version 3.9)
-ii  libpython3.9-stdlib:arm64         3.9.0-5                        arm64        Interactive high-level object-oriented language (standard library, version 3.9)
+ii  libpython3.9:arm64                3.9.1~rc1-2                    arm64        Shared Python runtime library (version 3.9)
+ii  libpython3.9-minimal:arm64        3.9.1~rc1-2                    arm64        Minimal subset of the Python language (version 3.9)
+ii  libpython3.9-stdlib:arm64         3.9.1~rc1-2                    arm64        Interactive high-level object-oriented language (standard library, version 3.9)
 ii  libqrtr1                          0.5+7bd5cf30243775-1           arm64        QRTR library
 ii  libqt5core5a:arm64                5.15.1+dfsg-4                  arm64        Qt 5 core module
 ii  libqt5dbus5:arm64                 5.15.1+dfsg-4                  arm64        Qt 5 D-Bus module
@@ -406,7 +406,7 @@ ii  libxcb-dri2-0:arm64               1.14-2                         arm64      
 ii  libxcb-dri3-0:arm64               1.14-2                         arm64        X C Binding, dri3 extension
 ii  libxcb-glx0:arm64                 1.14-2                         arm64        X C Binding, glx extension
 ii  libxcb-icccm4:arm64               0.4.1-1.1                      arm64        utility libraries for X C Binding -- icccm
-ii  libxcb-image0:arm64               0.4.0-1+b2                     arm64        utility libraries for X C Binding -- image
+ii  libxcb-image0:arm64               0.4.0-1+b3                     arm64        utility libraries for X C Binding -- image
 ii  libxcb-keysyms1:arm64             0.4.0-1+b2                     arm64        utility libraries for X C Binding -- keysyms
 ii  libxcb-present0:arm64             1.14-2                         arm64        X C Binding, present extension
 ii  libxcb-randr0:arm64               1.14-2                         arm64        X C Binding, randr extension
@@ -415,7 +415,7 @@ ii  libxcb-render0:arm64              1.14-2                         arm64      
 ii  libxcb-shape0:arm64               1.14-2                         arm64        X C Binding, shape extension
 ii  libxcb-shm0:arm64                 1.14-2                         arm64        X C Binding, shm extension
 ii  libxcb-sync1:arm64                1.14-2                         arm64        X C Binding, sync extension
-ii  libxcb-util0:arm64                0.3.8-3+b2                     arm64        utility libraries for X C Binding -- atom, aux and event
+ii  libxcb-util1:arm64                0.4.0-1                        arm64        utility libraries for X C Binding -- atom, aux and event
 ii  libxcb-xfixes0:arm64              1.14-2                         arm64        X C Binding, xfixes extension
 ii  libxcb-xinerama0:arm64            1.14-2                         arm64        X C Binding, xinerama extension
 ii  libxcb-xinput0:arm64              1.14-2                         arm64        X C Binding, xinput extension
@@ -513,8 +513,8 @@ ii  python3-pkg-resources             50.3.0-1                       all        
 ii  python3-requests                  2.24.0+dfsg-1                  all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.15.0-2                       all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.25.11-1                      all          HTTP library with thread-safe connection pooling for Python3
-ii  python3.9                         3.9.0-5                        arm64        Interactive high-level object-oriented language (version 3.9)
-ii  python3.9-minimal                 3.9.0-5                        arm64        Minimal subset of the Python language (version 3.9)
+ii  python3.9                         3.9.1~rc1-2                    arm64        Interactive high-level object-oriented language (version 3.9)
+ii  python3.9-minimal                 3.9.1~rc1-2                    arm64        Minimal subset of the Python language (version 3.9)
 ii  qrtr                              0.5+7bd5cf30243775-1           arm64        QRTR applications
 ii  readline-common                   8.1~rc3-1                      all          GNU readline and history libraries, common files
 ii  resolvconf                        1.84                           all          name server information handler
@@ -526,7 +526,7 @@ ii  runit-helper                      2.10.2                         all        
 ii  sed                               4.7-1                          arm64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                    0.0.12+nmu1                    all          Utilities for sensible alternative selection
 ii  shared-mime-info                  2.0-1                          arm64        FreeDesktop.org shared MIME database and spec
-ii  simg2img                          1:10.0.0+r36-1~stage1.1        all          Transitional package
+ii  simg2img                          1:10.0.0+r36-1~stage1.2        all          Transitional package
 ii  ssh-import-id                     5.10-1                         all          securely retrieve an SSH public key and install it locally
 ii  startpar                          0.64-3                         arm64        run processes in parallel and multiplex their output
 ii  sudo                              1.9.3p1-1                      arm64        Provide limited super user privileges to specific users
@@ -560,7 +560,7 @@ ii  xinit                             1.4.0-1                        arm64      
 ii  xkb-data                          2.29-2                         all          X Keyboard Extension (XKB) configuration data
 ii  xserver-common                    2:1.20.9-2                     all          common files used by various X servers
 ii  xserver-xorg                      1:7.7+21                       arm64        X.Org X server
-ii  xserver-xorg-core                 2:1.20.9-2                     arm64        Xorg X server - core server
+ii  xserver-xorg-core                 2:1.20.9-2+b1                  arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev          1:2.10.6-2                     arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev          1:0.5.0-1                      arm64        X.Org X server -- fbdev display driver
 ii  xxd                               2:8.2.1913-1+b2                arm64        tool to make (or reverse) a hex dump
