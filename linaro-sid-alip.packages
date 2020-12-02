@@ -33,8 +33,8 @@ ii  bzip2                                         1.0.8-4                       
 ii  ca-certificates                               20200601                              all          Common CA certificates
 ii  ca-certificates-java                          20190909                              all          Common CA certificates (JKS keystore)
 ii  calendar                                      12.1.7                                arm64        display upcoming dates and provide reminders
-ii  chromium                                      83.0.4103.116-3.1                     arm64        web browser
-ii  chromium-common                               83.0.4103.116-3.1                     arm64        web browser - common resources used by the chromium packages
+ii  chromium                                      83.0.4103.116-3.1+b1                  arm64        web browser
+ii  chromium-common                               83.0.4103.116-3.1+b1                  arm64        web browser - common resources used by the chromium packages
 ii  console-setup                                 1.199                                 all          console font and keymap setup program
 ii  console-setup-linux                           1.199                                 all          Linux specific part of console-setup
 ii  coreutils                                     8.32-4                                arm64        GNU core utilities
@@ -356,9 +356,9 @@ ii  libgl1-mesa-dri:arm64                         20.2.3-1                      
 ii  libglapi-mesa:arm64                           20.2.3-1                              arm64        free implementation of the GL API -- shared library
 ii  libgles2:arm64                                1.3.2-1                               arm64        Vendor neutral GL dispatch library -- GLESv2 support
 ii  libglew2.1:arm64                              2.1.0-4+b1                            arm64        OpenGL Extension Wrangler - runtime environment
-ii  libglib2.0-0:arm64                            2.66.3-1                              arm64        GLib library of C routines
-ii  libglib2.0-bin                                2.66.3-1                              arm64        Programs for the GLib library
-ii  libglib2.0-data                               2.66.3-1                              all          Common files for GLib library
+ii  libglib2.0-0:arm64                            2.66.3-2                              arm64        GLib library of C routines
+ii  libglib2.0-bin                                2.66.3-2                              arm64        Programs for the GLib library
+ii  libglib2.0-data                               2.66.3-2                              all          Common files for GLib library
 ii  libglu1-mesa:arm64                            9.0.1-1                               arm64        Mesa OpenGL utility library (GLU)
 ii  libglvnd0:arm64                               1.3.2-1                               arm64        Vendor neutral GL dispatch library
 ii  libglx-mesa0:arm64                            20.2.3-1                              arm64        free implementation of the OpenGL API -- GLX vendor library
@@ -691,7 +691,7 @@ ii  libqca-qt5-2:arm64                            2.3.1-1                       
 ii  libqmi-glib5:arm64                            1.26.6-0.1                            arm64        Support library to use the Qualcomm MSM Interface (QMI) protocol
 ii  libqmi-proxy                                  1.26.6-0.1                            arm64        Proxy to communicate with QMI ports
 ii  libqrencode4:arm64                            4.0.2-2                               arm64        QR Code encoding library
-ii  libqrtr1                                      0.5+7bd5cf30243775-1                  arm64        QRTR library
+ii  libqrtr1                                      0.6-983b223423f3ec-1                  arm64        QRTR library
 ii  libqt5core5a:arm64                            5.15.1+dfsg-4                         arm64        Qt 5 core module
 ii  libqt5dbus5:arm64                             5.15.1+dfsg-4                         arm64        Qt 5 D-Bus module
 ii  libqt5gui5:arm64                              5.15.1+dfsg-4                         arm64        Qt 5 GUI module
@@ -725,7 +725,6 @@ ii  libqt5xml5:arm64                              5.15.1+dfsg-4                 
 ii  libqtermwidget5-0:arm64                       0.14.1-3                              arm64        Terminal emulator widget for Qt 5 (shared libraries)
 ii  librabbitmq4:arm64                            0.10.0-1                              arm64        AMQP client library written in C
 ii  libraw1394-11:arm64                           2.1.2-2                               arm64        library for direct access to IEEE 1394 bus (aka FireWire)
-ii  libre2-8:arm64                                20201001+dfsg-1                       arm64        efficient, principled regular expression library
 ii  libre2-9:arm64                                20201101+dfsg-2                       arm64        efficient, principled regular expression library
 ii  libreadline8:arm64                            8.1~rc3-1                             arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64                           0.8.1-1+b1                            arm64        REST service access library
@@ -1072,7 +1071,7 @@ ii  qml-module-qtquick-privatewidgets:arm64       5.15.1-2                      
 ii  qml-module-qtquick-templates2:arm64           5.15.1+dfsg-2                         arm64        Qt 5 Qt Quick Templates 2 QML module
 ii  qml-module-qtquick-window2:arm64              5.15.1+dfsg-3                         arm64        Qt 5 window 2 QML module
 ii  qml-module-qtquick2:arm64                     5.15.1+dfsg-3                         arm64        Qt 5 Qt Quick 2 QML module
-ii  qrtr                                          0.5+7bd5cf30243775-1                  arm64        QRTR applications
+ii  qrtr                                          0.6-983b223423f3ec-1                  arm64        QRTR applications
 ii  qtchooser                                     66-2                                  arm64        Wrapper to select between Qt development binary versions
 ii  qterminal                                     0.14.1-1+b1                           arm64        Lightweight Qt terminal emulator
 ii  qtermwidget5-data                             0.14.1-3                              all          Terminal emulator widget for Qt 5 (data files)
@@ -1080,7 +1079,7 @@ ii  read-edid                                     3.0.2-1.1                     
 ii  readline-common                               8.1~rc3-1                             all          GNU readline and history libraries, common files
 ii  resolvconf                                    1.84                                  all          name server information handler
 ii  rfkill                                        2.36.1-2                              arm64        tool for enabling and disabling wireless devices
-ii  rmtfs                                         0.0+dfb8f3ed1c-4                      arm64        RMTFS QMI service
+ii  rmtfs                                         0.0+3449744146-5                      arm64        RMTFS QMI service
 ii  rsync                                         3.2.3-2                               arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                                       8.2010.0-1                            arm64        reliable system and kernel logging daemon
 ii  runit-helper                                  2.10.2                                all          dh-runit implementation detail
