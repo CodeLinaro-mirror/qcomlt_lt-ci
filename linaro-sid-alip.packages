@@ -35,8 +35,8 @@ ii  ca-certificates-java                          20190909                      
 ii  calendar                                      12.1.7                                arm64        display upcoming dates and provide reminders
 ii  chromium                                      83.0.4103.116-3.1                     arm64        web browser
 ii  chromium-common                               83.0.4103.116-3.1                     arm64        web browser - common resources used by the chromium packages
-ii  console-setup                                 1.198                                 all          console font and keymap setup program
-ii  console-setup-linux                           1.198                                 all          Linux specific part of console-setup
+ii  console-setup                                 1.199                                 all          console font and keymap setup program
+ii  console-setup-linux                           1.199                                 all          Linux specific part of console-setup
 ii  coreutils                                     8.32-4                                arm64        GNU core utilities
 ii  cpio                                          2.13+dfsg-4                           arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                                           4:10.2.0-1                            arm64        GNU C preprocessor (cpp)
@@ -99,9 +99,9 @@ ii  gdbserver                                     10.1-1+b1                     
 ii  gdisk                                         1.0.5-1                               arm64        GPT fdisk text-mode partitioning tool
 ii  gir1.2-atk-1.0:arm64                          2.36.0-2                              arm64        ATK accessibility toolkit (GObject introspection)
 ii  gir1.2-freedesktop:arm64                      1.66.1-1+b1                           arm64        Introspection data for some FreeDesktop components
-ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-7                         arm64        GDK Pixbuf library - GObject-Introspection
+ii  gir1.2-gdkpixbuf-2.0:arm64                    2.40.0+dfsg-8                         arm64        GDK Pixbuf library - GObject-Introspection
 ii  gir1.2-glib-2.0:arm64                         1.66.1-1+b1                           arm64        Introspection data for GLib, GObject, Gio and GModule
-ii  gir1.2-gtk-3.0:arm64                          3.24.23-2                             arm64        GTK graphical user interface library -- gir bindings
+ii  gir1.2-gtk-3.0:arm64                          3.24.23-3                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-harfbuzz-0.0:arm64                     2.6.7-1                               arm64        OpenType text shaping engine (GObject introspection data)
 ii  gir1.2-pango-1.0:arm64                        1.46.2-3                              arm64        Layout and rendering of internationalized text - gir bindings
 ii  git                                           1:2.29.2-1                            arm64        fast, scalable, distributed revision control system
@@ -138,7 +138,7 @@ ii  gstreamer1.0-plugins-base-apps                1.18.1-1                      
 ii  gstreamer1.0-plugins-good:arm64               1.18.1-1                              arm64        GStreamer plugins from the "good" set
 ii  gstreamer1.0-pulseaudio:arm64                 1.18.1-1                              arm64        GStreamer plugin for PulseAudio (transitional package)
 ii  gstreamer1.0-tools                            1.18.1-1                              arm64        Tools for use with GStreamer
-ii  gtk-update-icon-cache                         3.24.23-2                             arm64        icon theme caching utility
+ii  gtk-update-icon-cache                         3.24.23-3                             arm64        icon theme caching utility
 ii  gtk2-engines:arm64                            1:2.20.2-5                            arm64        theme engines for GTK+ 2.x
 ii  gtk2-engines-murrine:arm64                    0.98.2-3                              arm64        cairo-based gtk+-2.0 theme engine
 ii  gtk2-engines-pixbuf:arm64                     2.24.32-5                             arm64        pixbuf-based theme for GTK 2
@@ -150,7 +150,7 @@ ii  gzip                                          1.10-2                        
 ii  hicolor-icon-theme                            0.17-2                                all          default fallback theme for FreeDesktop.org icon themes
 ii  hostname                                      3.23                                  arm64        utility to set/show the host name or domain name
 ii  htop                                          3.0.2-1                               arm64        interactive processes viewer
-ii  hwdata                                        0.341-1                               all          hardware identification / configuration data
+ii  hwdata                                        0.342-1                               all          hardware identification / configuration data
 ii  i2c-tools                                     4.2-1                                 arm64        heterogeneous set of I2C tools for Linux
 ii  idlestat                                      0.8-4                                 arm64        measure CPU time in idle and operating states
 ii  ifupdown                                      0.8.36                                arm64        high level tools to configure network interfaces
@@ -175,7 +175,7 @@ ii  kbd                                           2.3.0-3                       
 ii  kde-config-sddm                               4:5.19.5-3                            arm64        KCM module for SDDM
 ii  kde-style-breeze                              4:5.19.5-3                            arm64        Widget style for Qt and KDE Software
 ii  kded5                                         5.74.0-2                              arm64        Extensible daemon for providing session services
-ii  keyboard-configuration                        1.198                                 all          system-wide keyboard preferences
+ii  keyboard-configuration                        1.199                                 all          system-wide keyboard preferences
 ii  kinit                                         5.74.0-2                              arm64        process launcher to speed up launching KDE applications
 ii  kio                                           5.74.0-2                              arm64        resource and network access abstraction
 ii  klibc-utils                                   2.0.8-1                               arm64        small utilities built with klibc for early boot
@@ -243,11 +243,11 @@ ii  libbrotli1:arm64                              1.0.9-2+b1                    
 ii  libbs2b0:arm64                                3.1.0+dfsg-2.2+b1                     arm64        Bauer stereophonic-to-binaural DSP library
 ii  libbsd0:arm64                                 0.10.0-1                              arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                              1.0.8-4                               arm64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                                      2.31-4                                arm64        GNU C Library: Binaries
-ii  libc-dev-bin                                  2.31-4                                arm64        GNU C Library: Development binaries
-ii  libc-l10n                                     2.31-4                                all          GNU C Library: localization files
-ii  libc6:arm64                                   2.31-4                                arm64        GNU C Library: Shared libraries
-ii  libc6-dev:arm64                               2.31-4                                arm64        GNU C Library: Development Libraries and Header Files
+ii  libc-bin                                      2.31-5                                arm64        GNU C Library: Binaries
+ii  libc-dev-bin                                  2.31-5                                arm64        GNU C Library: Development binaries
+ii  libc-l10n                                     2.31-5                                all          GNU C Library: localization files
+ii  libc6:arm64                                   2.31-5                                arm64        GNU C Library: Shared libraries
+ii  libc6-dev:arm64                               2.31-5                                arm64        GNU C Library: Development Libraries and Header Files
 ii  libcaca0:arm64                                0.99.beta19-2.1                       arm64        colour ASCII art library
 ii  libcairo-gobject2:arm64                       1.16.0-4                              arm64        Cairo 2D vector graphics library (GObject library)
 ii  libcairo2:arm64                               1.16.0-4                              arm64        Cairo 2D vector graphics library
@@ -269,7 +269,7 @@ ii  libcrypt1:arm64                               1:4.4.17-1                    
 ii  libcryptsetup12:arm64                         2:2.3.4-1                             arm64        disk encryption support - shared library
 ii  libctf-nobfd0:arm64                           2.35.1-3                              arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                                 2.35.1-3                              arm64        Compact C Type Format library (runtime, BFD dependency)
-ii  libcups2:arm64                                2.3.3op1-1                            arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                                2.3.3op1-2                            arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64                         7.72.0-1                              arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                                7.72.0-1                              arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                              0.2.12-3                              arm64        Double-array trie library
@@ -342,10 +342,10 @@ ii  libgcr-ui-3-1:arm64                           3.38.0-1                      
 ii  libgcrypt20:arm64                             1.8.7-2                               arm64        LGPL Crypto library - runtime library
 ii  libgdbm-compat4:arm64                         1.18.1-5.1                            arm64        GNU dbm database routines (legacy support runtime version) 
 ii  libgdbm6:arm64                                1.18.1-5.1                            arm64        GNU dbm database routines (runtime version) 
-ii  libgdk-pixbuf-2.0-0:arm64                     2.40.0+dfsg-7                         arm64        GDK Pixbuf library
-ii  libgdk-pixbuf-xlib-2.0-0:arm64                2.40.0+dfsg-7                         arm64        GDK Pixbuf library (deprecated Xlib integration)
-ii  libgdk-pixbuf2.0-0:arm64                      2.40.0+dfsg-7                         arm64        GDK Pixbuf library (transitional package)
-ii  libgdk-pixbuf2.0-common                       2.40.0+dfsg-7                         all          GDK Pixbuf library - data files
+ii  libgdk-pixbuf-2.0-0:arm64                     2.40.0+dfsg-8                         arm64        GDK Pixbuf library
+ii  libgdk-pixbuf-xlib-2.0-0:arm64                2.40.0+dfsg-8                         arm64        GDK Pixbuf library (deprecated Xlib integration)
+ii  libgdk-pixbuf2.0-0:arm64                      2.40.0+dfsg-8                         arm64        GDK Pixbuf library (transitional package)
+ii  libgdk-pixbuf2.0-common                       2.40.0+dfsg-8                         all          GDK Pixbuf library - data files
 ii  libgfortran5:arm64                            10.2.0-19                             arm64        Runtime library for GNU Fortran applications
 ii  libgif7:arm64                                 5.1.9-1                               arm64        library for GIF images (library)
 ii  libgirepository-1.0-1:arm64                   1.66.1-1+b1                           arm64        Library for handling GObject introspection data (runtime library)
@@ -380,8 +380,8 @@ ii  libgstreamer-gl1.0-0:arm64                    1.18.1-1                      
 ii  libgstreamer-plugins-bad1.0-0:arm64           1.18.1-1                              arm64        GStreamer libraries from the "bad" set
 ii  libgstreamer-plugins-base1.0-0:arm64          1.18.1-1                              arm64        GStreamer libraries from the "base" set
 ii  libgstreamer1.0-0:arm64                       1.18.1-1                              arm64        Core GStreamer libraries and elements
-ii  libgtk-3-0:arm64                              3.24.23-2                             arm64        GTK graphical user interface library
-ii  libgtk-3-common                               3.24.23-2                             all          common files for the GTK graphical user interface library
+ii  libgtk-3-0:arm64                              3.24.23-3                             arm64        GTK graphical user interface library
+ii  libgtk-3-common                               3.24.23-3                             all          common files for the GTK graphical user interface library
 ii  libgudev-1.0-0:arm64                          234-1                                 arm64        GObject-based wrapper library for libudev
 ii  libgupnp-1.2-0:arm64                          1.2.4-1                               arm64        GObject-based library for UPnP
 ii  libgupnp-igd-1.0-4:arm64                      1.2.0-1                               arm64        library to handle UPnP IGD port mapping
@@ -606,7 +606,7 @@ ii  libnettle8:arm64                              3.6-2                         
 ii  libnewt0.52:arm64                             0.52.21-4+b2                          arm64        Not Erik's Windowing Toolkit - text mode windowing with slang
 ii  libnfnetlink0:arm64                           1.0.1-3+b1                            arm64        Netfilter netlink library
 ii  libnftnl11:arm64                              1.1.8-2                               arm64        Netfilter nftables userspace API library
-ii  libnghttp2-14:arm64                           1.41.0-3                              arm64        library implementing HTTP/2 protocol (shared library)
+ii  libnghttp2-14:arm64                           1.42.0-1                              arm64        library implementing HTTP/2 protocol (shared library)
 ii  libnice10:arm64                               0.1.16-1                              arm64        ICE library (shared library)
 ii  libnl-3-200:arm64                             3.4.0-1+b1                            arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64                        3.4.0-1+b1                            arm64        library for dealing with netlink sockets - generic netlink
@@ -616,13 +616,11 @@ ii  libnma-common                                 1.8.30-1                      
 ii  libnma0:arm64                                 1.8.30-1                              arm64        NetworkManager GUI library
 ii  libnorm1:arm64                                1.5.8+dfsg2-2                         arm64        NACK-Oriented Reliable Multicast (NORM) library
 ii  libnotificationmanager1                       4:5.19.5-5+b1                         arm64        Plasma Workspace for KF5 library
-ii  libnotify4:arm64                              0.7.9-1                               arm64        sends desktop notifications to a notification daemon
+ii  libnotify4:arm64                              0.7.9-2                               arm64        sends desktop notifications to a notification daemon
 ii  libnpth0:arm64                                1.6-3                                 arm64        replacement for GNU Pth using system threads
 ii  libnsl-dev:arm64                              1.3.0-2                               arm64        libnsl development files
 ii  libnsl2:arm64                                 1.3.0-2                               arm64        Public client interface for NIS(YP) and NIS+
 ii  libnspr4:arm64                                2:4.29-1                              arm64        NetScape Portable Runtime Library
-ii  libnss-nis:arm64                              3.1-4                                 arm64        NSS module for using NIS as a naming service
-ii  libnss-nisplus:arm64                          1.3-4                                 arm64        NSS module for using NIS+ as a naming service
 ii  libnss3:arm64                                 2:3.59-1                              arm64        Network Security Service libraries
 ii  libnuma1:arm64                                2.0.12-1+b1                           arm64        Libraries for controlling NUMA policy
 ii  libofa0:arm64                                 0.9.3-21                              arm64        library for acoustic fingerprinting
@@ -716,8 +714,8 @@ ii  libqt5svg5:arm64                              5.15.1-2                      
 ii  libqt5texttospeech5:arm64                     5.15.1-2                              arm64        Speech library for Qt - libraries
 ii  libqt5webchannel5:arm64                       5.15.1-2                              arm64        Web communication library for Qt
 ii  libqt5webengine-data                          5.15.1+dfsg-5                         all          Web content engine library for Qt - Data
-ii  libqt5webenginecore5:arm64                    5.15.1+dfsg-5                         arm64        Web content engine library for Qt - Core
-ii  libqt5webenginewidgets5:arm64                 5.15.1+dfsg-5                         arm64        Web content engine library for Qt - Widget
+ii  libqt5webenginecore5:arm64                    5.15.1+dfsg-5+b1                      arm64        Web content engine library for Qt - Core
+ii  libqt5webenginewidgets5:arm64                 5.15.1+dfsg-5+b1                      arm64        Web content engine library for Qt - Widget
 ii  libqt5widgets5:arm64                          5.15.1+dfsg-4                         arm64        Qt 5 widgets module
 ii  libqt5x11extras5:arm64                        5.15.1-2                              arm64        Qt 5 X11 extras
 ii  libqt5xdg3:arm64                              3.4.0-1+b2                            arm64        Implementation of the XDG Specifications for Qt (shared lib)
@@ -727,6 +725,7 @@ ii  libqtermwidget5-0:arm64                       0.14.1-3                      
 ii  librabbitmq4:arm64                            0.10.0-1                              arm64        AMQP client library written in C
 ii  libraw1394-11:arm64                           2.1.2-2                               arm64        library for direct access to IEEE 1394 bus (aka FireWire)
 ii  libre2-8:arm64                                20201001+dfsg-1                       arm64        efficient, principled regular expression library
+ii  libre2-9:arm64                                20201101+dfsg-2                       arm64        efficient, principled regular expression library
 ii  libreadline8:arm64                            8.1~rc3-1                             arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64                           0.8.1-1+b1                            arm64        REST service access library
 ii  librsvg2-2:arm64                              2.50.2+dfsg-1                         arm64        SAX-based renderer library for SVG files (runtime)
@@ -759,7 +758,7 @@ ii  libsndio7.0:arm64                             1.5.0-3                       
 ii  libsoc2                                       0.8.2-2                               arm64        C library to interface with common peripherals (runtime)
 ii  libsodium23:arm64                             1.0.18-1                              arm64        Network communication, cryptography and signaturing library
 ii  libsord-0-0:arm64                             0.16.6-1                              arm64        library for storing RDF data in memory
-ii  libsoundtouch1:arm64                          2.1.2+ds1-1                           arm64        Sound stretching library
+ii  libsoundtouch1:arm64                          2.2+ds1-1                             arm64        Sound stretching library
 ii  libsoup-gnome2.4-1:arm64                      2.72.0-2                              arm64        HTTP library implementation in C -- GNOME support library
 ii  libsoup2.4-1:arm64                            2.72.0-2                              arm64        HTTP library implementation in C -- Shared library
 ii  libsource-highlight-common                    3.1.9-3                               all          architecture-independent files for source highlighting library
@@ -807,8 +806,8 @@ ii  libtomcrypt1:arm64                            1.18.2-4                      
 ii  libtommath1:arm64                             1.2.0-5                               arm64        multiple-precision integer library [runtime]
 ii  libtsan0:arm64                                10.2.0-19                             arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
 ii  libtss2-esys0:arm64                           3.0.1-4                               arm64        TPM2 Software stack library - TSS and TCTI libraries
-ii  libtss2-mu0:arm64                             3.0.2-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
-ii  libtss2-sys1:arm64                            3.0.2-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-mu0:arm64                             3.0.3-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-sys1:arm64                            3.0.3-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
 ii  libtwolame0:arm64                             0.4.0-2                               arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                               10.2.0-19                             arm64        UBSan -- undefined behaviour sanitizer (runtime)
 ii  libudev1:arm64                                246.6-5                               arm64        libudev shared library
@@ -876,7 +875,7 @@ ii  libxcb-res0:arm64                             1.14-2                        
 ii  libxcb-shape0:arm64                           1.14-2                                arm64        X C Binding, shape extension
 ii  libxcb-shm0:arm64                             1.14-2                                arm64        X C Binding, shm extension
 ii  libxcb-sync1:arm64                            1.14-2                                arm64        X C Binding, sync extension
-ii  libxcb-util1:arm64                            0.4.0-1                               arm64        utility libraries for X C Binding -- atom, aux and event
+ii  libxcb-util1:arm64                            0.4.0-1+b1                            arm64        utility libraries for X C Binding -- atom, aux and event
 ii  libxcb-xfixes0:arm64                          1.14-2                                arm64        X C Binding, xfixes extension
 ii  libxcb-xinerama0:arm64                        1.14-2                                arm64        X C Binding, xinerama extension
 ii  libxcb-xinput0:arm64                          1.14-2                                arm64        X C Binding, xinput extension
@@ -895,7 +894,7 @@ ii  libxinerama1:arm64                            2:1.1.4-2                     
 ii  libxkbcommon-x11-0:arm64                      1.0.3-2                               arm64        library to create keymaps with the XKB X11 protocol
 ii  libxkbcommon0:arm64                           1.0.3-2                               arm64        library interface to the XKB compiler - shared library
 ii  libxkbfile1:arm64                             1:1.1.0-1                             arm64        X11 keyboard file manipulation library
-ii  libxml2:arm64                                 2.9.10+dfsg-6.2                       arm64        GNOME XML library
+ii  libxml2:arm64                                 2.9.10+dfsg-6.3                       arm64        GNOME XML library
 ii  libxmmsclient6                                0.8+dfsg-20+b3                        arm64        XMMS2 - client library
 ii  libxmu6:arm64                                 2:1.1.2-2+b3                          arm64        X11 miscellaneous utility library
 ii  libxmuu1:arm64                                2:1.1.2-2+b3                          arm64        X11 miscellaneous micro-utility library
@@ -929,13 +928,13 @@ ii  linux-base                                    4.6                           
 ii  linux-image-5.9.0-qcomlt-arm64                5.9.9-00490-gdfc69bfc93c0-138         arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                          5.10.0~rc5-00295-gc25428281e13-144    arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
-ii  locales                                       2.31-4                                all          GNU C Library: National Language (locale) data [support]
+ii  locales                                       2.31-5                                all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
 ii  logrotate                                     3.17.0-2                              arm64        Log rotation utility
 ii  logsave                                       1.45.6-1                              arm64        save the output of a command in a log file
 ii  lsb-base                                      11.1.0                                all          Linux Standard Base init script functionality
 ii  lsb-release                                   11.1.0                                all          Linux Standard Base version reporting utility
-ii  lsof                                          4.93.2+dfsg-1                         arm64        utility to list open files
+ii  lsof                                          4.93.2+dfsg-1.1                       arm64        utility to list open files
 ii  lximage-qt                                    0.14.1-1+b1                           arm64        Image viewer for LXQt
 ii  lxmenu-data                                   0.1.5-2                               all          LXDE freedesktop.org menu specification
 ii  lxqt-about                                    0.14.1-1+b1                           arm64        About screen for LXQt
@@ -966,7 +965,7 @@ ii  mime-support                                  3.66                          
 ii  mobile-broadband-provider-info                20190618-3                            all          database of mobile broadband service providers
 ii  modemmanager                                  1.14.8-0.1                            arm64        D-Bus service for managing modems
 ii  mount                                         2.36.1-2                              arm64        tools for mounting and manipulating filesystems
-ii  nano                                          5.3-1                                 arm64        small, friendly text editor inspired by Pico
+ii  nano                                          5.4-1                                 arm64        small, friendly text editor inspired by Pico
 ii  ncal                                          12.1.7                                arm64        display a calendar and the date of Easter
 ii  ncurses-base                                  6.2+20201114-1                        all          basic terminal type definitions
 ii  ncurses-bin                                   6.2+20201114-1                        arm64        terminal-related programs and man pages
@@ -978,9 +977,9 @@ ii  ntpdate                                       1:4.2.8p15+dfsg-1             
 ii  ocl-icd-libopencl1:arm64                      2.2.13-1                              arm64        Generic OpenCL ICD Loader
 ii  openjdk-11-jre:arm64                          11.0.9.1+1-1                          arm64        OpenJDK Java runtime, using Hotspot JIT
 ii  openjdk-11-jre-headless:arm64                 11.0.9.1+1-1                          arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
-ii  openssh-client                                1:8.4p1-2                             arm64        secure shell (SSH) client, for secure access to remote machines
-ii  openssh-server                                1:8.4p1-2                             arm64        secure shell (SSH) server, for secure access from remote machines
-ii  openssh-sftp-server                           1:8.4p1-2                             arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
+ii  openssh-client                                1:8.4p1-3                             arm64        secure shell (SSH) client, for secure access to remote machines
+ii  openssh-server                                1:8.4p1-3                             arm64        secure shell (SSH) server, for secure access from remote machines
+ii  openssh-sftp-server                           1:8.4p1-3                             arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
 ii  openssl                                       1.1.1h-1                              arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  p11-kit                                       0.23.21-2                             arm64        p11-glue utilities
 ii  p11-kit-modules:arm64                         0.23.21-2                             arm64        p11-glue proxy and trust modules
@@ -989,7 +988,6 @@ ii  passwd                                        1:4.8.1-1                     
 ii  patch                                         2.7.6-6                               arm64        Apply a diff file to an original
 ii  pavucontrol-qt                                0.14.1-1+b1                           arm64        Qt port of volume control pavucontrol
 ii  pci.ids                                       0.0~2020.10.25-1                      all          PCI ID Repository
-ii  pciutils                                      1:3.7.0-4                             arm64        PCI utilities
 ii  pcmanfm-qt                                    0.14.1-3+b1                           arm64        extremely fast and lightweight file and desktop icon manager
 ii  perl                                          5.32.0-5                              arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                                     5.32.0-5                              arm64        minimal Perl system
@@ -1094,7 +1092,7 @@ ii  sound-theme-freedesktop                       0.8-2                         
 ii  ssh-import-id                                 5.10-1                                all          securely retrieve an SSH public key and install it locally
 ii  startpar                                      0.64-3                                arm64        run processes in parallel and multiplex their output
 ii  strace                                        5.5-3                                 arm64        System call tracer
-ii  sudo                                          1.9.3p1-1                             arm64        Provide limited super user privileges to specific users
+ii  sudo                                          1.9.4-1                               arm64        Provide limited super user privileges to specific users
 ii  systemd                                       246.6-5                               arm64        system and service manager
 ii  systemd-sysv                                  246.6-5                               arm64        system and service manager - SysV links
 ii  systemd-timesyncd                             246.6-5                               arm64        minimalistic service to synchronize local time with NTP servers
@@ -1105,7 +1103,7 @@ ii  tar                                           1.32+dfsg-1                   
 ii  tasksel                                       3.61                                  all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                                  3.61                                  all          official tasks used for installation of Debian systems
 ii  timgm6mb-soundfont                            1.3-4                                 all          TimGM6mb SoundFont from MuseScore 1.3
-ii  tpm-udev                                      0.4                                   all          udev rules for TPM modules
+ii  tpm-udev                                      0.5                                   all          udev rules for TPM modules
 ii  tzdata                                        2020d-1                               all          time zone and daylight-saving time data
 ii  ucf                                           3.0043                                all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                          246.6-5                               arm64        /dev/ and hotplug management daemon
@@ -1126,7 +1124,7 @@ ii  wamerican                                     2019.10.06-1                  
 ii  wget                                          1.20.3-1+b2                           arm64        retrieves files from the web
 ii  whiptail                                      0.52.21-4+b2                          arm64        Displays user-friendly dialog boxes from shell scripts
 ii  wireless-tools                                30~pre9-13.1                          arm64        Tools for manipulating Linux Wireless Extensions
-ii  wpasupplicant                                 2:2.9.0-15                            arm64        client support for WPA and WPA2 (IEEE 802.11i)
+ii  wpasupplicant                                 2:2.9.0-16                            arm64        client support for WPA and WPA2 (IEEE 802.11i)
 ii  x11-common                                    1:7.7+21                              all          X Window System (X.Org) infrastructure
 ii  x11-utils                                     7.7+5                                 arm64        X11 utilities
 ii  x11-xkb-utils                                 7.7+5                                 arm64        X11 XKB utilities
@@ -1142,9 +1140,9 @@ ii  xmms2-core                                    0.8+dfsg-20+b3                
 ii  xmms2-plugin-mad                              0.8+dfsg-20+b3                        arm64        XMMS2 - libmad based mp3 decoder
 ii  xmms2-plugin-pulse                            0.8+dfsg-20+b3                        arm64        XMMS2 - PulseAudio output plug-in
 ii  xmms2-plugin-vorbis                           0.8+dfsg-20+b3                        arm64        XMMS2 - vorbis decoder
-ii  xserver-common                                2:1.20.9-2                            all          common files used by various X servers
+ii  xserver-common                                2:1.20.10-1                           all          common files used by various X servers
 ii  xserver-xorg                                  1:7.7+21                              arm64        X.Org X server
-ii  xserver-xorg-core                             2:1.20.9-2+b1                         arm64        Xorg X server - core server
+ii  xserver-xorg-core                             2:1.20.10-1                           arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev                      1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
 ii  xterm                                         362-1                                 arm64        X terminal emulator
