@@ -200,7 +200,7 @@ ii  libgdbm-compat4:arm64             1.18.1-5.1                         arm64  
 ii  libgdbm6:arm64                    1.18.1-5.1                         arm64        GNU dbm database routines (runtime version) 
 ii  libgdk-pixbuf-2.0-0:arm64         2.40.0+dfsg-8                      arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common           2.40.0+dfsg-8                      all          GDK Pixbuf library - data files
-ii  libglib2.0-0:arm64                2.66.3-1                           arm64        GLib library of C routines
+ii  libglib2.0-0:arm64                2.66.3-2                           arm64        GLib library of C routines
 ii  libgmp10:arm64                    2:6.2.1+dfsg-1                     arm64        Multiprecision arithmetic library
 ii  libgnutls30:arm64                 3.6.15-4                           arm64        GNU TLS library - main runtime library
 ii  libgomp1:arm64                    10.2.0-19                          arm64        GCC OpenMP (GOMP) support library
@@ -306,7 +306,7 @@ ii  libpython3-stdlib:arm64           3.9.0-3                            arm64  
 ii  libpython3.9:arm64                3.9.1~rc1-2                        arm64        Shared Python runtime library (version 3.9)
 ii  libpython3.9-minimal:arm64        3.9.1~rc1-2                        arm64        Minimal subset of the Python language (version 3.9)
 ii  libpython3.9-stdlib:arm64         3.9.1~rc1-2                        arm64        Interactive high-level object-oriented language (standard library, version 3.9)
-ii  libqrtr1                          0.5+7bd5cf30243775-1               arm64        QRTR library
+ii  libqrtr1                          0.6-983b223423f3ec-1               arm64        QRTR library
 ii  libreadline8:arm64                8.1~rc3-1                          arm64        GNU readline and history libraries, run-time libraries
 ii  librsvg2-2:arm64                  2.50.2+dfsg-1                      arm64        SAX-based renderer library for SVG files (runtime)
 ii  librtmp1:arm64                    2.4+20151223.gitfa8646d.1-2+b2     arm64        toolkit for RTMP streams (shared library)
@@ -470,12 +470,12 @@ ii  python3-six                       1.15.0-2                           all    
 ii  python3-urllib3                   1.25.11-1                          all          HTTP library with thread-safe connection pooling for Python3
 ii  python3.9                         3.9.1~rc1-2                        arm64        Interactive high-level object-oriented language (version 3.9)
 ii  python3.9-minimal                 3.9.1~rc1-2                        arm64        Minimal subset of the Python language (version 3.9)
-ii  qrtr                              0.5+7bd5cf30243775-1               arm64        QRTR applications
+ii  qrtr                              0.6-983b223423f3ec-1               arm64        QRTR applications
 ii  read-edid                         3.0.2-1.1                          arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                   8.1~rc3-1                          all          GNU readline and history libraries, common files
 ii  resolvconf                        1.84                               all          name server information handler
 ii  rfkill                            2.36.1-2                           arm64        tool for enabling and disabling wireless devices
-ii  rmtfs                             0.0+dfb8f3ed1c-4                   arm64        RMTFS QMI service
+ii  rmtfs                             0.0+3449744146-5                   arm64        RMTFS QMI service
 ii  rsync                             3.2.3-2                            arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                           8.2010.0-1                         arm64        reliable system and kernel logging daemon
 ii  runit-helper                      2.10.2                             all          dh-runit implementation detail
