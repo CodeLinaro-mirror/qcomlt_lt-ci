@@ -14,9 +14,9 @@ ii  alsa-utils                           1.2.4-1                               a
 ii  anacron                              2.3-29                                arm64        cron-like program that doesn't go by time
 ii  apache2-bin                          2.4.46-2                              arm64        Apache HTTP Server (modules and other binary files)
 ii  apg                                  2.2.3.dfsg.1-5+b1                     arm64        Automated Password Generator - Standalone version
-ii  appstream                            0.13.1-1                              arm64        Software component metadata management
+ii  appstream                            0.13.1-2                              arm64        Software component metadata management
 ii  apt                                  2.1.14                                arm64        commandline package manager
-ii  apt-config-icons                     0.13.1-1                              all          APT configuration snippet to enable icon downloads
+ii  apt-config-icons                     0.13.1-2                              all          APT configuration snippet to enable icon downloads
 ii  apt-utils                            2.1.14                                arm64        package management related utility programs
 ii  at-spi2-core                         2.38.0-2                              arm64        Assistive Technology Service Provider Interface (dbus core)
 ii  avahi-daemon                         0.8-3                                 arm64        Avahi mDNS/DNS-SD daemon
@@ -147,7 +147,7 @@ ii  gir1.2-mutter-7:arm64                3.38.2-1                              a
 ii  gir1.2-nm-1.0:arm64                  1.28.0-1                              arm64        GObject introspection data for the libnm library
 ii  gir1.2-nma-1.0:arm64                 1.8.30-1                              arm64        GObject introspection data for libnma
 ii  gir1.2-notify-0.7:arm64              0.7.9-2                               arm64        sends desktop notifications to a notification daemon (Introspection files)
-ii  gir1.2-packagekitglib-1.0            1.2.1-1                               arm64        GObject introspection data for the PackageKit GLib library
+ii  gir1.2-packagekitglib-1.0            1.2.2-1                               arm64        GObject introspection data for the PackageKit GLib library
 ii  gir1.2-pango-1.0:arm64               1.46.2-3                              arm64        Layout and rendering of internationalized text - gir bindings
 ii  gir1.2-peas-1.0:arm64                1.28.0-2+b1                           arm64        Application plugin library (introspection files)
 ii  gir1.2-polkit-1.0                    0.105-29                              arm64        GObject introspection data for PolicyKit
@@ -157,8 +157,8 @@ ii  gir1.2-totemplparser-1.0:arm64       3.26.5-5                              a
 ii  gir1.2-tracker-2.0:arm64             2.3.6-2                               arm64        GObject introspection data for Tracker
 ii  gir1.2-upowerglib-1.0:arm64          0.99.11-2                             arm64        GObject introspection data for upower
 ii  gir1.2-webkit2-4.0:arm64             2.30.4-1                              arm64        Web content engine library for GTK - GObject introspection data
-ii  git                                  1:2.29.2-1                            arm64        fast, scalable, distributed revision control system
-ii  git-man                              1:2.29.2-1                            all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                  1:2.30.0~rc1-1                        arm64        fast, scalable, distributed revision control system
+ii  git-man                              1:2.30.0~rc1-1                        all          fast, scalable, distributed revision control system (manual pages)
 ii  gjs                                  1.66.1-1                              arm64        Mozilla-based javascript bindings for the GNOME platform
 ii  gkbd-capplet                         3.26.1-1                              arm64        GNOME control center tools for libgnomekbd
 ii  glib-networking:arm64                2.66.0-2                              arm64        network-related giomodules for GLib
@@ -226,9 +226,9 @@ ii  gstreamer1.0-clutter-3.0:arm64       3.0.27-2                              a
 ii  gstreamer1.0-gl:arm64                1.18.2-1                              arm64        GStreamer plugins for GL
 ii  gstreamer1.0-gtk3:arm64              1.18.2-1                              arm64        GStreamer plugin for GTK+3
 ii  gstreamer1.0-libav:arm64             1.18.2-1                              arm64        ffmpeg plugin for GStreamer
-ii  gstreamer1.0-packagekit              1.2.1-1                               arm64        GStreamer plugin to install codecs using PackageKit
+ii  gstreamer1.0-packagekit              1.2.2-1                               arm64        GStreamer plugin to install codecs using PackageKit
 ii  gstreamer1.0-pipewire:arm64          0.3.15-1                              arm64        GStreamer 1.0 plugin for the PipeWire multimedia server
-ii  gstreamer1.0-plugins-bad:arm64       1.18.2-1                              arm64        GStreamer plugins from the "bad" set
+ii  gstreamer1.0-plugins-bad:arm64       1.18.2-1+b1                           arm64        GStreamer plugins from the "bad" set
 ii  gstreamer1.0-plugins-base:arm64      1.18.2-1                              arm64        GStreamer plugins from the "base" set
 ii  gstreamer1.0-plugins-base-apps       1.18.2-1                              arm64        GStreamer helper programs from the "base" set
 ii  gstreamer1.0-plugins-good:arm64      1.18.2-1                              arm64        GStreamer plugins from the "good" set
@@ -283,8 +283,8 @@ ii  libamtk-5-common                     5.2.0-1                               a
 ii  libaom0:arm64                        1.0.0.errata1-3                       arm64        AV1 Video Codec Library
 ii  libapache2-mod-dnssd                 0.6-3.2                               arm64        Zeroconf support for Apache 2 via avahi
 ii  libapparmor1:arm64                   2.13.5-1+b2                           arm64        changehat AppArmor library
-ii  libappstream-glib8:arm64             0.7.17-1                              arm64        GNOME library to access AppStream services
-ii  libappstream4:arm64                  0.13.1-1                              arm64        Library to access AppStream services
+ii  libappstream-glib8:arm64             0.7.18-1                              arm64        GNOME library to access AppStream services
+ii  libappstream4:arm64                  0.13.1-2                              arm64        Library to access AppStream services
 ii  libapr1:arm64                        1.7.0-4                               arm64        Apache Portable Runtime Library
 ii  libaprutil1:arm64                    1.6.1-5                               arm64        Apache Portable Runtime Utility Library
 ii  libaprutil1-dbd-sqlite3:arm64        1.6.1-5                               arm64        Apache Portable Runtime Utility Library - SQLite3 Driver
@@ -548,7 +548,7 @@ ii  libgspell-1-common                   1.8.4-1                               a
 ii  libgssapi-krb5-2:arm64               1.18.3-4                              arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii  libgssdp-1.2-0:arm64                 1.2.3-2                               arm64        GObject-based library for SSDP
 ii  libgstreamer-gl1.0-0:arm64           1.18.2-1                              arm64        GStreamer GL libraries
-ii  libgstreamer-plugins-bad1.0-0:arm64  1.18.2-1                              arm64        GStreamer libraries from the "bad" set
+ii  libgstreamer-plugins-bad1.0-0:arm64  1.18.2-1+b1                           arm64        GStreamer libraries from the "bad" set
 ii  libgstreamer-plugins-base1.0-0:arm64 1.18.2-1                              arm64        GStreamer libraries from the "base" set
 ii  libgstreamer1.0-0:arm64              1.18.2-1                              arm64        Core GStreamer libraries and elements
 ii  libgtk-3-0:arm64                     3.24.24-1                             arm64        GTK graphical user interface library
@@ -698,12 +698,12 @@ ii  libopus0:arm64                       1.3.1-0.1                             a
 ii  liborc-0.4-0:arm64                   1:0.4.32-1                            arm64        Library of Optimized Inner Loops Runtime Compiler
 ii  libosinfo-1.0-0:arm64                1.7.1-1                               arm64        Library for managing information about operating systems and hypervisors
 ii  libp11-kit0:arm64                    0.23.22-1                             arm64        library for loading and coordinating access to PKCS#11 modules - runtime
-ii  libpackagekit-glib2-18:arm64         1.2.1-1                               arm64        Library for accessing PackageKit using GLib
+ii  libpackagekit-glib2-18:arm64         1.2.2-1                               arm64        Library for accessing PackageKit using GLib
 ii  libpam-gnome-keyring:arm64           3.36.0-1                              arm64        PAM module to unlock the GNOME keyring upon login
 ii  libpam-modules:arm64                 1.3.1-5                               arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                   1.3.1-5                               arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                       1.3.1-5                               all          Runtime support for the PAM library
-ii  libpam-systemd:arm64                 247.2-1                               arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64                 247.2-2                               arm64        system and service manager - PAM module
 ii  libpam0g:arm64                       1.3.1-5                               arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                 1.46.2-3                              arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64            1.46.2-3                              arm64        Layout and rendering of internationalized text
@@ -758,7 +758,7 @@ ii  libpython3.9-minimal:arm64           3.9.1-1                               a
 ii  libpython3.9-stdlib:arm64            3.9.1-1                               arm64        Interactive high-level object-oriented language (standard library, version 3.9)
 ii  libqrtr1                             0.6-983b223423f3ec-1                  arm64        QRTR library
 ii  libquvi-0.9-0.9.3:arm64              0.9.3-1.3                             arm64        library for parsing video download links (runtime libraries)
-ii  libquvi-scripts-0.9                  0.9.20131130-1.1                      all          library for parsing video download links (Lua scripts)
+ii  libquvi-scripts-0.9                  0.9.20131130-1.2                      all          library for parsing video download links (Lua scripts)
 ii  librabbitmq4:arm64                   0.10.0-1                              arm64        AMQP client library written in C
 ii  libraw1394-11:arm64                  2.1.2-2                               arm64        library for direct access to IEEE 1394 bus (aka FireWire)
 ii  libraw20:arm64                       0.20.2-1                              arm64        raw image decoder library
@@ -773,7 +773,7 @@ ii  libsane-common                       1.0.31-4                              a
 ii  libsane1:arm64                       1.0.31-4                              arm64        API library for scanners
 ii  libsasl2-2:arm64                     2.1.27+dfsg-2                         arm64        Cyrus SASL - authentication abstraction library
 ii  libsasl2-modules-db:arm64            2.1.27+dfsg-2                         arm64        Cyrus SASL - pluggable authentication modules (DB)
-ii  libsbc1:arm64                        1.4-1+b1                              arm64        Sub Band CODEC library - runtime
+ii  libsbc1:arm64                        1.5-3                                 arm64        Sub Band CODEC library - runtime
 ii  libsdl2-2.0-0:arm64                  2.0.12+dfsg1-4                        arm64        Simple DirectMedia Layer
 ii  libseccomp2:arm64                    2.5.1-1                               arm64        high level interface to Linux seccomp filter
 ii  libsecret-1-0:arm64                  0.20.4-1                              arm64        Secret store
@@ -827,7 +827,7 @@ ii  libsuitesparseconfig5:arm64          1:5.8.1+dfsg-2                        a
 ii  libswresample3:arm64                 7:4.3.1-5                             arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libswscale5:arm64                    7:4.3.1-5                             arm64        FFmpeg library for image scaling and various conversions - runtime files
 ii  libsynctex2:arm64                    2020.20200327.54578-5                 arm64        TeX Live: SyncTeX parser library
-ii  libsystemd0:arm64                    247.2-1                               arm64        systemd utility library
+ii  libsystemd0:arm64                    247.2-2                               arm64        systemd utility library
 ii  libtag1v5:arm64                      1.11.1+dfsg.1-3                       arm64        audio meta-data library
 ii  libtag1v5-vanilla:arm64              1.11.1+dfsg.1-3                       arm64        audio meta-data library - vanilla flavour
 ii  libtalloc2:arm64                     2.3.1-2+b1                            arm64        hierarchical pool based memory allocator
@@ -857,7 +857,7 @@ ii  libtsan0:arm64                       10.2.1-1                              a
 ii  libtwolame0:arm64                    0.4.0-2                               arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                      10.2.1-1                              arm64        UBSan -- undefined behaviour sanitizer (runtime)
 ii  libuchardet0:arm64                   0.0.7-1                               arm64        universal charset detection library - shared library
-ii  libudev1:arm64                       247.2-1                               arm64        libudev shared library
+ii  libudev1:arm64                       247.2-2                               arm64        libudev shared library
 ii  libudfread0:arm64                    1.1.1-1                               arm64        UDF reader library
 ii  libudisks2-0:arm64                   2.9.1-2                               arm64        GObject based library to access udisks2
 ii  libumfpack5:arm64                    1:5.8.1+dfsg-2                        arm64        sparse LU factorization library
@@ -1015,7 +1015,7 @@ ii  openssl                              1.1.1i-1                              a
 ii  osinfo-db                            0.20201218-1                          all          Operating system database files
 ii  p11-kit                              0.23.22-1                             arm64        p11-glue utilities
 ii  p11-kit-modules:arm64                0.23.22-1                             arm64        p11-glue proxy and trust modules
-ii  packagekit                           1.2.1-1                               arm64        Provides a package management service
+ii  packagekit                           1.2.2-1                               arm64        Provides a package management service
 ii  parted                               3.3-4                                 arm64        disk partition manipulator
 ii  passwd                               1:4.8.1-1                             arm64        change and administer password and group data
 ii  patch                                2.7.6-6                               arm64        Apply a diff file to an original
@@ -1096,9 +1096,9 @@ ii  strace                               5.5-3                                 a
 ii  sudo                                 1.9.4p2-1                             arm64        Provide limited super user privileges to specific users
 ii  system-config-printer-common         1.5.13-1                              all          backend and the translation files for system-config-printer
 ii  system-config-printer-udev           1.5.13-1                              arm64        Utilities to detect and configure printers automatically
-ii  systemd                              247.2-1                               arm64        system and service manager
-ii  systemd-sysv                         247.2-1                               arm64        system and service manager - SysV links
-ii  systemd-timesyncd                    247.2-1                               arm64        minimalistic service to synchronize local time with NTP servers
+ii  systemd                              247.2-2                               arm64        system and service manager
+ii  systemd-sysv                         247.2-2                               arm64        system and service manager - SysV links
+ii  systemd-timesyncd                    247.2-2                               arm64        minimalistic service to synchronize local time with NTP servers
 ii  sysv-rc                              2.96-5                                all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                       2.96-5                                arm64        System-V-like utilities
 ii  tar                                  1.32+dfsg-1                           arm64        GNU version of the tar archiving utility
@@ -1113,7 +1113,7 @@ ii  tracker-extract                      2.3.5-2                               a
 ii  tracker-miner-fs                     2.3.5-2                               arm64        metadata database, indexer and search tool - filesystem indexer
 ii  tzdata                               2020d-1                               all          time zone and daylight-saving time data
 ii  ucf                                  3.0043                                all          Update Configuration File(s): preserve user changes to config files
-ii  udev                                 247.2-1                               arm64        /dev/ and hotplug management daemon
+ii  udev                                 247.2-2                               arm64        /dev/ and hotplug management daemon
 ii  udisks2                              2.9.1-2                               arm64        D-Bus service to access and manipulate storage devices
 ii  unzip                                6.0-25                                arm64        De-archiver for .zip files
 ii  upower                               0.99.11-2                             arm64        abstraction for power management
