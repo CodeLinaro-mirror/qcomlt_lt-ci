@@ -932,7 +932,7 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64                5.9.9-00490-gdfc69bfc93c0-138         arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-image-5.9.0-qcomlt-arm64                5.9.9-00491-gba7408fb46b8-147         arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                          5.10.0~rc5-00299-g59db0bbc0b03-146    arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-2                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.31-6                                all          GNU C Library: National Language (locale) data [support]
