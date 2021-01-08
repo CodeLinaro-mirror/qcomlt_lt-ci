@@ -58,7 +58,7 @@ ii  fastrpc                           0.0+a28fcb0f24-1               arm64      
 ii  fbset                             2.1-32                         arm64        framebuffer device maintenance program
 ii  fdisk                             2.36.1-4                       arm64        collection of partitioning utilities
 ii  file                              1:5.39-3                       arm64        Recognize the type of data in a file using "magic" numbers
-ii  findutils                         4.7.0+git20201010-2            arm64        utilities for finding files--find, xargs
+ii  findutils                         4.7.0+git20210106-2            arm64        utilities for finding files--find, xargs
 ii  firmware-atheros                  20201022-1                     all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard820c     01700.1-4                      all          Binary firmware for various Qualcomm drivers used on Dragonboard 820c
 ii  firmware-qcom-soc                 20201022-1                     all          Binary firmware for Qualcomm SoCs
@@ -166,7 +166,7 @@ ii  libcrypt1:arm64                   1:4.4.17-1                     arm64      
 ii  libcryptsetup12:arm64             2:2.3.4-1                      arm64        disk encryption support - shared library
 ii  libctf-nobfd0:arm64               2.35.1-7                       arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                     2.35.1-7                       arm64        Compact C Type Format library (runtime, BFD dependency)
-ii  libcups2:arm64                    2.3.3op1-4                     arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.3.3op1-5                     arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.74.0-1                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.74.0-1                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.12-3                       arm64        Double-array trie library
