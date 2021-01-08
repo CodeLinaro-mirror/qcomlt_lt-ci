@@ -73,8 +73,8 @@ ii  distro-info-data                     0.45                                  a
 ii  dmidecode                            3.3-1                                 arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.173-1                          arm64        Linux Kernel Device Mapper userspace library
 ii  dmz-cursor-theme                     0.4.5                                 all          Style neutral, scalable cursor theme
-ii  dpkg                                 1.20.5                                arm64        Debian package management system
-ii  dpkg-dev                             1.20.5                                all          Debian package development tools
+ii  dpkg                                 1.20.6                                arm64        Debian package management system
+ii  dpkg-dev                             1.20.6                                all          Debian package development tools
 ii  e2fsprogs                            1.45.6-1                              arm64        ext2/ext3/ext4 file system utilities
 ii  emacsen-common                       3.0.4                                 all          Common facilities for all emacsen
 ii  eog                                  3.38.1-1                              arm64        Eye of GNOME graphics viewer program
@@ -272,7 +272,7 @@ ii  iw                                   5.9-3                                 a
 ii  kbd                                  2.3.0-3                               arm64        Linux console font and keytable utilities
 ii  keyboard-configuration               1.200                                 all          system-wide keyboard preferences
 ii  klibc-utils                          2.0.8-1                               arm64        small utilities built with klibc for early boot
-ii  kmod                                 27+20200310-2                         arm64        tools for managing Linux kernel modules
+ii  kmod                                 28-1                                  arm64        tools for managing Linux kernel modules
 ii  kmscube                              0.0.0~git20210103-1                   arm64        Example KMS/GBM/EGL application
 ii  less                                 551-2                                 arm64        pager program similar to more
 ii  libaa1:arm64                         1.4p5-48                              arm64        ASCII art library
@@ -417,7 +417,7 @@ ii  libdjvulibre-text                    3.5.28-1                              a
 ii  libdjvulibre21:arm64                 3.5.28-1                              arm64        Runtime support for the DjVu image format
 ii  libdmapsharing-3.0-2:arm64           2.9.41-3                              arm64        DMAP client and server library - runtime
 ii  libdns-export1110                    1:9.11.19+dfsg-1                      arm64        Exported DNS Shared Library
-ii  libdpkg-perl                         1.20.5                                all          Dpkg perl modules
+ii  libdpkg-perl                         1.20.6                                all          Dpkg perl modules
 ii  libdrm-amdgpu1:arm64                 2.4.103-2                             arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
 ii  libdrm-common                        2.4.103-2                             all          Userspace interface to kernel DRM services -- common files
 ii  libdrm-nouveau2:arm64                2.4.103-2                             arm64        Userspace interface to nouveau-specific kernel DRM services -- runtime
@@ -614,7 +614,7 @@ ii  libk5crypto3:arm64                   1.18.3-4                              a
 ii  libkate1:arm64                       0.4.1-11                              arm64        Codec for karaoke and text encapsulation
 ii  libkeyutils1:arm64                   1.6.1-2                               arm64        Linux Key Management Utilities (library)
 ii  libklibc:arm64                       2.0.8-1                               arm64        minimal libc subset for use with initramfs
-ii  libkmod2:arm64                       27+20200310-2                         arm64        libkmod shared library
+ii  libkmod2:arm64                       28-1                                  arm64        libkmod shared library
 ii  libkpathsea6:arm64                   2020.20200327.54578-5                 arm64        TeX Live: path search library for TeX (runtime part)
 ii  libkrb5-3:arm64                      1.18.3-4                              arm64        MIT Kerberos runtime libraries
 ii  libkrb5support0:arm64                1.18.3-4                              arm64        MIT Kerberos runtime libraries - Support library
