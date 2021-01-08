@@ -47,7 +47,7 @@ ii  dirmngr                           2.2.20-1                       arm64      
 ii  distro-info-data                  0.45                           all          information about the distributions' releases (data files)
 ii  dmidecode                         3.3-1                          arm64        SMBIOS/DMI table decoder
 ii  dmsetup                           2:1.02.173-1                   arm64        Linux Kernel Device Mapper userspace library
-ii  dpkg                              1.20.5                         arm64        Debian package management system
+ii  dpkg                              1.20.6                         arm64        Debian package management system
 ii  e2fsprogs                         1.45.6-1                       arm64        ext2/ext3/ext4 file system utilities
 ii  fastrpc                           0.0+a28fcb0f24-1               arm64        Qualcomm FastRPC applications and library
 ii  fdisk                             2.36.1-4                       arm64        collection of partitioning utilities
@@ -101,7 +101,7 @@ ii  isc-dhcp-common                   4.4.1-2.2                      arm64      
 ii  kbd                               2.3.0-3                        arm64        Linux console font and keytable utilities
 ii  keyboard-configuration            1.200                          all          system-wide keyboard preferences
 ii  klibc-utils                       2.0.8-1                        arm64        small utilities built with klibc for early boot
-ii  kmod                              27+20200310-2                  arm64        tools for managing Linux kernel modules
+ii  kmod                              28-1                           arm64        tools for managing Linux kernel modules
 ii  kpartx                            0.8.5-1                        arm64        create device mappings for partitions
 ii  less                              551-2                          arm64        pager program similar to more
 ii  libacl1:arm64                     2.2.53-9                       arm64        access control list - shared library
@@ -242,7 +242,7 @@ ii  libjson-glib-1.0-common           1.6.0-2                        all        
 ii  libk5crypto3:arm64                1.18.3-4                       arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkeyutils1:arm64                1.6.1-2                        arm64        Linux Key Management Utilities (library)
 ii  libklibc:arm64                    2.0.8-1                        arm64        minimal libc subset for use with initramfs
-ii  libkmod2:arm64                    27+20200310-2                  arm64        libkmod shared library
+ii  libkmod2:arm64                    28-1                           arm64        libkmod shared library
 ii  libkrb5-3:arm64                   1.18.3-4                       arm64        MIT Kerberos runtime libraries
 ii  libkrb5support0:arm64             1.18.3-4                       arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                    1.5.0-3                        arm64        X.509 and CMS support library
@@ -462,7 +462,7 @@ ii  lightdm                           1.26.0-7                       arm64      
 ii  lightdm-gtk-greeter               2.0.8-2                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64    5.9.9-00492-gf6bb36622ffd-148  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-image-5.9.0-qcomlt-arm64    5.9.16-00493-gb5ff44498a19-149 arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.17.0-2                       arm64        Log rotation utility
 ii  logsave                           1.45.6-1                       arm64        save the output of a command in a log file

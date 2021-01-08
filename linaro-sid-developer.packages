@@ -49,8 +49,8 @@ ii  distro-info-data                  0.45                           all        
 ii  dmidecode                         3.3-1                          arm64        SMBIOS/DMI table decoder
 ii  dmsetup                           2:1.02.173-1                   arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                      2.82-1                         arm64        Small caching DNS proxy and DHCP/TFTP server
-ii  dpkg                              1.20.5                         arm64        Debian package management system
-ii  dpkg-dev                          1.20.5                         all          Debian package development tools
+ii  dpkg                              1.20.6                         arm64        Debian package management system
+ii  dpkg-dev                          1.20.6                         all          Debian package development tools
 ii  e2fsprogs                         1.45.6-1                       arm64        ext2/ext3/ext4 file system utilities
 ii  eject                             2.36.1-4                       arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                            1:1.34-1                       arm64        utility to monitor Linux input device events
@@ -112,7 +112,7 @@ ii  java-common                       0.72                           all        
 ii  kbd                               2.3.0-3                        arm64        Linux console font and keytable utilities
 ii  keyboard-configuration            1.200                          all          system-wide keyboard preferences
 ii  klibc-utils                       2.0.8-1                        arm64        small utilities built with klibc for early boot
-ii  kmod                              27+20200310-2                  arm64        tools for managing Linux kernel modules
+ii  kmod                              28-1                           arm64        tools for managing Linux kernel modules
 ii  less                              551-2                          arm64        pager program similar to more
 ii  libacl1:arm64                     2.2.53-9                       arm64        access control list - shared library
 ii  libaom0:arm64                     1.0.0.errata1-3                arm64        AV1 Video Codec Library
@@ -177,7 +177,7 @@ ii  libdebuginfod1:arm64              0.182-3                        arm64      
 ii  libdeflate0:arm64                 1.7-1                          arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64          2:1.02.173-1                   arm64        Linux Kernel Device Mapper userspace library
 ii  libdns-export1110                 1:9.11.19+dfsg-1               arm64        Exported DNS Shared Library
-ii  libdpkg-perl                      1.20.5                         all          Dpkg perl modules
+ii  libdpkg-perl                      1.20.6                         all          Dpkg perl modules
 ii  libdrm-common                     2.4.103-2                      all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                     2.4.103-2                      arm64        Userspace interface to kernel DRM services -- runtime
 ii  libdw1:arm64                      0.182-3                        arm64        library that provides access to the DWARF debug information
@@ -232,7 +232,7 @@ ii  libjson-c5:arm64                  0.15-1                         arm64      
 ii  libk5crypto3:arm64                1.18.3-4                       arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkeyutils1:arm64                1.6.1-2                        arm64        Linux Key Management Utilities (library)
 ii  libklibc:arm64                    2.0.8-1                        arm64        minimal libc subset for use with initramfs
-ii  libkmod2:arm64                    27+20200310-2                  arm64        libkmod shared library
+ii  libkmod2:arm64                    28-1                           arm64        libkmod shared library
 ii  libkrb5-3:arm64                   1.18.3-4                       arm64        MIT Kerberos runtime libraries
 ii  libkrb5support0:arm64             1.18.3-4                       arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                    1.5.0-3                        arm64        X.509 and CMS support library
@@ -404,7 +404,7 @@ ii  libzvbi-common                    0.2.35-18                      all        
 ii  libzvbi0:arm64                    0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64    5.9.9-00492-gf6bb36622ffd-148  arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-image-5.9.0-qcomlt-arm64    5.9.16-00493-gb5ff44498a19-149 arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  linux-libc-dev:arm64              5.10.4-1                       arm64        Linux support headers for userspace development
 ii  lm-sensors                        1:3.6.0-2                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                             1:4.8.1-1                      arm64        system login tools
