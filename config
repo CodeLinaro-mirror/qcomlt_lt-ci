@@ -1,6 +1,6 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/arm64 5.9.9 Kernel Configuration
+# Linux/arm64 5.9.16 Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="gcc (Debian 10.2.1-3) 10.2.1 20201224"
 CONFIG_CC_IS_GCC=y
@@ -2502,7 +2502,7 @@ CONFIG_FEC=y
 CONFIG_FSL_FMAN=y
 CONFIG_DPAA_ERRATUM_A050385=y
 # CONFIG_FSL_PQ_MDIO is not set
-# CONFIG_FSL_XGMAC_MDIO is not set
+CONFIG_FSL_XGMAC_MDIO=y
 # CONFIG_GIANFAR is not set
 CONFIG_FSL_DPAA_ETH=y
 CONFIG_FSL_DPAA2_ETH=y
