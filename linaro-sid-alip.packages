@@ -683,7 +683,7 @@ ii  libpostproc55:arm64                           7:4.3.1-5                     
 ii  libprocesscore9                               4:5.20.5-1                            arm64        library for system monitoring - processcore shared library
 ii  libprocessui9                                 4:5.20.5-1                            arm64        library for system monitoring - processui shared library
 ii  libprocps8:arm64                              2:3.3.16-5                            arm64        library for accessing process information from /proc
-ii  libproxy1v5:arm64                             0.4.16-2                              arm64        automatic proxy configuration management library (shared)
+ii  libproxy1v5:arm64                             0.4.17-1                              arm64        automatic proxy configuration management library (shared)
 ii  libpsl5:arm64                                 0.21.0-1.1                            arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse-mainloop-glib0:arm64                 14.0-2                                arm64        PulseAudio client libraries (glib support)
 ii  libpulse0:arm64                               14.0-2                                arm64        PulseAudio client libraries
@@ -930,7 +930,7 @@ ii  libxxhash0:arm64                              0.8.0-1                       
 ii  libyaml-0-2:arm64                             0.2.2-1                               arm64        Fast YAML 1.1 parser and emitter library
 ii  libz3-4:arm64                                 4.8.9-1                               arm64        theorem prover from Microsoft Research - runtime libraries
 ii  libzbar0:arm64                                0.23.1-4                              arm64        QR code / bar code scanner and decoder (library)
-ii  libzmq5:arm64                                 4.3.3-4                               arm64        lightweight messaging kernel (shared library)
+ii  libzmq5:arm64                                 4.3.3-5                               arm64        lightweight messaging kernel (shared library)
 ii  libzstd1:arm64                                1.4.8+dfsg-1                          arm64        fast lossless compression algorithm
 ii  libzvbi-common                                0.2.35-18                             all          Vertical Blanking Interval decoder (VBI) - common files
 ii  libzvbi0:arm64                                0.2.35-18                             arm64        Vertical Blanking Interval decoder (VBI) - runtime files
@@ -971,7 +971,7 @@ ii  mailcap                                       3.68                          
 ii  make                                          4.3-4                                 arm64        utility for directing compilation
 ii  makedev                                       2.3.1-94.1                            all          creates device files in /dev
 ii  mawk                                          1.3.4.20200120-2                      arm64        Pattern scanning and text processing language
-ii  media-types                                   2.0.0                                 all          List of standard media types and their usual file extension
+ii  media-types                                   3.0.0                                 all          List of standard media types and their usual file extension
 ii  mesa-utils                                    8.4.0-1+b1                            arm64        Miscellaneous Mesa GL utilities
 ii  mesa-utils-extra                              8.4.0-1+b1                            arm64        Miscellaneous Mesa utilies (opengles, egl)
 ii  milou                                         4:5.20.5-1                            arm64        Dedicated search plasmoid
