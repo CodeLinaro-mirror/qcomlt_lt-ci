@@ -15,9 +15,9 @@ ii  anacron                                2.3-29                               
 ii  apache2-bin                            2.4.46-2                              arm64        Apache HTTP Server (modules and other binary files)
 ii  apg                                    2.2.3.dfsg.1-5+b1                     arm64        Automated Password Generator - Standalone version
 ii  appstream                              0.13.1-2                              arm64        Software component metadata management
-ii  apt                                    2.1.15                                arm64        commandline package manager
+ii  apt                                    2.1.16                                arm64        commandline package manager
 ii  apt-config-icons                       0.13.1-2                              all          APT configuration snippet to enable icon downloads
-ii  apt-utils                              2.1.15                                arm64        package management related utility programs
+ii  apt-utils                              2.1.16                                arm64        package management related utility programs
 ii  at-spi2-core                           2.38.0-2                              arm64        Assistive Technology Service Provider Interface (dbus core)
 ii  avahi-daemon                           0.8-3                                 arm64        Avahi mDNS/DNS-SD daemon
 ii  baobab                                 3.38.0-1                              arm64        GNOME disk usage analyzer
@@ -73,8 +73,8 @@ ii  distro-info-data                       0.45                                 
 ii  dmidecode                              3.3-1                                 arm64        SMBIOS/DMI table decoder
 ii  dmsetup                                2:1.02.173-1                          arm64        Linux Kernel Device Mapper userspace library
 ii  dmz-cursor-theme                       0.4.5                                 all          Style neutral, scalable cursor theme
-ii  dpkg                                   1.20.6                                arm64        Debian package management system
-ii  dpkg-dev                               1.20.6                                all          Debian package development tools
+ii  dpkg                                   1.20.7                                arm64        Debian package management system
+ii  dpkg-dev                               1.20.7                                all          Debian package development tools
 ii  e2fsprogs                              1.45.6-1                              arm64        ext2/ext3/ext4 file system utilities
 ii  emacsen-common                         3.0.4                                 all          Common facilities for all emacsen
 ii  eog                                    3.38.1-1                              arm64        Eye of GNOME graphics viewer program
@@ -293,7 +293,7 @@ ii  libapr1:arm64                          1.7.0-6                              
 ii  libaprutil1:arm64                      1.6.1-5                               arm64        Apache Portable Runtime Utility Library
 ii  libaprutil1-dbd-sqlite3:arm64          1.6.1-5                               arm64        Apache Portable Runtime Utility Library - SQLite3 Driver
 ii  libaprutil1-ldap:arm64                 1.6.1-5                               arm64        Apache Portable Runtime Utility Library - LDAP Driver
-ii  libapt-pkg6.0:arm64                    2.1.15                                arm64        package management runtime library
+ii  libapt-pkg6.0:arm64                    2.1.16                                arm64        package management runtime library
 ii  libarchive13:arm64                     3.4.3-2                               arm64        Multi-format archive and compression library (shared library)
 ii  libargon2-1:arm64                      0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
 ii  libasan6:arm64                         10.2.1-3                              arm64        AddressSanitizer -- a fast memory error detector
@@ -420,7 +420,7 @@ ii  libdjvulibre-text                      3.5.28-1                             
 ii  libdjvulibre21:arm64                   3.5.28-1                              arm64        Runtime support for the DjVu image format
 ii  libdmapsharing-3.0-2:arm64             2.9.41-3                              arm64        DMAP client and server library - runtime
 ii  libdns-export1110                      1:9.11.19+dfsg-1                      arm64        Exported DNS Shared Library
-ii  libdpkg-perl                           1.20.6                                all          Dpkg perl modules
+ii  libdpkg-perl                           1.20.7                                all          Dpkg perl modules
 ii  libdrm-amdgpu1:arm64                   2.4.103-2                             arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
 ii  libdrm-common                          2.4.103-2                             all          Userspace interface to kernel DRM services -- common files
 ii  libdrm-nouveau2:arm64                  2.4.103-2                             arm64        Userspace interface to nouveau-specific kernel DRM services -- runtime
@@ -641,7 +641,7 @@ ii  liblzma5:arm64                         5.2.5-1.0                            
 ii  libmagic-mgc                           1:5.39-3                              arm64        File type determination library using "magic" numbers (compiled magic file)
 ii  libmagic1:arm64                        1:5.39-3                              arm64        Recognize the type of data in a file using "magic" numbers - library
 ii  libmalcontent-0-0:arm64                0.10.0-1                              arm64        library for parental control of applications
-ii  libmaxminddb0:arm64                    1.4.3-2                               arm64        IP geolocation database library
+ii  libmaxminddb0:arm64                    1.5.0-1                               arm64        IP geolocation database library
 ii  libmediaart-2.0-0:arm64                1.9.4-3                               arm64        media art extraction and cache management library
 ii  libmetis5:arm64                        5.1.0.dfsg-7                          arm64        Serial Graph Partitioning and Fill-reducing Matrix Ordering
 ii  libmjpegutils-2.1-0:arm64              1:2.1.0+debian-6                      arm64        MJPEG capture/editing/replay and MPEG encoding toolset (library)
