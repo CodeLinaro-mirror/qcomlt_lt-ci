@@ -464,7 +464,7 @@ ii  linaro-overlay-minimal            1112.14                        all        
 ii  linux-base                        4.6                            all          Linux image base package
 ii  linux-image-5.9.0-qcomlt-arm64    5.9.16-00493-gb5ff44498a19-149 arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
-ii  logrotate                         3.17.0-2                       arm64        Log rotation utility
+ii  logrotate                         3.18.0-1                       arm64        Log rotation utility
 ii  logsave                           1.45.6-1                       arm64        save the output of a command in a log file
 ii  lsb-base                          11.1.0                         all          Linux Standard Base init script functionality
 ii  lsb-release                       11.1.0                         all          Linux Standard Base version reporting utility
