@@ -106,7 +106,7 @@ ii  g++-10                                 10.2.1-6                             
 ii  gcc                                    4:10.2.0-1                            arm64        GNU C compiler
 ii  gcc-10                                 10.2.1-6                              arm64        GNU C compiler
 ii  gcc-10-base:arm64                      10.2.1-6                              arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9-base:arm64                       9.3.0-19                              arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9-base:arm64                       9.3.0-20                              arm64        GCC, the GNU Compiler Collection (base package)
 ii  gcr                                    3.38.0-1                              arm64        GNOME crypto services (daemon and tools)
 ii  gdb                                    10.1-1.7                              arm64        GNU Debugger
 ii  gdbserver                              10.1-1.7                              arm64        GNU Debugger (remote server)
@@ -801,7 +801,7 @@ ii  libsm6:arm64                           2:1.2.3-1                            
 ii  libsmartcols1:arm64                    2.36.1-4                              arm64        smart column output alignment library
 ii  libsmbclient:arm64                     2:4.13.3+dfsg-1                       arm64        shared library for communication with SMB/CIFS servers
 ii  libsnappy1v5:arm64                     1.1.8-1                               arm64        fast compression/decompression library
-ii  libsndfile1:arm64                      1.0.28-8                              arm64        Library for reading/writing audio files
+ii  libsndfile1:arm64                      1.0.30-1                              arm64        Library for reading/writing audio files
 ii  libsndio7.0:arm64                      1.5.0-3                               arm64        Small audio and MIDI framework from OpenBSD, runtime libraries
 ii  libsnmp-base                           5.9+dfsg-3                            all          SNMP configuration script, MIBs and documentation
 ii  libsnmp40:arm64                        5.9+dfsg-3+b1                         arm64        SNMP (Simple Network Management Protocol) library
@@ -965,7 +965,7 @@ ii  libxv1:arm64                           2:1.0.11-1                           
 ii  libxvidcore4:arm64                     2:1.3.7-1                             arm64        Open source MPEG-4 video codec (library)
 ii  libxxf86dga1:arm64                     2:1.1.4-1+b3                          arm64        X11 Direct Graphics Access extension library
 ii  libxxf86vm1:arm64                      1:1.1.4-1+b2                          arm64        X11 XFree86 video mode extension library
-ii  libxxhash0:arm64                       0.8.0-1                               arm64        shared library for xxhash
+ii  libxxhash0:arm64                       0.8.0-2                               arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                      0.2.2-1                               arm64        Fast YAML 1.1 parser and emitter library
 ii  libyelp0:arm64                         3.38.2-1                              arm64        Library for the GNOME help browser
 ii  libz3-4:arm64                          4.8.9-1                               arm64        theorem prover from Microsoft Research - runtime libraries
@@ -980,7 +980,7 @@ ii  linaro-icon-theme                      0.6-0linaro1                         
 ii  linaro-lxpanel-icons                   0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                 1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                                   all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64        5.10.0-00398-ga236787d9e3a-153        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-image-5.9.0-qcomlt-arm64         5.9.16-00493-gb5ff44498a19-149        arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                   5.10.5-1                              arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-3                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                             arm64        system login tools
@@ -1017,7 +1017,7 @@ ii  network-manager                        1.28.0-2+b1                          
 ii  network-manager-config-dragonboard845c 20190529180356-v4+linaro6             all          Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.
 ii  nftables                               0.9.7-1                               arm64        Program to control packet filtering rules by Netfilter project
 ii  ntpdate                                1:4.2.8p15+dfsg-1                     arm64        client for setting system time from NTP servers (deprecated)
-ii  ocl-icd-libopencl1:arm64               2.2.13-1                              arm64        Generic OpenCL ICD Loader
+ii  ocl-icd-libopencl1:arm64               2.2.14-2                              arm64        Generic OpenCL ICD Loader
 ii  openssh-client                         1:8.4p1-3                             arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                         1:8.4p1-3                             arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server                    1:8.4p1-3                             arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines

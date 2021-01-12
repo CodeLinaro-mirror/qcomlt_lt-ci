@@ -70,7 +70,7 @@ ii  g++-10                                 10.2.1-6                       arm64 
 ii  gcc                                    4:10.2.0-1                     arm64        GNU C compiler
 ii  gcc-10                                 10.2.1-6                       arm64        GNU C compiler
 ii  gcc-10-base:arm64                      10.2.1-6                       arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9-base:arm64                       9.3.0-19                       arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9-base:arm64                       9.3.0-20                       arm64        GCC, the GNU Compiler Collection (base package)
 ii  gdb                                    10.1-1.7                       arm64        GNU Debugger
 ii  gdbserver                              10.1-1.7                       arm64        GNU Debugger (remote server)
 ii  gdisk                                  1.0.5-1                        arm64        GPT fdisk text-mode partitioning tool
@@ -330,7 +330,7 @@ ii  libslang2:arm64                        2.3.2-5                        arm64 
 ii  libsm6:arm64                           2:1.2.3-1                      arm64        X11 Session Management library
 ii  libsmartcols1:arm64                    2.36.1-4                       arm64        smart column output alignment library
 ii  libsnappy1v5:arm64                     1.1.8-1                        arm64        fast compression/decompression library
-ii  libsndfile1:arm64                      1.0.28-8                       arm64        Library for reading/writing audio files
+ii  libsndfile1:arm64                      1.0.30-1                       arm64        Library for reading/writing audio files
 ii  libsoc2                                0.8.2-2                        arm64        C library to interface with common peripherals (runtime)
 ii  libsource-highlight-common             3.1.9-3                        all          architecture-independent files for source highlighting library
 ii  libsource-highlight4v5                 3.1.9-3+b1                     arm64        source highlighting library
@@ -398,14 +398,14 @@ ii  libxrender1:arm64                      1:0.9.10-1                     arm64 
 ii  libxtables12:arm64                     1.8.6-1                        arm64        netfilter xtables library
 ii  libxtst6:arm64                         2:1.2.3-1                      arm64        X11 Testing -- Record extension library
 ii  libxvidcore4:arm64                     2:1.3.7-1                      arm64        Open source MPEG-4 video codec (library)
-ii  libxxhash0:arm64                       0.8.0-1                        arm64        shared library for xxhash
+ii  libxxhash0:arm64                       0.8.0-2                        arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                      0.2.2-1                        arm64        Fast YAML 1.1 parser and emitter library
 ii  libzstd1:arm64                         1.4.8+dfsg-1                   arm64        fast lossless compression algorithm
 ii  libzvbi-common                         0.2.35-18                      all          Vertical Blanking Interval decoder (VBI) - common files
 ii  libzvbi0:arm64                         0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal                 1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                            all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64        5.10.0-00398-ga236787d9e3a-153 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-image-5.9.0-qcomlt-arm64         5.9.16-00493-gb5ff44498a19-149 arm64        Linux kernel, version 5.9.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                   5.10.5-1                       arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-3                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                      arm64        system login tools
@@ -432,7 +432,7 @@ ii  network-manager                        1.28.0-2+b1                    arm64 
 ii  network-manager-config-dragonboard845c 20190529180356-v4+linaro6      all          Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.
 ii  nftables                               0.9.7-1                        arm64        Program to control packet filtering rules by Netfilter project
 ii  ntpdate                                1:4.2.8p15+dfsg-1              arm64        client for setting system time from NTP servers (deprecated)
-ii  ocl-icd-libopencl1:arm64               2.2.13-1                       arm64        Generic OpenCL ICD Loader
+ii  ocl-icd-libopencl1:arm64               2.2.14-2                       arm64        Generic OpenCL ICD Loader
 ii  openjdk-11-jre-headless:arm64          11.0.10+8-1                    arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
 ii  openssh-client                         1:8.4p1-3                      arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                         1:8.4p1-3                      arm64        secure shell (SSH) server, for secure access from remote machines
