@@ -42,8 +42,8 @@ ii  ca-certificates                        20200601                             
 ii  calendar                               12.1.7                                arm64        display upcoming dates and provide reminders
 ii  caribou                                0.4.21-7                              arm64        Configurable on screen keyboard with scanning mode
 ii  cheese-common                          3.38.0-3                              all          Common files for the Cheese tool to take pictures and videos
-ii  colord                                 1.4.5-2                               arm64        system service to manage device colour profiles -- system daemon
-ii  colord-data                            1.4.5-2                               all          system service to manage device colour profiles -- data files
+ii  colord                                 1.4.5-3                               arm64        system service to manage device colour profiles -- system daemon
+ii  colord-data                            1.4.5-3                               all          system service to manage device colour profiles -- data files
 ii  console-setup                          1.200                                 all          console font and keymap setup program
 ii  console-setup-linux                    1.200                                 all          Linux specific part of console-setup
 ii  coreutils                              8.32-4                                arm64        GNU core utilities
@@ -387,8 +387,8 @@ ii  libcogl-path20:arm64                   1.22.8-2                             
 ii  libcogl20:arm64                        1.22.8-2                              arm64        Object oriented GL/GLES Abstraction/Utility Layer
 ii  libcolamd2:arm64                       1:5.8.1+dfsg-2                        arm64        column approximate minimum degree ordering library for sparse matrices
 ii  libcolord-gtk1:arm64                   0.1.26-2                              arm64        GTK+ convenience library for interacting with colord
-ii  libcolord2:arm64                       1.4.5-2                               arm64        system service to manage device colour profiles -- runtime
-ii  libcolorhug2:arm64                     1.4.5-2                               arm64        library to access the ColorHug colourimeter -- runtime
+ii  libcolord2:arm64                       1.4.5-3                               arm64        system service to manage device colour profiles -- runtime
+ii  libcolorhug2:arm64                     1.4.5-3                               arm64        library to access the ColorHug colourimeter -- runtime
 ii  libcom-err2:arm64                      1.45.6-1                              arm64        common error description library
 ii  libcpufreq0                            008-2                                 arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcrack2:arm64                        2.9.6-3.4                             arm64        pro-active password checker library
@@ -980,7 +980,7 @@ ii  linaro-icon-theme                      0.6-0linaro1                         
 ii  linaro-lxpanel-icons                   0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                 1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                                   all          Linux image base package
-ii  linux-image-5.9.0-qcomlt-arm64         5.9.16-00493-gb5ff44498a19-149        arm64        Linux kernel, version 5.9.0-qcomlt-arm64
+ii  linux-image-5.10.0-qcomlt-arm64        5.10.0-00403-gc398cdbc7559-156        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                   5.10.5-1                              arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-3                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                             arm64        system login tools
