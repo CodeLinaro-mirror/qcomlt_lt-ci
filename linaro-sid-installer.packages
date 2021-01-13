@@ -13,8 +13,8 @@ ii  android-libbase                   1:10.0.0+r36-6                 arm64      
 ii  android-liblog                    1:10.0.0+r36-6                 arm64        Android NDK logger interfaces
 ii  android-libsparse                 1:10.0.0+r36-6                 arm64        Library for sparse files
 ii  android-sdk-libsparse-utils       1:10.0.0+r36-6                 arm64        Android sparse image creation tool
-ii  apt                               2.1.17                         arm64        commandline package manager
-ii  apt-utils                         2.1.17                         arm64        package management related utility programs
+ii  apt                               2.1.18                         arm64        commandline package manager
+ii  apt-utils                         2.1.18                         arm64        package management related utility programs
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.48                         arm64        Debian base system master password and group files
 ii  bash                              5.1-2                          arm64        GNU Bourne Again SHell
@@ -107,7 +107,7 @@ ii  less                              551-2                          arm64      
 ii  libacl1:arm64                     2.2.53-9                       arm64        access control list - shared library
 ii  libaom0:arm64                     1.0.0.errata1-3                arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                2.13.6-3                       arm64        changehat AppArmor library
-ii  libapt-pkg6.0:arm64               2.1.17                         arm64        package management runtime library
+ii  libapt-pkg6.0:arm64               2.1.18                         arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.2                 arm64        memory-hard hashing function - runtime library
 ii  libasound2:arm64                  1.2.4-1.1                      arm64        shared library for ALSA applications
 ii  libasound2-data                   1.2.4-1.1                      all          Configuration files and profiles for ALSA drivers
@@ -224,7 +224,7 @@ ii  libgudev-1.0-0:arm64              234-1                          arm64      
 ii  libharfbuzz0b:arm64               2.6.7-1                        arm64        OpenType text shaping engine (shared library)
 ii  libhogweed6:arm64                 3.6-2                          arm64        low level cryptographic library (public-key cryptos)
 ii  libice6:arm64                     2:1.0.10-1                     arm64        X11 Inter-Client Exchange library
-ii  libicu67:arm64                    67.1-5                         arm64        International Components for Unicode
+ii  libicu67:arm64                    67.1-6                         arm64        International Components for Unicode
 ii  libidn2-0:arm64                   2.3.0-4                        arm64        Internationalized domain names (IDNA2008/TR46) library
 ii  libinput-bin                      1.16.4-3                       arm64        input device management and event handling library - udev quirks
 ii  libinput10:arm64                  1.16.4-3                       arm64        input device management and event handling library - shared library
@@ -246,7 +246,7 @@ ii  libkmod2:arm64                    28-1                           arm64      
 ii  libkrb5-3:arm64                   1.18.3-4                       arm64        MIT Kerberos runtime libraries
 ii  libkrb5support0:arm64             1.18.3-4                       arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                    1.5.0-3                        arm64        X.509 and CMS support library
-ii  liblcms2-2:arm64                  2.9-4+b1                       arm64        Little CMS 2 color management library
+ii  liblcms2-2:arm64                  2.12~rc1-2                     arm64        Little CMS 2 color management library
 ii  libldap-2.4-2:arm64               2.4.56+dfsg-1                  arm64        OpenLDAP libraries
 ii  liblightdm-gobject-1-0:arm64      1.26.0-7                       arm64        simple display manager (GObject library)
 ii  libllvm11:arm64                   1:11.0.1-2                     arm64        Modular compiler and toolchain technologies, runtime library
@@ -533,7 +533,7 @@ ii  shared-mime-info                  2.0-1                          arm64      
 ii  simg2img                          1:10.0.0+r36-6                 all          Transitional package
 ii  ssh-import-id                     5.10-1                         all          securely retrieve an SSH public key and install it locally
 ii  startpar                          0.64-3                         arm64        run processes in parallel and multiplex their output
-ii  sudo                              1.9.5-1                        arm64        Provide limited super user privileges to specific users
+ii  sudo                              1.9.5p1-1                      arm64        Provide limited super user privileges to specific users
 ii  systemd                           247.2-4                        arm64        system and service manager
 ii  systemd-sysv                      247.2-4                        arm64        system and service manager - SysV links
 ii  systemd-timesyncd                 247.2-4                        arm64        minimalistic service to synchronize local time with NTP servers
