@@ -133,9 +133,9 @@ ii  libaudit1:arm64                        1:3.0-2                        arm64 
 ii  libavahi-client3:arm64                 0.8-3                          arm64        Avahi client library
 ii  libavahi-common-data:arm64             0.8-3                          arm64        Avahi common data files
 ii  libavahi-common3:arm64                 0.8-3                          arm64        Avahi common library
-ii  libavcodec58:arm64                     7:4.3.1-5                      arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
-ii  libavresample4:arm64                   7:4.3.1-5                      arm64        FFmpeg compatibility library for resampling - runtime files
-ii  libavutil56:arm64                      7:4.3.1-5                      arm64        FFmpeg library with functions for simplifying programming - runtime files
+ii  libavcodec58:arm64                     7:4.3.1-6                      arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
+ii  libavresample4:arm64                   7:4.3.1-6                      arm64        FFmpeg compatibility library for resampling - runtime files
+ii  libavutil56:arm64                      7:4.3.1-6                      arm64        FFmpeg library with functions for simplifying programming - runtime files
 ii  libbabeltrace1:arm64                   1.5.8-1+b3                     arm64        Babeltrace conversion libraries
 ii  libbinutils:arm64                      2.35.1-7                       arm64        GNU binary utilities (private shared library)
 ii  libblkid1:arm64                        2.36.1-5                       arm64        block device ID library
@@ -343,7 +343,7 @@ ii  libssh2-1:arm64                        1.9.0-2                        arm64 
 ii  libssl1.1:arm64                        1.1.1i-1                       arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstdc++-10-dev:arm64                 10.2.1-6                       arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                       10.2.1-6                       arm64        GNU Standard C++ Library v3
-ii  libswresample3:arm64                   7:4.3.1-5                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
+ii  libswresample3:arm64                   7:4.3.1-6                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd0:arm64                      247.2-4                        arm64        systemd utility library
 ii  libtasn1-6:arm64                       4.16.0-2                       arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                          1.4.3-1+b1                     arm64        Trivial Database - shared library
@@ -405,8 +405,8 @@ ii  libzvbi-common                         0.2.35-18                      all   
 ii  libzvbi0:arm64                         0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal                 1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                            all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00404-gee5a8c43d825-157 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                   5.10.7-00404-gee5a8c43d825-157 arm64        Linux support headers for userspace development
+ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00405-ge2f02a85415a-159 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                   5.10.7-00405-ge2f02a85415a-159 arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-3                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                      arm64        system login tools
 ii  logrotate                              3.18.0-1                       arm64        Log rotation utility
@@ -487,7 +487,7 @@ ii  rsync                                  3.2.3-3                        arm64 
 ii  rsyslog                                8.2012.0-1                     arm64        reliable system and kernel logging daemon
 ii  runit-helper                           2.10.3                         all          dh-runit implementation detail
 ii  sed                                    4.7-1                          arm64        GNU stream editor for filtering/transforming text
-ii  sensible-utils                         0.0.12+nmu1                    all          Utilities for sensible alternative selection
+ii  sensible-utils                         0.0.14                         all          Utilities for sensible alternative selection
 ii  shared-mime-info                       2.0-1                          arm64        FreeDesktop.org shared MIME database and spec
 ii  sound-theme-freedesktop                0.8-2                          all          freedesktop.org sound theme
 ii  ssh-import-id                          5.10-1                         all          securely retrieve an SSH public key and install it locally
