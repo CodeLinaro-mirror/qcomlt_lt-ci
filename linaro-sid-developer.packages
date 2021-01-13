@@ -6,8 +6,8 @@ Desired=Unknown/Install/Remove/Purge/Hold
 ii  96boards-tools-common             0.9                            all          common files used by 96boards
 ii  adduser                           3.118                          all          add and remove users and groups
 ii  anacron                           2.3-29                         arm64        cron-like program that doesn't go by time
-ii  apt                               2.1.17                         arm64        commandline package manager
-ii  apt-utils                         2.1.17                         arm64        package management related utility programs
+ii  apt                               2.1.18                         arm64        commandline package manager
+ii  apt-utils                         2.1.18                         arm64        package management related utility programs
 ii  babeltrace                        1.5.8-1+b3                     arm64        Trace conversion program
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.48                         arm64        Debian base system master password and group files
@@ -115,7 +115,7 @@ ii  less                              551-2                          arm64      
 ii  libacl1:arm64                     2.2.53-9                       arm64        access control list - shared library
 ii  libaom0:arm64                     1.0.0.errata1-3                arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                2.13.6-3                       arm64        changehat AppArmor library
-ii  libapt-pkg6.0:arm64               2.1.17                         arm64        package management runtime library
+ii  libapt-pkg6.0:arm64               2.1.18                         arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.2                 arm64        memory-hard hashing function - runtime library
 ii  libasan6:arm64                    10.2.1-6                       arm64        AddressSanitizer -- a fast memory error detector
 ii  libasound2:arm64                  1.2.4-1.1                      arm64        shared library for ALSA applications
@@ -213,7 +213,7 @@ ii  libharfbuzz0b:arm64               2.6.7-1                        arm64      
 ii  libhogweed6:arm64                 3.6-2                          arm64        low level cryptographic library (public-key cryptos)
 ii  libi2c0:arm64                     4.2-1+b1                       arm64        userspace I2C programming library
 ii  libice6:arm64                     2:1.0.10-1                     arm64        X11 Inter-Client Exchange library
-ii  libicu67:arm64                    67.1-5                         arm64        International Components for Unicode
+ii  libicu67:arm64                    67.1-6                         arm64        International Components for Unicode
 ii  libidn2-0:arm64                   2.3.0-4                        arm64        Internationalized domain names (IDNA2008/TR46) library
 ii  libip4tc2:arm64                   1.8.6-1                        arm64        netfilter libip4tc library
 ii  libip6tc2:arm64                   1.8.6-1                        arm64        netfilter libip6tc library
@@ -234,7 +234,7 @@ ii  libkmod2:arm64                    28-1                           arm64      
 ii  libkrb5-3:arm64                   1.18.3-4                       arm64        MIT Kerberos runtime libraries
 ii  libkrb5support0:arm64             1.18.3-4                       arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                    1.5.0-3                        arm64        X.509 and CMS support library
-ii  liblcms2-2:arm64                  2.9-4+b1                       arm64        Little CMS 2 color management library
+ii  liblcms2-2:arm64                  2.12~rc1-2                     arm64        Little CMS 2 color management library
 ii  libldap-2.4-2:arm64               2.4.56+dfsg-1                  arm64        OpenLDAP libraries
 ii  liblocale-gettext-perl            1.07-4+b1                      arm64        module using libc functions for internationalization in Perl
 ii  liblognorm5:arm64                 2.0.5-1.1                      arm64        log normalizing library
@@ -489,7 +489,7 @@ ii  sound-theme-freedesktop           0.8-2                          all        
 ii  ssh-import-id                     5.10-1                         all          securely retrieve an SSH public key and install it locally
 ii  startpar                          0.64-3                         arm64        run processes in parallel and multiplex their output
 ii  strace                            5.10-1                         arm64        System call tracer
-ii  sudo                              1.9.5-1                        arm64        Provide limited super user privileges to specific users
+ii  sudo                              1.9.5p1-1                      arm64        Provide limited super user privileges to specific users
 ii  systemd                           247.2-4                        arm64        system and service manager
 ii  systemd-sysv                      247.2-4                        arm64        system and service manager - SysV links
 ii  systemd-timesyncd                 247.2-4                        arm64        minimalistic service to synchronize local time with NTP servers
