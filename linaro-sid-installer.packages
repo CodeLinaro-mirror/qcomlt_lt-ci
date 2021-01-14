@@ -540,8 +540,8 @@ ii  systemd-timesyncd                 247.2-4                        arm64      
 ii  sysv-rc                           2.96-5                         all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                    2.96-5                         arm64        System-V-like utilities
 ii  tar                               1.32+dfsg-1                    arm64        GNU version of the tar archiving utility
-ii  tasksel                           3.62                           all          tool for selecting tasks for installation on Debian systems
-ii  tasksel-data                      3.62                           all          official tasks used for installation of Debian systems
+ii  tasksel                           3.63                           all          tool for selecting tasks for installation on Debian systems
+ii  tasksel-data                      3.63                           all          official tasks used for installation of Debian systems
 ii  tzdata                            2020f-1                        all          time zone and daylight-saving time data
 ii  ucf                               3.0043                         all          Update Configuration File(s): preserve user changes to config files
 ii  udev                              247.2-4                        arm64        /dev/ and hotplug management daemon

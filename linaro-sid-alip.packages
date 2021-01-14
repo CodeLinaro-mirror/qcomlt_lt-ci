@@ -757,7 +757,7 @@ ii  libsemanage1:arm64                            3.1-1+b2                      
 ii  libsensors-config                             1:3.6.0-3                             all          lm-sensors configuration files
 ii  libsensors5:arm64                             1:3.6.0-3                             arm64        library to read temperature/voltage/fan sensors
 ii  libsepol1:arm64                               3.1-1                                 arm64        SELinux library for manipulating binary security policies
-ii  libserd-0-0:arm64                             0.30.6-1                              arm64        lightweight RDF syntax library
+ii  libserd-0-0:arm64                             0.30.8-1                              arm64        lightweight RDF syntax library
 ii  libshine3:arm64                               3.1.1-2                               arm64        Fixed-point MP3 encoding library - runtime files
 ii  libshout3:arm64                               2.4.5-1                               arm64        MP3/Ogg Vorbis broadcast streaming library
 ii  libslang2:arm64                               2.3.2-5                               arm64        S-Lang programming library - runtime version
@@ -1124,8 +1124,8 @@ ii  systemsettings                                4:5.20.5-2                    
 ii  sysv-rc                                       2.96-5                                all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                                2.96-5                                arm64        System-V-like utilities
 ii  tar                                           1.32+dfsg-1                           arm64        GNU version of the tar archiving utility
-ii  tasksel                                       3.62                                  all          tool for selecting tasks for installation on Debian systems
-ii  tasksel-data                                  3.62                                  all          official tasks used for installation of Debian systems
+ii  tasksel                                       3.63                                  all          tool for selecting tasks for installation on Debian systems
+ii  tasksel-data                                  3.63                                  all          official tasks used for installation of Debian systems
 ii  timgm6mb-soundfont                            1.3-4                                 all          TimGM6mb SoundFont from MuseScore 1.3
 ii  tpm-udev                                      0.5                                   all          udev rules for TPM modules
 ii  ttf-bitstream-vera                            1.10-8.1                              all          The Bitstream Vera family of free TrueType fonts
