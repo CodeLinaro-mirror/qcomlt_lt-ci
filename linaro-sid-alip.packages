@@ -183,7 +183,7 @@ ii  kio                                           5.78.0-2                      
 ii  klibc-utils                                   2.0.8-1                               arm64        small utilities built with klibc for early boot
 ii  kmod                                          28-1                                  arm64        tools for managing Linux kernel modules
 ii  kmscube                                       0.0.0~git20210103-1                   arm64        Example KMS/GBM/EGL application
-ii  kpackagetool5                                 5.78.0-2                              arm64        command line kpackage tool
+ii  kpackagetool5                                 5.78.0-3                              arm64        command line kpackage tool
 ii  ktexteditor-data                              5.78.0-2                              all          provide advanced plain text editing services
 ii  kwayland-data                                 4:5.78.0-2                            all          Qt library wrapper for Wayland libraries - data files
 ii  kwin-common                                   4:5.20.5-1                            arm64        KDE window manager, common files
@@ -448,15 +448,15 @@ ii  libkf5codecs-data                             5.78.0-2                      
 ii  libkf5codecs5:arm64                           5.78.0-2                              arm64        collection of methods to manipulate strings
 ii  libkf5completion-data                         5.78.0-2                              all          Widgets with advanced auto-completion features.
 ii  libkf5completion5:arm64                       5.78.0-2                              arm64        Widgets with advanced auto-completion features.
-ii  libkf5config-bin                              5.78.0-2                              arm64        configuration settings framework for Qt
-ii  libkf5config-data                             5.78.0-2                              all          configuration settings framework for Qt
-ii  libkf5configcore5:arm64                       5.78.0-2                              arm64        configuration settings framework for Qt
-ii  libkf5configgui5:arm64                        5.78.0-2                              arm64        configuration settings framework for Qt
+ii  libkf5config-bin                              5.78.0-3                              arm64        configuration settings framework for Qt
+ii  libkf5config-data                             5.78.0-3                              all          configuration settings framework for Qt
+ii  libkf5configcore5:arm64                       5.78.0-3                              arm64        configuration settings framework for Qt
+ii  libkf5configgui5:arm64                        5.78.0-3                              arm64        configuration settings framework for Qt
 ii  libkf5configwidgets-data                      5.78.0-2                              all          Extra widgets for easier configuration support.
 ii  libkf5configwidgets5:arm64                    5.78.0-2                              arm64        Extra widgets for easier configuration support.
 ii  libkf5coreaddons-data                         5.78.0-2                              all          KDE Frameworks 5 addons to QtCore - data files
 ii  libkf5coreaddons5:arm64                       5.78.0-2                              arm64        KDE Frameworks 5 addons to QtCore
-ii  libkf5crash5:arm64                            5.78.0-2                              arm64        Support for application crash analysis and bug report from apps
+ii  libkf5crash5:arm64                            5.78.0-3                              arm64        Support for application crash analysis and bug report from apps
 ii  libkf5dbusaddons-data                         5.78.0-2                              all          class library for qtdbus
 ii  libkf5dbusaddons5:arm64                       5.78.0-2                              arm64        class library for qtdbus
 ii  libkf5declarative-data                        5.78.0-2                              all          provides integration of QML and KDE frameworks
@@ -500,8 +500,8 @@ ii  libkf5notifications-data                      5.78.0-2                      
 ii  libkf5notifications5:arm64                    5.78.0-2                              arm64        Framework for desktop notifications
 ii  libkf5notifyconfig-data                       5.78.0-2                              all          Configuration system for KNotify.
 ii  libkf5notifyconfig5:arm64                     5.78.0-2                              arm64        Configuration system for KNotify.
-ii  libkf5package-data                            5.78.0-2                              all          non-binary asset management framework
-ii  libkf5package5:arm64                          5.78.0-2                              arm64        non-binary asset management framework
+ii  libkf5package-data                            5.78.0-3                              all          non-binary asset management framework
+ii  libkf5package5:arm64                          5.78.0-3                              arm64        non-binary asset management framework
 ii  libkf5parts-data                              5.78.0-2                              all          Document centric plugin system.
 ii  libkf5parts5:arm64                            5.78.0-2                              arm64        Document centric plugin system.
 ii  libkf5people-data                             5.78.0-2                              all          data files for kpeople
