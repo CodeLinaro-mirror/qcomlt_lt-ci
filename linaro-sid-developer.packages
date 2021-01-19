@@ -59,9 +59,9 @@ ii  fbset                             2.1-32                         arm64      
 ii  fdisk                             2.36.1-6                       arm64        collection of partitioning utilities
 ii  file                              1:5.39-3                       arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                         4.8.0-1                        arm64        utilities for finding files--find, xargs
-ii  firmware-atheros                  20201218-1                     all          Binary firmware for Qualcomm Atheros wireless cards
+ii  firmware-atheros                  20201218-2                     all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard410c     1034.2.1-5                     all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
-ii  firmware-qcom-soc                 20201218-1                     all          Binary firmware for Qualcomm SoCs
+ii  firmware-qcom-soc                 20201218-2                     all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                        2.13.1-4.2                     arm64        generic font configuration library - support binaries
 ii  fontconfig-config                 2.13.1-4.2                     all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-2                         all          Vera font family derivate with additional characters
@@ -300,8 +300,8 @@ ii  libpolkit-gobject-1-0:arm64       0.105-29                       arm64      
 ii  libpopt0:arm64                    1.18-2                         arm64        lib for parsing cmdline parameters
 ii  libprocps8:arm64                  2:3.3.16-5                     arm64        library for accessing process information from /proc
 ii  libpsl5:arm64                     0.21.0-1.1                     arm64        Library for Public Suffix List (shared libraries)
-ii  libpulse0:arm64                   14.1-1                         arm64        PulseAudio client libraries
-ii  libpulsedsp:arm64                 14.1-1                         arm64        PulseAudio OSS pre-load library
+ii  libpulse0:arm64                   14.2-1                         arm64        PulseAudio client libraries
+ii  libpulsedsp:arm64                 14.2-1                         arm64        PulseAudio OSS pre-load library
 ii  libpython2-stdlib:arm64           2.7.18-2                       arm64        interactive high-level object-oriented language (Python2)
 ii  libpython2.7:arm64                2.7.18-1                       arm64        Shared Python runtime library (version 2.7)
 ii  libpython2.7-minimal:arm64        2.7.18-1                       arm64        Minimal subset of the Python language (version 2.7)
@@ -405,8 +405,8 @@ ii  libzvbi-common                    0.2.35-18                      all        
 ii  libzvbi0:arm64                    0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64   5.10.7-00406-g14d381093d5d-162 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
-ii  linux-libc-dev:arm64              5.10.7-00406-g14d381093d5d-162 arm64        Linux support headers for userspace development
+ii  linux-image-5.10.0-qcomlt-arm64   5.10.7-00411-ga58febc453b5-164 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-libc-dev:arm64              5.10.7-00411-ga58febc453b5-164 arm64        Linux support headers for userspace development
 ii  lm-sensors                        1:3.6.0-5                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.18.0-1                       arm64        Log rotation utility
@@ -450,9 +450,9 @@ ii  powerdebug                        0.7.0-2013.08-1+b3             arm64      
 ii  powertop                          2.11-1                         arm64        diagnose issues with power consumption and management
 ii  procps                            2:3.3.16-5                     arm64        /proc file system utilities
 ii  psmisc                            23.3-1                         arm64        utilities that use the proc file system
-ii  pulseaudio                        14.1-1                         arm64        PulseAudio sound server
-ii  pulseaudio-module-bluetooth       14.1-1                         arm64        Bluetooth module for PulseAudio sound server
-ii  pulseaudio-utils                  14.1-1                         arm64        Command line tools for the PulseAudio sound server
+ii  pulseaudio                        14.2-1                         arm64        PulseAudio sound server
+ii  pulseaudio-module-bluetooth       14.2-1                         arm64        Bluetooth module for PulseAudio sound server
+ii  pulseaudio-utils                  14.2-1                         arm64        Command line tools for the PulseAudio sound server
 ii  python-libsoc                     0.8.2-2                        arm64        Python binding for libsoc
 ii  python-mraa                       1.9.0-1                        arm64        Python binding for mraa
 ii  python-pexpect                    4.6.0-2+linaro1                all          Python module for automating interactive applications
