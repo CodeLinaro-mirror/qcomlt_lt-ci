@@ -142,7 +142,7 @@ ii  gir1.2-gstreamer-1.0:arm64             1.18.3-1                             
 ii  gir1.2-gtk-3.0:arm64                   3.24.24-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-gtksource-4:arm64               4.8.0-1                               arm64        gir files for the GTK+ syntax highlighting widget
 ii  gir1.2-gweather-3.0:arm64              3.36.1-1                              arm64        GObject introspection data for the GWeather library
-ii  gir1.2-harfbuzz-0.0:arm64              2.6.7-1                               arm64        OpenType text shaping engine (GObject introspection data)
+ii  gir1.2-harfbuzz-0.0:arm64              2.7.4-1                               arm64        OpenType text shaping engine (GObject introspection data)
 ii  gir1.2-ibus-1.0:arm64                  1.5.23-2                              arm64        Intelligent Input Bus - introspection data
 ii  gir1.2-javascriptcoregtk-4.0:arm64     2.30.4-1                              arm64        JavaScript engine library from WebKitGTK - GObject introspection data
 ii  gir1.2-json-1.0:arm64                  1.6.0-2                               arm64        GLib JSON manipulation library (introspection data)
@@ -231,7 +231,7 @@ ii  gstreamer1.0-gl:arm64                  1.18.3-1                             
 ii  gstreamer1.0-gtk3:arm64                1.18.3-1                              arm64        GStreamer plugin for GTK+3
 ii  gstreamer1.0-libav:arm64               1.18.3-1                              arm64        ffmpeg plugin for GStreamer
 ii  gstreamer1.0-packagekit                1.2.2-2                               arm64        GStreamer plugin to install codecs using PackageKit
-ii  gstreamer1.0-pipewire:arm64            0.3.19-1                              arm64        GStreamer 1.0 plugin for the PipeWire multimedia server
+ii  gstreamer1.0-pipewire:arm64            0.3.19-2                              arm64        GStreamer 1.0 plugin for the PipeWire multimedia server
 ii  gstreamer1.0-plugins-bad:arm64         1.18.3-1                              arm64        GStreamer plugins from the "bad" set
 ii  gstreamer1.0-plugins-base:arm64        1.18.3-1                              arm64        GStreamer plugins from the "base" set
 ii  gstreamer1.0-plugins-base-apps         1.18.3-1                              arm64        GStreamer helper programs from the "base" set
@@ -486,8 +486,8 @@ ii  libgcrypt20:arm64                      1.8.7-2                              
 ii  libgd3:arm64                           2.3.0-2                               arm64        GD Graphics Library
 ii  libgdata-common                        0.17.13-1                             all          Library for accessing GData webservices - common data files
 ii  libgdata22:arm64                       0.17.13-1                             arm64        Library for accessing GData webservices - shared libraries
-ii  libgdbm-compat4:arm64                  1.19-1                                arm64        GNU dbm database routines (legacy support runtime version) 
-ii  libgdbm6:arm64                         1.19-1                                arm64        GNU dbm database routines (runtime version) 
+ii  libgdbm-compat4:arm64                  1.19-2                                arm64        GNU dbm database routines (legacy support runtime version) 
+ii  libgdbm6:arm64                         1.19-2                                arm64        GNU dbm database routines (runtime version) 
 ii  libgdk-pixbuf-2.0-0:arm64              2.42.2+dfsg-1                         arm64        GDK Pixbuf library
 ii  libgdk-pixbuf-xlib-2.0-0:arm64         2.40.2-2                              arm64        GDK Pixbuf library (deprecated Xlib integration)
 ii  libgdk-pixbuf2.0-0:arm64               2.40.2-2                              arm64        GDK Pixbuf library (transitional package)
@@ -572,8 +572,8 @@ ii  libgweather-3-16:arm64                 3.36.1-1                             
 ii  libgweather-common                     3.36.1-1                              all          GWeather common files
 ii  libgxps2:arm64                         0.3.1-1                               arm64        handling and rendering XPS documents (library)
 ii  libhandy-1-0:arm64                     1.0.3-1                               arm64        Library with GTK widgets for mobile phones
-ii  libharfbuzz-icu0:arm64                 2.6.7-1                               arm64        OpenType text shaping engine ICU backend
-ii  libharfbuzz0b:arm64                    2.6.7-1                               arm64        OpenType text shaping engine (shared library)
+ii  libharfbuzz-icu0:arm64                 2.7.4-1                               arm64        OpenType text shaping engine ICU backend
+ii  libharfbuzz0b:arm64                    2.7.4-1                               arm64        OpenType text shaping engine (shared library)
 ii  libhogweed6:arm64                      3.6-2                                 arm64        low level cryptographic library (public-key cryptos)
 ii  libhunspell-1.7-0:arm64                1.7.0-3                               arm64        spell checker and morphological analyzer (shared library)
 ii  libhyphen0:arm64                       2.8.8-7                               arm64        ALTLinux hyphenation library - shared library
@@ -711,7 +711,7 @@ ii  libpam-gnome-keyring:arm64             3.36.0-1                             
 ii  libpam-modules:arm64                   1.4.0-2                               arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                     1.4.0-2                               arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                         1.4.0-2                               all          Runtime support for the PAM library
-ii  libpam-systemd:arm64                   247.2-4                               arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64                   247.2-5                               arm64        system and service manager - PAM module
 ii  libpam0g:arm64                         1.4.0-2                               arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                   1.46.2-3                              arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64              1.46.2-3                              arm64        Layout and rendering of internationalized text
@@ -733,8 +733,8 @@ ii  libperl5.32:arm64                      5.32.0-6                             
 ii  libpgm-5.3-0:arm64                     5.3.128~dfsg-2                        arm64        OpenPGM shared library
 ii  libphonenumber7:arm64                  7.1.0-7                               arm64        parsing/formatting/validating phone numbers
 ii  libpipeline1:arm64                     1.5.3-1                               arm64        Unix process pipeline manipulation library
-ii  libpipewire-0.3-0:arm64                0.3.19-1                              arm64        libraries for the PipeWire multimedia server
-ii  libpipewire-0.3-modules:arm64          0.3.19-1                              arm64        libraries for the PipeWire multimedia server - modules
+ii  libpipewire-0.3-0:arm64                0.3.19-2                              arm64        libraries for the PipeWire multimedia server
+ii  libpipewire-0.3-modules:arm64          0.3.19-2                              arm64        libraries for the PipeWire multimedia server - modules
 ii  libpixman-1-0:arm64                    0.40.0-1                              arm64        pixel-manipulation library for X and cairo
 ii  libplist3:arm64                        2.2.0-4+b1                            arm64        Library for handling Apple binary and XML property lists
 ii  libpng16-16:arm64                      1.6.37-3                              arm64        PNG library - runtime (version 1.6)
@@ -813,7 +813,7 @@ ii  libsoup2.4-1:arm64                     2.72.0-2                             
 ii  libsource-highlight-common             3.1.9-3                               all          architecture-independent files for source highlighting library
 ii  libsource-highlight4v5                 3.1.9-3+b1                            arm64        source highlighting library
 ii  libsoxr0:arm64                         0.1.3-4                               arm64        High quality 1D sample-rate conversion library
-ii  libspa-0.2-modules:arm64               0.3.19-1                              arm64        libraries for the PipeWire multimedia server Simple Plugin API - modules
+ii  libspa-0.2-modules:arm64               0.3.19-2                              arm64        libraries for the PipeWire multimedia server Simple Plugin API - modules
 ii  libspandsp2:arm64                      0.0.6+dfsg-2                          arm64        Telephony signal processing library
 ii  libspectre1:arm64                      0.2.9-1                               arm64        Library for rendering PostScript documents
 ii  libspeex1:arm64                        1.2~rc1.2-1.1                         arm64        The Speex codec runtime library
@@ -835,7 +835,7 @@ ii  libsuitesparseconfig5:arm64            1:5.8.1+dfsg-2                       
 ii  libswresample3:arm64                   7:4.3.1-6                             arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libswscale5:arm64                      7:4.3.1-6                             arm64        FFmpeg library for image scaling and various conversions - runtime files
 ii  libsynctex2:arm64                      2020.20200327.54578-6                 arm64        TeX Live: SyncTeX parser library
-ii  libsystemd0:arm64                      247.2-4                               arm64        systemd utility library
+ii  libsystemd0:arm64                      247.2-5                               arm64        systemd utility library
 ii  libtag1v5:arm64                        1.11.1+dfsg.1-3                       arm64        audio meta-data library
 ii  libtag1v5-vanilla:arm64                1.11.1+dfsg.1-3                       arm64        audio meta-data library - vanilla flavour
 ii  libtalloc2:arm64                       2.3.1-2+b1                            arm64        hierarchical pool based memory allocator
@@ -865,7 +865,7 @@ ii  libtsan0:arm64                         10.2.1-6                             
 ii  libtwolame0:arm64                      0.4.0-2                               arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                        10.2.1-6                              arm64        UBSan -- undefined behaviour sanitizer (runtime)
 ii  libuchardet0:arm64                     0.0.7-1                               arm64        universal charset detection library - shared library
-ii  libudev1:arm64                         247.2-4                               arm64        libudev shared library
+ii  libudev1:arm64                         247.2-5                               arm64        libudev shared library
 ii  libudfread0:arm64                      1.1.1-1                               arm64        UDF reader library
 ii  libudisks2-0:arm64                     2.9.1-2                               arm64        GObject based library to access udisks2
 ii  libumfpack5:arm64                      1:5.8.1+dfsg-2                        arm64        sparse LU factorization library
@@ -980,8 +980,8 @@ ii  linaro-icon-theme                      0.6-0linaro1                         
 ii  linaro-lxpanel-icons                   0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                 1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                                   all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00405-ge2f02a85415a-160        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                   5.10.7-00405-ge2f02a85415a-160        arm64        Linux support headers for userspace development
+ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00406-g14d381093d5d-162        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                   5.10.7-00406-g14d381093d5d-162        arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-5                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                             arm64        system login tools
 ii  logrotate                              3.18.0-1                              arm64        Log rotation utility
@@ -1037,8 +1037,8 @@ ii  perl-base                              5.32.0-6                             
 ii  perl-modules-5.32                      5.32.0-6                              all          Core Perl modules
 ii  pinentry-curses                        1.1.0-4                               arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  pinentry-gnome3                        1.1.0-4                               arm64        GNOME 3 PIN or pass-phrase entry dialog for GnuPG
-ii  pipewire:arm64                         0.3.19-1                              arm64        audio and video processing engine multimedia server
-ii  pipewire-bin                           0.3.19-1                              arm64        PipeWire multimedia server - programs
+ii  pipewire:arm64                         0.3.19-2                              arm64        audio and video processing engine multimedia server
+ii  pipewire-bin                           0.3.19-2                              arm64        PipeWire multimedia server - programs
 ii  pkg-config                             0.29.2-1                              arm64        manage compile and link flags for libraries
 ii  policykit-1                            0.105-29                              arm64        framework for managing administrative policies and privileges
 ii  poppler-data                           0.4.10-1                              all          encoding data for the poppler PDF rendering library
@@ -1114,9 +1114,9 @@ ii  strace                                 5.10-1                               
 ii  sudo                                   1.9.5p1-1                             arm64        Provide limited super user privileges to specific users
 ii  system-config-printer-common           1.5.14-1                              all          backend and the translation files for system-config-printer
 ii  system-config-printer-udev             1.5.14-1                              arm64        Utilities to detect and configure printers automatically
-ii  systemd                                247.2-4                               arm64        system and service manager
-ii  systemd-sysv                           247.2-4                               arm64        system and service manager - SysV links
-ii  systemd-timesyncd                      247.2-4                               arm64        minimalistic service to synchronize local time with NTP servers
+ii  systemd                                247.2-5                               arm64        system and service manager
+ii  systemd-sysv                           247.2-5                               arm64        system and service manager - SysV links
+ii  systemd-timesyncd                      247.2-5                               arm64        minimalistic service to synchronize local time with NTP servers
 ii  sysv-rc                                2.96-5                                all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                         2.96-5                                arm64        System-V-like utilities
 ii  tar                                    1.32+dfsg-1                           arm64        GNU version of the tar archiving utility
@@ -1132,7 +1132,7 @@ ii  tracker-miner-fs                       2.3.5-2                              
 ii  ttf-bitstream-vera                     1.10-8.1                              all          The Bitstream Vera family of free TrueType fonts
 ii  tzdata                                 2020f-1                               all          time zone and daylight-saving time data
 ii  ucf                                    3.0043                                all          Update Configuration File(s): preserve user changes to config files
-ii  udev                                   247.2-4                               arm64        /dev/ and hotplug management daemon
+ii  udev                                   247.2-5                               arm64        /dev/ and hotplug management daemon
 ii  udisks2                                2.9.1-2                               arm64        D-Bus service to access and manipulate storage devices
 ii  unzip                                  6.0-26                                arm64        De-archiver for .zip files
 ii  upower                                 0.99.11-2                             arm64        abstraction for power management

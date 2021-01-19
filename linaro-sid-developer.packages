@@ -199,8 +199,8 @@ ii  libfribidi0:arm64                      1.0.8-2                        arm64 
 ii  libgcc-10-dev:arm64                    10.2.1-6                       arm64        GCC support library (development files)
 ii  libgcc-s1:arm64                        10.2.1-6                       arm64        GCC support library
 ii  libgcrypt20:arm64                      1.8.7-2                        arm64        LGPL Crypto library - runtime library
-ii  libgdbm-compat4:arm64                  1.19-1                         arm64        GNU dbm database routines (legacy support runtime version) 
-ii  libgdbm6:arm64                         1.19-1                         arm64        GNU dbm database routines (runtime version) 
+ii  libgdbm-compat4:arm64                  1.19-2                         arm64        GNU dbm database routines (legacy support runtime version) 
+ii  libgdbm6:arm64                         1.19-2                         arm64        GNU dbm database routines (runtime version) 
 ii  libgdk-pixbuf-2.0-0:arm64              2.42.2+dfsg-1                  arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common                2.42.2+dfsg-1                  all          GDK Pixbuf library - data files
 ii  libglib2.0-0:arm64                     2.66.4-1                       arm64        GLib library of C routines
@@ -212,7 +212,7 @@ ii  libgpm2:arm64                          1.20.7-7                       arm64 
 ii  libgraphite2-3:arm64                   1.3.14-1                       arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                          1.0.18-2                       arm64        Shared libraries for GSM speech compressor
 ii  libgssapi-krb5-2:arm64                 1.18.3-4                       arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
-ii  libharfbuzz0b:arm64                    2.6.7-1                        arm64        OpenType text shaping engine (shared library)
+ii  libharfbuzz0b:arm64                    2.7.4-1                        arm64        OpenType text shaping engine (shared library)
 ii  libhogweed6:arm64                      3.6-2                          arm64        low level cryptographic library (public-key cryptos)
 ii  libi2c0:arm64                          4.2-1+b1                       arm64        userspace I2C programming library
 ii  libice6:arm64                          2:1.0.10-1                     arm64        X11 Inter-Client Exchange library
@@ -282,7 +282,7 @@ ii  libp11-kit0:arm64                      0.23.22-1                      arm64 
 ii  libpam-modules:arm64                   1.4.0-2                        arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                     1.4.0-2                        arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                         1.4.0-2                        all          Runtime support for the PAM library
-ii  libpam-systemd:arm64                   247.2-4                        arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64                   247.2-5                        arm64        system and service manager - PAM module
 ii  libpam0g:arm64                         1.4.0-2                        arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                   1.46.2-3                       arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64              1.46.2-3                       arm64        Layout and rendering of internationalized text
@@ -344,7 +344,7 @@ ii  libssl1.1:arm64                        1.1.1i-2                       arm64 
 ii  libstdc++-10-dev:arm64                 10.2.1-6                       arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                       10.2.1-6                       arm64        GNU Standard C++ Library v3
 ii  libswresample3:arm64                   7:4.3.1-6                      arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
-ii  libsystemd0:arm64                      247.2-4                        arm64        systemd utility library
+ii  libsystemd0:arm64                      247.2-5                        arm64        systemd utility library
 ii  libtasn1-6:arm64                       4.16.0-2                       arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                          1.4.3-1+b1                     arm64        Trivial Database - shared library
 ii  libteamdctl0:arm64                     1.31-1                         arm64        library for communication with `teamd` process
@@ -362,7 +362,7 @@ ii  libtirpc3:arm64                        1.3.1-1                        arm64 
 ii  libtsan0:arm64                         10.2.1-6                       arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
 ii  libtwolame0:arm64                      0.4.0-2                        arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                        10.2.1-6                       arm64        UBSan -- undefined behaviour sanitizer (runtime)
-ii  libudev1:arm64                         247.2-4                        arm64        libudev shared library
+ii  libudev1:arm64                         247.2-5                        arm64        libudev shared library
 ii  libunistring2:arm64                    0.9.10-4                       arm64        Unicode string library for C
 ii  libupm0                                1.6.0-2                        arm64        Sensor/Actuator repository for MRAA (runtime)
 ii  libusb-1.0-0:arm64                     2:1.0.24-2                     arm64        userspace USB programming library
@@ -405,8 +405,8 @@ ii  libzvbi-common                         0.2.35-18                      all   
 ii  libzvbi0:arm64                         0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal                 1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                            all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00405-ge2f02a85415a-160 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                   5.10.7-00405-ge2f02a85415a-160 arm64        Linux support headers for userspace development
+ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00406-g14d381093d5d-162 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                   5.10.7-00406-g14d381093d5d-162 arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-5                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                      arm64        system login tools
 ii  logrotate                              3.18.0-1                       arm64        Log rotation utility
@@ -494,9 +494,9 @@ ii  ssh-import-id                          5.10-1                         all   
 ii  startpar                               0.64-3                         arm64        run processes in parallel and multiplex their output
 ii  strace                                 5.10-1                         arm64        System call tracer
 ii  sudo                                   1.9.5p1-1                      arm64        Provide limited super user privileges to specific users
-ii  systemd                                247.2-4                        arm64        system and service manager
-ii  systemd-sysv                           247.2-4                        arm64        system and service manager - SysV links
-ii  systemd-timesyncd                      247.2-4                        arm64        minimalistic service to synchronize local time with NTP servers
+ii  systemd                                247.2-5                        arm64        system and service manager
+ii  systemd-sysv                           247.2-5                        arm64        system and service manager - SysV links
+ii  systemd-timesyncd                      247.2-5                        arm64        minimalistic service to synchronize local time with NTP servers
 ii  sysv-rc                                2.96-5                         all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                         2.96-5                         arm64        System-V-like utilities
 ii  tar                                    1.32+dfsg-1                    arm64        GNU version of the tar archiving utility
@@ -506,7 +506,7 @@ ii  tqftpserv                              0.0+0+fe53d2a-1                arm64 
 ii  trace-cmd                              2.9.1-1                        arm64        Utility for retrieving and analyzing function tracing in the kernel
 ii  tzdata                                 2020f-1                        all          time zone and daylight-saving time data
 ii  ucf                                    3.0043                         all          Update Configuration File(s): preserve user changes to config files
-ii  udev                                   247.2-4                        arm64        /dev/ and hotplug management daemon
+ii  udev                                   247.2-5                        arm64        /dev/ and hotplug management daemon
 ii  unzip                                  6.0-26                         arm64        De-archiver for .zip files
 ii  usb.ids                                2020.08.26-1                   all          USB ID Repository
 ii  usbutils                               1:013-1                        arm64        Linux USB utilities
