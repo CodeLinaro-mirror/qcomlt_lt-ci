@@ -33,8 +33,8 @@ ii  bzip2                                         1.0.8-4                       
 ii  ca-certificates                               20210119                              all          Common CA certificates
 ii  ca-certificates-java                          20190909                              all          Common CA certificates (JKS keystore)
 ii  calendar                                      12.1.7                                arm64        display upcoming dates and provide reminders
-ii  chromium                                      87.0.4280.141-0.1                     arm64        web browser
-ii  chromium-common                               87.0.4280.141-0.1                     arm64        web browser - common resources used by the chromium packages
+ii  chromium                                      88.0.4324.96-0.1                      arm64        web browser
+ii  chromium-common                               88.0.4324.96-0.1                      arm64        web browser - common resources used by the chromium packages
 ii  console-setup                                 1.200                                 all          console font and keymap setup program
 ii  console-setup-linux                           1.200                                 all          Linux specific part of console-setup
 ii  coreutils                                     8.32-4                                arm64        GNU core utilities
@@ -184,7 +184,7 @@ ii  klibc-utils                                   2.0.8-1                       
 ii  kmod                                          28-1                                  arm64        tools for managing Linux kernel modules
 ii  kmscube                                       0.0.0~git20210103-1                   arm64        Example KMS/GBM/EGL application
 ii  kpackagetool5                                 5.78.0-3                              arm64        command line kpackage tool
-ii  ktexteditor-data                              5.78.0-2                              all          provide advanced plain text editing services
+ii  ktexteditor-data                              5.78.0-3                              all          provide advanced plain text editing services
 ii  kwayland-data                                 4:5.78.0-2                            all          Qt library wrapper for Wayland libraries - data files
 ii  kwin-common                                   4:5.20.5-1                            arm64        KDE window manager, common files
 ii  kwin-data                                     4:5.20.5-1                            all          KDE window manager data files
@@ -241,7 +241,7 @@ ii  libblockdev-utils2:arm64                      2.24-2+b1                     
 ii  libblockdev2:arm64                            2.24-2+b1                             arm64        Library for manipulating block devices
 ii  libbluetooth3:arm64                           5.55-3                                arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libbluray2:arm64                              1:1.2.1-4                             arm64        Blu-ray disc playback support library (shared library)
-ii  libboost-regex1.74.0:arm64                    1.74.0-7                              arm64        regular expression library for C++
+ii  libboost-regex1.74.0:arm64                    1.74.0-8                              arm64        regular expression library for C++
 ii  libbpf0:arm64                                 1:0.3-2                               arm64        eBPF helper library (shared library)
 ii  libbrotli1:arm64                              1.0.9-2+b2                            arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbs2b0:arm64                                3.1.0+dfsg-2.2+b1                     arm64        Bauer stereophonic-to-binaural DSP library
@@ -264,7 +264,7 @@ ii  libcc1-0:arm64                                10.2.1-6                      
 ii  libcdparanoia0:arm64                          3.10.2+debian-13+b1                   arm64        audio extraction tool for sampling CDs (library)
 ii  libchromaprint1:arm64                         1.5.0-1                               arm64        audio fingerprint library
 ii  libcodec2-0.9:arm64                           0.9.2-4                               arm64        Codec2 runtime library
-ii  libcolorcorrect5                              4:5.20.5-2                            arm64        Plasma Workspace for KF5 library
+ii  libcolorcorrect5                              4:5.20.5-3                            arm64        Plasma Workspace for KF5 library
 ii  libcolord2:arm64                              1.4.5-3                               arm64        system service to manage device colour profiles -- runtime
 ii  libcom-err2:arm64                             1.45.6-1                              arm64        common error description library
 ii  libcpufreq0                                   008-2                                 arm64        shared library to deal with the cpufreq Linux kernel feature
@@ -374,7 +374,7 @@ ii  libgomp1:arm64                                10.2.1-6                      
 ii  libgpg-error0:arm64                           1.38-2                                arm64        GnuPG development runtime library
 ii  libgpgme11:arm64                              1.14.0-1+b2                           arm64        GPGME - GnuPG Made Easy (library)
 ii  libgpgmepp6:arm64                             1.14.0-1+b2                           arm64        C++ wrapper library for GPGME
-ii  libgpm2:arm64                                 1.20.7-7                              arm64        General Purpose Mouse - shared library
+ii  libgpm2:arm64                                 1.20.7-8                              arm64        General Purpose Mouse - shared library
 ii  libgps28:arm64                                3.22-2+linaro1                        arm64        Global Positioning System - library
 ii  libgraphene-1.0-0:arm64                       1.10.2-1                              arm64        library of graphic data types
 ii  libgraphite2-3:arm64                          1.3.14-1                              arm64        Font rendering engine for Complex Scripts -- library
@@ -399,7 +399,7 @@ ii  libice6:arm64                                 2:1.0.10-1                    
 ii  libicu67:arm64                                67.1-6                                arm64        International Components for Unicode
 ii  libidn2-0:arm64                               2.3.0-5                               arm64        Internationalized domain names (IDNA2008/TR46) library
 ii  libiec61883-0:arm64                           1.2.0-3                               arm64        partial implementation of IEC 61883 (shared lib)
-ii  libilmbase25:arm64                            2.5.3-2                               arm64        several utility libraries from ILM used by OpenEXR
+ii  libilmbase25:arm64                            2.5.4-1                               arm64        several utility libraries from ILM used by OpenEXR
 ii  libimagequant0:arm64                          2.12.2-1.1                            arm64        palette quantization library
 ii  libimobiledevice6:arm64                       1.3.0-5+b1                            arm64        Library for communicating with iPhone and other Apple devices
 ii  libinput-bin                                  1.16.4-3                              arm64        input device management and event handling library - udev quirks
@@ -412,7 +412,7 @@ ii  libisc-export1105:arm64                       1:9.11.19+dfsg-1              
 ii  libisl23:arm64                                0.23-1                                arm64        manipulating sets and relations of integer points bounded by linear constraints
 ii  libitm1:arm64                                 10.2.1-6                              arm64        GNU Transactional Memory Library
 ii  libiw30:arm64                                 30~pre9-13.1                          arm64        Wireless tools - library
-ii  libjack-jackd2-0:arm64                        1.9.16~dfsg-1                         arm64        JACK Audio Connection Kit (libraries)
+ii  libjack-jackd2-0:arm64                        1.9.17~dfsg-1                         arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                             2.13.1-1                              arm64        C library for encoding, decoding and manipulating JSON data
 ii  libjbig0:arm64                                2.1-3.1+b2                            arm64        JBIGkit libraries
 ii  libjim0.79:arm64                              0.79+dfsg0-2                          arm64        small-footprint implementation of Tcl - shared library
@@ -490,7 +490,7 @@ ii  libkf5kiofilewidgets5:arm64                   5.78.0-2                      
 ii  libkf5kiogui5:arm64                           5.78.0-2                              arm64        resource and network access abstraction (KIO gui library)
 ii  libkf5kiontlm5:arm64                          5.78.0-2                              arm64        resource and network access abstraction (KIO NTLM library)
 ii  libkf5kiowidgets5:arm64                       5.78.0-2                              arm64        resource and network access abstraction (KIO widgets library)
-ii  libkf5kirigami2-5                             5.78.0-2                              arm64        set of QtQuick components targeted for mobile use
+ii  libkf5kirigami2-5                             5.78.0-3                              arm64        set of QtQuick components targeted for mobile use
 ii  libkf5modemmanagerqt6:arm64                   5.78.0-2                              arm64        Qt wrapper library for ModemManager
 ii  libkf5networkmanagerqt6                       5.78.0-2                              arm64        Qt wrapper for NetworkManager - library
 ii  libkf5newstuff-data                           5.78.0-2                              all          Support for downloading application assets from the network.
@@ -502,17 +502,17 @@ ii  libkf5notifyconfig-data                       5.78.0-2                      
 ii  libkf5notifyconfig5:arm64                     5.78.0-2                              arm64        Configuration system for KNotify.
 ii  libkf5package-data                            5.78.0-3                              all          non-binary asset management framework
 ii  libkf5package5:arm64                          5.78.0-3                              arm64        non-binary asset management framework
-ii  libkf5parts-data                              5.78.0-2                              all          Document centric plugin system.
-ii  libkf5parts5:arm64                            5.78.0-2                              arm64        Document centric plugin system.
+ii  libkf5parts-data                              5.78.0-3                              all          Document centric plugin system.
+ii  libkf5parts5:arm64                            5.78.0-3                              arm64        Document centric plugin system.
 ii  libkf5people-data                             5.78.0-2                              all          data files for kpeople
 ii  libkf5people5:arm64                           5.78.0-2                              arm64        framework providing unified access to contacts aggregated by person
 ii  libkf5peoplebackend5:arm64                    5.78.0-2                              arm64        framework providing unified access to contacts aggregated by person
 ii  libkf5peoplewidgets5:arm64                    5.78.0-2                              arm64        framework providing unified access to contacts aggregated by person
-ii  libkf5plasma5:arm64                           5.78.0-2                              arm64        Plasma Runtime components
-ii  libkf5plasmaquick5:arm64                      5.78.0-2                              arm64        Plasma Runtime components
+ii  libkf5plasma5:arm64                           5.78.0-3                              arm64        Plasma Runtime components
+ii  libkf5plasmaquick5:arm64                      5.78.0-3                              arm64        Plasma Runtime components
 ii  libkf5prison5:arm64                           5.78.0-2                              arm64        barcode API for Qt
 ii  libkf5quickaddons5:arm64                      5.78.0-2                              arm64        provides integration of QML and KDE frameworks -- quickaddons
-ii  libkf5runner5:arm64                           5.78.0-2                              arm64        Used to write plugins loaded at runtime called "Runners".
+ii  libkf5runner5:arm64                           5.78.0-3                              arm64        Used to write plugins loaded at runtime called "Runners".
 ii  libkf5screen-bin                              4:5.20.5-1                            arm64        library for screen management - helpers
 ii  libkf5screen7:arm64                           4:5.20.5-1                            arm64        library for screen management - shared library
 ii  libkf5service-bin                             5.78.0-2                              arm64        Advanced plugin and service introspection
@@ -527,8 +527,8 @@ ii  libkf5style5:arm64                            5.78.0-2                      
 ii  libkf5syntaxhighlighting-data                 5.78.0-2                              all          Syntax highlighting Engine - translations
 ii  libkf5syntaxhighlighting5:arm64               5.78.0-2                              arm64        Syntax highlighting Engine
 ii  libkf5sysguard-data                           4:5.20.5-1                            all          library for system monitoring - data files
-ii  libkf5texteditor-bin                          5.78.0-2                              arm64        provide advanced plain text editing services (binaries)
-ii  libkf5texteditor5:arm64                       5.78.0-2                              arm64        provide advanced plain text editing services
+ii  libkf5texteditor-bin                          5.78.0-3                              arm64        provide advanced plain text editing services (binaries)
+ii  libkf5texteditor5:arm64                       5.78.0-3                              arm64        provide advanced plain text editing services
 ii  libkf5textwidgets-data                        5.78.0-2                              all          Advanced text editing widgets.
 ii  libkf5textwidgets5:arm64                      5.78.0-2                              arm64        Advanced text editing widgets.
 ii  libkf5threadweaver5:arm64                     5.78.0-2                              arm64        ThreadWeaver library to help multithreaded programming in Qt
@@ -543,8 +543,8 @@ ii  libkf5windowsystem-data                       5.78.0-2                      
 ii  libkf5windowsystem5:arm64                     5.78.0-2                              arm64        Convenience access to certain properties and features of the window manager
 ii  libkf5xmlgui-data                             5.78.0-2                              all          User configurable main windows.
 ii  libkf5xmlgui5:arm64                           5.78.0-2                              arm64        User configurable main windows.
-ii  libkfontinst5                                 4:5.20.5-2                            arm64        Tools and widgets for the desktop library
-ii  libkfontinstui5                               4:5.20.5-2                            arm64        Tools and widgets for the desktop library
+ii  libkfontinst5                                 4:5.20.5-3                            arm64        Tools and widgets for the desktop library
+ii  libkfontinstui5                               4:5.20.5-3                            arm64        Tools and widgets for the desktop library
 ii  libklibc:arm64                                2.0.8-1                               arm64        minimal libc subset for use with initramfs
 ii  libkmod2:arm64                                28-1                                  arm64        libkmod shared library
 ii  libkrb5-3:arm64                               1.18.3-4                              arm64        MIT Kerberos runtime libraries
@@ -562,11 +562,11 @@ ii  libkwin4-effect-builtins1                     4:5.20.5-1                    
 ii  libkwineffects12a                             4:5.20.5-1                            arm64        KDE window manager effects library
 ii  libkwinglutils12                              4:5.20.5-1                            arm64        KDE window manager gl utils library
 ii  libkwinxrenderutils12                         4:5.20.5-1                            arm64        KDE window manager render utils library
-ii  libkworkspace5-5                              4:5.20.5-2                            arm64        Plasma Workspace for KF5 library
+ii  libkworkspace5-5                              4:5.20.5-3                            arm64        Plasma Workspace for KF5 library
 ii  liblapack3:arm64                              3.9.0-3                               arm64        Library of linear algebra routines 3 - shared version
 ii  liblcms2-2:arm64                              2.12~rc1-2                            arm64        Little CMS 2 color management library
-ii  libldap-2.4-2:arm64                           2.4.56+dfsg-1                         arm64        OpenLDAP libraries
-ii  liblilv-0-0:arm64                             0.24.12-1                             arm64        library for simple use of LV2 plugins
+ii  libldap-2.4-2:arm64                           2.4.57+dfsg-1                         arm64        OpenLDAP libraries
+ii  liblilv-0-0:arm64                             0.24.12-2                             arm64        library for simple use of LV2 plugins
 ii  libllvm11:arm64                               1:11.0.1-2                            arm64        Modular compiler and toolchain technologies, runtime library
 ii  liblmdb0:arm64                                0.9.24-1                              arm64        Lightning Memory-Mapped Database shared library
 ii  liblocale-gettext-perl                        1.07-4+b1                             arm64        module using libc functions for internationalization in Perl
@@ -585,8 +585,8 @@ ii  libmagic1:arm64                               1:5.39-3                      
 ii  libmbedcrypto3:arm64                          2.16.9-0.1                            arm64        lightweight crypto and SSL/TLS library - crypto library
 ii  libmbedtls12:arm64                            2.16.9-0.1                            arm64        lightweight crypto and SSL/TLS library - tls library
 ii  libmbedx509-0:arm64                           2.16.9-0.1                            arm64        lightweight crypto and SSL/TLS library - x509 certificate library
-ii  libmbim-glib4:arm64                           1.24.4-0.1                            arm64        Support library to use the MBIM protocol
-ii  libmbim-proxy                                 1.24.4-0.1                            arm64        Proxy to communicate with MBIM ports
+ii  libmbim-glib4:arm64                           1.24.6-0.1                            arm64        Support library to use the MBIM protocol
+ii  libmbim-proxy                                 1.24.6-0.1                            arm64        Proxy to communicate with MBIM ports
 ii  libmd4c0:arm64                                0.4.7-1                               arm64        Markdown for C
 ii  libmenu-cache-bin                             1.1.0-1.1                             arm64        LXDE implementation of the freedesktop Menu's cache (libexec)
 ii  libmenu-cache3:arm64                          1.1.0-1.1                             arm64        LXDE implementation of the freedesktop Menu's cache
@@ -627,7 +627,7 @@ ii  libnm0:arm64                                  1.28.0-2+b1                   
 ii  libnma-common                                 1.8.30-1                              all          NetworkManager GUI library - translations
 ii  libnma0:arm64                                 1.8.30-1                              arm64        NetworkManager GUI library
 ii  libnorm1:arm64                                1.5.8+dfsg2-2                         arm64        NACK-Oriented Reliable Multicast (NORM) library
-ii  libnotificationmanager1                       4:5.20.5-2                            arm64        Plasma Workspace for KF5 library
+ii  libnotificationmanager1                       4:5.20.5-3                            arm64        Plasma Workspace for KF5 library
 ii  libnotify4:arm64                              0.7.9-2                               arm64        sends desktop notifications to a notification daemon
 ii  libnpth0:arm64                                1.6-3                                 arm64        replacement for GNU Pth using system threads
 ii  libnsl-dev:arm64                              1.3.0-2                               arm64        libnsl development files
@@ -640,7 +640,7 @@ ii  libogg0:arm64                                 1.3.4-0.1                     
 ii  libopenal-data                                1:1.19.1-2                            all          Software implementation of the OpenAL audio API (data files)
 ii  libopenal1:arm64                              1:1.19.1-2                            arm64        Software implementation of the OpenAL audio API (shared library)
 ii  libopenconnect5:arm64                         8.10-2+b1                             arm64        open client for Cisco AnyConnect, Pulse, GlobalProtect VPN - shared library
-ii  libopenexr25:arm64                            2.5.3-2                               arm64        runtime files for the OpenEXR image library
+ii  libopenexr25:arm64                            2.5.4-1                               arm64        runtime files for the OpenEXR image library
 ii  libopenjp2-7:arm64                            2.3.1-1                               arm64        JPEG 2000 image compression/decompression library
 ii  libopenmpt0:arm64                             0.4.11-1                              arm64        module music library based on OpenMPT -- shared library
 ii  libopenni2-0:arm64                            2.2.0.33+dfsg-14                      arm64        framework for sensor-based 'Natural Interaction'
@@ -672,7 +672,7 @@ ii  libphonon4qt5-4:arm64                         4:4.11.1-3                    
 ii  libphonon4qt5-data                            4:4.11.1-3                            all          multimedia framework from KDE using Qt 5 - core library data
 ii  libpipewire-0.3-0:arm64                       0.3.19-2                              arm64        libraries for the PipeWire multimedia server
 ii  libpixman-1-0:arm64                           0.40.0-1                              arm64        pixel-manipulation library for X and cairo
-ii  libplasma-geolocation-interface5              4:5.20.5-2                            arm64        Plasma Workspace for KF5 library
+ii  libplasma-geolocation-interface5              4:5.20.5-3                            arm64        Plasma Workspace for KF5 library
 ii  libplist3:arm64                               2.2.0-4+b1                            arm64        Library for handling Apple binary and XML property lists
 ii  libpng16-16:arm64                             1.6.37-3                              arm64        PNG library - runtime (version 1.6)
 ii  libpocketsphinx3:arm64                        0.8+5prealpha+1-13                    arm64        Speech recognition tool - front-end library
@@ -745,7 +745,7 @@ ii  librsvg2-2:arm64                              2.50.2+dfsg-1                 
 ii  librsvg2-common:arm64                         2.50.2+dfsg-1                         arm64        SAX-based renderer library for SVG files (extra runtime)
 ii  librtmp1:arm64                                2.4+20151223.gitfa8646d.1-2+b2        arm64        toolkit for RTMP streams (shared library)
 ii  librubberband2:arm64                          1.9.0-1                               arm64        audio time-stretching and pitch-shifting library
-ii  libsamplerate0:arm64                          0.1.9-2                               arm64        Audio sample rate conversion library
+ii  libsamplerate0:arm64                          0.2.1+ds0-1                           arm64        Audio sample rate conversion library
 ii  libsasl2-2:arm64                              2.1.27+dfsg-2                         arm64        Cyrus SASL - authentication abstraction library
 ii  libsasl2-modules-db:arm64                     2.1.27+dfsg-2                         arm64        Cyrus SASL - pluggable authentication modules (DB)
 ii  libsbc1:arm64                                 1.5-3                                 arm64        Sub Band CODEC library - runtime
@@ -756,10 +756,10 @@ ii  libsecret-common                              0.20.4-1                      
 ii  libselinux1:arm64                             3.1-2+b2                              arm64        SELinux runtime shared libraries
 ii  libsemanage-common                            3.1-1                                 all          Common files for SELinux policy management libraries
 ii  libsemanage1:arm64                            3.1-1+b2                              arm64        SELinux policy management library
-ii  libsensors-config                             1:3.6.0-5                             all          lm-sensors configuration files
-ii  libsensors5:arm64                             1:3.6.0-5                             arm64        library to read temperature/voltage/fan sensors
+ii  libsensors-config                             1:3.6.0-6                             all          lm-sensors configuration files
+ii  libsensors5:arm64                             1:3.6.0-6                             arm64        library to read temperature/voltage/fan sensors
 ii  libsepol1:arm64                               3.1-1                                 arm64        SELinux library for manipulating binary security policies
-ii  libserd-0-0:arm64                             0.30.8-1                              arm64        lightweight RDF syntax library
+ii  libserd-0-0:arm64                             0.30.10-1                             arm64        lightweight RDF syntax library
 ii  libshine3:arm64                               3.1.1-2                               arm64        Fixed-point MP3 encoding library - runtime files
 ii  libshout3:arm64                               2.4.5-1+b1                            arm64        MP3/Ogg Vorbis broadcast streaming library
 ii  libslang2:arm64                               2.3.2-5                               arm64        S-Lang programming library - runtime version
@@ -801,7 +801,7 @@ ii  libsysstat-qt5-0:arm64                        0.4.4-1                       
 ii  libsystemd0:arm64                             247.2-5                               arm64        systemd utility library
 ii  libtag1v5:arm64                               1.11.1+dfsg.1-3                       arm64        audio meta-data library
 ii  libtag1v5-vanilla:arm64                       1.11.1+dfsg.1-3                       arm64        audio meta-data library - vanilla flavour
-ii  libtaskmanager6abi1                           4:5.20.5-2                            arm64        Plasma Workspace for KF5 library
+ii  libtaskmanager6abi1                           4:5.20.5-3                            arm64        Plasma Workspace for KF5 library
 ii  libtasn1-6:arm64                              4.16.0-2                              arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                                 1.4.3-1+b1                            arm64        Trivial Database - shared library
 ii  libteamdctl0:arm64                            1.31-1                                arm64        library for communication with `teamd` process
@@ -819,9 +819,13 @@ ii  libtirpc3:arm64                               1.3.1-1                       
 ii  libtomcrypt1:arm64                            1.18.2-4                              arm64        public domain open source cryptographic toolkit
 ii  libtommath1:arm64                             1.2.0-5                               arm64        multiple-precision integer library [runtime]
 ii  libtsan0:arm64                                10.2.1-6                              arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
-ii  libtss2-esys-3.0.2-0:arm64                    3.0.3-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
-ii  libtss2-mu0:arm64                             3.0.3-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
-ii  libtss2-sys1:arm64                            3.0.3-1                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-esys-3.0.2-0:arm64                    3.0.3-2                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-mu0:arm64                             3.0.3-2                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-sys1:arm64                            3.0.3-2                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-tcti-cmd0:arm64                       3.0.3-2                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-tcti-device0:arm64                    3.0.3-2                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-tcti-mssim0:arm64                     3.0.3-2                               arm64        TPM2 Software stack library - TSS and TCTI libraries
+ii  libtss2-tcti-swtpm0:arm64                     3.0.3-2                               arm64        TPM2 Software stack library - TSS and TCTI libraries
 ii  libtwolame0:arm64                             0.4.0-2                               arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                               10.2.1-6                              arm64        UBSan -- undefined behaviour sanitizer (runtime)
 ii  libudev1:arm64                                247.2-5                               arm64        libudev shared library
@@ -859,7 +863,7 @@ ii  libwayland-client0:arm64                      1.18.0-2~exp1.1               
 ii  libwayland-cursor0:arm64                      1.18.0-2~exp1.1                       arm64        wayland compositor infrastructure - cursor library
 ii  libwayland-egl1:arm64                         1.18.0-2~exp1.1                       arm64        wayland compositor infrastructure - EGL library
 ii  libwayland-server0:arm64                      1.18.0-2~exp1.1                       arm64        wayland compositor infrastructure - server library
-ii  libweather-ion7                               4:5.20.5-2                            arm64        Plasma Workspace for KF5 library
+ii  libweather-ion7                               4:5.20.5-3                            arm64        Plasma Workspace for KF5 library
 ii  libwebp6:arm64                                0.6.1-2+b1                            arm64        Lossy compression of digital photographic images.
 ii  libwebpdemux2:arm64                           0.6.1-2+b1                            arm64        Lossy compression of digital photographic images.
 ii  libwebpmux3:arm64                             0.6.1-2+b1                            arm64        Lossy compression of digital photographic images.
@@ -941,8 +945,8 @@ ii  linaro-lxpanel-icons                          0.6-0linaro1                  
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
 ii  linux-image-5.10.0-qcomlt-arm64               5.10.7-00411-ga58febc453b5-164        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                          5.10.7-00411-ga58febc453b5-164        arm64        Linux support headers for userspace development
-ii  lm-sensors                                    1:3.6.0-5                             arm64        utilities to read temperature/voltage/fan sensors
+ii  linux-libc-dev:arm64                          5.10.9-1                              arm64        Linux support headers for userspace development
+ii  lm-sensors                                    1:3.6.0-6                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.31-9                                all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
 ii  logrotate                                     3.18.0-1                              arm64        Log rotation utility
@@ -1003,7 +1007,7 @@ ii  parted                                        3.3-4                         
 ii  passwd                                        1:4.8.1-1                             arm64        change and administer password and group data
 ii  patch                                         2.7.6-7                               arm64        Apply a diff file to an original
 ii  pavucontrol-qt                                0.16.0-1                              arm64        Qt port of volume control pavucontrol
-ii  pci.ids                                       0.0~2020.12.23-1                      all          PCI ID Repository
+ii  pci.ids                                       0.0~2021.01.11-1                      all          PCI ID Repository
 ii  pcmanfm-qt                                    0.16.0-1                              arm64        extremely fast and lightweight file and desktop icon manager
 ii  perl                                          5.32.0-6                              arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                                     5.32.0-6                              arm64        minimal Perl system
@@ -1014,11 +1018,11 @@ ii  phonon4qt5-backend-gstreamer:arm64            4:4.10.0-1                    
 ii  pinentry-curses                               1.1.0-4                               arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  pinentry-gnome3                               1.1.0-4                               arm64        GNOME 3 PIN or pass-phrase entry dialog for GnuPG
 ii  pinentry-qt                                   1.1.0-4                               arm64        Qt-based PIN or pass-phrase entry dialog for GnuPG
-ii  plasma-framework                              5.78.0-2                              arm64        Plasma Runtime components
+ii  plasma-framework                              5.78.0-3                              arm64        Plasma Runtime components
 ii  plasma-integration                            5.20.5-1                              arm64        Qt Platform Theme integration plugins for KDE Plasma
 ii  plasma-nm                                     4:5.20.5-3                            arm64        Plasma network connections management
-ii  plasma-workspace                              4:5.20.5-2                            arm64        Plasma Workspace for KF5
-ii  plasma-workspace-data                         4:5.20.5-2                            all          Plasma Workspace for KF5 - data files
+ii  plasma-workspace                              4:5.20.5-3                            arm64        Plasma Workspace for KF5
+ii  plasma-workspace-data                         4:5.20.5-3                            all          Plasma Workspace for KF5 - data files
 ii  policykit-1                                   0.105-29                              arm64        framework for managing administrative policies and privileges
 ii  policykit-1-gnome                             0.105-7                               arm64        authentication agent for PolicyKit
 ii  powerdebug                                    0.7.0-2013.08-1+b3                    arm64        tool to display regulator, sensor and clock information
@@ -1072,7 +1076,7 @@ ii  qml-module-org-kde-kconfig:arm64              5.78.0-2                      
 ii  qml-module-org-kde-kcoreaddons:arm64          5.78.0-2                              arm64        provides integration of QML and KDE frameworks - kcoreaddons
 ii  qml-module-org-kde-kholidays:arm64            1:5.78.0-2                            arm64        holidays calculation library - qml files
 ii  qml-module-org-kde-kio:arm64                  5.78.0-2                              arm64        provides integration of QML and KDE Frameworks - kio
-ii  qml-module-org-kde-kirigami2                  5.78.0-2                              arm64        set of QtQuick components targeted for mobile use
+ii  qml-module-org-kde-kirigami2                  5.78.0-3                              arm64        set of QtQuick components targeted for mobile use
 ii  qml-module-org-kde-kitemmodels:arm64          5.78.0-2                              arm64        additional item/view models for Qt Itemview (QML Bindings)
 ii  qml-module-org-kde-kquickcontrols:arm64       5.78.0-2                              arm64        provides integration of QML and KDE frameworks - kquickcontrols
 ii  qml-module-org-kde-kquickcontrolsaddons:arm64 5.78.0-2                              arm64        provides integration of QML and KDE Frameworks - kquickcontrolsaddons
@@ -1110,7 +1114,7 @@ ii  rsync                                         3.2.3-3                       
 ii  rsyslog                                       8.2012.0-1                            arm64        reliable system and kernel logging daemon
 ii  runit-helper                                  2.10.3                                all          dh-runit implementation detail
 ii  sddm                                          0.19.0-2                              arm64        modern display manager for X11
-ii  sddm-theme-breeze                             4:5.20.5-2                            arm64        Breeze SDDM theme
+ii  sddm-theme-breeze                             4:5.20.5-3                            arm64        Breeze SDDM theme
 ii  sed                                           4.7-1                                 arm64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                                0.0.14                                all          Utilities for sensible alternative selection
 ii  shared-mime-info                              2.0-1                                 arm64        FreeDesktop.org shared MIME database and spec
@@ -1131,7 +1135,7 @@ ii  tasksel-data                                  3.63                          
 ii  timgm6mb-soundfont                            1.3-4                                 all          TimGM6mb SoundFont from MuseScore 1.3
 ii  tpm-udev                                      0.5                                   all          udev rules for TPM modules
 ii  ttf-bitstream-vera                            1.10-8.1                              all          The Bitstream Vera family of free TrueType fonts
-ii  tzdata                                        2020f-1                               all          time zone and daylight-saving time data
+ii  tzdata                                        2021a-1                               all          time zone and daylight-saving time data
 ii  ucf                                           3.0043                                all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                          247.2-5                               arm64        /dev/ and hotplug management daemon
 ii  udisks2                                       2.9.1-3                               arm64        D-Bus service to access and manipulate storage devices
@@ -1139,8 +1143,8 @@ ii  unzip                                         6.0-26                        
 ii  upower                                        0.99.11-2                             arm64        abstraction for power management
 ii  usb-modeswitch                                2.6.1-1                               arm64        mode switching tool for controlling "flip flop" USB devices
 ii  usb-modeswitch-data                           20191128-3                            all          mode switching data for usb-modeswitch
-ii  usb.ids                                       2020.08.26-1                          all          USB ID Repository
-ii  usbutils                                      1:013-1                               arm64        Linux USB utilities
+ii  usb.ids                                       2021.01.22-1                          all          USB ID Repository
+ii  usbutils                                      1:013-2                               arm64        Linux USB utilities
 ii  user-setup                                    1.87                                  all          Set up initial user and password
 ii  util-linux                                    2.36.1-6                              arm64        miscellaneous system utilities
 ii  vim                                           2:8.2.2367-1                          arm64        Vi IMproved - enhanced vi editor
