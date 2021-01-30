@@ -44,12 +44,12 @@ ii  debian-archive-keyring            2019.1                         all        
 ii  debianutils                       4.11.2                         arm64        Miscellaneous utilities specific to Debian
 ii  diffutils                         1:3.7-5                        arm64        File comparison utilities
 ii  dirmngr                           2.2.20-1                       arm64        GNU privacy guard - network certificate management service
-ii  distro-info-data                  0.45                           all          information about the distributions' releases (data files)
+ii  distro-info-data                  0.46                           all          information about the distributions' releases (data files)
 ii  dmidecode                         3.3-1                          arm64        SMBIOS/DMI table decoder
 ii  dmsetup                           2:1.02.175-2                   arm64        Linux Kernel Device Mapper userspace library
 ii  dpkg                              1.20.7.1                       arm64        Debian package management system
 ii  e2fsprogs                         1.45.7-1                       arm64        ext2/ext3/ext4 file system utilities
-ii  fastrpc                           0.0+a28fcb0f24-1               arm64        Qualcomm FastRPC applications and library
+ii  fastrpc                           0.1-1                          arm64        Qualcomm FastRPC applications and library
 ii  fdisk                             2.36.1-6                       arm64        collection of partitioning utilities
 ii  file                              1:5.39-3                       arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                         4.8.0-1                        arm64        utilities for finding files--find, xargs
@@ -297,7 +297,7 @@ ii  libpam0g:arm64                    1.4.0-2                        arm64      
 ii  libpango-1.0-0:arm64              1.46.2-3                       arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64         1.46.2-3                       arm64        Layout and rendering of internationalized text
 ii  libpangoft2-1.0-0:arm64           1.46.2-3                       arm64        Layout and rendering of internationalized text
-ii  libparted2:arm64                  3.3-4                          arm64        disk partition manipulator - shared library
+ii  libparted2:arm64                  3.4-1                          arm64        disk partition manipulator - shared library
 ii  libpciaccess0:arm64               0.16-1                         arm64        Generic PCI access library for X
 ii  libpcre2-16-0:arm64               10.36-2                        arm64        New Perl Compatible Regular Expression Library - 16 bit runtime files
 ii  libpcre2-8-0:arm64                10.36-2                        arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
@@ -339,15 +339,15 @@ ii  libseccomp2:arm64                 2.5.1-1                        arm64      
 ii  libselinux1:arm64                 3.1-2+b2                       arm64        SELinux runtime shared libraries
 ii  libsemanage-common                3.1-1                          all          Common files for SELinux policy management libraries
 ii  libsemanage1:arm64                3.1-1+b2                       arm64        SELinux policy management library
-ii  libsensors-config                 1:3.6.0-6                      all          lm-sensors configuration files
-ii  libsensors5:arm64                 1:3.6.0-6                      arm64        library to read temperature/voltage/fan sensors
+ii  libsensors-config                 1:3.6.0-7                      all          lm-sensors configuration files
+ii  libsensors5:arm64                 1:3.6.0-7                      arm64        library to read temperature/voltage/fan sensors
 ii  libsepol1:arm64                   3.1-1                          arm64        SELinux library for manipulating binary security policies
 ii  libshine3:arm64                   3.1.1-2                        arm64        Fixed-point MP3 encoding library - runtime files
 ii  libslang2:arm64                   2.3.2-5                        arm64        S-Lang programming library - runtime version
 ii  libsm6:arm64                      2:1.2.3-1                      arm64        X11 Session Management library
 ii  libsmartcols1:arm64               2.36.1-6                       arm64        smart column output alignment library
 ii  libsnappy1v5:arm64                1.1.8-1                        arm64        fast compression/decompression library
-ii  libsndfile1:arm64                 1.0.30-1                       arm64        Library for reading/writing audio files
+ii  libsndfile1:arm64                 1.0.31-1                       arm64        Library for reading/writing audio files
 ii  libsoup-gnome2.4-1:arm64          2.72.0-2                       arm64        HTTP library implementation in C -- GNOME support library
 ii  libsoup2.4-1:arm64                2.72.0-2                       arm64        HTTP library implementation in C -- Shared library
 ii  libsource-highlight-common        3.1.9-3                        all          architecture-independent files for source highlighting library
@@ -456,7 +456,7 @@ ii  libxxf86dga1:arm64                2:1.1.4-1+b3                   arm64      
 ii  libxxf86vm1:arm64                 1:1.1.4-1+b2                   arm64        X11 XFree86 video mode extension library
 ii  libxxhash0:arm64                  0.8.0-2                        arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                 0.2.2-1                        arm64        Fast YAML 1.1 parser and emitter library
-ii  libz3-4:arm64                     4.8.9-1                        arm64        theorem prover from Microsoft Research - runtime libraries
+ii  libz3-4:arm64                     4.8.10-1                       arm64        theorem prover from Microsoft Research - runtime libraries
 ii  libzstd1:arm64                    1.4.8+dfsg-1                   arm64        fast lossless compression algorithm
 ii  libzvbi-common                    0.2.35-18                      all          Vertical Blanking Interval decoder (VBI) - common files
 ii  libzvbi0:arm64                    0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
@@ -491,7 +491,7 @@ ii  openssh-client                    1:8.4p1-3                      arm64      
 ii  openssh-server                    1:8.4p1-3                      arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server               1:8.4p1-3                      arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
 ii  openssl                           1.1.1i-2                       arm64        Secure Sockets Layer toolkit - cryptographic utility
-ii  parted                            3.3-4                          arm64        disk partition manipulator
+ii  parted                            3.4-1                          arm64        disk partition manipulator
 ii  passwd                            1:4.8.1-1                      arm64        change and administer password and group data
 ii  perl                              5.32.0-6                       arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                         5.32.0-6                       arm64        minimal Perl system
@@ -535,7 +535,7 @@ ii  shared-mime-info                  2.0-1                          arm64      
 ii  simg2img                          1:10.0.0+r36-7                 all          Transitional package
 ii  ssh-import-id                     5.10-1                         all          securely retrieve an SSH public key and install it locally
 ii  startpar                          0.64-3                         arm64        run processes in parallel and multiplex their output
-ii  sudo                              1.9.5p2-1                      arm64        Provide limited super user privileges to specific users
+ii  sudo                              1.9.5p2-2                      arm64        Provide limited super user privileges to specific users
 ii  systemd                           247.2-5                        arm64        system and service manager
 ii  systemd-sysv                      247.2-5                        arm64        system and service manager - SysV links
 ii  systemd-timesyncd                 247.2-5                        arm64        minimalistic service to synchronize local time with NTP servers
