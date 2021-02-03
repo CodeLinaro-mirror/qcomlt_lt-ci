@@ -60,10 +60,10 @@ ii  fontconfig                        2.13.1-4.2                     arm64      
 ii  fontconfig-config                 2.13.1-4.2                     all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-2                         all          Vera font family derivate with additional characters
 ii  gcc-10-base:arm64                 10.2.1-6                       arm64        GCC, the GNU Compiler Collection (base package)
-ii  gcc-9-base:arm64                  9.3.0-20                       arm64        GCC, the GNU Compiler Collection (base package)
+ii  gcc-9-base:arm64                  9.3.0-21                       arm64        GCC, the GNU Compiler Collection (base package)
 ii  gdb                               10.1-1.7                       arm64        GNU Debugger
 ii  gdisk                             1.0.6-1                        arm64        GPT fdisk text-mode partitioning tool
-ii  gettext-base                      0.21-3                         arm64        GNU Internationalization utilities for the base system
+ii  gettext-base                      0.21-4                         arm64        GNU Internationalization utilities for the base system
 ii  glib-networking:arm64             2.66.0-2                       arm64        network-related giomodules for GLib
 ii  glib-networking-common            2.66.0-2                       all          network-related giomodules for GLib - data files
 ii  glib-networking-services          2.66.0-2                       arm64        network-related giomodules for GLib - D-Bus services
@@ -96,7 +96,7 @@ ii  initscripts                       2.96-5                         all        
 ii  insserv                           1.21.0-1                       arm64        boot sequence organizer using LSB init.d script dependency information
 ii  iproute2                          5.10.0-3                       arm64        networking and traffic control tools
 ii  iptables                          1.8.7-1                        arm64        administration tools for packet filtering and NAT
-ii  iputils-ping                      3:20200821-2                   arm64        Tools to test the reachability of network hosts
+ii  iputils-ping                      3:20210202-1                   arm64        Tools to test the reachability of network hosts
 ii  isc-dhcp-client                   4.4.1-2.2                      arm64        DHCP client for automatically obtaining an IP address
 ii  isc-dhcp-common                   4.4.1-2.2                      arm64        common manpages relevant to all of the isc-dhcp packages
 ii  kbd                               2.3.0-3                        arm64        Linux console font and keytable utilities
@@ -152,7 +152,7 @@ ii  libcom-err2:arm64                 1.45.7-1                       arm64      
 ii  libcpufreq0                       008-2                          arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcrypt1:arm64                   1:4.4.17-1                     arm64        libcrypt shared library
 ii  libcryptsetup12:arm64             2:2.3.4-2                      arm64        disk encryption support - shared library
-ii  libcups2:arm64                    2.3.3op1-7                     arm64        Common UNIX Printing System(tm) - Core library
+ii  libcups2:arm64                    2.3.3op2-2                     arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64             7.74.0-1                       arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                    7.74.0-1                       arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.13-1                       arm64        Double-array trie library
@@ -274,7 +274,7 @@ ii  libnetfilter-conntrack3:arm64     1.0.8-3                        arm64      
 ii  libnettle8:arm64                  3.7-2                          arm64        low level cryptographic library (symmetric and one-way cryptos)
 ii  libnewt0.52:arm64                 0.52.21-4+b3                   arm64        Not Erik's Windowing Toolkit - text mode windowing with slang
 ii  libnfnetlink0:arm64               1.0.1-3+b1                     arm64        Netfilter netlink library
-ii  libnftables1:arm64                0.9.8-2                        arm64        Netfilter nftables high level userspace API library
+ii  libnftables1:arm64                0.9.8-3                        arm64        Netfilter nftables high level userspace API library
 ii  libnftnl11:arm64                  1.1.9-1                        arm64        Netfilter nftables userspace API library
 ii  libnghttp2-14:arm64               1.42.0-1                       arm64        library implementing HTTP/2 protocol (shared library)
 ii  libnl-3-200:arm64                 3.4.0-1+b1                     arm64        library for dealing with netlink sockets
@@ -484,7 +484,7 @@ ii  ncurses-bin                       6.2+20201114-2                 arm64      
 ii  net-tools                         1.60+git20181103.0eebece-1     arm64        NET-3 networking toolkit
 ii  netbase                           6.2                            all          Basic TCP/IP networking system
 ii  network-manager                   1.28.0-2+b1                    arm64        network management framework (daemon and userspace tools)
-ii  nftables                          0.9.8-2                        arm64        Program to control packet filtering rules by Netfilter project
+ii  nftables                          0.9.8-3                        arm64        Program to control packet filtering rules by Netfilter project
 ii  ntpdate                           1:4.2.8p15+dfsg-1              arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64          2.2.14-2                       arm64        Generic OpenCL ICD Loader
 ii  openssh-client                    1:8.4p1-3                      arm64        secure shell (SSH) client, for secure access to remote machines
@@ -515,7 +515,7 @@ ii  python3-chardet                   4.0.0-1                        all        
 ii  python3-distro                    1.5.0-1                        all          Linux OS platform information API
 ii  python3-idna                      2.10-1                         all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                   3.9.1-1                        arm64        minimal subset of the Python language (default python3 version)
-ii  python3-pkg-resources             51.3.3-1                       all          Package Discovery and Resource Access using pkg_resources
+ii  python3-pkg-resources             52.0.0-1                       all          Package Discovery and Resource Access using pkg_resources
 ii  python3-requests                  2.25.1+dfsg-2                  all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.15.0-2                       all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.26.2-1                       all          HTTP library with thread-safe connection pooling for Python3
@@ -526,7 +526,7 @@ ii  readline-common                   8.1-1                          all        
 ii  resolvconf                        1.87                           all          name server information handler
 ii  rfkill                            2.36.1-6                       arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                             0.2+35g1cc12d3-1               arm64        RMTFS QMI service
-ii  rsync                             3.2.3-3                        arm64        fast, versatile, remote (and local) file-copying tool
+ii  rsync                             3.2.3-4                        arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                           8.2012.0-1                     arm64        reliable system and kernel logging daemon
 ii  runit-helper                      2.10.3                         all          dh-runit implementation detail
 ii  sed                               4.7-1                          arm64        GNU stream editor for filtering/transforming text
