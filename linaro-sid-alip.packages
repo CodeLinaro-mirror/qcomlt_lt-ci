@@ -33,8 +33,8 @@ ii  bzip2                                         1.0.8-4                       
 ii  ca-certificates                               20210119                              all          Common CA certificates
 ii  ca-certificates-java                          20190909                              all          Common CA certificates (JKS keystore)
 ii  calendar                                      12.1.7                                arm64        display upcoming dates and provide reminders
-ii  chromium                                      88.0.4324.146-1                       arm64        web browser
-ii  chromium-common                               88.0.4324.146-1                       arm64        web browser - common resources used by the chromium packages
+ii  chromium                                      88.0.4324.150-1                       arm64        web browser
+ii  chromium-common                               88.0.4324.150-1                       arm64        web browser - common resources used by the chromium packages
 ii  console-setup                                 1.200                                 all          console font and keymap setup program
 ii  console-setup-linux                           1.200                                 all          Linux specific part of console-setup
 ii  coreutils                                     8.32-4                                arm64        GNU core utilities
@@ -376,7 +376,7 @@ ii  libgpgme11:arm64                              1.14.0-1+b2                   
 ii  libgpgmepp6:arm64                             1.14.0-1+b2                           arm64        C++ wrapper library for GPGME
 ii  libgpm2:arm64                                 1.20.7-8                              arm64        General Purpose Mouse - shared library
 ii  libgps28:arm64                                3.22-2+linaro1                        arm64        Global Positioning System - library
-ii  libgraphene-1.0-0:arm64                       1.10.2-1                              arm64        library of graphic data types
+ii  libgraphene-1.0-0:arm64                       1.10.4+dfsg1-1                        arm64        library of graphic data types
 ii  libgraphite2-3:arm64                          1.3.14-1                              arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                                 1.0.18-2                              arm64        Shared libraries for GSM speech compressor
 ii  libgssapi-krb5-2:arm64                        1.18.3-4                              arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
