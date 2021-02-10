@@ -13,8 +13,8 @@ ii  android-libbase                   1:10.0.0+r36-7                 arm64      
 ii  android-liblog                    1:10.0.0+r36-7                 arm64        Android NDK logger interfaces
 ii  android-libsparse                 1:10.0.0+r36-7                 arm64        Library for sparse files
 ii  android-sdk-libsparse-utils       1:10.0.0+r36-7                 arm64        Android sparse image creation tool
-ii  apt                               2.1.18                         arm64        commandline package manager
-ii  apt-utils                         2.1.18                         arm64        package management related utility programs
+ii  apt                               2.1.20                         arm64        commandline package manager
+ii  apt-utils                         2.1.20                         arm64        package management related utility programs
 ii  base-files                        11                             arm64        Debian base system miscellaneous files
 ii  base-passwd                       3.5.49                         arm64        Debian base system master password and group files
 ii  bash                              5.1-2                          arm64        GNU Bourne Again SHell
@@ -48,14 +48,14 @@ ii  distro-info-data                  0.46                           all        
 ii  dmidecode                         3.3-1                          arm64        SMBIOS/DMI table decoder
 ii  dmsetup                           2:1.02.175-2                   arm64        Linux Kernel Device Mapper userspace library
 ii  dpkg                              1.20.7.1                       arm64        Debian package management system
-ii  e2fsprogs                         1.45.7-1                       arm64        ext2/ext3/ext4 file system utilities
+ii  e2fsprogs                         1.46.1-1                       arm64        ext2/ext3/ext4 file system utilities
 ii  fastrpc                           0.1-1                          arm64        Qualcomm FastRPC applications and library
 ii  fdisk                             2.36.1-7                       arm64        collection of partitioning utilities
 ii  file                              1:5.39-3                       arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                         4.8.0-1                        arm64        utilities for finding files--find, xargs
-ii  firmware-atheros                  20201218-3                     all          Binary firmware for Qualcomm Atheros wireless cards
+ii  firmware-atheros                  20210208-1                     all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-qcom-dragonboard410c     1034.2.1-5                     all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
-ii  firmware-qcom-soc                 20201218-3                     all          Binary firmware for Qualcomm SoCs
+ii  firmware-qcom-soc                 20210208-1                     all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                        2.13.1-4.2                     arm64        generic font configuration library - support binaries
 ii  fontconfig-config                 2.13.1-4.2                     all          generic font configuration library - configuration
 ii  fonts-dejavu-core                 2.37-2                         all          Vera font family derivate with additional characters
@@ -108,7 +108,7 @@ ii  less                              551-2                          arm64      
 ii  libacl1:arm64                     2.2.53-10                      arm64        access control list - shared library
 ii  libaom0:arm64                     1.0.0.errata1-3                arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                2.13.6-9                       arm64        changehat AppArmor library
-ii  libapt-pkg6.0:arm64               2.1.18                         arm64        package management runtime library
+ii  libapt-pkg6.0:arm64               2.1.20                         arm64        package management runtime library
 ii  libargon2-1:arm64                 0~20171227-0.2                 arm64        memory-hard hashing function - runtime library
 ii  libasound2:arm64                  1.2.4-1.1                      arm64        shared library for ALSA applications
 ii  libasound2-data                   1.2.4-1.1                      all          Configuration files and profiles for ALSA drivers
@@ -148,7 +148,7 @@ ii  libcap2-bin                       1:2.44-1                       arm64      
 ii  libcbor0:arm64                    0.5.0+dfsg-2                   arm64        library for parsing and generating CBOR (RFC 7049)
 ii  libcodec2-0.9:arm64               0.9.2-4                        arm64        Codec2 runtime library
 ii  libcolord2:arm64                  1.4.5-3                        arm64        system service to manage device colour profiles -- runtime
-ii  libcom-err2:arm64                 1.45.7-1                       arm64        common error description library
+ii  libcom-err2:arm64                 1.46.1-1                       arm64        common error description library
 ii  libcpufreq0                       008-2                          arm64        shared library to deal with the cpufreq Linux kernel feature
 ii  libcrypt1:arm64                   1:4.4.17-1                     arm64        libcrypt shared library
 ii  libcryptsetup12:arm64             2:2.3.4-2                      arm64        disk encryption support - shared library
@@ -182,7 +182,7 @@ ii  libepoxy0:arm64                   1.5.5-1                        arm64      
 ii  libestr0:arm64                    0.1.10-2.1+b1                  arm64        Helper functions for handling strings (lib)
 ii  libevdev2:arm64                   1.11.0+dfsg-1                  arm64        wrapper library for evdev devices
 ii  libexpat1:arm64                   2.2.10-1                       arm64        XML parsing C library - runtime library
-ii  libext2fs2:arm64                  1.45.7-1                       arm64        ext2/ext3/ext4 file system libraries
+ii  libext2fs2:arm64                  1.46.1-1                       arm64        ext2/ext3/ext4 file system libraries
 ii  libfastjson4:arm64                0.99.9-1                       arm64        fast json library for C
 ii  libfdisk1:arm64                   2.36.1-7                       arm64        fdisk partitioning library
 ii  libffi7:arm64                     3.3-5                          arm64        Foreign Function Interface library runtime
@@ -286,7 +286,7 @@ ii  libnpth0:arm64                    1.6-3                          arm64      
 ii  libnsl2:arm64                     1.3.0-2                        arm64        Public client interface for NIS(YP) and NIS+
 ii  libnuma1:arm64                    2.0.12-1+b1                    arm64        Libraries for controlling NUMA policy
 ii  libogg0:arm64                     1.3.4-0.1                      arm64        Ogg bitstream library
-ii  libopenjp2-7:arm64                2.4.0-2                        arm64        JPEG 2000 image compression/decompression library
+ii  libopenjp2-7:arm64                2.4.0-3                        arm64        JPEG 2000 image compression/decompression library
 ii  libopus0:arm64                    1.3.1-0.1                      arm64        Opus codec runtime library
 ii  liborc-0.4-0:arm64                1:0.4.32-1                     arm64        Library of Optimized Inner Loops Runtime Compiler
 ii  libp11-kit0:arm64                 0.23.22-1                      arm64        library for loading and coordinating access to PKCS#11 modules - runtime
@@ -310,7 +310,7 @@ ii  libpng16-16:arm64                 1.6.37-3                       arm64      
 ii  libpolkit-agent-1-0:arm64         0.105-30                       arm64        PolicyKit Authentication Agent API
 ii  libpolkit-gobject-1-0:arm64       0.105-30                       arm64        PolicyKit Authorization API
 ii  libpopt0:arm64                    1.18-2                         arm64        lib for parsing cmdline parameters
-ii  libprocps8:arm64                  2:3.3.16-5                     arm64        library for accessing process information from /proc
+ii  libprocps8:arm64                  2:3.3.17-2                     arm64        library for accessing process information from /proc
 ii  libproxy1v5:arm64                 0.4.17-1                       arm64        automatic proxy configuration management library (shared)
 ii  libpsl5:arm64                     0.21.0-1.2                     arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                   14.2-1                         arm64        PulseAudio client libraries
@@ -337,7 +337,7 @@ ii  libsasl2-2:arm64                  2.1.27+dfsg-2                  arm64      
 ii  libsasl2-modules-db:arm64         2.1.27+dfsg-2                  arm64        Cyrus SASL - pluggable authentication modules (DB)
 ii  libsbc1:arm64                     1.5-3                          arm64        Sub Band CODEC library - runtime
 ii  libseccomp2:arm64                 2.5.1-1                        arm64        high level interface to Linux seccomp filter
-ii  libselinux1:arm64                 3.1-2+b2                       arm64        SELinux runtime shared libraries
+ii  libselinux1:arm64                 3.1-3                          arm64        SELinux runtime shared libraries
 ii  libsemanage-common                3.1-1                          all          Common files for SELinux policy management libraries
 ii  libsemanage1:arm64                3.1-1+b2                       arm64        SELinux policy management library
 ii  libsensors-config                 1:3.6.0-7                      all          lm-sensors configuration files
@@ -357,7 +357,7 @@ ii  libsoxr0:arm64                    0.1.3-4                        arm64      
 ii  libspeex1:arm64                   1.2~rc1.2-1.1                  arm64        The Speex codec runtime library
 ii  libspeexdsp1:arm64                1.2~rc1.2-1.1                  arm64        The Speex extended runtime library
 ii  libsqlite3-0:arm64                3.34.1-1                       arm64        SQLite 3 shared library
-ii  libss2:arm64                      1.45.7-1                       arm64        command-line interface parsing library
+ii  libss2:arm64                      1.46.1-1                       arm64        command-line interface parsing library
 ii  libssh2-1:arm64                   1.9.0-2                        arm64        SSH2 client-side library
 ii  libssl1.1:arm64                   1.1.1i-3                       arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstdc++6:arm64                  10.2.1-6                       arm64        GNU Standard C++ Library v3
@@ -390,8 +390,8 @@ ii  libvorbis0a:arm64                 1.3.7-1                        arm64      
 ii  libvorbisenc2:arm64               1.3.7-1                        arm64        encoder library for Vorbis General Audio Compression Codec
 ii  libvpx6:arm64                     1.9.0-1                        arm64        VP8 and VP9 video codec (shared library)
 ii  libvulkan1:arm64                  1.2.162.0-1                    arm64        Vulkan loader library
-ii  libwacom-common                   1.7-1                          all          Wacom model feature query library (common files)
-ii  libwacom2:arm64                   1.7-1                          arm64        Wacom model feature query library
+ii  libwacom-common                   1.8-1                          all          Wacom model feature query library (common files)
+ii  libwacom2:arm64                   1.8-1                          arm64        Wacom model feature query library
 ii  libwavpack1:arm64                 5.4.0-1                        arm64        audio codec (lossy and lossless) - library
 ii  libwayland-client0:arm64          1.18.0-2~exp1.1                arm64        wayland compositor infrastructure - client library
 ii  libwayland-cursor0:arm64          1.18.0-2~exp1.1                arm64        wayland compositor infrastructure - cursor library
@@ -468,7 +468,7 @@ ii  linux-base                        4.6                            all        
 ii  linux-image-5.10.0-qcomlt-arm64   5.10.7-00415-gfb0392de9ea6-167 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.18.0-1                       arm64        Log rotation utility
-ii  logsave                           1.45.7-1                       arm64        save the output of a command in a log file
+ii  logsave                           1.46.1-1                       arm64        save the output of a command in a log file
 ii  lsb-base                          11.1.0                         all          Linux Standard Base init script functionality
 ii  lsb-release                       11.1.0                         all          Linux Standard Base version reporting utility
 ii  mailcap                           3.68                           all          Debian's mailcap system, and support programs
@@ -499,7 +499,7 @@ ii  perl-base                         5.32.1-2                       arm64      
 ii  perl-modules-5.32                 5.32.1-2                       all          Core Perl modules
 ii  pinentry-curses                   1.1.0-4                        arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  policykit-1                       0.105-30                       arm64        framework for managing administrative policies and privileges
-ii  procps                            2:3.3.16-5                     arm64        /proc file system utilities
+ii  procps                            2:3.3.17-2                     arm64        /proc file system utilities
 ii  pulseaudio                        14.2-1                         arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth       14.2-1                         arm64        Bluetooth module for PulseAudio sound server
 ii  pulseaudio-utils                  14.2-1                         arm64        Command line tools for the PulseAudio sound server
