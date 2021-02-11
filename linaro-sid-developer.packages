@@ -17,14 +17,11 @@ ii  binutils                          2.35.1-7                       arm64      
 ii  binutils-aarch64-linux-gnu        2.35.1-7                       arm64        GNU binary utilities, for aarch64-linux-gnu target
 ii  binutils-common:arm64             2.35.1-7                       arm64        Common files for the GNU assembler, linker and binary utilities
 ii  bluez                             5.55-3                         arm64        Bluetooth tools and daemons
-ii  bsdextrautils                     2.36.1-7                       arm64        extra utilities from 4.4BSD-Lite
-ii  bsdmainutils                      12.1.7                         all          Transitional package for more utilities from FreeBSD
 ii  bsdutils                          1:2.36.1-7                     arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                   12.9                           arm64        Informational list of build-essential packages
 ii  bzip2                             1.0.8-4                        arm64        high-quality block-sorting file compressor - utilities
 ii  ca-certificates                   20210119                       all          Common CA certificates
 ii  ca-certificates-java              20190909                       all          Common CA certificates (JKS keystore)
-ii  calendar                          12.1.7                         arm64        display upcoming dates and provide reminders
 ii  console-setup                     1.200                          all          console font and keymap setup program
 ii  console-setup-linux               1.200                          all          Linux specific part of console-setup
 ii  coreutils                         8.32-4                         arm64        GNU core utilities
@@ -424,7 +421,6 @@ ii  media-types                       4.0.0                          all        
 ii  mime-support                      3.66                           all          transitional package
 ii  mount                             2.36.1-7                       arm64        tools for mounting and manipulating filesystems
 ii  nano                              5.4-2                          arm64        small, friendly text editor inspired by Pico
-ii  ncal                              12.1.7                         arm64        display a calendar and the date of Easter
 ii  ncurses-base                      6.2+20201114-2                 all          basic terminal type definitions
 ii  ncurses-bin                       6.2+20201114-2                 arm64        terminal-related programs and man pages
 ii  net-tools                         1.60+git20181103.0eebece-1     arm64        NET-3 networking toolkit
