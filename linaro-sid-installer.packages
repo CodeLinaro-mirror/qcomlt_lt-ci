@@ -300,7 +300,7 @@ ii  libpciaccess0:arm64               0.16-1                         arm64      
 ii  libpcre2-16-0:arm64               10.36-2                        arm64        New Perl Compatible Regular Expression Library - 16 bit runtime files
 ii  libpcre2-8-0:arm64                10.36-2                        arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
 ii  libpcre3:arm64                    2:8.39-13                      arm64        Old Perl 5 Compatible Regular Expression Library - runtime files
-ii  libpcsclite1:arm64                1.9.0-1                        arm64        Middleware to access a smart card using PC/SC (library)
+ii  libpcsclite1:arm64                1.9.1-1                        arm64        Middleware to access a smart card using PC/SC (library)
 ii  libperl5.32:arm64                 5.32.1-2                       arm64        shared Perl library
 ii  libpixman-1-0:arm64               0.40.0-1                       arm64        pixel-manipulation library for X and cairo
 ii  libpng16-16:arm64                 1.6.37-3                       arm64        PNG library - runtime (version 1.6)
@@ -462,7 +462,7 @@ ii  lightdm                           1.26.0-7                       arm64      
 ii  lightdm-gtk-greeter               2.0.8-2                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64   5.10.7-00418-g9ab492e76768-169 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-image-5.10.0-qcomlt-arm64   5.10.7-00419-g4aec9d8fb1a1-170 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.18.0-1                       arm64        Log rotation utility
 ii  logsave                           1.46.1-1                       arm64        save the output of a command in a log file
