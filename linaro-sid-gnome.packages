@@ -143,7 +143,7 @@ ii  gir1.2-gweather-3.0:arm64            3.36.1-1                              a
 ii  gir1.2-harfbuzz-0.0:arm64            2.7.4-1                               arm64        OpenType text shaping engine (GObject introspection data)
 ii  gir1.2-ibus-1.0:arm64                1.5.23-2                              arm64        Intelligent Input Bus - introspection data
 ii  gir1.2-javascriptcoregtk-4.0:arm64   2.30.5-1                              arm64        JavaScript engine library from WebKitGTK - GObject introspection data
-ii  gir1.2-json-1.0:arm64                1.6.0-3                               arm64        GLib JSON manipulation library (introspection data)
+ii  gir1.2-json-1.0:arm64                1.6.2-1                               arm64        GLib JSON manipulation library (introspection data)
 ii  gir1.2-mediaart-2.0:arm64            1.9.4-3                               arm64        GObject introspection data for MediaArt library
 ii  gir1.2-mutter-7:arm64                3.38.3-2                              arm64        GObject introspection data for Mutter
 ii  gir1.2-nm-1.0:arm64                  1.29.90-2                             arm64        GObject introspection data for the libnm library
@@ -605,12 +605,12 @@ ii  libjbig0:arm64                       2.1-3.1+b2                            a
 ii  libjbig2dec0:arm64                   0.19-2                                arm64        JBIG2 decoder library - shared libraries
 ii  libjcat1:arm64                       0.1.3-2                               arm64        JSON catalog library
 ii  libjim0.79:arm64                     0.79+dfsg0-2                          arm64        small-footprint implementation of Tcl - shared library
-ii  libjpeg62-turbo:arm64                1:2.0.5-2                             arm64        libjpeg-turbo JPEG runtime library
+ii  libjpeg62-turbo:arm64                1:2.0.6-1                             arm64        libjpeg-turbo JPEG runtime library
 ii  libjs-jquery                         3.5.1+dfsg+~3.5.5-7                   all          JavaScript library for dynamic web applications
 ii  libjs-jquery-ui                      1.12.1+dfsg-8                         all          JavaScript UI library for dynamic web applications
 ii  libjson-c5:arm64                     0.15-2                                arm64        JSON manipulation library - shared library
-ii  libjson-glib-1.0-0:arm64             1.6.0-3                               arm64        GLib JSON manipulation library
-ii  libjson-glib-1.0-common              1.6.0-3                               all          GLib JSON manipulation library (common files)
+ii  libjson-glib-1.0-0:arm64             1.6.2-1                               arm64        GLib JSON manipulation library
+ii  libjson-glib-1.0-common              1.6.2-1                               all          GLib JSON manipulation library (common files)
 ii  libk5crypto3:arm64                   1.18.3-4                              arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkate1:arm64                       0.4.1-11                              arm64        Codec for karaoke and text encapsulation
 ii  libkeyutils1:arm64                   1.6.1-2                               arm64        Linux Key Management Utilities (library)
