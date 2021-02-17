@@ -14,9 +14,9 @@ ii  alsa-utils                             1.2.4-1                              
 ii  anacron                                2.3-30                                arm64        cron-like program that doesn't go by time
 ii  apache2-bin                            2.4.46-4                              arm64        Apache HTTP Server (modules and other binary files)
 ii  apg                                    2.2.3.dfsg.1-5+b1                     arm64        Automated Password Generator - Standalone version
-ii  appstream                              0.14.0-2                              arm64        Software component metadata management
+ii  appstream                              0.14.1-1                              arm64        Software component metadata management
 ii  apt                                    2.1.20                                arm64        commandline package manager
-ii  apt-config-icons                       0.14.0-2                              all          APT configuration snippet to enable icon downloads
+ii  apt-config-icons                       0.14.1-1                              all          APT configuration snippet to enable icon downloads
 ii  apt-utils                              2.1.20                                arm64        package management related utility programs
 ii  at-spi2-core                           2.38.0-2                              arm64        Assistive Technology Service Provider Interface (dbus core)
 ii  avahi-daemon                           0.8-5                                 arm64        Avahi mDNS/DNS-SD daemon
@@ -76,8 +76,8 @@ ii  dpkg-dev                               1.20.7.1                             
 ii  e2fsprogs                              1.46.1-1                              arm64        ext2/ext3/ext4 file system utilities
 ii  emacsen-common                         3.0.4                                 all          Common facilities for all emacsen
 ii  eog                                    3.38.1-1                              arm64        Eye of GNOME graphics viewer program
-ii  evince                                 3.38.0-3                              arm64        Document (PostScript, PDF) viewer
-ii  evince-common                          3.38.0-3                              all          Document (PostScript, PDF) viewer - common files
+ii  evince                                 3.38.2-1                              arm64        Document (PostScript, PDF) viewer
+ii  evince-common                          3.38.2-1                              all          Document (PostScript, PDF) viewer - common files
 ii  evolution-data-server                  3.38.3-1                              arm64        evolution database backend server
 ii  evolution-data-server-common           3.38.3-1                              all          architecture independent files for Evolution Data Server
 ii  evtest                                 1:1.34-1                              arm64        utility to monitor Linux input device events
@@ -120,7 +120,7 @@ ii  gir1.2-clutter-1.0:arm64               1.26.4+dfsg-2                        
 ii  gir1.2-cogl-1.0:arm64                  1.22.8-2                              arm64        GObject introspection data for the Cogl 1.0 library
 ii  gir1.2-coglpango-1.0:arm64             1.22.8-2                              arm64        GObject introspection data for the CoglPango 1.0 library
 ii  gir1.2-dazzle-1.0:arm64                3.38.0-1                              arm64        GObject introspection data for libdazzle
-ii  gir1.2-evince-3.0:arm64                3.38.0-3                              arm64        GObject introspection data for the evince libraries
+ii  gir1.2-evince-3.0:arm64                3.38.2-1                              arm64        GObject introspection data for the evince libraries
 ii  gir1.2-freedesktop:arm64               1.66.1-1+b1                           arm64        Introspection data for some FreeDesktop components
 ii  gir1.2-gck-1:arm64                     3.38.1-2                              arm64        GObject introspection data for the GCK library
 ii  gir1.2-gcr-3:arm64                     3.38.1-2                              arm64        GObject introspection data for the GCR library
@@ -131,7 +131,7 @@ ii  gir1.2-geoclue-2.0:arm64               2.5.7-2                              
 ii  gir1.2-glib-2.0:arm64                  1.66.1-1+b1                           arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gmenu-3.0:arm64                 3.36.0-1                              arm64        GObject introspection data for the GNOME menu library
 ii  gir1.2-gnomebluetooth-1.0:arm64        3.34.3-2                              arm64        Introspection data for GnomeBluetooth
-ii  gir1.2-gnomedesktop-3.0:arm64          3.38.3-1                              arm64        Introspection data for GnomeDesktop
+ii  gir1.2-gnomedesktop-3.0:arm64          3.38.4-1                              arm64        Introspection data for GnomeDesktop
 ii  gir1.2-goa-1.0:arm64                   3.38.0-3                              arm64        Introspection data for GNOME Online Accounts
 ii  gir1.2-graphene-1.0:arm64              1.10.4+dfsg1-1                        arm64        library of graphic data types (introspection files)
 ii  gir1.2-grilo-0.3:arm64                 0.3.13-1                              arm64        Framework for discovering and browsing media - GObject introspection data
@@ -146,7 +146,7 @@ ii  gir1.2-javascriptcoregtk-4.0:arm64     2.30.5-1                             
 ii  gir1.2-json-1.0:arm64                  1.6.0-3                               arm64        GLib JSON manipulation library (introspection data)
 ii  gir1.2-mediaart-2.0:arm64              1.9.4-3                               arm64        GObject introspection data for MediaArt library
 ii  gir1.2-mutter-7:arm64                  3.38.3-2                              arm64        GObject introspection data for Mutter
-ii  gir1.2-nm-1.0:arm64                    1.29.90-1                             arm64        GObject introspection data for the libnm library
+ii  gir1.2-nm-1.0:arm64                    1.29.90-2                             arm64        GObject introspection data for the libnm library
 ii  gir1.2-nma-1.0:arm64                   1.8.30-1                              arm64        GObject introspection data for libnma
 ii  gir1.2-notify-0.7:arm64                0.7.9-3                               arm64        sends desktop notifications to a notification daemon (Introspection files)
 ii  gir1.2-packagekitglib-1.0              1.2.2-2                               arm64        GObject introspection data for the PackageKit GLib library
@@ -159,8 +159,8 @@ ii  gir1.2-totemplparser-1.0:arm64         3.26.5-5                             
 ii  gir1.2-tracker-2.0:arm64               2.3.6-2                               arm64        GObject introspection data for Tracker
 ii  gir1.2-upowerglib-1.0:arm64            0.99.11-2                             arm64        GObject introspection data for upower
 ii  gir1.2-webkit2-4.0:arm64               2.30.5-1                              arm64        Web content engine library for GTK - GObject introspection data
-ii  git                                    1:2.30.0-1                            arm64        fast, scalable, distributed revision control system
-ii  git-man                                1:2.30.0-1                            all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                    1:2.30.1-1                            arm64        fast, scalable, distributed revision control system
+ii  git-man                                1:2.30.1-1                            all          fast, scalable, distributed revision control system (manual pages)
 ii  gjs                                    1.66.2-1                              arm64        Mozilla-based javascript bindings for the GNOME platform
 ii  gkbd-capplet                           3.26.1-1                              arm64        GNOME control center tools for libgnomekbd
 ii  glib-networking:arm64                  2.66.0-2                              arm64        network-related giomodules for GLib
@@ -177,7 +177,7 @@ ii  gnome-contacts                         3.38.1-1+b1                          
 ii  gnome-control-center                   1:3.38.3-1                            arm64        utilities to configure the GNOME desktop
 ii  gnome-control-center-data              1:3.38.3-1                            all          configuration applets for GNOME - data files
 ii  gnome-core                             1:3.38+3                              arm64        GNOME Desktop Environment -- essential components
-ii  gnome-desktop3-data                    3.38.3-1                              all          Common files for GNOME desktop apps
+ii  gnome-desktop3-data                    3.38.4-1                              all          Common files for GNOME desktop apps
 ii  gnome-disk-utility                     3.38.2-1                              arm64        manage and configure disk drives and media
 ii  gnome-font-viewer                      3.34.0-2+b1                           arm64        font viewer for GNOME
 ii  gnome-icon-theme                       3.12.0-3                              all          GNOME Desktop icon theme
@@ -286,7 +286,7 @@ ii  libaom0:arm64                          1.0.0.errata1-3                      
 ii  libapache2-mod-dnssd                   0.6-3.2                               arm64        Zeroconf support for Apache 2 via avahi
 ii  libapparmor1:arm64                     2.13.6-9                              arm64        changehat AppArmor library
 ii  libappstream-glib8:arm64               0.7.18-1                              arm64        GNOME library to access AppStream services
-ii  libappstream4:arm64                    0.14.0-2                              arm64        Library to access AppStream services
+ii  libappstream4:arm64                    0.14.1-1                              arm64        Library to access AppStream services
 ii  libapr1:arm64                          1.7.0-6                               arm64        Apache Portable Runtime Library
 ii  libaprutil1:arm64                      1.6.1-5                               arm64        Apache Portable Runtime Utility Library
 ii  libaprutil1-dbd-sqlite3:arm64          1.6.1-5                               arm64        Apache Portable Runtime Utility Library - SQLite3 Driver
@@ -445,9 +445,9 @@ ii  libepoxy0:arm64                        1.5.5-1                              
 ii  liberror-perl                          0.17029-1                             all          Perl module for error/exception handling in an OO-ish way
 ii  libestr0:arm64                         0.1.10-2.1+b1                         arm64        Helper functions for handling strings (lib)
 ii  libevdev2:arm64                        1.11.0+dfsg-1                         arm64        wrapper library for evdev devices
-ii  libevdocument3-4:arm64                 3.38.0-3                              arm64        Document (PostScript, PDF) rendering library
+ii  libevdocument3-4:arm64                 3.38.2-1                              arm64        Document (PostScript, PDF) rendering library
 ii  libevent-2.1-7:arm64                   2.1.12-stable-1                       arm64        Asynchronous event notification library
-ii  libevview3-3:arm64                     3.38.0-3                              arm64        Document (PostScript, PDF) rendering library - Gtk+ widgets
+ii  libevview3-3:arm64                     3.38.2-1                              arm64        Document (PostScript, PDF) rendering library - Gtk+ widgets
 ii  libexempi8:arm64                       2.5.2-1                               arm64        library to parse XMP metadata (Library)
 ii  libexif12:arm64                        0.6.22-3                              arm64        library to parse EXIF files
 ii  libexiv2-27:arm64                      0.27.3-3                              arm64        EXIF/IPTC/XMP metadata manipulation library
@@ -521,7 +521,7 @@ ii  libgme0:arm64                          0.6.3-2                              
 ii  libgmp10:arm64                         2:6.2.1+dfsg-1                        arm64        Multiprecision arithmetic library
 ii  libgnome-autoar-0-0:arm64              0.2.4-2                               arm64        Archives integration support for GNOME
 ii  libgnome-bluetooth13:arm64             3.34.3-2                              arm64        GNOME Bluetooth tools - support library
-ii  libgnome-desktop-3-19:arm64            3.38.3-1                              arm64        Utility library for loading .desktop files - runtime files
+ii  libgnome-desktop-3-19:arm64            3.38.4-1                              arm64        Utility library for loading .desktop files - runtime files
 ii  libgnome-menu-3-0:arm64                3.36.0-1                              arm64        GNOME implementation of the freedesktop menu specification
 ii  libgnomekbd-common                     3.26.1-1                              all          GNOME library to manage keyboard configuration - common files
 ii  libgnomekbd8:arm64                     3.26.1-1                              arm64        GNOME library to manage keyboard configuration - shared library
@@ -682,7 +682,7 @@ ii  libnice10:arm64                        0.1.16-1                             
 ii  libnl-3-200:arm64                      3.4.0-1+b1                            arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64                 3.4.0-1+b1                            arm64        library for dealing with netlink sockets - generic netlink
 ii  libnl-route-3-200:arm64                3.4.0-1+b1                            arm64        library for dealing with netlink sockets - route interface
-ii  libnm0:arm64                           1.29.90-1                             arm64        GObject-based client library for NetworkManager
+ii  libnm0:arm64                           1.29.90-2                             arm64        GObject-based client library for NetworkManager
 ii  libnma-common                          1.8.30-1                              all          NetworkManager GUI library - translations
 ii  libnma0:arm64                          1.8.30-1                              arm64        NetworkManager GUI library
 ii  libnorm1:arm64                         1.5.9+dfsg-2                          arm64        NACK-Oriented Reliable Multicast (NORM) library
@@ -826,7 +826,7 @@ ii  libsrtp2-1:arm64                       2.3.0-5                              
 ii  libss2:arm64                           1.46.1-1                              arm64        command-line interface parsing library
 ii  libssh-gcrypt-4:arm64                  0.9.5-1                               arm64        tiny C SSH library (gcrypt flavor)
 ii  libssh2-1:arm64                        1.9.0-2                               arm64        SSH2 client-side library
-ii  libssl1.1:arm64                        1.1.1i-3                              arm64        Secure Sockets Layer toolkit - shared libraries
+ii  libssl1.1:arm64                        1.1.1j-1                              arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstartup-notification0:arm64         0.12-6+b1                             arm64        library for program launch feedback (shared library)
 ii  libstdc++-10-dev:arm64                 10.2.1-6                              arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                       10.2.1-6                              arm64        GNU Standard C++ Library v3
@@ -980,7 +980,7 @@ ii  linaro-icon-theme                      0.6-0linaro1                         
 ii  linaro-lxpanel-icons                   0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                 1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                                   all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00419-g4aec9d8fb1a1-170        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00420-g97e75989b610-171        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                   5.10.13-1                             arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                             arm64        system login tools
@@ -1012,7 +1012,7 @@ ii  ncurses-base                           6.2+20201114-2                       
 ii  ncurses-bin                            6.2+20201114-2                        arm64        terminal-related programs and man pages
 ii  net-tools                              1.60+git20181103.0eebece-1            arm64        NET-3 networking toolkit
 ii  netbase                                6.2                                   all          Basic TCP/IP networking system
-ii  network-manager                        1.29.90-1                             arm64        network management framework (daemon and userspace tools)
+ii  network-manager                        1.29.90-2                             arm64        network management framework (daemon and userspace tools)
 ii  network-manager-config-dragonboard845c 20190529180356-v4+linaro6             all          Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.
 ii  nftables                               0.9.8-3                               arm64        Program to control packet filtering rules by Netfilter project
 ii  ntpdate                                1:4.2.8p15+dfsg-1                     arm64        client for setting system time from NTP servers (deprecated)
@@ -1020,7 +1020,7 @@ ii  ocl-icd-libopencl1:arm64               2.2.14-2                             
 ii  openssh-client                         1:8.4p1-4                             arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                         1:8.4p1-4                             arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server                    1:8.4p1-4                             arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
-ii  openssl                                1.1.1i-3                              arm64        Secure Sockets Layer toolkit - cryptographic utility
+ii  openssl                                1.1.1j-1                              arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  osinfo-db                              0.20210202-1                          all          Operating system database files
 ii  p11-kit                                0.23.22-1                             arm64        p11-glue utilities
 ii  p11-kit-modules:arm64                  0.23.22-1                             arm64        p11-glue proxy and trust modules
@@ -1117,7 +1117,7 @@ ii  systemd-sysv                           247.3-1                              
 ii  systemd-timesyncd                      247.3-1                               arm64        minimalistic service to synchronize local time with NTP servers
 ii  sysv-rc                                2.96-5                                all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                         2.96-5                                arm64        System-V-like utilities
-ii  tar                                    1.33+dfsg-1                           arm64        GNU version of the tar archiving utility
+ii  tar                                    1.34+dfsg-1                           arm64        GNU version of the tar archiving utility
 ii  tasksel                                3.64                                  all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                           3.64                                  all          official tasks used for installation of Debian systems
 ii  timgm6mb-soundfont                     1.3-4                                 all          TimGM6mb SoundFont from MuseScore 1.3
@@ -1157,13 +1157,13 @@ ii  xbitmaps                               1.1.1-2.1                            
 ii  xdg-dbus-proxy                         0.1.2-2                               arm64        filtering D-Bus proxy
 ii  xinit                                  1.4.0-1                               arm64        X server initialisation tool
 ii  xkb-data                               2.29-2                                all          X Keyboard Extension (XKB) configuration data
-ii  xserver-common                         2:1.20.10-2                           all          common files used by various X servers
+ii  xserver-common                         2:1.20.10-3                           all          common files used by various X servers
 ii  xserver-xorg                           1:7.7+22                              arm64        X.Org X server
-ii  xserver-xorg-core                      2:1.20.10-2                           arm64        Xorg X server - core server
+ii  xserver-xorg-core                      2:1.20.10-3                           arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev               1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev               1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
 ii  xterm                                  366-1                                 arm64        X terminal emulator
-ii  xwayland                               2:1.20.10-2                           arm64        Xwayland X server
+ii  xwayland                               2:1.20.10-3                           arm64        Xwayland X server
 ii  xxd                                    2:8.2.2434-1                          arm64        tool to make (or reverse) a hex dump
 ii  xz-utils                               5.2.5-1.0                             arm64        XZ-format compression utilities
 ii  yelp                                   3.38.3-1                              arm64        Help browser for GNOME
