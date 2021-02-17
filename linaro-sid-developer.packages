@@ -224,7 +224,7 @@ ii  libiw30:arm64                          30~pre9-13.1                   arm64 
 ii  libjack-jackd2-0:arm64                 1.9.17~dfsg-1                  arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                      2.13.1-1.1                     arm64        C library for encoding, decoding and manipulating JSON data
 ii  libjbig0:arm64                         2.1-3.1+b2                     arm64        JBIGkit libraries
-ii  libjpeg62-turbo:arm64                  1:2.0.5-2                      arm64        libjpeg-turbo JPEG runtime library
+ii  libjpeg62-turbo:arm64                  1:2.0.6-1                      arm64        libjpeg-turbo JPEG runtime library
 ii  libjson-c4:arm64                       0.13.1+dfsg-9                  arm64        JSON manipulation library - shared library
 ii  libjson-c5:arm64                       0.15-2                         arm64        JSON manipulation library - shared library
 ii  libk5crypto3:arm64                     1.18.3-4                       arm64        MIT Kerberos runtime libraries - Crypto Library
