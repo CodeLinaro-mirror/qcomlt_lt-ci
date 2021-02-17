@@ -103,8 +103,8 @@ ii  gir1.2-glib-2.0:arm64                         1.66.1-1+b1                   
 ii  gir1.2-gtk-3.0:arm64                          3.24.24-1                             arm64        GTK graphical user interface library -- gir bindings
 ii  gir1.2-harfbuzz-0.0:arm64                     2.7.4-1                               arm64        OpenType text shaping engine (GObject introspection data)
 ii  gir1.2-pango-1.0:arm64                        1.46.2-3                              arm64        Layout and rendering of internationalized text - gir bindings
-ii  git                                           1:2.30.0-1                            arm64        fast, scalable, distributed revision control system
-ii  git-man                                       1:2.30.0-1                            all          fast, scalable, distributed revision control system (manual pages)
+ii  git                                           1:2.30.1-1                            arm64        fast, scalable, distributed revision control system
+ii  git-man                                       1:2.30.1-1                            all          fast, scalable, distributed revision control system (manual pages)
 ii  glib-networking:arm64                         2.66.0-2                              arm64        network-related giomodules for GLib
 ii  glib-networking-common                        2.66.0-2                              all          network-related giomodules for GLib - data files
 ii  glib-networking-services                      2.66.0-2                              arm64        network-related giomodules for GLib - D-Bus services
@@ -192,8 +192,8 @@ ii  libaa1:arm64                                  1.4p5-48                      
 ii  libacl1:arm64                                 2.2.53-10                             arm64        access control list - shared library
 ii  libaom0:arm64                                 1.0.0.errata1-3                       arm64        AV1 Video Codec Library
 ii  libapparmor1:arm64                            2.13.6-9                              arm64        changehat AppArmor library
-ii  libappstream4:arm64                           0.14.0-2                              arm64        Library to access AppStream services
-ii  libappstreamqt2:arm64                         0.14.0-2                              arm64        Qt5 library to access AppStream services
+ii  libappstream4:arm64                           0.14.1-1                              arm64        Library to access AppStream services
+ii  libappstreamqt2:arm64                         0.14.1-1                              arm64        Qt5 library to access AppStream services
 ii  libapt-pkg6.0:arm64                           2.1.20                                arm64        package management runtime library
 ii  libargon2-1:arm64                             0~20171227-0.2                        arm64        memory-hard hashing function - runtime library
 ii  libasan6:arm64                                10.2.1-6                              arm64        AddressSanitizer -- a fast memory error detector
@@ -621,7 +621,7 @@ ii  libnice10:arm64                               0.1.16-1                      
 ii  libnl-3-200:arm64                             3.4.0-1+b1                            arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64                        3.4.0-1+b1                            arm64        library for dealing with netlink sockets - generic netlink
 ii  libnl-route-3-200:arm64                       3.4.0-1+b1                            arm64        library for dealing with netlink sockets - route interface
-ii  libnm0:arm64                                  1.29.90-1                             arm64        GObject-based client library for NetworkManager
+ii  libnm0:arm64                                  1.29.90-2                             arm64        GObject-based client library for NetworkManager
 ii  libnma-common                                 1.8.30-1                              all          NetworkManager GUI library - translations
 ii  libnma0:arm64                                 1.8.30-1                              arm64        NetworkManager GUI library
 ii  libnorm1:arm64                                1.5.9+dfsg-2                          arm64        NACK-Oriented Reliable Multicast (NORM) library
@@ -787,7 +787,7 @@ ii  libsrtp2-1:arm64                              2.3.0-5                       
 ii  libss2:arm64                                  1.46.1-1                              arm64        command-line interface parsing library
 ii  libssh-gcrypt-4:arm64                         0.9.5-1                               arm64        tiny C SSH library (gcrypt flavor)
 ii  libssh2-1:arm64                               1.9.0-2                               arm64        SSH2 client-side library
-ii  libssl1.1:arm64                               1.1.1i-3                              arm64        Secure Sockets Layer toolkit - shared libraries
+ii  libssl1.1:arm64                               1.1.1j-1                              arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstatgrab10                                 0.92-2                                arm64        library being useful interface to system statistics
 ii  libstdc++-10-dev:arm64                        10.2.1-6                              arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                              10.2.1-6                              arm64        GNU Standard C++ Library v3
@@ -942,7 +942,7 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64               5.10.7-00419-g4aec9d8fb1a1-170        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-image-5.10.0-qcomlt-arm64               5.10.7-00420-g97e75989b610-171        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                          5.10.13-1                             arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.31-9                                all          GNU C Library: National Language (locale) data [support]
@@ -987,7 +987,7 @@ ii  ncurses-base                                  6.2+20201114-2                
 ii  ncurses-bin                                   6.2+20201114-2                        arm64        terminal-related programs and man pages
 ii  net-tools                                     1.60+git20181103.0eebece-1            arm64        NET-3 networking toolkit
 ii  netbase                                       6.2                                   all          Basic TCP/IP networking system
-ii  network-manager                               1.29.90-1                             arm64        network management framework (daemon and userspace tools)
+ii  network-manager                               1.29.90-2                             arm64        network management framework (daemon and userspace tools)
 ii  network-manager-gnome                         1.20.0-2                              arm64        network management framework (GNOME frontend)
 ii  nftables                                      0.9.8-3                               arm64        Program to control packet filtering rules by Netfilter project
 ii  ntpdate                                       1:4.2.8p15+dfsg-1                     arm64        client for setting system time from NTP servers (deprecated)
@@ -997,7 +997,7 @@ ii  openjdk-11-jre-headless:arm64                 11.0.10+9-1                   
 ii  openssh-client                                1:8.4p1-4                             arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                                1:8.4p1-4                             arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server                           1:8.4p1-4                             arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
-ii  openssl                                       1.1.1i-3                              arm64        Secure Sockets Layer toolkit - cryptographic utility
+ii  openssl                                       1.1.1j-1                              arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  p11-kit                                       0.23.22-1                             arm64        p11-glue utilities
 ii  p11-kit-modules:arm64                         0.23.22-1                             arm64        p11-glue proxy and trust modules
 ii  parted                                        3.4-1                                 arm64        disk partition manipulator
@@ -1126,7 +1126,7 @@ ii  systemd-timesyncd                             247.3-1                       
 ii  systemsettings                                4:5.20.5-2                            arm64        System Settings interface
 ii  sysv-rc                                       2.96-5                                all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                                2.96-5                                arm64        System-V-like utilities
-ii  tar                                           1.33+dfsg-1                           arm64        GNU version of the tar archiving utility
+ii  tar                                           1.34+dfsg-1                           arm64        GNU version of the tar archiving utility
 ii  tasksel                                       3.64                                  all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                                  3.64                                  all          official tasks used for installation of Debian systems
 ii  timgm6mb-soundfont                            1.3-4                                 all          TimGM6mb SoundFont from MuseScore 1.3
@@ -1168,9 +1168,9 @@ ii  xmms2-core                                    0.8+dfsg-21                   
 ii  xmms2-plugin-mad                              0.8+dfsg-21                           arm64        XMMS2 - libmad based mp3 decoder
 ii  xmms2-plugin-pulse                            0.8+dfsg-21                           arm64        XMMS2 - PulseAudio output plug-in
 ii  xmms2-plugin-vorbis                           0.8+dfsg-21                           arm64        XMMS2 - vorbis decoder
-ii  xserver-common                                2:1.20.10-2                           all          common files used by various X servers
+ii  xserver-common                                2:1.20.10-3                           all          common files used by various X servers
 ii  xserver-xorg                                  1:7.7+22                              arm64        X.Org X server
-ii  xserver-xorg-core                             2:1.20.10-2                           arm64        Xorg X server - core server
+ii  xserver-xorg-core                             2:1.20.10-3                           arm64        Xorg X server - core server
 ii  xserver-xorg-input-evdev                      1:2.10.6-2                            arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev                      1:0.5.0-1                             arm64        X.Org X server -- fbdev display driver
 ii  xterm                                         366-1                                 arm64        X terminal emulator
