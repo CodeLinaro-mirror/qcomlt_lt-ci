@@ -663,7 +663,7 @@ ii  libpciaccess0:arm64                           0.16-1                        
 ii  libpcre2-16-0:arm64                           10.36-2                               arm64        New Perl Compatible Regular Expression Library - 16 bit runtime files
 ii  libpcre2-8-0:arm64                            10.36-2                               arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
 ii  libpcre3:arm64                                2:8.39-13                             arm64        Old Perl 5 Compatible Regular Expression Library - runtime files
-ii  libpcsclite1:arm64                            1.9.0-1                               arm64        Middleware to access a smart card using PC/SC (library)
+ii  libpcsclite1:arm64                            1.9.1-1                               arm64        Middleware to access a smart card using PC/SC (library)
 ii  libperl5.32:arm64                             5.32.1-2                              arm64        shared Perl library
 ii  libpgm-5.3-0:arm64                            5.3.128~dfsg-2                        arm64        OpenPGM shared library
 ii  libphonon4qt5-4:arm64                         4:4.11.1-3                            arm64        multimedia framework from KDE using Qt 5 - core library
@@ -828,7 +828,7 @@ ii  libtwolame0:arm64                             0.4.0-2                       
 ii  libubsan1:arm64                               10.2.1-6                              arm64        UBSan -- undefined behaviour sanitizer (runtime)
 ii  libudev1:arm64                                247.3-1                               arm64        libudev shared library
 ii  libudfread0:arm64                             1.1.1-1                               arm64        UDF reader library
-ii  libudisks2-0:arm64                            2.9.1-3                               arm64        GObject based library to access udisks2
+ii  libudisks2-0:arm64                            2.9.2-1                               arm64        GObject based library to access udisks2
 ii  libunistring2:arm64                           0.9.10-4                              arm64        Unicode string library for C
 ii  libunwind8:arm64                              1.3.2-2                               arm64        library to determine the call-chain of a program - runtime
 ii  libupm0                                       1.6.0-2                               arm64        Sensor/Actuator repository for MRAA (runtime)
@@ -942,7 +942,7 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64               5.10.7-00418-g9ab492e76768-169        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-image-5.10.0-qcomlt-arm64               5.10.7-00419-g4aec9d8fb1a1-170        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                          5.10.13-1                             arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.31-9                                all          GNU C Library: National Language (locale) data [support]
@@ -1135,7 +1135,7 @@ ii  ttf-bitstream-vera                            1.10-8.1                      
 ii  tzdata                                        2021a-1                               all          time zone and daylight-saving time data
 ii  ucf                                           3.0043                                all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                          247.3-1                               arm64        /dev/ and hotplug management daemon
-ii  udisks2                                       2.9.1-3                               arm64        D-Bus service to access and manipulate storage devices
+ii  udisks2                                       2.9.2-1                               arm64        D-Bus service to access and manipulate storage devices
 ii  unzip                                         6.0-26                                arm64        De-archiver for .zip files
 ii  upower                                        0.99.11-2                             arm64        abstraction for power management
 ii  usb-modeswitch                                2.6.1-1                               arm64        mode switching tool for controlling "flip flop" USB devices
