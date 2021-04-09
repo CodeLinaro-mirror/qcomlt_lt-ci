@@ -50,7 +50,7 @@ ii  cpp                                  4:10.2.1-1                            a
 ii  cpp-10                               10.2.1-6                              arm64        GNU C preprocessor
 ii  cpufrequtils                         008-2                                 arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                 3.0pl1-137                            arm64        process scheduling daemon
-ii  curl                                 7.74.0-1.1                            arm64        command line tool for transferring data with URL syntax
+ii  curl                                 7.74.0-1.2                            arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.11+git20210120+802ebd4-1          arm64        POSIX-compliant shell
 ii  dbus                                 1.12.20-2                             arm64        simple interprocess messaging system (daemon and utilities)
 ii  dbus-user-session                    1.12.20-2                             arm64        simple interprocess messaging system (systemd --user integration)
@@ -132,7 +132,7 @@ ii  gir1.2-glib-2.0:arm64                1.66.1-1+b1                           a
 ii  gir1.2-gmenu-3.0:arm64               3.36.0-1                              arm64        GObject introspection data for the GNOME menu library
 ii  gir1.2-gnomebluetooth-1.0:arm64      3.34.3-2                              arm64        Introspection data for GnomeBluetooth
 ii  gir1.2-gnomedesktop-3.0:arm64        3.38.5-1                              arm64        Introspection data for GnomeDesktop
-ii  gir1.2-goa-1.0:arm64                 3.38.0-3                              arm64        Introspection data for GNOME Online Accounts
+ii  gir1.2-goa-1.0:arm64                 3.38.1-1                              arm64        Introspection data for GNOME Online Accounts
 ii  gir1.2-graphene-1.0:arm64            1.10.4+dfsg1-1                        arm64        library of graphic data types (introspection files)
 ii  gir1.2-grilo-0.3:arm64               0.3.13-1                              arm64        Framework for discovering and browsing media - GObject introspection data
 ii  gir1.2-gst-plugins-base-1.0:arm64    1.18.3-1                              arm64        GObject introspection data for the GStreamer Plugins Base library
@@ -185,7 +185,7 @@ ii  gnome-keyring                        3.36.0-1                              a
 ii  gnome-logs                           3.36.0-2                              arm64        viewer for the systemd journal
 ii  gnome-menus                          3.36.0-1                              arm64        GNOME implementation of the freedesktop menu specification
 ii  gnome-music                          3.36.7-1                              arm64        Music is the new GNOME music playing application
-ii  gnome-online-accounts                3.38.0-3                              arm64        service to manage online accounts for the GNOME desktop
+ii  gnome-online-accounts                3.38.1-1                              arm64        service to manage online accounts for the GNOME desktop
 ii  gnome-online-miners                  3.34.0-2                              arm64        Crawls through your online content
 ii  gnome-photos                         3.38.0-2                              arm64        application to access, organize and share your photos with GNOME
 ii  gnome-session                        3.38.0-4                              all          GNOME Session Manager - GNOME 3 session
@@ -397,8 +397,8 @@ ii  libctf-nobfd0:arm64                  2.35.2-2                              a
 ii  libctf0:arm64                        2.35.2-2                              arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcue2:arm64                        2.2.1-3                               arm64        CUE Sheet Parser Library
 ii  libcups2:arm64                       2.3.3op2-3                            arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                7.74.0-1.1                            arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                       7.74.0-1.1                            arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                7.74.0-1.2                            arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                       7.74.0-1.2                            arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdaemon0:arm64                     0.14-7.1                              arm64        lightweight C library for daemons - runtime library
 ii  libdatrie1:arm64                     0.2.13-1                              arm64        Double-array trie library
 ii  libdav1d4:arm64                      0.7.1-3                               arm64        fast and small AV1 video stream decoder (shared library)
@@ -526,9 +526,9 @@ ii  libgnome-menu-3-0:arm64              3.36.0-1                              a
 ii  libgnomekbd-common                   3.26.1-1                              all          GNOME library to manage keyboard configuration - common files
 ii  libgnomekbd8:arm64                   3.26.1-1                              arm64        GNOME library to manage keyboard configuration - shared library
 ii  libgnutls30:arm64                    3.7.1-3                               arm64        GNU TLS library - main runtime library
-ii  libgoa-1.0-0b:arm64                  3.38.0-3                              arm64        library for GNOME Online Accounts
-ii  libgoa-1.0-common                    3.38.0-3                              all          library for GNOME Online Accounts - common files
-ii  libgoa-backend-1.0-1:arm64           3.38.0-3                              arm64        backend library for GNOME Online Accounts
+ii  libgoa-1.0-0b:arm64                  3.38.1-1                              arm64        library for GNOME Online Accounts
+ii  libgoa-1.0-common                    3.38.1-1                              all          library for GNOME Online Accounts - common files
+ii  libgoa-backend-1.0-1:arm64           3.38.1-1                              arm64        backend library for GNOME Online Accounts
 ii  libgom-1.0-0:arm64                   0.4-1                                 arm64        Object mapper from GObjects to SQLite
 ii  libgomp1:arm64                       10.2.1-6                              arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64                  1.38-2                                arm64        GnuPG development runtime library
@@ -980,8 +980,8 @@ ii  linaro-icon-theme                    0.6-0linaro1                          a
 ii  linaro-lxpanel-icons                 0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal               1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                           4.6                                   all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64      5.10.7-00422-g6afb1155f01d-173        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                 5.10.26-1                             arm64        Linux support headers for userspace development
+ii  linux-image-5.12.0-qcomlt-arm64      5.12.0~rc6-00322-gdeeb40c41728-175    arm64        Linux kernel, version 5.12.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                 5.12.0~rc6-00322-gdeeb40c41728-175    arm64        Linux support headers for userspace development
 ii  lm-sensors                           1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                1:4.8.1-1                             arm64        system login tools
 ii  logrotate                            3.18.0-2                              arm64        Log rotation utility
