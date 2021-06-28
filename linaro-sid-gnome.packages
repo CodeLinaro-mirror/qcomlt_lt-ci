@@ -50,7 +50,7 @@ ii  cpp                                    4:10.2.1-1                           
 ii  cpp-10                                 10.2.1-6                              arm64        GNU C preprocessor
 ii  cpufrequtils                           008-2                                 arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                   3.0pl1-137                            arm64        process scheduling daemon
-ii  curl                                   7.74.0-1.2                            arm64        command line tool for transferring data with URL syntax
+ii  curl                                   7.74.0-1.3                            arm64        command line tool for transferring data with URL syntax
 ii  dash                                   0.5.11+git20210120+802ebd4-1          arm64        POSIX-compliant shell
 ii  dbus                                   1.12.20-2                             arm64        simple interprocess messaging system (daemon and utilities)
 ii  dbus-user-session                      1.12.20-2                             arm64        simple interprocess messaging system (systemd --user integration)
@@ -262,7 +262,7 @@ ii  initramfs-tools-core                   0.140                                
 ii  initscripts                            2.96-7                                all          scripts for initializing and shutting down the system
 ii  insserv                                1.21.0-1.1                            arm64        boot sequence organizer using LSB init.d script dependency information
 ii  iotop                                  0.6-24-g733f3f8-1.1                   arm64        simple top-like I/O monitor
-ii  iperf                                  2.0.14a+dfsg1-1                       arm64        Internet Protocol bandwidth measuring tool
+ii  iperf                                  2.1.2+dfsg1-1                         arm64        Internet Protocol bandwidth measuring tool
 ii  iproute2                               5.10.0-4                              arm64        networking and traffic control tools
 ii  iptables                               1.8.7-1                               arm64        administration tools for packet filtering and NAT
 ii  iputils-ping                           3:20210202-1                          arm64        Tools to test the reachability of network hosts
@@ -397,8 +397,8 @@ ii  libctf-nobfd0:arm64                    2.35.2-2                             
 ii  libctf0:arm64                          2.35.2-2                              arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcue2:arm64                          2.2.1-3                               arm64        CUE Sheet Parser Library
 ii  libcups2:arm64                         2.3.3op2-3+deb11u1                    arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                  7.74.0-1.2                            arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                         7.74.0-1.2                            arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                  7.74.0-1.3                            arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                         7.74.0-1.3                            arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdaemon0:arm64                       0.14-7.1                              arm64        lightweight C library for daemons - runtime library
 ii  libdatrie1:arm64                       0.2.13-1                              arm64        Double-array trie library
 ii  libdav1d4:arm64                        0.7.1-3                               arm64        fast and small AV1 video stream decoder (shared library)
@@ -982,7 +982,7 @@ ii  linaro-lxpanel-icons                   0.6-0linaro1                         
 ii  linaro-overlay-minimal                 1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                                   all          Linux image base package
 ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00422-g6afb1155f01d-177        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                   5.13.0~rc7-00259-gd5d02cb0b1e4-185    arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64                   5.13.0-00258-ga25305befb9c-186        arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                             arm64        system login tools
 ii  logrotate                              3.18.0-2                              arm64        Log rotation utility
@@ -1088,7 +1088,7 @@ ii  python3-serial                         3.5~b0-1                             
 ii  python3-six                            1.16.0-1                              all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-software-properties            0.96.20.2-2.1                         all          manage the repositories that you install software from
 ii  python3-talloc:arm64                   2.3.1-2+b1                            arm64        hierarchical pool based memory allocator - Python3 bindings
-ii  python3-urllib3                        1.26.4-1                              all          HTTP library with thread-safe connection pooling for Python3
+ii  python3-urllib3                        1.26.5-1~exp1                         all          HTTP library with thread-safe connection pooling for Python3
 ii  python3.9                              3.9.2-1                               arm64        Interactive high-level object-oriented language (version 3.9)
 ii  python3.9-minimal                      3.9.2-1                               arm64        Minimal subset of the Python language (version 3.9)
 ii  qrtr                                   0.3+47g9dc7a88-1                      arm64        QRTR applications
