@@ -222,7 +222,7 @@ ii  libgudev-1.0-0:arm64              234-1                          arm64      
 ii  libharfbuzz0b:arm64               2.7.4-1                        arm64        OpenType text shaping engine (shared library)
 ii  libhogweed6:arm64                 3.7.3-1                        arm64        low level cryptographic library (public-key cryptos)
 ii  libice6:arm64                     2:1.0.10-1                     arm64        X11 Inter-Client Exchange library
-ii  libicu67:arm64                    67.1-6                         arm64        International Components for Unicode
+ii  libicu67:arm64                    67.1-7                         arm64        International Components for Unicode
 ii  libidn2-0:arm64                   2.3.0-5                        arm64        Internationalized domain names (IDNA2008/TR46) library
 ii  libinput-bin                      1.16.4-3                       arm64        input device management and event handling library - udev quirks
 ii  libinput10:arm64                  1.16.4-3                       arm64        input device management and event handling library - shared library
@@ -320,11 +320,11 @@ ii  libpython3.9:arm64                3.9.2-1                        arm64      
 ii  libpython3.9-minimal:arm64        3.9.2-1                        arm64        Minimal subset of the Python language (version 3.9)
 ii  libpython3.9-stdlib:arm64         3.9.2-1                        arm64        Interactive high-level object-oriented language (standard library, version 3.9)
 ii  libqrtr1                          0.3+47g9dc7a88-1               arm64        QRTR library
-ii  libqt5core5a:arm64                5.15.2+dfsg-7                  arm64        Qt 5 core module
-ii  libqt5dbus5:arm64                 5.15.2+dfsg-7                  arm64        Qt 5 D-Bus module
-ii  libqt5gui5:arm64                  5.15.2+dfsg-7                  arm64        Qt 5 GUI module
-ii  libqt5network5:arm64              5.15.2+dfsg-7                  arm64        Qt 5 network module
-ii  libqt5widgets5:arm64              5.15.2+dfsg-7                  arm64        Qt 5 widgets module
+ii  libqt5core5a:arm64                5.15.2+dfsg-9                  arm64        Qt 5 core module
+ii  libqt5dbus5:arm64                 5.15.2+dfsg-9                  arm64        Qt 5 D-Bus module
+ii  libqt5gui5:arm64                  5.15.2+dfsg-9                  arm64        Qt 5 GUI module
+ii  libqt5network5:arm64              5.15.2+dfsg-9                  arm64        Qt 5 network module
+ii  libqt5widgets5:arm64              5.15.2+dfsg-9                  arm64        Qt 5 widgets module
 ii  libreadline8:arm64                8.1-2                          arm64        GNU readline and history libraries, run-time libraries
 ii  librest-0.7-0:arm64               0.8.1-1.1                      arm64        REST service access library
 ii  librsvg2-2:arm64                  2.50.3+dfsg-1                  arm64        SAX-based renderer library for SVG files (runtime)
@@ -462,7 +462,7 @@ ii  lightdm                           1.26.0-7                       arm64      
 ii  lightdm-gtk-greeter               2.0.8-2                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.10.0-qcomlt-arm64   5.10.7-00422-g6afb1155f01d-177 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-image-5.13.0-qcomlt-arm64   5.13.0-00258-ga25305befb9c-186 arm64        Linux kernel, version 5.13.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.18.0-2                       arm64        Log rotation utility
 ii  logsave                           1.46.2-2                       arm64        save the output of a command in a log file
@@ -512,7 +512,7 @@ ii  python3-chardet                   4.0.0-1                        all        
 ii  python3-distro                    1.5.0-1                        all          Linux OS platform information API
 ii  python3-idna                      2.10-1                         all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                   3.9.2-3                        arm64        minimal subset of the Python language (default python3 version)
-ii  python3-pkg-resources             52.0.0-3                       all          Package Discovery and Resource Access using pkg_resources
+ii  python3-pkg-resources             52.0.0-4                       all          Package Discovery and Resource Access using pkg_resources
 ii  python3-requests                  2.25.1+dfsg-2                  all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                       1.16.0-1                       all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                   1.26.5-1~exp1                  all          HTTP library with thread-safe connection pooling for Python3
