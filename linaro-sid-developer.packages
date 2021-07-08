@@ -31,7 +31,7 @@ ii  cpp-10                                 10.2.1-6                       arm64 
 ii  cpufrequtils                           008-2                          arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  crda                                   4.14+git20191112.9856751-1     arm64        wireless Central Regulatory Domain Agent
 ii  cron                                   3.0pl1-137                     arm64        process scheduling daemon
-ii  curl                                   7.74.0-1.3                     arm64        command line tool for transferring data with URL syntax
+ii  curl                                   7.74.0-1.3+b1                  arm64        command line tool for transferring data with URL syntax
 ii  dash                                   0.5.11+git20210120+802ebd4-1   arm64        POSIX-compliant shell
 ii  dbus                                   1.12.20-2                      arm64        simple interprocess messaging system (daemon and utilities)
 ii  debconf                                1.5.77                         all          Debian configuration management system
@@ -142,11 +142,11 @@ ii  libbpf0:arm64                          1:0.3-2                        arm64 
 ii  libbrotli1:arm64                       1.0.9-2+b2                     arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                          0.11.3-1                       arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                       1.0.8-4                        arm64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                               2.31-12                        arm64        GNU C Library: Binaries
-ii  libc-dev-bin                           2.31-12                        arm64        GNU C Library: Development binaries
-ii  libc6:arm64                            2.31-12                        arm64        GNU C Library: Shared libraries
-ii  libc6-dbg:arm64                        2.31-12                        arm64        GNU C Library: detached debugging symbols
-ii  libc6-dev:arm64                        2.31-12                        arm64        GNU C Library: Development Libraries and Header Files
+ii  libc-bin                               2.31-13                        arm64        GNU C Library: Binaries
+ii  libc-dev-bin                           2.31-13                        arm64        GNU C Library: Development binaries
+ii  libc6:arm64                            2.31-13                        arm64        GNU C Library: Shared libraries
+ii  libc6-dbg:arm64                        2.31-13                        arm64        GNU C Library: detached debugging symbols
+ii  libc6-dev:arm64                        2.31-13                        arm64        GNU C Library: Development Libraries and Header Files
 ii  libcairo-gobject2:arm64                1.16.0-5                       arm64        Cairo 2D vector graphics library (GObject library)
 ii  libcairo2:arm64                        1.16.0-5                       arm64        Cairo 2D vector graphics library
 ii  libcap-ng0:arm64                       0.7.9-2.2+b1                   arm64        An alternate POSIX capabilities library
@@ -163,8 +163,8 @@ ii  libcryptsetup12:arm64                  2:2.3.5-1                      arm64 
 ii  libctf-nobfd0:arm64                    2.35.2-2                       arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                          2.35.2-2                       arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcups2:arm64                         2.3.3op2-3+deb11u1             arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                  7.74.0-1.3                     arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                         7.74.0-1.3                     arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                  7.74.0-1.3+b1                  arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                         7.74.0-1.3+b1                  arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                       0.2.13-1                       arm64        Double-array trie library
 ii  libdav1d4:arm64                        0.7.1-3                        arm64        fast and small AV1 video stream decoder (shared library)
 ii  libdb5.3:arm64                         5.3.28+dfsg1-0.8               arm64        Berkeley v5.3 Database Libraries [runtime]
@@ -402,8 +402,8 @@ ii  libzvbi-common                         0.2.35-18                      all   
 ii  libzvbi0:arm64                         0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal                 1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.6                            all          Linux image base package
-ii  linux-image-5.13.0-qcomlt-arm64        5.13.0-00258-ga25305befb9c-186 arm64        Linux kernel, version 5.13.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                   5.13.0-00258-ga25305befb9c-186 arm64        Linux support headers for userspace development
+ii  linux-image-5.10.0-qcomlt-arm64        5.10.7-00422-g6afb1155f01d-177 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                   5.13.1-00260-gfdc02724c7e5-188 arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-7                      arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.8.1-1                      arm64        system login tools
 ii  logrotate                              3.18.0-2                       arm64        Log rotation utility
@@ -429,7 +429,7 @@ ii  network-manager-config-dragonboard845c 20190529180356-v4+linaro6      all   
 ii  nftables                               0.9.8-3                        arm64        Program to control packet filtering rules by Netfilter project
 ii  ntpdate                                1:4.2.8p15+dfsg-1              arm64        client for setting system time from NTP servers (deprecated)
 ii  ocl-icd-libopencl1:arm64               2.2.14-2                       arm64        Generic OpenCL ICD Loader
-ii  openjdk-11-jre-headless:arm64          11.0.12+4-1                    arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
+ii  openjdk-11-jre-headless:arm64          11.0.12+6-1                    arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
 ii  openssh-client                         1:8.4p1-5                      arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                         1:8.4p1-5                      arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server                    1:8.4p1-5                      arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
