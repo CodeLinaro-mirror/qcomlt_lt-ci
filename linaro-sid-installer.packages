@@ -29,7 +29,7 @@ ii  cpp                               4:10.2.1-1                     arm64      
 ii  cpp-10                            10.2.1-6                       arm64        GNU C preprocessor
 ii  cpufrequtils                      008-2                          arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                              3.0pl1-137                     arm64        process scheduling daemon
-ii  curl                              7.74.0-1.3                     arm64        command line tool for transferring data with URL syntax
+ii  curl                              7.74.0-1.3+b1                  arm64        command line tool for transferring data with URL syntax
 ii  dash                              0.5.11+git20210120+802ebd4-1   arm64        POSIX-compliant shell
 ii  dbus                              1.12.20-2                      arm64        simple interprocess messaging system (daemon and utilities)
 ii  dbus-user-session                 1.12.20-2                      arm64        simple interprocess messaging system (systemd --user integration)
@@ -135,8 +135,8 @@ ii  libbpf0:arm64                     1:0.3-2                        arm64      
 ii  libbrotli1:arm64                  1.0.9-2+b2                     arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                     0.11.3-1                       arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                  1.0.8-4                        arm64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                          2.31-12                        arm64        GNU C Library: Binaries
-ii  libc6:arm64                       2.31-12                        arm64        GNU C Library: Shared libraries
+ii  libc-bin                          2.31-13                        arm64        GNU C Library: Binaries
+ii  libc6:arm64                       2.31-13                        arm64        GNU C Library: Shared libraries
 ii  libcairo-gobject2:arm64           1.16.0-5                       arm64        Cairo 2D vector graphics library (GObject library)
 ii  libcairo2:arm64                   1.16.0-5                       arm64        Cairo 2D vector graphics library
 ii  libcap-ng0:arm64                  0.7.9-2.2+b1                   arm64        An alternate POSIX capabilities library
@@ -150,8 +150,8 @@ ii  libcpufreq0                       008-2                          arm64      
 ii  libcrypt1:arm64                   1:4.4.18-4                     arm64        libcrypt shared library
 ii  libcryptsetup12:arm64             2:2.3.5-1                      arm64        disk encryption support - shared library
 ii  libcups2:arm64                    2.3.3op2-3+deb11u1             arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64             7.74.0-1.3                     arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                    7.74.0-1.3                     arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64             7.74.0-1.3+b1                  arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                    7.74.0-1.3+b1                  arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                  0.2.13-1                       arm64        Double-array trie library
 ii  libdav1d4:arm64                   0.7.1-3                        arm64        fast and small AV1 video stream decoder (shared library)
 ii  libdb5.3:arm64                    5.3.28+dfsg1-0.8               arm64        Berkeley v5.3 Database Libraries [runtime]
@@ -462,7 +462,7 @@ ii  lightdm                           1.26.0-7                       arm64      
 ii  lightdm-gtk-greeter               2.0.8-2                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.13.0-qcomlt-arm64   5.13.0-00258-ga25305befb9c-186 arm64        Linux kernel, version 5.13.0-qcomlt-arm64
+ii  linux-image-5.10.0-qcomlt-arm64   5.10.7-00422-g6afb1155f01d-177 arm64        Linux kernel, version 5.10.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.18.0-2                       arm64        Log rotation utility
 ii  logsave                           1.46.2-2                       arm64        save the output of a command in a log file
