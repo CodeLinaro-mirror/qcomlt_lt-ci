@@ -12,17 +12,17 @@ ii  adwaita-icon-theme                   3.38.0-1                              a
 ii  alsa-ucm-conf                        1.2.4-2+linaro2                       all          ALSA Use Case Manager configuration files
 ii  alsa-utils                           1.2.4-1                               arm64        Utilities for configuring and using ALSA
 ii  anacron                              2.3-30                                arm64        cron-like program that doesn't go by time
-ii  apache2-bin                          2.4.48-3                              arm64        Apache HTTP Server (modules and other binary files)
+ii  apache2-bin                          2.4.48-3.1                            arm64        Apache HTTP Server (modules and other binary files)
 ii  apg                                  2.2.3.dfsg.1-5+b1                     arm64        Automated Password Generator - Standalone version
-ii  appstream                            0.14.2-1                              arm64        Software component metadata management
+ii  appstream                            0.14.4-1                              arm64        Software component metadata management
 ii  apt                                  2.2.4                                 arm64        commandline package manager
-ii  apt-config-icons                     0.14.2-1                              all          APT configuration snippet to enable icon downloads
+ii  apt-config-icons                     0.14.4-1                              all          APT configuration snippet to enable icon downloads
 ii  apt-utils                            2.2.4                                 arm64        package management related utility programs
 ii  at-spi2-core                         2.38.0-4                              arm64        Assistive Technology Service Provider Interface (dbus core)
 ii  avahi-daemon                         0.8-5                                 arm64        Avahi mDNS/DNS-SD daemon
 ii  baobab                               3.38.0-1                              arm64        GNOME disk usage analyzer
 ii  base-files                           11.1                                  arm64        Debian base system miscellaneous files
-ii  base-passwd                          3.5.50                                arm64        Debian base system master password and group files
+ii  base-passwd                          3.5.51                                arm64        Debian base system master password and group files
 ii  bash                                 5.1-3                                 arm64        GNU Bourne Again SHell
 ii  bc                                   1.07.1-2+b2                           arm64        GNU bc arbitrary precision calculator language
 ii  bind9-host                           1:9.16.15-1                           arm64        DNS Lookup Utility
@@ -42,8 +42,8 @@ ii  caribou                              0.4.21-7.1                            a
 ii  cheese-common                        3.38.0-3                              all          Common files for the Cheese tool to take pictures and videos
 ii  colord                               1.4.5-3                               arm64        system service to manage device colour profiles -- system daemon
 ii  colord-data                          1.4.5-3                               all          system service to manage device colour profiles -- data files
-ii  console-setup                        1.203                                 all          console font and keymap setup program
-ii  console-setup-linux                  1.203                                 all          Linux specific part of console-setup
+ii  console-setup                        1.204                                 all          console font and keymap setup program
+ii  console-setup-linux                  1.204                                 all          Linux specific part of console-setup
 ii  coreutils                            8.32-4                                arm64        GNU core utilities
 ii  cpio                                 2.13+dfsg-4                           arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                                  4:10.2.1-1                            arm64        GNU C preprocessor (cpp)
@@ -142,7 +142,7 @@ ii  gir1.2-gtksource-4:arm64             4.8.0-1                               a
 ii  gir1.2-gweather-3.0:arm64            3.36.1-3                              arm64        GObject introspection data for the GWeather library
 ii  gir1.2-harfbuzz-0.0:arm64            2.7.4-1                               arm64        OpenType text shaping engine (GObject introspection data)
 ii  gir1.2-ibus-1.0:arm64                1.5.24-1                              arm64        Intelligent Input Bus - introspection data
-ii  gir1.2-javascriptcoregtk-4.0:arm64   2.32.1-2                              arm64        JavaScript engine library from WebKitGTK - GObject introspection data
+ii  gir1.2-javascriptcoregtk-4.0:arm64   2.32.2-1                              arm64        JavaScript engine library from WebKitGTK - GObject introspection data
 ii  gir1.2-json-1.0:arm64                1.6.2-1                               arm64        GLib JSON manipulation library (introspection data)
 ii  gir1.2-mediaart-2.0:arm64            1.9.4-3                               arm64        GObject introspection data for MediaArt library
 ii  gir1.2-mutter-7:arm64                3.38.4-1                              arm64        GObject introspection data for Mutter
@@ -158,7 +158,7 @@ ii  gir1.2-soup-2.4:arm64                2.72.0-2                              a
 ii  gir1.2-totemplparser-1.0:arm64       3.26.5-5                              arm64        GObject introspection data for the Totem Playlist Parser library
 ii  gir1.2-tracker-2.0:arm64             2.3.6-2                               arm64        GObject introspection data for Tracker
 ii  gir1.2-upowerglib-1.0:arm64          0.99.11-2                             arm64        GObject introspection data for upower
-ii  gir1.2-webkit2-4.0:arm64             2.32.1-2                              arm64        Web content engine library for GTK - GObject introspection data
+ii  gir1.2-webkit2-4.0:arm64             2.32.2-1                              arm64        Web content engine library for GTK - GObject introspection data
 ii  git                                  1:2.32.0-1                            arm64        fast, scalable, distributed revision control system
 ii  git-man                              1:2.32.0-1                            all          fast, scalable, distributed revision control system (manual pages)
 ii  gjs                                  1.66.2-1                              arm64        Mozilla-based javascript bindings for the GNOME platform
@@ -271,7 +271,7 @@ ii  isc-dhcp-common                      4.4.1-2.3                             a
 ii  iso-codes                            4.6.0-1                               all          ISO language, territory, currency, script codes and their translations
 ii  iw                                   5.9-3                                 arm64        tool for configuring Linux wireless devices
 ii  kbd                                  2.3.0-3                               arm64        Linux console font and keytable utilities
-ii  keyboard-configuration               1.203                                 all          system-wide keyboard preferences
+ii  keyboard-configuration               1.204                                 all          system-wide keyboard preferences
 ii  klibc-utils                          2.0.8-6.1                             arm64        small utilities built with klibc for early boot
 ii  kmod                                 28-1                                  arm64        tools for managing Linux kernel modules
 ii  kmscube                              0.0.0~git20210103-1                   arm64        Example KMS/GBM/EGL application
@@ -286,7 +286,7 @@ ii  libaom0:arm64                        1.0.0.errata1-3                       a
 ii  libapache2-mod-dnssd                 0.6-3.2                               arm64        Zeroconf support for Apache 2 via avahi
 ii  libapparmor1:arm64                   2.13.6-10                             arm64        changehat AppArmor library
 ii  libappstream-glib8:arm64             0.7.18-1                              arm64        GNOME library to access AppStream services
-ii  libappstream4:arm64                  0.14.2-1                              arm64        Library to access AppStream services
+ii  libappstream4:arm64                  0.14.4-1                              arm64        Library to access AppStream services
 ii  libapr1:arm64                        1.7.0-6                               arm64        Apache Portable Runtime Library
 ii  libaprutil1:arm64                    1.6.1-5                               arm64        Apache Portable Runtime Utility Library
 ii  libaprutil1-dbd-sqlite3:arm64        1.6.1-5                               arm64        Apache Portable Runtime Utility Library - SQLite3 Driver
@@ -410,7 +410,7 @@ ii  libdc1394-25:arm64                   2.2.6-3                               a
 ii  libdca0:arm64                        0.0.7-2                               arm64        decoding library for DTS Coherent Acoustics streams
 ii  libdconf1:arm64                      0.38.0-2                              arm64        simple configuration storage system - runtime library
 ii  libde265-0:arm64                     1.0.8-1                               arm64        Open H.265 video codec implementation
-ii  libdebconfclient0:arm64              0.259                                 arm64        Debian Configuration Management System (C-implementation library)
+ii  libdebconfclient0:arm64              0.260                                 arm64        Debian Configuration Management System (C-implementation library)
 ii  libdebuginfod1:arm64                 0.183-3                               arm64        library to interact with debuginfod (development files)
 ii  libdeflate0:arm64                    1.7-1                                 arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.175-2.1                        arm64        Linux Kernel Device Mapper userspace library
@@ -600,7 +600,7 @@ ii  libitm1:arm64                        10.2.1-6                              a
 ii  libiw30:arm64                        30~pre9-13.1                          arm64        Wireless tools - library
 ii  libjack-jackd2-0:arm64               1.9.17~dfsg-1                         arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                    2.13.1-1.1                            arm64        C library for encoding, decoding and manipulating JSON data
-ii  libjavascriptcoregtk-4.0-18:arm64    2.32.1-2                              arm64        JavaScript engine library from WebKitGTK
+ii  libjavascriptcoregtk-4.0-18:arm64    2.32.2-1                              arm64        JavaScript engine library from WebKitGTK
 ii  libjbig0:arm64                       2.1-3.1+b2                            arm64        JBIGkit libraries
 ii  libjbig2dec0:arm64                   0.19-3                                arm64        JBIG2 decoder library - shared libraries
 ii  libjcat1:arm64                       0.1.3-2                               arm64        JSON catalog library
@@ -709,11 +709,11 @@ ii  libosinfo-1.0-0:arm64                1.8.0-1                               a
 ii  libp11-kit0:arm64                    0.23.22-1                             arm64        library for loading and coordinating access to PKCS#11 modules - runtime
 ii  libpackagekit-glib2-18:arm64         1.2.2-2                               arm64        Library for accessing PackageKit using GLib
 ii  libpam-gnome-keyring:arm64           3.36.0-1                              arm64        PAM module to unlock the GNOME keyring upon login
-ii  libpam-modules:arm64                 1.4.0-7                               arm64        Pluggable Authentication Modules for PAM
-ii  libpam-modules-bin                   1.4.0-7                               arm64        Pluggable Authentication Modules for PAM - helper binaries
-ii  libpam-runtime                       1.4.0-7                               all          Runtime support for the PAM library
+ii  libpam-modules:arm64                 1.4.0-9                               arm64        Pluggable Authentication Modules for PAM
+ii  libpam-modules-bin                   1.4.0-9                               arm64        Pluggable Authentication Modules for PAM - helper binaries
+ii  libpam-runtime                       1.4.0-9                               all          Runtime support for the PAM library
 ii  libpam-systemd:arm64                 247.3-5                               arm64        system and service manager - PAM module
-ii  libpam0g:arm64                       1.4.0-7                               arm64        Pluggable Authentication Modules library
+ii  libpam0g:arm64                       1.4.0-9                               arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                 1.46.2-3                              arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64            1.46.2-3                              arm64        Layout and rendering of internationalized text
 ii  libpangoft2-1.0-0:arm64              1.46.2-3                              arm64        Layout and rendering of internationalized text
@@ -903,7 +903,7 @@ ii  libwayland-cursor0:arm64             1.19.0-2                              a
 ii  libwayland-egl1:arm64                1.19.0-2                              arm64        wayland compositor infrastructure - EGL library
 ii  libwayland-server0:arm64             1.19.0-2                              arm64        wayland compositor infrastructure - server library
 ii  libwbclient0:arm64                   2:4.13.5+dfsg-2                       arm64        Samba winbind client library
-ii  libwebkit2gtk-4.0-37:arm64           2.32.1-2                              arm64        Web content engine library for GTK
+ii  libwebkit2gtk-4.0-37:arm64           2.32.2-1                              arm64        Web content engine library for GTK
 ii  libwebp6:arm64                       0.6.1-2.1                             arm64        Lossy compression of digital photographic images.
 ii  libwebpdemux2:arm64                  0.6.1-2.1                             arm64        Lossy compression of digital photographic images.
 ii  libwebpmux3:arm64                    0.6.1-2.1                             arm64        Lossy compression of digital photographic images.
@@ -981,7 +981,7 @@ ii  linaro-icon-theme                    0.6-0linaro1                          a
 ii  linaro-lxpanel-icons                 0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal               1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                           4.6                                   all          Linux image base package
-ii  linux-image-5.13.0-qcomlt-arm64      5.13.1-00260-gfdc02724c7e5-188        arm64        Linux kernel, version 5.13.0-qcomlt-arm64
+ii  linux-image-5.12.0-qcomlt-arm64      5.12.0~rc6-00322-gdeeb40c41728-175    arm64        Linux kernel, version 5.12.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                 5.13.1-00260-gfdc02724c7e5-188        arm64        Linux support headers for userspace development
 ii  lm-sensors                           1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                1:4.8.1-1                             arm64        system login tools
@@ -1136,7 +1136,7 @@ ii  unzip                                6.0-26                                a
 ii  upower                               0.99.11-2                             arm64        abstraction for power management
 ii  usb-modeswitch                       2.6.1-1                               arm64        mode switching tool for controlling "flip flop" USB devices
 ii  usb-modeswitch-data                  20191128-3                            all          mode switching data for usb-modeswitch
-ii  usb.ids                              2021.06.06-1                          all          USB ID Repository
+ii  usb.ids                              2021.07.01-1                          all          USB ID Repository
 ii  usbutils                             1:013-3                               arm64        Linux USB utilities
 ii  user-setup                           1.88                                  all          Set up initial user and password
 ii  util-linux                           2.36.1-7                              arm64        miscellaneous system utilities
