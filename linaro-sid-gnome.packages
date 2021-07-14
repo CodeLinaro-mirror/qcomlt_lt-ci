@@ -1095,7 +1095,7 @@ ii  read-edid                            3.0.2-1.1                             a
 ii  readline-common                      8.1-2                                 all          GNU readline and history libraries, common files
 ii  resolvconf                           1.87                                  all          name server information handler
 ii  rfkill                               2.36.1-7                              arm64        tool for enabling and disabling wireless devices
-ii  rmtfs                                0.2+35g1cc12d3-1                      arm64        RMTFS QMI service
+ii  rmtfs                                0.2+36g293ab8b-1                      arm64        RMTFS QMI service
 ii  rsync                                3.2.3-4                               arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                              8.2102.0-2                            arm64        reliable system and kernel logging daemon
 ii  runit-helper                         2.10.3                                all          dh-runit implementation detail
