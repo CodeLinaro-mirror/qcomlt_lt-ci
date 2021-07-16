@@ -176,7 +176,7 @@ ii  kde-style-breeze                              4:5.20.5-4                    
 ii  kded5                                         5.78.0-2                              arm64        Extensible daemon for providing session services
 ii  keyboard-configuration                        1.204                                 all          system-wide keyboard preferences
 ii  kinit                                         5.78.0-2                              arm64        process launcher to speed up launching KDE applications
-ii  kio                                           5.78.0-4                              arm64        resource and network access abstraction
+ii  kio                                           5.78.0-5                              arm64        resource and network access abstraction
 ii  klibc-utils                                   2.0.8-6.1                             arm64        small utilities built with klibc for early boot
 ii  kmod                                          28-1                                  arm64        tools for managing Linux kernel modules
 ii  kmscube                                       0.0.0~git20210103-1                   arm64        Example KMS/GBM/EGL application
@@ -481,11 +481,11 @@ ii  libkf5kcmutils-data                           5.78.0-3                      
 ii  libkf5kcmutils5:arm64                         5.78.0-3                              arm64        Extra APIs to write KConfig modules.
 ii  libkf5kdelibs4support-data                    5.78.0-2                              all          Porting aid from KDELibs4.
 ii  libkf5kdelibs4support5:arm64                  5.78.0-2                              arm64        Porting aid from KDELibs4.
-ii  libkf5kiocore5:arm64                          5.78.0-4                              arm64        resource and network access abstraction (KIO core library)
-ii  libkf5kiofilewidgets5:arm64                   5.78.0-4                              arm64        resource and network access abstraction (KIO file widgets library)
-ii  libkf5kiogui5:arm64                           5.78.0-4                              arm64        resource and network access abstraction (KIO gui library)
-ii  libkf5kiontlm5:arm64                          5.78.0-4                              arm64        resource and network access abstraction (KIO NTLM library)
-ii  libkf5kiowidgets5:arm64                       5.78.0-4                              arm64        resource and network access abstraction (KIO widgets library)
+ii  libkf5kiocore5:arm64                          5.78.0-5                              arm64        resource and network access abstraction (KIO core library)
+ii  libkf5kiofilewidgets5:arm64                   5.78.0-5                              arm64        resource and network access abstraction (KIO file widgets library)
+ii  libkf5kiogui5:arm64                           5.78.0-5                              arm64        resource and network access abstraction (KIO gui library)
+ii  libkf5kiontlm5:arm64                          5.78.0-5                              arm64        resource and network access abstraction (KIO NTLM library)
+ii  libkf5kiowidgets5:arm64                       5.78.0-5                              arm64        resource and network access abstraction (KIO widgets library)
 ii  libkf5kirigami2-5                             5.78.0-3                              arm64        set of QtQuick components targeted for mobile use
 ii  libkf5modemmanagerqt6:arm64                   5.78.0-2                              arm64        Qt wrapper library for ModemManager
 ii  libkf5networkmanagerqt6                       5.78.0-2                              arm64        Qt wrapper for NetworkManager - library
@@ -687,9 +687,9 @@ ii  libpulse-mainloop-glib0:arm64                 14.2-2                        
 ii  libpulse0:arm64                               14.2-2                                arm64        PulseAudio client libraries
 ii  libpulsedsp:arm64                             14.2-2                                arm64        PulseAudio OSS pre-load library
 ii  libpython2-stdlib:arm64                       2.7.18-2                              arm64        interactive high-level object-oriented language (Python2)
-ii  libpython2.7:arm64                            2.7.18-7                              arm64        Shared Python runtime library (version 2.7)
-ii  libpython2.7-minimal:arm64                    2.7.18-7                              arm64        Minimal subset of the Python language (version 2.7)
-ii  libpython2.7-stdlib:arm64                     2.7.18-7                              arm64        Interactive high-level object-oriented language (standard library, version 2.7)
+ii  libpython2.7:arm64                            2.7.18-8                              arm64        Shared Python runtime library (version 2.7)
+ii  libpython2.7-minimal:arm64                    2.7.18-8                              arm64        Minimal subset of the Python language (version 2.7)
+ii  libpython2.7-stdlib:arm64                     2.7.18-8                              arm64        Interactive high-level object-oriented language (standard library, version 2.7)
 ii  libpython3-stdlib:arm64                       3.9.2-3                               arm64        interactive high-level object-oriented language (default python3 version)
 ii  libpython3.9:arm64                            3.9.2-1                               arm64        Shared Python runtime library (version 3.9)
 ii  libpython3.9-minimal:arm64                    3.9.2-1                               arm64        Minimal subset of the Python language (version 3.9)
@@ -942,7 +942,7 @@ ii  linaro-lxpanel-icons                          0.6-0linaro1                  
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
 ii  linux-image-5.10.0-qcomlt-arm64               5.10.7-00422-g6afb1155f01d-177        arm64        Linux kernel, version 5.10.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                          5.13.1-00267-ga811082c46ee-189        arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64                          5.13.2-00270-g7117b51bbd84-192        arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.31-13                               all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
@@ -1032,14 +1032,11 @@ ii  pulseaudio-utils                              14.2-2                        
 ii  python-libsoc                                 0.8.2-2                               arm64        Python binding for libsoc
 ii  python-matplotlib-data                        3.3.4-1                               all          Python based plotting system (data package)
 ii  python-mraa                                   1.9.0-1                               arm64        Python binding for mraa
-ii  python-pexpect                                4.6.0-2+linaro1                       all          Python module for automating interactive applications
-ii  python-ptyprocess                             0.6.0-1                               all          Run a subprocess in a pseudo terminal from Python 2
 ii  python-upm                                    1.6.0-2                               arm64        Python binding for UPM
-ii  python-yaml                                   5.3.1-1                               arm64        YAML parser and emitter for Python
 ii  python2                                       2.7.18-2                              arm64        interactive high-level object-oriented language (Python2 version)
 ii  python2-minimal                               2.7.18-2                              arm64        minimal subset of the Python2 language
-ii  python2.7                                     2.7.18-7                              arm64        Interactive high-level object-oriented language (version 2.7)
-ii  python2.7-minimal                             2.7.18-7                              arm64        Minimal subset of the Python language (version 2.7)
+ii  python2.7                                     2.7.18-8                              arm64        Interactive high-level object-oriented language (version 2.7)
+ii  python2.7-minimal                             2.7.18-8                              arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                                       3.9.2-3                               arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-cairo:arm64                           1.16.2-4+b2                           arm64        Python3 bindings for the Cairo vector graphics library
 ii  python3-certifi                               2020.6.20-1                           all          root certificates for validating SSL certs and verifying TLS hosts (python3)
@@ -1055,13 +1052,16 @@ ii  python3-kiwisolver                            1.3.1-1+b1                    
 ii  python3-matplotlib                            3.3.4-1                               arm64        Python based plotting system in a style similar to Matlab (Python 3)
 ii  python3-minimal                               3.9.2-3                               arm64        minimal subset of the Python language (default python3 version)
 ii  python3-numpy                                 1:1.19.5-1                            arm64        Fast array facility to the Python 3 language
+ii  python3-pexpect                               4.8.0-2                               all          Python 3 module for automating interactive applications
 ii  python3-pil:arm64                             8.1.2+dfsg-0.2                        arm64        Python Imaging Library (Python3)
 ii  python3-pkg-resources                         52.0.0-4                              all          Package Discovery and Resource Access using pkg_resources
+ii  python3-ptyprocess                            0.7.0-1                               all          Run a subprocess in a pseudo terminal from Python 3
 ii  python3-pyparsing                             2.4.7-1                               all          alternative to creating and executing simple grammars - Python 3.x
 ii  python3-requests                              2.25.1+dfsg-2                         all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-serial                                3.5~b0-1                              all          pyserial - module encapsulating access for the serial port
 ii  python3-six                                   1.16.0-1                              all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                               1.26.5-1~exp1                         all          HTTP library with thread-safe connection pooling for Python3
+ii  python3-yaml                                  5.3.1-5                               arm64        YAML parser and emitter for Python3
 ii  python3.9                                     3.9.2-1                               arm64        Interactive high-level object-oriented language (version 3.9)
 ii  python3.9-minimal                             3.9.2-1                               arm64        Minimal subset of the Python language (version 3.9)
 ii  qdbus-qt5                                     5.15.2-5                              arm64        Qt 5 D-Bus tool
