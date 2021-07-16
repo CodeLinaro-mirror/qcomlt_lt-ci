@@ -870,7 +870,7 @@ ii  libwrap0:arm64                                7.6.q-31                      
 ii  libx11-6:arm64                                2:1.7.1-1                             arm64        X11 client-side library
 ii  libx11-data                                   2:1.7.1-1                             all          X11 client-side library
 ii  libx11-xcb1:arm64                             2:1.7.1-1                             arm64        Xlib/XCB interface library
-ii  libx264-160:arm64                             2:0.160.3011+gitcde9a93-2+b2          arm64        x264 video coding library
+ii  libx264-160:arm64                             2:0.160.3011+gitcde9a93-2.1           arm64        x264 video coding library
 ii  libx265-192:arm64                             3.4-2                                 arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                                 1:1.0.9-1                             arm64        X11 authorisation library
 ii  libxaw7:arm64                                 2:1.0.13-1.1                          arm64        X11 Athena Widget library
@@ -1042,7 +1042,7 @@ ii  python3-cairo:arm64                           1.16.2-4+b2                   
 ii  python3-certifi                               2020.6.20-1                           all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                               4.0.0-1                               all          universal character encoding detector for Python3
 ii  python3-cycler                                0.10.0-3                              all          composable kwarg iterator (Python 3)
-ii  python3-dateutil                              2.8.1-5                               all          powerful extensions to the standard Python 3 datetime module
+ii  python3-dateutil                              2.8.1-6                               all          powerful extensions to the standard Python 3 datetime module
 ii  python3-distro                                1.5.0-1                               all          Linux OS platform information API
 ii  python3-gi                                    3.38.0-2                              arm64        Python 3 bindings for gobject-introspection libraries
 ii  python3-gi-cairo                              3.38.0-2                              arm64        Python 3 Cairo bindings for the GObject library
