@@ -380,7 +380,7 @@ ii  libwrap0:arm64                    7.6.q-31                       arm64      
 ii  libx11-6:arm64                    2:1.7.1-1                      arm64        X11 client-side library
 ii  libx11-data                       2:1.7.1-1                      all          X11 client-side library
 ii  libx11-xcb1:arm64                 2:1.7.1-1                      arm64        Xlib/XCB interface library
-ii  libx264-160:arm64                 2:0.160.3011+gitcde9a93-2+b2   arm64        x264 video coding library
+ii  libx264-160:arm64                 2:0.160.3011+gitcde9a93-2.1    arm64        x264 video coding library
 ii  libx265-192:arm64                 3.4-2                          arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                     1:1.0.9-1                      arm64        X11 authorisation library
 ii  libxcb-render0:arm64              1.14-3                         arm64        X C Binding, render extension
