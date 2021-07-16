@@ -758,9 +758,7 @@ ii  libpulse0:arm64                      14.2-2                                a
 ii  libpulsedsp:arm64                    14.2-2                                arm64        PulseAudio OSS pre-load library
 ii  libpwquality-common                  1.4.4-1                               all          library for password quality checking and generation (data files)
 ii  libpwquality1:arm64                  1.4.4-1                               arm64        library for password quality checking and generation
-ii  libpython2-stdlib:arm64              2.7.18-2                              arm64        interactive high-level object-oriented language (Python2)
-ii  libpython2.7-minimal:arm64           2.7.18-7                              arm64        Minimal subset of the Python language (version 2.7)
-ii  libpython2.7-stdlib:arm64            2.7.18-7                              arm64        Interactive high-level object-oriented language (standard library, version 2.7)
+ii  libpython2.7-minimal:arm64           2.7.18-8                              arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython3-stdlib:arm64              3.9.2-3                               arm64        interactive high-level object-oriented language (default python3 version)
 ii  libpython3.9:arm64                   3.9.2-1                               arm64        Shared Python runtime library (version 3.9)
 ii  libpython3.9-minimal:arm64           3.9.2-1                               arm64        Minimal subset of the Python language (version 3.9)
@@ -982,7 +980,7 @@ ii  linaro-lxpanel-icons                 0.6-0linaro1                          a
 ii  linaro-overlay-minimal               1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                           4.6                                   all          Linux image base package
 ii  linux-image-5.12.0-qcomlt-arm64      5.12.0~rc6-00322-gdeeb40c41728-175    arm64        Linux kernel, version 5.12.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                 5.13.1-00267-ga811082c46ee-189        arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64                 5.13.2-00270-g7117b51bbd84-192        arm64        Linux support headers for userspace development
 ii  lm-sensors                           1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                1:4.8.1-1                             arm64        system login tools
 ii  logrotate                            3.18.0-2                              arm64        Log rotation utility
@@ -1050,13 +1048,8 @@ ii  pulseaudio-module-bluetooth          14.2-2                                a
 ii  pulseaudio-utils                     14.2-2                                arm64        Command line tools for the PulseAudio sound server
 ii  python-apt-common                    2.2.1                                 all          Python interface to libapt-pkg (locales)
 ii  python-matplotlib-data               3.3.4-1                               all          Python based plotting system (data package)
-ii  python-pexpect                       4.6.0-2+linaro1                       all          Python module for automating interactive applications
-ii  python-ptyprocess                    0.6.0-1                               all          Run a subprocess in a pseudo terminal from Python 2
-ii  python-yaml                          5.3.1-1                               arm64        YAML parser and emitter for Python
-ii  python2                              2.7.18-2                              arm64        interactive high-level object-oriented language (Python2 version)
 ii  python2-minimal                      2.7.18-2                              arm64        minimal subset of the Python2 language
-ii  python2.7                            2.7.18-7                              arm64        Interactive high-level object-oriented language (version 2.7)
-ii  python2.7-minimal                    2.7.18-7                              arm64        Minimal subset of the Python language (version 2.7)
+ii  python2.7-minimal                    2.7.18-8                              arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                              3.9.2-3                               arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-apt                          2.2.1                                 arm64        Python 3 interface to libapt-pkg
 ii  python3-cairo:arm64                  1.16.2-4+b2                           arm64        Python3 bindings for the Cairo vector graphics library
@@ -1077,8 +1070,10 @@ ii  python3-ldb                          2:2.2.0-3.1                           a
 ii  python3-matplotlib                   3.3.4-1                               arm64        Python based plotting system in a style similar to Matlab (Python 3)
 ii  python3-minimal                      3.9.2-3                               arm64        minimal subset of the Python language (default python3 version)
 ii  python3-numpy                        1:1.19.5-1                            arm64        Fast array facility to the Python 3 language
+ii  python3-pexpect                      4.8.0-2                               all          Python 3 module for automating interactive applications
 ii  python3-pil:arm64                    8.1.2+dfsg-0.2                        arm64        Python Imaging Library (Python3)
 ii  python3-pkg-resources                52.0.0-4                              all          Package Discovery and Resource Access using pkg_resources
+ii  python3-ptyprocess                   0.7.0-1                               all          Run a subprocess in a pseudo terminal from Python 3
 ii  python3-pyatspi                      2.38.1-1                              all          Assistive Technology Service Provider Interface - Python3 bindings
 ii  python3-pycurl                       7.43.0.6-5                            arm64        Python bindings to libcurl (Python 3)
 ii  python3-pyparsing                    2.4.7-1                               all          alternative to creating and executing simple grammars - Python 3.x
@@ -1088,6 +1083,7 @@ ii  python3-six                          1.16.0-1                              a
 ii  python3-software-properties          0.96.20.2-2.1                         all          manage the repositories that you install software from
 ii  python3-talloc:arm64                 2.3.1-2+b1                            arm64        hierarchical pool based memory allocator - Python3 bindings
 ii  python3-urllib3                      1.26.5-1~exp1                         all          HTTP library with thread-safe connection pooling for Python3
+ii  python3-yaml                         5.3.1-5                               arm64        YAML parser and emitter for Python3
 ii  python3.9                            3.9.2-1                               arm64        Interactive high-level object-oriented language (version 3.9)
 ii  python3.9-minimal                    3.9.2-1                               arm64        Minimal subset of the Python language (version 3.9)
 ii  qrtr                                 0.3+47g9dc7a88-1                      arm64        QRTR applications
