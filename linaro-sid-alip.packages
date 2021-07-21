@@ -648,7 +648,7 @@ ii  libpackagekitqt5-1:arm64                      1.0.2-1                       
 ii  libpam-modules:arm64                          1.4.0-9                               arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                            1.4.0-9                               arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                                1.4.0-9                               all          Runtime support for the PAM library
-ii  libpam-systemd:arm64                          247.3-5                               arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64                          247.3-6                               arm64        system and service manager - PAM module
 ii  libpam0g:arm64                                1.4.0-9                               arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                          1.46.2-3                              arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64                     1.46.2-3                              arm64        Layout and rendering of internationalized text
@@ -795,7 +795,7 @@ ii  libstoken1:arm64                              0.92-1                        
 ii  libswresample3:arm64                          7:4.3.2-0+deb11u2                     arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libswscale5:arm64                             7:4.3.2-0+deb11u2                     arm64        FFmpeg library for image scaling and various conversions - runtime files
 ii  libsysstat-qt5-0:arm64                        0.4.4-1                               arm64        Qt-based interface to system statistics
-ii  libsystemd0:arm64                             247.3-5                               arm64        systemd utility library
+ii  libsystemd0:arm64                             247.3-6                               arm64        systemd utility library
 ii  libtag1v5:arm64                               1.11.1+dfsg.1-3                       arm64        audio meta-data library
 ii  libtag1v5-vanilla:arm64                       1.11.1+dfsg.1-3                       arm64        audio meta-data library - vanilla flavour
 ii  libtaskmanager6abi1                           4:5.20.5-6                            arm64        Plasma Workspace for KF5 library
@@ -825,7 +825,7 @@ ii  libtss2-tcti-mssim0:arm64                     3.0.3-2                       
 ii  libtss2-tcti-swtpm0:arm64                     3.0.3-2                               arm64        TPM2 Software stack library - TSS and TCTI libraries
 ii  libtwolame0:arm64                             0.4.0-2                               arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                               10.2.1-6                              arm64        UBSan -- undefined behaviour sanitizer (runtime)
-ii  libudev1:arm64                                247.3-5                               arm64        libudev shared library
+ii  libudev1:arm64                                247.3-6                               arm64        libudev shared library
 ii  libudfread0:arm64                             1.1.2-1                               arm64        UDF reader library
 ii  libudisks2-0:arm64                            2.9.2-2                               arm64        GObject based library to access udisks2
 ii  libunistring2:arm64                           0.9.10-4                              arm64        Unicode string library for C
@@ -941,8 +941,8 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.13.0-qcomlt-arm64               5.13.3-00271-g5714722e2bc8-193        arm64        Linux kernel, version 5.13.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                          5.13.3-00271-g5714722e2bc8-193        arm64        Linux support headers for userspace development
+ii  linux-image-5.13.0-qcomlt-arm64               5.13.4-00272-g736f3cc95d74-194        arm64        Linux kernel, version 5.13.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                          5.13.4-00272-g736f3cc95d74-194        arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.31-13                               all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
@@ -1053,7 +1053,7 @@ ii  python3-matplotlib                            3.3.4-1                       
 ii  python3-minimal                               3.9.2-3                               arm64        minimal subset of the Python language (default python3 version)
 ii  python3-numpy                                 1:1.19.5-1                            arm64        Fast array facility to the Python 3 language
 ii  python3-pexpect                               4.8.0-2                               all          Python 3 module for automating interactive applications
-ii  python3-pil:arm64                             8.1.2+dfsg-0.2                        arm64        Python Imaging Library (Python3)
+ii  python3-pil:arm64                             8.1.2+dfsg-0.3                        arm64        Python Imaging Library (Python3)
 ii  python3-pkg-resources                         52.0.0-4                              all          Package Discovery and Resource Access using pkg_resources
 ii  python3-ptyprocess                            0.7.0-1                               all          Run a subprocess in a pseudo terminal from Python 3
 ii  python3-pyparsing                             2.4.7-1                               all          alternative to creating and executing simple grammars - Python 3.x
@@ -1118,9 +1118,9 @@ ii  ssh-import-id                                 5.10-1                        
 ii  startpar                                      0.64-3                                arm64        run processes in parallel and multiplex their output
 ii  strace                                        5.10-1                                arm64        System call tracer
 ii  sudo                                          1.9.5p2-3                             arm64        Provide limited super user privileges to specific users
-ii  systemd                                       247.3-5                               arm64        system and service manager
-ii  systemd-sysv                                  247.3-5                               arm64        system and service manager - SysV links
-ii  systemd-timesyncd                             247.3-5                               arm64        minimalistic service to synchronize local time with NTP servers
+ii  systemd                                       247.3-6                               arm64        system and service manager
+ii  systemd-sysv                                  247.3-6                               arm64        system and service manager - SysV links
+ii  systemd-timesyncd                             247.3-6                               arm64        minimalistic service to synchronize local time with NTP servers
 ii  systemsettings                                4:5.20.5-2                            arm64        System Settings interface
 ii  sysv-rc                                       2.96-7                                all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                                2.96-7                                arm64        System-V-like utilities
@@ -1132,7 +1132,7 @@ ii  tpm-udev                                      0.5                           
 ii  ttf-bitstream-vera                            1.10-8.1                              all          The Bitstream Vera family of free TrueType fonts
 ii  tzdata                                        2021a-1                               all          time zone and daylight-saving time data
 ii  ucf                                           3.0043                                all          Update Configuration File(s): preserve user changes to config files
-ii  udev                                          247.3-5                               arm64        /dev/ and hotplug management daemon
+ii  udev                                          247.3-6                               arm64        /dev/ and hotplug management daemon
 ii  udisks2                                       2.9.2-2                               arm64        D-Bus service to access and manipulate storage devices
 ii  unzip                                         6.0-26                                arm64        De-archiver for .zip files
 ii  upower                                        0.99.11-2                             arm64        abstraction for power management
