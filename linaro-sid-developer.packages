@@ -37,7 +37,7 @@ ii  dbus                              1.12.20-2                      arm64      
 ii  debconf                           1.5.77                         all          Debian configuration management system
 ii  debconf-i18n                      1.5.77                         all          full internationalization support for debconf
 ii  debian-archive-keyring            2021.1.1                       all          GnuPG archive keys of the Debian archive
-ii  debian-keyring                    2021.06.25                     all          GnuPG keys of Debian Developers and Maintainers
+ii  debian-keyring                    2021.07.26                     all          GnuPG keys of Debian Developers and Maintainers
 ii  debianutils                       4.11.2                         arm64        Miscellaneous utilities specific to Debian
 ii  default-jre-headless              2:1.11-72                      arm64        Standard Java or Java compatible Runtime (headless)
 ii  diffutils                         1:3.7-5                        arm64        File comparison utilities
