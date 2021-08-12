@@ -24,7 +24,7 @@ ii  ca-certificates                   20210119                       all        
 ii  console-setup                     1.205                          all          console font and keymap setup program
 ii  console-setup-linux               1.205                          all          Linux specific part of console-setup
 ii  coreutils                         8.32-4                         arm64        GNU core utilities
-ii  cpio                              2.13+dfsg-4                    arm64        GNU cpio -- a program to manage archives of files
+ii  cpio                              2.13+dfsg-5                    arm64        GNU cpio -- a program to manage archives of files
 ii  cpp                               4:10.2.1-1                     arm64        GNU C preprocessor (cpp)
 ii  cpp-10                            10.2.1-6                       arm64        GNU C preprocessor
 ii  cpufrequtils                      008-2                          arm64        utilities to deal with the cpufreq Linux kernel feature
@@ -457,7 +457,7 @@ ii  lightdm                           1.26.0-7                       arm64      
 ii  lightdm-gtk-greeter               2.0.8-2                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.14                        all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                            all          Linux image base package
-ii  linux-image-5.13.0-qcomlt-arm64   5.13.9-00276-g473ca0b26c31-199 arm64        Linux kernel, version 5.13.0-qcomlt-arm64
+ii  linux-image-5.13.0-qcomlt-arm64   5.13.9-00277-g1ca791917067-200 arm64        Linux kernel, version 5.13.0-qcomlt-arm64
 ii  login                             1:4.8.1-1                      arm64        system login tools
 ii  logrotate                         3.18.0-2                       arm64        Log rotation utility
 ii  logsave                           1.46.2-2                       arm64        save the output of a command in a log file
@@ -483,7 +483,7 @@ ii  openssh-sftp-server               1:8.4p1-5                      arm64      
 ii  openssl                           1.1.1k-1                       arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  parted                            3.4-1                          arm64        disk partition manipulator
 ii  passwd                            1:4.8.1-1                      arm64        change and administer password and group data
-ii  perl-base                         5.32.1-4                       arm64        minimal Perl system
+ii  perl-base                         5.32.1-5                       arm64        minimal Perl system
 ii  pinentry-curses                   1.1.0-4                        arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  policykit-1                       0.105-31                       arm64        framework for managing administrative policies and privileges
 ii  procps                            2:3.3.17-5                     arm64        /proc file system utilities
