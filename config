@@ -6726,7 +6726,7 @@ CONFIG_TYPEC_QCOM_PMIC=m
 #
 # CONFIG_TYPEC_MUX_PI3USB30532 is not set
 # CONFIG_TYPEC_MUX_GPIO is not set
-CONFIG_TYPEC_MUX_NB7VPQ904M=y
+# CONFIG_TYPEC_MUX_NB7VPQ904M is not set
 # end of USB Type-C Multiplexer/DeMultiplexer Switch support
 
 #
