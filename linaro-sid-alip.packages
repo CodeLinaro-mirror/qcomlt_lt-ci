@@ -398,8 +398,8 @@ ii  libiec61883-0:arm64                           1.2.0-4                       
 ii  libilmbase25:arm64                            2.5.7-2                               arm64        several utility libraries from ILM used by OpenEXR
 ii  libimagequant0:arm64                          2.12.2-1.1                            arm64        palette quantization library
 ii  libimobiledevice6:arm64                       1.3.0-6                               arm64        Library for communicating with iPhone and other Apple devices
-ii  libinput-bin                                  1.16.4-3                              arm64        input device management and event handling library - udev quirks
-ii  libinput10:arm64                              1.16.4-3                              arm64        input device management and event handling library - shared library
+ii  libinput-bin                                  1.19.1-1                              arm64        input device management and event handling library - udev quirks
+ii  libinput10:arm64                              1.19.1-1                              arm64        input device management and event handling library - shared library
 ii  libinstpatch-1.0-2:arm64                      1.1.6-1                               arm64        MIDI instrument editing library
 ii  libip4tc2:arm64                               1.8.7-1                               arm64        netfilter libip4tc library
 ii  libip6tc2:arm64                               1.8.7-1                               arm64        netfilter libip6tc library
@@ -418,7 +418,7 @@ ii  libjs-jquery-ui                               1.12.1+dfsg-8                 
 ii  libjs-underscore                              1.9.1~dfsg-4                          all          JavaScript's functional programming helper library
 ii  libjson-c4:arm64                              0.13.1+dfsg-9                         arm64        JSON manipulation library - shared library
 ii  libjson-c5:arm64                              0.15-2                                arm64        JSON manipulation library - shared library
-ii  libjsoncpp24:arm64                            1.9.4-4                               arm64        library for reading and writing JSON for C++
+ii  libjsoncpp24:arm64                            1.9.4-5                               arm64        library for reading and writing JSON for C++
 ii  libk5crypto3:arm64                            1.18.3-7                              arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkate1:arm64                                0.4.1-11                              arm64        Codec for karaoke and text encapsulation
 ii  libkdecorations2-5v5:arm64                    4:5.21.5-2                            arm64        library to create window decorations
@@ -912,7 +912,7 @@ ii  libxmmsclient6                                0.8+dfsg-21                   
 ii  libxmu6:arm64                                 2:1.1.2-2+b3                          arm64        X11 miscellaneous utility library
 ii  libxmuu1:arm64                                2:1.1.2-2+b3                          arm64        X11 miscellaneous micro-utility library
 ii  libxpm4:arm64                                 1:3.5.12-1                            arm64        X11 pixmap library
-ii  libxrandr2:arm64                              2:1.5.1-1                             arm64        X11 RandR extension library
+ii  libxrandr2:arm64                              2:1.5.2-1                             arm64        X11 RandR extension library
 ii  libxrender1:arm64                             1:0.9.10-1                            arm64        X Rendering Extension client library
 ii  libxres1:arm64                                2:1.2.0-4                             arm64        X11 Resource extension library
 ii  libxshmfence1:arm64                           1.3-1                                 arm64        X shared memory fences - shared library
