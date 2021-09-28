@@ -487,9 +487,9 @@ ii  libkf5kiowidgets5:arm64                       5.86.0-1                      
 ii  libkf5kirigami2-5                             5.86.0-1                              arm64        set of QtQuick components targeted for mobile use
 ii  libkf5modemmanagerqt6:arm64                   5.86.0-1                              arm64        Qt wrapper library for ModemManager
 ii  libkf5networkmanagerqt6                       5.86.0-1                              arm64        Qt wrapper for NetworkManager - library
-ii  libkf5newstuff-data                           5.86.0-1                              all          Support for downloading application assets from the network.
-ii  libkf5newstuff5:arm64                         5.86.0-1                              arm64        Support for downloading application assets from the network.
-ii  libkf5newstuffcore5:arm64                     5.86.0-1                              arm64        Support for downloading application assets from the network.
+ii  libkf5newstuff-data                           5.86.0-2                              all          Support for downloading application assets from the network.
+ii  libkf5newstuff5:arm64                         5.86.0-2                              arm64        Support for downloading application assets from the network.
+ii  libkf5newstuffcore5:arm64                     5.86.0-2                              arm64        Support for downloading application assets from the network.
 ii  libkf5notifications-data                      5.86.0-1                              all          Framework for desktop notifications
 ii  libkf5notifications5:arm64                    5.86.0-1                              arm64        Framework for desktop notifications
 ii  libkf5notifyconfig-data                       5.86.0-1                              all          Configuration system for KNotify.
@@ -939,8 +939,8 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.15.0-qcomlt-arm64               5.15.0~rc3-00169-g5b11e53e2b43-205    arm64        Linux kernel, version 5.15.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                          5.15.0~rc3-00169-g5b11e53e2b43-205    arm64        Linux support headers for userspace development
+ii  linux-image-5.13.0-qcomlt-arm64               5.13.9-00291-g7644c86e7429-202        arm64        Linux kernel, version 5.13.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                          5.15.0~rc3-00169-g5b11e53e2b43-206    arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.32-4                                all          GNU C Library: National Language (locale) data [support]
 ii  login                                         1:4.8.1-1                             arm64        system login tools
@@ -1076,7 +1076,7 @@ ii  qml-module-org-kde-kquickcontrols:arm64       5.86.0-1                      
 ii  qml-module-org-kde-kquickcontrolsaddons:arm64 5.86.0-1                              arm64        provides integration of QML and KDE Frameworks - kquickcontrolsaddons
 ii  qml-module-org-kde-ksysguard                  4:5.21.5-3                            arm64        KSysGuard QtDeclarative QML Support
 ii  qml-module-org-kde-kwindowsystem:arm64        5.86.0-1                              arm64        provides integration of QML and KDE frameworks - kwindowsystem
-ii  qml-module-org-kde-newstuff                   5.86.0-1                              arm64        Support for downloading application assets from the network.
+ii  qml-module-org-kde-newstuff                   5.86.0-2                              arm64        Support for downloading application assets from the network.
 ii  qml-module-org-kde-prison:arm64               5.86.0-1                              arm64        barcode API for Qt
 ii  qml-module-org-kde-qqc2desktopstyle           5.86.0-1                              arm64        Qt Quick Controls 2: Desktop Style
 ii  qml-module-org-kde-quickcharts                5.86.0-1                              arm64        Quick Charts
