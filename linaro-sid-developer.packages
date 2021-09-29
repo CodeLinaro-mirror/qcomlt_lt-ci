@@ -500,7 +500,7 @@ ii  tasksel                                3.68                               al
 ii  tasksel-data                           3.68                               all          official tasks used for installation of Debian systems
 ii  tqftpserv                              0.0+7g783425b-1                    arm64        tqftpserv QMI service
 ii  trace-cmd                              2.9.3-3                            arm64        Utility for retrieving and analyzing function tracing in the kernel
-ii  tzdata                                 2021a-2                            all          time zone and daylight-saving time data
+ii  tzdata                                 2021b-1                            all          time zone and daylight-saving time data
 ii  ucf                                    3.0043                             all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                   247.9-3                            arm64        /dev/ and hotplug management daemon
 ii  unzip                                  6.0-26                             arm64        De-archiver for .zip files
