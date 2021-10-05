@@ -349,7 +349,7 @@ ii  libgdk-pixbuf2.0-common                       2.42.6+dfsg-2                 
 ii  libgfortran5:arm64                            11.2.0-8                              arm64        Runtime library for GNU Fortran applications
 ii  libgif7:arm64                                 5.1.9-2                               arm64        library for GIF images (library)
 ii  libgirepository-1.0-1:arm64                   1.70.0-2                              arm64        Library for handling GObject introspection data (runtime library)
-ii  libgit2-1.1:arm64                             1.1.0+dfsg.1-4                        arm64        low-level Git library
+ii  libgit2-1.1:arm64                             1.1.0+dfsg.1-4.1                      arm64        low-level Git library
 ii  libgl1:arm64                                  1.3.4-2+b1                            arm64        Vendor neutral GL dispatch library -- legacy GL support
 ii  libgl1-mesa-dri:arm64                         21.2.3-1                              arm64        free implementation of the OpenGL API -- DRI modules
 ii  libglapi-mesa:arm64                           21.2.3-1                              arm64        free implementation of the GL API -- shared library
@@ -936,7 +936,7 @@ ii  linaro-icon-theme                             0.6-0linaro1                  
 ii  linaro-lxpanel-icons                          0.6-0linaro1                          all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal                        1112.14                               all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                                    4.6                                   all          Linux image base package
-ii  linux-image-5.13.0-qcomlt-arm64               5.13.9-00291-g7644c86e7429-208        arm64        Linux kernel, version 5.13.0-qcomlt-arm64
+ii  linux-image-5.15.0-qcomlt-arm64               5.15.0~rc4-00170-gf2982e4459f9-212    arm64        Linux kernel, version 5.15.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                          5.15.0~rc4-00170-gf2982e4459f9-212    arm64        Linux support headers for userspace development
 ii  lm-sensors                                    1:3.6.0-7                             arm64        utilities to read temperature/voltage/fan sensors
 ii  locales                                       2.32-4                                all          GNU C Library: National Language (locale) data [support]
