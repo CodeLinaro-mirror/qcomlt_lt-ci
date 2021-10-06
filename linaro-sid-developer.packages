@@ -245,7 +245,7 @@ ii  liblz4-1:arm64                         1.9.3-2                            ar
 ii  liblzma5:arm64                         5.2.5-2                            arm64        XZ-format compression library
 ii  libmagic-mgc                           1:5.39-3                           arm64        File type determination library using "magic" numbers (compiled magic file)
 ii  libmagic1:arm64                        1:5.39-3                           arm64        Recognize the type of data in a file using "magic" numbers - library
-ii  libmd0:arm64                           1.0.3-3                            arm64        message digest functions from BSD systems - shared library
+ii  libmd0:arm64                           1.0.4-1                            arm64        message digest functions from BSD systems - shared library
 ii  libmm-glib0:arm64                      1.14.12-0.2                        arm64        D-Bus service for managing modems - shared libraries
 ii  libmnl0:arm64                          1.0.4-3                            arm64        minimalistic Netlink communication library
 ii  libmount1:arm64                        2.37.2-3                           arm64        device mounting library
