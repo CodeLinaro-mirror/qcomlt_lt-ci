@@ -12,7 +12,7 @@ ii  adwaita-icon-theme                   41.0-1                                a
 ii  alsa-ucm-conf                        1.2.5.1-1                             all          ALSA Use Case Manager configuration files
 ii  alsa-utils                           1.2.5.1-1                             arm64        Utilities for configuring and using ALSA
 ii  anacron                              2.3-31                                arm64        cron-like program that doesn't go by time
-ii  apache2-bin                          2.4.49-4                              arm64        Apache HTTP Server (modules and other binary files)
+ii  apache2-bin                          2.4.50-1                              arm64        Apache HTTP Server (modules and other binary files)
 ii  apg                                  2.2.3.dfsg.1-5+b1                     arm64        Automated Password Generator - Standalone version
 ii  appstream                            0.14.5-1                              arm64        Software component metadata management
 ii  apt                                  2.3.9                                 arm64        commandline package manager
@@ -641,7 +641,7 @@ ii  libmagic1:arm64                      1:5.39-3                              a
 ii  libmalcontent-0-0:arm64              0.10.1-1                              arm64        library for parental control of applications
 ii  libmanette-0.2-0:arm64               0.2.6-3                               arm64        Simple GObject game controller library
 ii  libmaxminddb0:arm64                  1.5.2-1                               arm64        IP geolocation database library
-ii  libmd0:arm64                         1.0.3-3                               arm64        message digest functions from BSD systems - shared library
+ii  libmd0:arm64                         1.0.4-1                               arm64        message digest functions from BSD systems - shared library
 ii  libmediaart-2.0-0:arm64              1.9.5-1                               arm64        media art extraction and cache management library
 ii  libmetis5:arm64                      5.1.0.dfsg-7                          arm64        Serial Graph Partitioning and Fill-reducing Matrix Ordering
 ii  libmjpegutils-2.1-0:arm64            1:2.1.0+debian-6                      arm64        MJPEG capture/editing/replay and MPEG encoding toolset (library)
