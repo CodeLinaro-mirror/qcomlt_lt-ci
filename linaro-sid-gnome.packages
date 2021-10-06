@@ -88,6 +88,7 @@ ii  file                                 1:5.39-3                              a
 ii  findutils                            4.8.0-1                               arm64        utilities for finding files--find, xargs
 ii  firefox                              92.0-1                                arm64        Mozilla Firefox web browser
 ii  firmware-atheros                     20210818-1                            all          Binary firmware for Qualcomm Atheros wireless cards
+ii  firmware-misc-nonfree                20210818-1                            all          Binary firmware for various drivers in the Linux kernel
 ii  firmware-qcom-rb5                    1:20210331-v4+linaro1                 all          Binary firmware for various Qualcomm drivers used on Robotics RB5
 ii  firmware-qcom-soc                    20210818-1                            all          Binary firmware for Qualcomm SoCs
 ii  folks-common                         0.15.3-2                              all          library to aggregates people into metacontacts (common files)
@@ -964,7 +965,7 @@ ii  libzapojit-0.0-0:arm64               0.0.3-5                               a
 ii  libzbar0:arm64                       0.23.92-3                             arm64        QR code / bar code scanner and decoder (library)
 ii  libzimg2:arm64                       3.0.3+ds1-1+b1                        arm64        scaling, colorspace, depth conversion library (shared library)
 ii  libzmq5:arm64                        4.3.4-1                               arm64        lightweight messaging kernel (shared library)
-ii  libzstd1:arm64                       1.4.8+dfsg-2.1                        arm64        fast lossless compression algorithm
+ii  libzstd1:arm64                       1.4.8+dfsg-3                          arm64        fast lossless compression algorithm
 ii  libzvbi-common                       0.2.35-18                             all          Vertical Blanking Interval decoder (VBI) - common files
 ii  libzvbi0:arm64                       0.2.35-18                             arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-artwork                       0.6-0linaro1                          all          artwork for Linaro
