@@ -437,7 +437,7 @@ ii  libxxf86vm1:arm64                 1:1.1.4-1+b2                   arm64      
 ii  libxxhash0:arm64                  0.8.0-2                        arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                 0.2.2-1                        arm64        Fast YAML 1.1 parser and emitter library
 ii  libz3-4:arm64                     4.8.12-1+b1                    arm64        theorem prover from Microsoft Research - runtime libraries
-ii  libzstd1:arm64                    1.4.8+dfsg-2.1                 arm64        fast lossless compression algorithm
+ii  libzstd1:arm64                    1.4.8+dfsg-3                   arm64        fast lossless compression algorithm
 ii  libzvbi-common                    0.2.35-18                      all          Vertical Blanking Interval decoder (VBI) - common files
 ii  libzvbi0:arm64                    0.2.35-18                      arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  lightdm                           1.26.0-7                       arm64        simple display manager
