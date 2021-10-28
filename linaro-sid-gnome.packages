@@ -115,7 +115,7 @@ ii  gcr                                  3.40.0-3+b1                        arm6
 ii  gdb                                  10.1-2                             arm64        GNU Debugger
 ii  gdbserver                            10.1-2                             arm64        GNU Debugger (remote server)
 ii  gdisk                                1.0.8-3                            arm64        GPT fdisk text-mode partitioning tool
-ii  gdm3                                 41.0-2                             arm64        GNOME Display Manager
+ii  gdm3                                 41.0-3                             arm64        GNOME Display Manager
 ii  gedit                                40.1-2                             arm64        official text editor of the GNOME desktop environment
 ii  gedit-common                         40.1-2                             all          official text editor of the GNOME desktop environment (support files)
 ii  gir1.2-accountsservice-1.0:arm64     0.6.55-3                           arm64        GObject introspection data for AccountService
@@ -132,7 +132,7 @@ ii  gir1.2-gck-1:arm64                   3.40.0-3+b1                        arm6
 ii  gir1.2-gcr-3:arm64                   3.40.0-3+b1                        arm64        GObject introspection data for the GCR library
 ii  gir1.2-gdesktopenums-3.0:arm64       41.0-2                             arm64        GObject introspection for GSettings desktop-wide schemas
 ii  gir1.2-gdkpixbuf-2.0:arm64           2.42.6+dfsg-2                      arm64        GDK Pixbuf library - GObject-Introspection
-ii  gir1.2-gdm-1.0:arm64                 41.0-2                             arm64        GObject introspection data for the GNOME Display Manager
+ii  gir1.2-gdm-1.0:arm64                 41.0-3                             arm64        GObject introspection data for the GNOME Display Manager
 ii  gir1.2-geoclue-2.0:arm64             2.5.7-3                            arm64        convenience library to interact with geoinformation service (introspection)
 ii  gir1.2-glib-2.0:arm64                1.70.0-2                           arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gmenu-3.0:arm64               3.36.0-1                           arm64        GObject introspection data for the GNOME menu library
@@ -497,10 +497,10 @@ ii  libgdbm-compat4:arm64                1.22-1                             arm6
 ii  libgdbm6:arm64                       1.22-1                             arm64        GNU dbm database routines (runtime version) 
 ii  libgdk-pixbuf-2.0-0:arm64            2.42.6+dfsg-2                      arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common              2.42.6+dfsg-2                      all          GDK Pixbuf library - data files
-ii  libgdm1                              41.0-2                             arm64        GNOME Display Manager (shared library)
+ii  libgdm1                              41.0-3                             arm64        GNOME Display Manager (shared library)
 ii  libgee-0.8-2:arm64                   0.20.4-1                           arm64        GObject based collection and utility library
-ii  libgegl-0.4-0:arm64                  1:0.4.32-1                         arm64        Generic Graphics Library
-ii  libgegl-common                       1:0.4.32-1                         all          Generic Graphics Library - common files
+ii  libgegl-0.4-0:arm64                  1:0.4.32-2                         arm64        Generic Graphics Library
+ii  libgegl-common                       1:0.4.32-2                         all          Generic Graphics Library - common files
 ii  libgeoclue-2-0:arm64                 2.5.7-3                            arm64        convenience library to interact with geoinformation service
 ii  libgeocode-glib0:arm64               3.26.2-2                           arm64        geocoding and reverse geocoding GLib library using Nominatim
 ii  libgexiv2-2:arm64                    0.14.0-1                           arm64        GObject-based wrapper around the Exiv2 library
@@ -982,8 +982,8 @@ ii  linaro-icon-theme                    0.6-0linaro1                       all 
 ii  linaro-lxpanel-icons                 0.6-0linaro1                       all          panel specific icons for Linaro artwork
 ii  linaro-overlay-minimal               1112.14                            all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                           4.6                                all          Linux image base package
-ii  linux-image-5.15.0-qcomlt-arm64      5.15.0~rc7-00192-gb65f90c953f4-218 arm64        Linux kernel, version 5.15.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                 5.15.0~rc7-00192-gb65f90c953f4-218 arm64        Linux support headers for userspace development
+ii  linux-image-5.15.0-qcomlt-arm64      5.15.0~rc7-00193-gd36fa951d7fe-219 arm64        Linux kernel, version 5.15.0-qcomlt-arm64
+ii  linux-libc-dev:arm64                 5.15.0~rc7-00193-gd36fa951d7fe-219 arm64        Linux support headers for userspace development
 ii  lm-sensors                           1:3.6.0-7                          arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                1:4.8.1-1                          arm64        system login tools
 ii  logrotate                            3.18.1-2                           arm64        Log rotation utility
