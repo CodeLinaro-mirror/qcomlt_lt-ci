@@ -448,7 +448,7 @@ ii  lightdm                           1.26.0-7                          arm64   
 ii  lightdm-gtk-greeter               2.0.8-2+b1                        arm64        simple display manager (GTK+ greeter)
 ii  linaro-overlay-minimal            1112.14                           all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                        4.6                               all          Linux image base package
-ii  linux-image-5.15.0-qcomlt-arm64   5.15.2-00196-gf0b18183fa5e-222    arm64        Linux kernel, version 5.15.0-qcomlt-arm64
+ii  linux-image-5.15.0-qcomlt-arm64   5.15.4-00198-g485c2c5a3cce-224    arm64        Linux kernel, version 5.15.0-qcomlt-arm64
 ii  login                             1:4.8.1-2                         arm64        system login tools
 ii  logrotate                         3.18.1-2                          arm64        Log rotation utility
 ii  logsave                           1.46.4-1                          arm64        save the output of a command in a log file
