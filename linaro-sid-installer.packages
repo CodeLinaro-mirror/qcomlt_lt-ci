@@ -134,7 +134,7 @@ ii  libbluetooth3:arm64                  5.62-2                            arm64
 ii  libboost-regex1.74.0:arm64           1.74.0-14                         arm64        regular expression library for C++
 ii  libbpf0:arm64                        1:0.7.0-2                         arm64        eBPF helper library (shared library)
 ii  libbrotli1:arm64                     1.0.9-2+b3                        arm64        library implementing brotli encoder and decoder (shared libraries)
-ii  libbsd0:arm64                        0.11.5-1+b1                       arm64        utility functions from BSD systems - shared library
+ii  libbsd0:arm64                        0.11.6-1                          arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                     1.0.8-5                           arm64        high-quality block-sorting file compressor library - runtime
 ii  libc-bin                             2.33-7                            arm64        GNU C Library: Binaries
 ii  libc6:arm64                          2.33-7                            arm64        GNU C Library: Shared libraries
@@ -179,7 +179,7 @@ ii  libegl1:arm64                        1.4.0-1                           arm64
 ii  libelf1:arm64                        0.186-1                           arm64        library to read and write ELF files
 ii  libepoxy0:arm64                      1.5.9-2                           arm64        OpenGL function pointer management library
 ii  libestr0:arm64                       0.1.10-2.1+b1                     arm64        Helper functions for handling strings (lib)
-ii  libevdev2:arm64                      1.12.0+dfsg-1                     arm64        wrapper library for evdev devices
+ii  libevdev2:arm64                      1.12.1+dfsg-1                     arm64        wrapper library for evdev devices
 ii  libexpat1:arm64                      2.4.8-1                           arm64        XML parsing C library - runtime library
 ii  libext2fs2:arm64                     1.46.5-2                          arm64        ext2/ext3/ext4 file system libraries
 ii  libfastjson4:arm64                   0.99.9-1                          arm64        fast json library for C
@@ -440,6 +440,7 @@ ii  libxvidcore4:arm64                   2:1.3.7-1                         arm64
 ii  libxxf86dga1:arm64                   2:1.1.4-1+b3                      arm64        X11 Direct Graphics Access extension library
 ii  libxxf86vm1:arm64                    1:1.1.4-1+b2                      arm64        X11 XFree86 video mode extension library
 ii  libxxhash0:arm64                     0.8.1-1                           arm64        shared library for xxhash
+ii  libyaml-0-2:arm64                    0.2.2-1                           arm64        Fast YAML 1.1 parser and emitter library
 ii  libz3-4:arm64                        4.8.12-1+b1                       arm64        theorem prover from Microsoft Research - runtime libraries
 ii  libzstd1:arm64                       1.4.9+dfsg-1                      arm64        fast lossless compression algorithm
 ii  libzvbi-common                       0.2.35-19                         all          Vertical Blanking Interval decoder (VBI) - common files
@@ -499,6 +500,7 @@ ii  python3-ptyprocess                   0.7.0-3                           all  
 ii  python3-requests                     2.27.1+dfsg-1                     all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                          1.16.0-3                          all          Python 2 and 3 compatibility library (Python 3 interface)
 ii  python3-urllib3                      1.26.9-1                          all          HTTP library with thread-safe connection pooling for Python3
+ii  python3-yaml                         5.4.1-1+b1                        arm64        YAML parser and emitter for Python3
 ii  python3.10                           3.10.4-1                          arm64        Interactive high-level object-oriented language (version 3.10)
 ii  python3.10-minimal                   3.10.4-1                          arm64        Minimal subset of the Python language (version 3.10)
 ii  qrtr                                 0.3+47g9dc7a88-1                  arm64        QRTR applications
