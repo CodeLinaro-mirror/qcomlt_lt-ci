@@ -136,10 +136,10 @@ ii  gir1.2-gdm-1.0:arm64                   42.0-1                            arm
 ii  gir1.2-geoclue-2.0:arm64               2.5.7-3                           arm64        convenience library to interact with geoinformation service (introspection)
 ii  gir1.2-glib-2.0:arm64                  1.72.0-1+b1                       arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gmenu-3.0:arm64                 3.36.0-1                          arm64        GObject introspection data for the GNOME menu library
-ii  gir1.2-gnomebluetooth-3.0:arm64        42.0-1                            arm64        Introspection data for GnomeBluetooth
+ii  gir1.2-gnomebluetooth-3.0:arm64        42.0-2                            arm64        Introspection data for GnomeBluetooth
 ii  gir1.2-gnomedesktop-3.0:arm64          42.0-1                            arm64        Introspection data for GnomeDesktop (GTK 3)
 ii  gir1.2-gnomedesktop-4.0:arm64          42.0-1                            arm64        Introspection data for GnomeDesktop (GTK 4)
-ii  gir1.2-goa-1.0:arm64                   3.43.1-1                          arm64        Introspection data for GNOME Online Accounts
+ii  gir1.2-goa-1.0:arm64                   3.44.0-1                          arm64        Introspection data for GNOME Online Accounts
 ii  gir1.2-graphene-1.0:arm64              1.10.8-1                          arm64        library of graphic data types (introspection files)
 ii  gir1.2-grilo-0.3:arm64                 0.3.14-1                          arm64        Framework for discovering and browsing media - GObject introspection data
 ii  gir1.2-gst-plugins-base-1.0:arm64      1.20.1-1                          arm64        GObject introspection data for the GStreamer Plugins Base library
@@ -182,7 +182,7 @@ ii  glmark2-wayland                        2021.10~git.e359bb0-2             arm
 ii  glshim                                 0.42-0linarostretch1              arm64        Shim that translates OpenGL 1.x into OpenGL ES.
 ii  gnome-backgrounds                      42.0-1                            all          Set of backgrounds packaged with the GNOME desktop
 ii  gnome-bluetooth                        3.34.5-7                          arm64        GNOME Bluetooth Send To app
-ii  gnome-bluetooth-3-common               42.0-1                            all          GNOME Bluetooth 3 common files
+ii  gnome-bluetooth-3-common               42.0-2                            all          GNOME Bluetooth 3 common files
 ii  gnome-bluetooth-common                 3.34.5-7                          all          GNOME Bluetooth common files
 ii  gnome-calculator                       1:42.0-3                          arm64        GNOME desktop calculator
 ii  gnome-characters                       42.0-1                            arm64        character map application
@@ -198,7 +198,7 @@ ii  gnome-keyring                          40.0-3                            arm
 ii  gnome-logs                             42.0-1                            arm64        viewer for the systemd journal
 ii  gnome-menus                            3.36.0-1                          arm64        GNOME implementation of the freedesktop menu specification
 ii  gnome-music                            42.0-1                            arm64        Music is the new GNOME music playing application
-ii  gnome-online-accounts                  3.43.1-1                          arm64        service to manage online accounts for the GNOME desktop
+ii  gnome-online-accounts                  3.44.0-1                          arm64        service to manage online accounts for the GNOME desktop
 ii  gnome-online-miners                    3.34.0-4                          arm64        Crawls through your online content
 ii  gnome-photos                           42.0-1                            arm64        application to access, organize and share your photos with GNOME
 ii  gnome-session                          42.0-1                            all          GNOME Session Manager - GNOME 3 session
@@ -354,7 +354,7 @@ ii  libboost-regex1.74.0:arm64             1.74.0-14                         arm
 ii  libbpf0:arm64                          1:0.7.0-2                         arm64        eBPF helper library (shared library)
 ii  libbrotli1:arm64                       1.0.9-2+b3                        arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbs2b0:arm64                         3.1.0+dfsg-5                      arm64        Bauer stereophonic-to-binaural DSP library
-ii  libbsd0:arm64                          0.11.5-1+b1                       arm64        utility functions from BSD systems - shared library
+ii  libbsd0:arm64                          0.11.6-1                          arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                       1.0.8-5                           arm64        high-quality block-sorting file compressor library - runtime
 ii  libc-bin                               2.33-7                            arm64        GNU C Library: Binaries
 ii  libc-dev-bin                           2.33-7                            arm64        GNU C Library: Development binaries
@@ -460,7 +460,7 @@ ii  libenchant-2-2:arm64                   2.3.2-1                           arm
 ii  libepoxy0:arm64                        1.5.9-2                           arm64        OpenGL function pointer management library
 ii  liberror-perl                          0.17029-1                         all          Perl module for error/exception handling in an OO-ish way
 ii  libestr0:arm64                         0.1.10-2.1+b1                     arm64        Helper functions for handling strings (lib)
-ii  libevdev2:arm64                        1.12.0+dfsg-1                     arm64        wrapper library for evdev devices
+ii  libevdev2:arm64                        1.12.1+dfsg-1                     arm64        wrapper library for evdev devices
 ii  libevdocument3-4:arm64                 42.1-2                            arm64        Document (PostScript, PDF) rendering library
 ii  libevent-2.1-7:arm64                   2.1.12-stable-1                   arm64        Asynchronous event notification library
 ii  libevview3-3:arm64                     42.1-2                            arm64        Document (PostScript, PDF) rendering library - Gtk+ widgets
@@ -532,7 +532,7 @@ ii  libgme0:arm64                          0.6.3-2                           arm
 ii  libgmp10:arm64                         2:6.2.1+dfsg-3                    arm64        Multiprecision arithmetic library
 ii  libgnome-autoar-0-0:arm64              0.4.3-1                           arm64        Archives integration support for GNOME
 ii  libgnome-bg-4-1:arm64                  42.0-1                            arm64        Utility library for background images - runtime files
-ii  libgnome-bluetooth-3.0-13:arm64        42.0-1                            arm64        GNOME Bluetooth 3 support library
+ii  libgnome-bluetooth-3.0-13:arm64        42.0-2                            arm64        GNOME Bluetooth 3 support library
 ii  libgnome-bluetooth13:arm64             3.34.5-7                          arm64        GNOME Bluetooth tools - support library
 ii  libgnome-desktop-3-19:arm64            42.0-1                            arm64        Utility library for the GNOME desktop - GTK 3 version
 ii  libgnome-desktop-4-1:arm64             42.0-1                            arm64        Utility library for the GNOME desktop - runtime files
@@ -540,9 +540,9 @@ ii  libgnome-menu-3-0:arm64                3.36.0-1                          arm
 ii  libgnomekbd-common                     3.26.1-2                          all          GNOME library to manage keyboard configuration - common files
 ii  libgnomekbd8:arm64                     3.26.1-2                          arm64        GNOME library to manage keyboard configuration - shared library
 ii  libgnutls30:arm64                      3.7.3-4+b1                        arm64        GNU TLS library - main runtime library
-ii  libgoa-1.0-0b:arm64                    3.43.1-1                          arm64        library for GNOME Online Accounts
-ii  libgoa-1.0-common                      3.43.1-1                          all          library for GNOME Online Accounts - common files
-ii  libgoa-backend-1.0-1:arm64             3.43.1-1                          arm64        backend library for GNOME Online Accounts
+ii  libgoa-1.0-0b:arm64                    3.44.0-1                          arm64        library for GNOME Online Accounts
+ii  libgoa-1.0-common                      3.44.0-1                          all          library for GNOME Online Accounts - common files
+ii  libgoa-backend-1.0-1:arm64             3.44.0-1                          arm64        backend library for GNOME Online Accounts
 ii  libgom-1.0-0:arm64                     0.4-1                             arm64        Object mapper from GObjects to SQLite
 ii  libgomp1:arm64                         12-20220319-1                     arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64                    1.43-3                            arm64        GnuPG development runtime library
@@ -1006,7 +1006,7 @@ ii  linaro-lxpanel-icons                   0.6-0linaro1                      all
 ii  linaro-overlay-minimal                 1112.14                           all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                             4.8                               all          Linux image base package
 ii  linux-image-5.15.0-qcomlt-arm64        5.15.7-00005-19-252               arm64        Linux kernel, version 5.15.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                   5.16.14-1                         arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64                   5.16.18-1                         arm64        Linux support headers for userspace development
 ii  lm-sensors                             1:3.6.0-7                         arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                  1:4.11.1+dfsg1-2                  arm64        system login tools
 ii  logrotate                              3.19.0-2                          arm64        Log rotation utility
@@ -1123,6 +1123,7 @@ ii  python3-tz                             2022.1-1                          all
 ii  python3-ufolib2                        0.13.1+dfsg1-1                    all          Unified Font Object (UFO) fonts library
 ii  python3-unicodedata2                   14.0.0+ds-8                       arm64        Python unicodedata backport/updates
 ii  python3-urllib3                        1.26.9-1                          all          HTTP library with thread-safe connection pooling for Python3
+ii  python3-yaml                           5.4.1-1+b1                        arm64        YAML parser and emitter for Python3
 ii  python3.10                             3.10.4-1                          arm64        Interactive high-level object-oriented language (version 3.10)
 ii  python3.10-minimal                     3.10.4-1                          arm64        Minimal subset of the Python language (version 3.10)
 ii  python3.9                              3.9.12-1                          arm64        Interactive high-level object-oriented language (version 3.9)
@@ -1192,7 +1193,7 @@ ii  x11-xserver-utils                      7.7+9                             arm
 ii  xauth                                  1:1.1-1                           arm64        X authentication utility
 ii  xbitmaps                               1.1.1-2.1                         all          Base X bitmaps
 ii  xdg-dbus-proxy                         0.1.3-1                           arm64        filtering D-Bus proxy
-ii  xdg-desktop-portal                     1.14.1-2                          arm64        desktop integration portal for Flatpak and Snap
+ii  xdg-desktop-portal                     1.14.2-1                          arm64        desktop integration portal for Flatpak and Snap
 ii  xdg-desktop-portal-gnome               42.0.1-1                          arm64        GNOME portal backend for xdg-desktop-portal
 ii  xdg-desktop-portal-gtk                 1.14.0-1                          arm64        GTK+/GNOME portal backend for xdg-desktop-portal
 ii  xinit                                  1.4.0-1                           arm64        X server initialisation tool
