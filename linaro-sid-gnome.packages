@@ -76,8 +76,8 @@ ii  distro-info-data                     0.52                              all  
 ii  dmidecode                            3.3-3                             arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.175-2.1                    arm64        Linux Kernel Device Mapper userspace library
 ii  dmz-cursor-theme                     0.4.5                             all          Style neutral, scalable cursor theme
-ii  dpkg                                 1.21.6                            arm64        Debian package management system
-ii  dpkg-dev                             1.21.6                            all          Debian package development tools
+ii  dpkg                                 1.21.7                            arm64        Debian package management system
+ii  dpkg-dev                             1.21.7                            all          Debian package development tools
 ii  e2fsprogs                            1.46.5-2                          arm64        ext2/ext3/ext4 file system utilities
 ii  emacsen-common                       3.0.4                             all          Common facilities for all emacsen
 ii  eog                                  42.0-1                            arm64        Eye of GNOME graphics viewer program
@@ -137,7 +137,7 @@ ii  gir1.2-gdm-1.0:arm64                 42.0-1                            arm64
 ii  gir1.2-geoclue-2.0:arm64             2.5.7-3                           arm64        convenience library to interact with geoinformation service (introspection)
 ii  gir1.2-glib-2.0:arm64                1.72.0-1+b1                       arm64        Introspection data for GLib, GObject, Gio and GModule
 ii  gir1.2-gmenu-3.0:arm64               3.36.0-1                          arm64        GObject introspection data for the GNOME menu library
-ii  gir1.2-gnomebluetooth-3.0:arm64      42.0-2                            arm64        Introspection data for GnomeBluetooth
+ii  gir1.2-gnomebluetooth-3.0:arm64      42.0-3                            arm64        Introspection data for GnomeBluetooth
 ii  gir1.2-gnomedesktop-3.0:arm64        42.0-1                            arm64        Introspection data for GnomeDesktop (GTK 3)
 ii  gir1.2-gnomedesktop-4.0:arm64        42.0-1                            arm64        Introspection data for GnomeDesktop (GTK 4)
 ii  gir1.2-goa-1.0:arm64                 3.44.0-1                          arm64        Introspection data for GNOME Online Accounts
@@ -160,7 +160,7 @@ ii  gir1.2-nma-1.0:arm64                 1.8.36-1                          arm64
 ii  gir1.2-notify-0.7:arm64              0.7.9-3                           arm64        sends desktop notifications to a notification daemon (Introspection files)
 ii  gir1.2-packagekitglib-1.0            1.2.5-3                           arm64        GObject introspection data for the PackageKit GLib library
 ii  gir1.2-pango-1.0:arm64               1.50.6+ds-1                       arm64        Layout and rendering of internationalized text - gir bindings
-ii  gir1.2-peas-1.0:arm64                1.32.0-1                          arm64        Application plugin library (introspection files)
+ii  gir1.2-peas-1.0:arm64                1.32.0-1+b1                       arm64        Application plugin library (introspection files)
 ii  gir1.2-polkit-1.0                    0.105-33                          arm64        GObject introspection data for PolicyKit
 ii  gir1.2-rsvg-2.0:arm64                2.52.5+dfsg-3+b1                  arm64        gir files for renderer library for SVG files
 ii  gir1.2-soup-2.4:arm64                2.74.2-3                          arm64        GObject introspection data for the libsoup HTTP library
@@ -183,7 +183,7 @@ ii  glmark2-wayland                      2021.10~git.e359bb0-2             arm64
 ii  glshim                               0.42-0linarostretch1              arm64        Shim that translates OpenGL 1.x into OpenGL ES.
 ii  gnome-backgrounds                    42.0-1                            all          Set of backgrounds packaged with the GNOME desktop
 ii  gnome-bluetooth                      3.34.5-7                          arm64        GNOME Bluetooth Send To app
-ii  gnome-bluetooth-3-common             42.0-2                            all          GNOME Bluetooth 3 common files
+ii  gnome-bluetooth-3-common             42.0-3                            all          GNOME Bluetooth 3 common files
 ii  gnome-bluetooth-common               3.34.5-7                          all          GNOME Bluetooth common files
 ii  gnome-calculator                     1:42.0-3                          arm64        GNOME desktop calculator
 ii  gnome-characters                     42.0-1                            arm64        character map application
@@ -212,7 +212,7 @@ ii  gnome-shell-common                   42.0-2                            all  
 ii  gnome-shell-extensions               42.0-2                            all          Extensions to extend functionality of GNOME Shell
 ii  gnome-software                       42.0-1                            arm64        Software Center for GNOME
 ii  gnome-software-common                42.0-1                            all          Software Center for GNOME (common files)
-ii  gnome-sushi                          41.0-3                            arm64        sushi is a quick previewer for nautilus
+ii  gnome-sushi                          41.0-4                            arm64        sushi is a quick previewer for nautilus
 ii  gnome-system-monitor                 42.0-1                            arm64        Process viewer and system resource monitor for GNOME
 ii  gnome-terminal                       3.44.0-1                          arm64        GNOME terminal emulator application
 ii  gnome-terminal-data                  3.44.0-1                          all          Data files for the GNOME terminal emulator
@@ -398,7 +398,7 @@ ii  libcogl-pango20:arm64                1.22.8-3                          arm64
 ii  libcogl-path20:arm64                 1.22.8-3                          arm64        Object oriented GL/GLES Abstraction/Utility Layer
 ii  libcogl20:arm64                      1.22.8-3                          arm64        Object oriented GL/GLES Abstraction/Utility Layer
 ii  libcolamd2:arm64                     1:5.11.0+dfsg-1                   arm64        column approximate minimum degree ordering library for sparse matrices
-ii  libcolord-gtk1:arm64                 0.3.0-1                           arm64        GTK+ convenience library for interacting with colord
+ii  libcolord-gtk1:arm64                 0.3.0-3                           arm64        GTK+ convenience library for interacting with colord
 ii  libcolord2:arm64                     1.4.6-1                           arm64        system service to manage device colour profiles -- runtime
 ii  libcolorhug2:arm64                   1.4.6-1                           arm64        library to access the ColorHug colourimeter -- runtime
 ii  libcom-err2:arm64                    1.46.5-2                          arm64        common error description library
@@ -435,7 +435,7 @@ ii  libdjvulibre-text                    3.5.28-2                          all  
 ii  libdjvulibre21:arm64                 3.5.28-2                          arm64        Runtime support for the DjVu image format
 ii  libdmapsharing-3.0-2:arm64           2.9.41-3+b1                       arm64        DMAP client and server library - runtime
 ii  libdns-export1110                    1:9.11.19+dfsg-2.1                arm64        Exported DNS Shared Library
-ii  libdpkg-perl                         1.21.6                            all          Dpkg perl modules
+ii  libdpkg-perl                         1.21.7                            all          Dpkg perl modules
 ii  libdrm-amdgpu1:arm64                 2.4.110-1                         arm64        Userspace interface to amdgpu-specific kernel DRM services -- runtime
 ii  libdrm-common                        2.4.110-1                         all          Userspace interface to kernel DRM services -- common files
 ii  libdrm-nouveau2:arm64                2.4.110-1                         arm64        Userspace interface to nouveau-specific kernel DRM services -- runtime
@@ -533,7 +533,7 @@ ii  libgme0:arm64                        0.6.3-2                           arm64
 ii  libgmp10:arm64                       2:6.2.1+dfsg-3                    arm64        Multiprecision arithmetic library
 ii  libgnome-autoar-0-0:arm64            0.4.3-1                           arm64        Archives integration support for GNOME
 ii  libgnome-bg-4-1:arm64                42.0-1                            arm64        Utility library for background images - runtime files
-ii  libgnome-bluetooth-3.0-13:arm64      42.0-2                            arm64        GNOME Bluetooth 3 support library
+ii  libgnome-bluetooth-3.0-13:arm64      42.0-3                            arm64        GNOME Bluetooth 3 support library
 ii  libgnome-bluetooth13:arm64           3.34.5-7                          arm64        GNOME Bluetooth tools - support library
 ii  libgnome-desktop-3-19:arm64          42.0-1                            arm64        Utility library for the GNOME desktop - GTK 3 version
 ii  libgnome-desktop-4-1:arm64           42.0-1                            arm64        Utility library for the GNOME desktop - runtime files
@@ -746,7 +746,7 @@ ii  libpci3:arm64                        1:3.7.0-6                         arm64
 ii  libpciaccess0:arm64                  0.16-3                            arm64        Generic PCI access library for X
 ii  libpcre2-8-0:arm64                   10.39-3                           arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
 ii  libpcre3:arm64                       2:8.39-13                         arm64        Old Perl 5 Compatible Regular Expression Library - runtime files
-ii  libpeas-1.0-0:arm64                  1.32.0-1                          arm64        Application plugin library
+ii  libpeas-1.0-0:arm64                  1.32.0-1+b1                       arm64        Application plugin library
 ii  libpeas-common                       1.32.0-1                          all          Application plugin library (common files)
 ii  libperl5.34:arm64                    5.34.0-3                          arm64        shared Perl library
 ii  libpgm-5.3-0:arm64                   5.3.128~dfsg-2                    arm64        OpenPGM shared library
@@ -776,7 +776,7 @@ ii  libpulse0:arm64                      15.0+dfsg1-4                      arm64
 ii  libpulsedsp:arm64                    15.0+dfsg1-4                      arm64        PulseAudio OSS pre-load library
 ii  libpwquality-common                  1.4.4-1                           all          library for password quality checking and generation (data files)
 ii  libpwquality1:arm64                  1.4.4-1+b1                        arm64        library for password quality checking and generation
-ii  libpython2.7-minimal:arm64           2.7.18-13                         arm64        Minimal subset of the Python language (version 2.7)
+ii  libpython2.7-minimal:arm64           2.7.18-13.1                       arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython3-stdlib:arm64              3.10.4-1                          arm64        interactive high-level object-oriented language (default python3 version)
 ii  libpython3.10:arm64                  3.10.4-1                          arm64        Shared Python runtime library (version 3.10)
 ii  libpython3.10-minimal:arm64          3.10.4-1                          arm64        Minimal subset of the Python language (version 3.10)
@@ -917,8 +917,8 @@ ii  libvpx7:arm64                        1.11.0-2                          arm64
 ii  libvte-2.91-0:arm64                  0.68.0-1                          arm64        Terminal emulator widget for GTK+ 3.0 - runtime files
 ii  libvte-2.91-common                   0.68.0-1                          arm64        Terminal emulator widget for GTK+ 3.0 - common files
 ii  libvulkan1:arm64                     1.3.204.1-2                       arm64        Vulkan loader library
-ii  libwacom-common                      2.1.0-2                           all          Wacom model feature query library (common files)
-ii  libwacom9:arm64                      2.1.0-2                           arm64        Wacom model feature query library
+ii  libwacom-common                      2.2.0-1                           all          Wacom model feature query library (common files)
+ii  libwacom9:arm64                      2.2.0-1                           arm64        Wacom model feature query library
 ii  libwavpack1:arm64                    5.4.0-1                           arm64        audio codec (lossy and lossless) - library
 ii  libwayland-client0:arm64             1.20.0-1                          arm64        wayland compositor infrastructure - client library
 ii  libwayland-cursor0:arm64             1.20.0-1                          arm64        wayland compositor infrastructure - cursor library
@@ -935,9 +935,9 @@ ii  libwoff1:arm64                       1.0.2-1+b1                        arm64
 ii  libwpe-1.0-1:arm64                   1.12.0-1                          arm64        Base library for the WPE WebKit port
 ii  libwpebackend-fdo-1.0-1:arm64        1.12.0-1                          arm64        WPE backend for FreeDesktop.org
 ii  libwrap0:arm64                       7.6.q-31                          arm64        Wietse Venema's TCP wrappers library
-ii  libx11-6:arm64                       2:1.7.2-2+b1                      arm64        X11 client-side library
-ii  libx11-data                          2:1.7.2-2                         all          X11 client-side library
-ii  libx11-xcb1:arm64                    2:1.7.2-2+b1                      arm64        Xlib/XCB interface library
+ii  libx11-6:arm64                       2:1.7.4-1                         arm64        X11 client-side library
+ii  libx11-data                          2:1.7.4-1                         all          X11 client-side library
+ii  libx11-xcb1:arm64                    2:1.7.4-1                         arm64        Xlib/XCB interface library
 ii  libx264-163:arm64                    2:0.163.3060+git5db6aa6-2         arm64        x264 video coding library
 ii  libx265-199:arm64                    3.5-2                             arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                        1:1.0.9-1                         arm64        X11 authorisation library
@@ -964,7 +964,7 @@ ii  libxdmcp6:arm64                      1:1.1.2-3                         arm64
 ii  libxext6:arm64                       2:1.3.4-1                         arm64        X11 miscellaneous extension library
 ii  libxfixes3:arm64                     1:6.0.0-1                         arm64        X11 miscellaneous 'fixes' extension library
 ii  libxfont2:arm64                      1:2.0.5-1                         arm64        X11 font rasterisation library
-ii  libxft2:arm64                        2.3.2-2                           arm64        FreeType-based font drawing library for X
+ii  libxft2:arm64                        2.3.4-1                           arm64        FreeType-based font drawing library for X
 ii  libxi6:arm64                         2:1.8-1                           arm64        X11 Input extension library
 ii  libxinerama1:arm64                   2:1.1.4-3                         arm64        X11 Xinerama extension library
 ii  libxkbcommon-x11-0:arm64             1.4.0-1                           arm64        library to create keymaps with the XKB X11 protocol
@@ -1071,7 +1071,7 @@ ii  pulseaudio-utils                     15.0+dfsg1-4                      arm64
 ii  python-apt-common                    2.3.0                             all          Python interface to libapt-pkg (locales)
 ii  python-matplotlib-data               3.5.1-2                           all          Python based plotting system (data package)
 ii  python2-minimal                      2.7.18-3                          arm64        minimal subset of the Python2 language
-ii  python2.7-minimal                    2.7.18-13                         arm64        Minimal subset of the Python language (version 2.7)
+ii  python2.7-minimal                    2.7.18-13.1                       arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                              3.10.4-1                          arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-appdirs                      1.4.4-2                           all          determining appropriate platform-specific directories (Python 3)
 ii  python3-apt                          2.3.0+b1                          arm64        Python 3 interface to libapt-pkg
@@ -1190,7 +1190,7 @@ ii  x11-common                           1:7.7+23                          all  
 ii  x11-utils                            7.7+5                             arm64        X11 utilities
 ii  x11-xkb-utils                        7.7+5                             arm64        X11 XKB utilities
 ii  x11-xserver-utils                    7.7+9                             arm64        X server utilities
-ii  xauth                                1:1.1-1                           arm64        X authentication utility
+ii  xauth                                1:1.1.1-1                         arm64        X authentication utility
 ii  xbitmaps                             1.1.1-2.1                         all          Base X bitmaps
 ii  xdg-dbus-proxy                       0.1.3-1                           arm64        filtering D-Bus proxy
 ii  xdg-desktop-portal                   1.14.2-1                          arm64        desktop integration portal for Flatpak and Snap
@@ -1204,7 +1204,7 @@ ii  xserver-xorg-core                    2:21.1.3-2+b1                     arm64
 ii  xserver-xorg-input-evdev             1:2.10.6-2+b1                     arm64        X.Org X server -- evdev input driver
 ii  xserver-xorg-video-fbdev             1:0.5.0-2                         arm64        X.Org X server -- fbdev display driver
 ii  xterm                                372-1                             arm64        X terminal emulator
-ii  xwayland                             2:22.1.0-1                        arm64        X server for running X clients under Wayland
+ii  xwayland                             2:22.1.1-1                        arm64        X server for running X clients under Wayland
 ii  xxd                                  2:8.2.3995-1+b3                   arm64        tool to make (or reverse) a hex dump
 ii  xz-utils                             5.2.5-2                           arm64        XZ-format compression utilities
 ii  yelp                                 42.1-1                            arm64        Help browser for GNOME
