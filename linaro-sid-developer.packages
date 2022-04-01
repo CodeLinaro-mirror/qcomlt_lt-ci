@@ -49,8 +49,8 @@ ii  distro-info-data                     0.52                              all  
 ii  dmidecode                            3.3-3                             arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.175-2.1                    arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                         2.86-1.1                          arm64        Small caching DNS proxy and DHCP/TFTP server
-ii  dpkg                                 1.21.6                            arm64        Debian package management system
-ii  dpkg-dev                             1.21.6                            all          Debian package development tools
+ii  dpkg                                 1.21.7                            arm64        Debian package management system
+ii  dpkg-dev                             1.21.7                            all          Debian package development tools
 ii  e2fsprogs                            1.46.5-2                          arm64        ext2/ext3/ext4 file system utilities
 ii  eject                                2.37.3-1+b1                       arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                               1:1.34-1                          arm64        utility to monitor Linux input device events
@@ -179,7 +179,7 @@ ii  libdebuginfod1:arm64                 0.186-1                           arm64
 ii  libdeflate0:arm64                    1.10-2                            arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.175-2.1                    arm64        Linux Kernel Device Mapper userspace library
 ii  libdns-export1110                    1:9.11.19+dfsg-2.1                arm64        Exported DNS Shared Library
-ii  libdpkg-perl                         1.21.6                            all          Dpkg perl modules
+ii  libdpkg-perl                         1.21.7                            all          Dpkg perl modules
 ii  libdrm-common                        2.4.110-1                         all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                        2.4.110-1                         arm64        Userspace interface to kernel DRM services -- runtime
 ii  libdw1:arm64                         0.186-1                           arm64        library that provides access to the DWARF debug information
@@ -308,7 +308,7 @@ ii  libprocps8:arm64                     2:3.3.17-7+b1                     arm64
 ii  libpsl5:arm64                        0.21.0-1.2                        arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                      15.0+dfsg1-4                      arm64        PulseAudio client libraries
 ii  libpulsedsp:arm64                    15.0+dfsg1-4                      arm64        PulseAudio OSS pre-load library
-ii  libpython2.7-minimal:arm64           2.7.18-13                         arm64        Minimal subset of the Python language (version 2.7)
+ii  libpython2.7-minimal:arm64           2.7.18-13.1                       arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython3-stdlib:arm64              3.10.4-1                          arm64        interactive high-level object-oriented language (default python3 version)
 ii  libpython3.10:arm64                  3.10.4-1                          arm64        Shared Python runtime library (version 3.10)
 ii  libpython3.10-minimal:arm64          3.10.4-1                          arm64        Minimal subset of the Python language (version 3.10)
@@ -384,9 +384,9 @@ ii  libwebp7:arm64                       1.2.2-2+b1                        arm64
 ii  libwebpmux3:arm64                    1.2.2-2+b1                        arm64        Lossy compression of digital photographic images
 ii  libwebrtc-audio-processing1:arm64    0.3-1+b1                          arm64        AudioProcessing module from the WebRTC project.
 ii  libwrap0:arm64                       7.6.q-31                          arm64        Wietse Venema's TCP wrappers library
-ii  libx11-6:arm64                       2:1.7.2-2+b1                      arm64        X11 client-side library
-ii  libx11-data                          2:1.7.2-2                         all          X11 client-side library
-ii  libx11-xcb1:arm64                    2:1.7.2-2+b1                      arm64        Xlib/XCB interface library
+ii  libx11-6:arm64                       2:1.7.4-1                         arm64        X11 client-side library
+ii  libx11-data                          2:1.7.4-1                         all          X11 client-side library
+ii  libx11-xcb1:arm64                    2:1.7.4-1                         arm64        Xlib/XCB interface library
 ii  libx264-163:arm64                    2:0.163.3060+git5db6aa6-2         arm64        x264 video coding library
 ii  libx265-199:arm64                    3.5-2                             arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                        1:1.0.9-1                         arm64        X11 authorisation library
@@ -458,7 +458,7 @@ ii  pulseaudio                           15.0+dfsg1-4                      arm64
 ii  pulseaudio-module-bluetooth          15.0+dfsg1-4                      arm64        Bluetooth module for PulseAudio sound server
 ii  pulseaudio-utils                     15.0+dfsg1-4                      arm64        Command line tools for the PulseAudio sound server
 ii  python2-minimal                      2.7.18-3                          arm64        minimal subset of the Python2 language
-ii  python2.7-minimal                    2.7.18-13                         arm64        Minimal subset of the Python language (version 2.7)
+ii  python2.7-minimal                    2.7.18-13.1                       arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                              3.10.4-1                          arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-certifi                      2020.6.20-1                       all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                      4.0.0-1                           all          universal character encoding detector for Python3

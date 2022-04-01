@@ -48,7 +48,7 @@ ii  dirmngr                              2.2.27-3+b1                       arm64
 ii  distro-info-data                     0.52                              all          information about the distributions' releases (data files)
 ii  dmidecode                            3.3-3                             arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.175-2.1                    arm64        Linux Kernel Device Mapper userspace library
-ii  dpkg                                 1.21.6                            arm64        Debian package management system
+ii  dpkg                                 1.21.7                            arm64        Debian package management system
 ii  e2fsprogs                            1.46.5-2                          arm64        ext2/ext3/ext4 file system utilities
 ii  fastrpc                              0.1-1                             arm64        Qualcomm FastRPC applications and library
 ii  fdisk                                2.37.3-1+b1                       arm64        collection of partitioning utilities
@@ -304,7 +304,7 @@ ii  libprocps8:arm64                     2:3.3.17-7+b1                     arm64
 ii  libpsl5:arm64                        0.21.0-1.2                        arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                      15.0+dfsg1-4                      arm64        PulseAudio client libraries
 ii  libpulsedsp:arm64                    15.0+dfsg1-4                      arm64        PulseAudio OSS pre-load library
-ii  libpython2.7-minimal:arm64           2.7.18-13                         arm64        Minimal subset of the Python language (version 2.7)
+ii  libpython2.7-minimal:arm64           2.7.18-13.1                       arm64        Minimal subset of the Python language (version 2.7)
 ii  libpython3-stdlib:arm64              3.10.4-1                          arm64        interactive high-level object-oriented language (default python3 version)
 ii  libpython3.10:arm64                  3.10.4-1                          arm64        Shared Python runtime library (version 3.10)
 ii  libpython3.10-minimal:arm64          3.10.4-1                          arm64        Minimal subset of the Python language (version 3.10)
@@ -374,8 +374,8 @@ ii  libvorbis0a:arm64                    1.3.7-1                           arm64
 ii  libvorbisenc2:arm64                  1.3.7-1                           arm64        encoder library for Vorbis General Audio Compression Codec
 ii  libvpx7:arm64                        1.11.0-2                          arm64        VP8 and VP9 video codec (shared library)
 ii  libvulkan1:arm64                     1.3.204.1-2                       arm64        Vulkan loader library
-ii  libwacom-common                      2.1.0-2                           all          Wacom model feature query library (common files)
-ii  libwacom9:arm64                      2.1.0-2                           arm64        Wacom model feature query library
+ii  libwacom-common                      2.2.0-1                           all          Wacom model feature query library (common files)
+ii  libwacom9:arm64                      2.2.0-1                           arm64        Wacom model feature query library
 ii  libwayland-client0:arm64             1.20.0-1                          arm64        wayland compositor infrastructure - client library
 ii  libwayland-cursor0:arm64             1.20.0-1                          arm64        wayland compositor infrastructure - cursor library
 ii  libwayland-egl1:arm64                1.20.0-1                          arm64        wayland compositor infrastructure - EGL library
@@ -384,9 +384,9 @@ ii  libwebp7:arm64                       1.2.2-2+b1                        arm64
 ii  libwebpmux3:arm64                    1.2.2-2+b1                        arm64        Lossy compression of digital photographic images
 ii  libwebrtc-audio-processing1:arm64    0.3-1+b1                          arm64        AudioProcessing module from the WebRTC project.
 ii  libwrap0:arm64                       7.6.q-31                          arm64        Wietse Venema's TCP wrappers library
-ii  libx11-6:arm64                       2:1.7.2-2+b1                      arm64        X11 client-side library
-ii  libx11-data                          2:1.7.2-2                         all          X11 client-side library
-ii  libx11-xcb1:arm64                    2:1.7.2-2+b1                      arm64        Xlib/XCB interface library
+ii  libx11-6:arm64                       2:1.7.4-1                         arm64        X11 client-side library
+ii  libx11-data                          2:1.7.4-1                         all          X11 client-side library
+ii  libx11-xcb1:arm64                    2:1.7.4-1                         arm64        Xlib/XCB interface library
 ii  libx264-163:arm64                    2:0.163.3060+git5db6aa6-2         arm64        x264 video coding library
 ii  libx265-199:arm64                    3.5-2                             arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                        1:1.0.9-1                         arm64        X11 authorisation library
@@ -418,7 +418,7 @@ ii  libxdmcp6:arm64                      1:1.1.2-3                         arm64
 ii  libxext6:arm64                       2:1.3.4-1                         arm64        X11 miscellaneous extension library
 ii  libxfixes3:arm64                     1:6.0.0-1                         arm64        X11 miscellaneous 'fixes' extension library
 ii  libxfont2:arm64                      1:2.0.5-1                         arm64        X11 font rasterisation library
-ii  libxft2:arm64                        2.3.2-2                           arm64        FreeType-based font drawing library for X
+ii  libxft2:arm64                        2.3.4-1                           arm64        FreeType-based font drawing library for X
 ii  libxi6:arm64                         2:1.8-1                           arm64        X11 Input extension library
 ii  libxinerama1:arm64                   2:1.1.4-3                         arm64        X11 Xinerama extension library
 ii  libxkbcommon-x11-0:arm64             1.4.0-1                           arm64        library to create keymaps with the XKB X11 protocol
@@ -486,7 +486,7 @@ ii  pulseaudio                           15.0+dfsg1-4                      arm64
 ii  pulseaudio-module-bluetooth          15.0+dfsg1-4                      arm64        Bluetooth module for PulseAudio sound server
 ii  pulseaudio-utils                     15.0+dfsg1-4                      arm64        Command line tools for the PulseAudio sound server
 ii  python2-minimal                      2.7.18-3                          arm64        minimal subset of the Python2 language
-ii  python2.7-minimal                    2.7.18-13                         arm64        Minimal subset of the Python language (version 2.7)
+ii  python2.7-minimal                    2.7.18-13.1                       arm64        Minimal subset of the Python language (version 2.7)
 ii  python3                              3.10.4-1                          arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-certifi                      2020.6.20-1                       all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                      4.0.0-1                           all          universal character encoding detector for Python3
@@ -540,7 +540,7 @@ ii  x11-common                           1:7.7+23                          all  
 ii  x11-utils                            7.7+5                             arm64        X11 utilities
 ii  x11-xkb-utils                        7.7+5                             arm64        X11 XKB utilities
 ii  x11-xserver-utils                    7.7+9                             arm64        X server utilities
-ii  xauth                                1:1.1-1                           arm64        X authentication utility
+ii  xauth                                1:1.1.1-1                         arm64        X authentication utility
 ii  xinit                                1.4.0-1                           arm64        X server initialisation tool
 ii  xkb-data                             2.33-1                            all          X Keyboard Extension (XKB) configuration data
 ii  xserver-common                       2:21.1.3-2                        all          common files used by various X servers
