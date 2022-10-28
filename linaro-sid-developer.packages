@@ -31,7 +31,7 @@ ii  cpp-12                               12.2.0-7                           arm6
 ii  cpufrequtils                         008-2                              arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                 3.0pl1-150+b1                      arm64        process scheduling daemon
 ii  cron-daemon-common                   3.0pl1-150                         all          process scheduling daemon's configuration files
-ii  curl                                 7.85.0-1                           arm64        command line tool for transferring data with URL syntax
+ii  curl                                 7.86.0-1                           arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.11+git20210903+057cd650a4ed-9  arm64        POSIX-compliant shell
 ii  dbus                                 1.14.4-1                           arm64        simple interprocess messaging system (system message bus)
 ii  dbus-bin                             1.14.4-1                           arm64        simple interprocess messaging system (command line utilities)
@@ -91,7 +91,6 @@ ii  gpgsm                                2.2.40-1                           arm6
 ii  gpgv                                 2.2.40-1                           arm64        GNU privacy guard - signature verification tool
 ii  grep                                 3.8-3                              arm64        GNU grep, egrep and fgrep
 ii  gzip                                 1.12-1                             arm64        GNU compression utilities
-ii  hostapd                              2:2.10-9+b2                        arm64        access point and authentication server for Wi-Fi and Ethernet
 ii  hostname                             3.23                               arm64        utility to set/show the host name or domain name
 ii  htop                                 3.2.1-1                            arm64        interactive processes viewer
 ii  i2c-tools                            4.3-2+b1                           arm64        heterogeneous set of I2C tools for Linux
@@ -169,8 +168,8 @@ ii  libcryptsetup12:arm64                2:2.5.0-5                          arm6
 ii  libctf-nobfd0:arm64                  2.39-8                             arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                        2.39-8                             arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcups2:arm64                       2.4.2-1+b2                         arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                7.85.0-1                           arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                       7.85.0-1                           arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                7.86.0-1                           arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                       7.86.0-1                           arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                     0.2.13-2+b1                        arm64        Double-array trie library
 ii  libdav1d6:arm64                      1.0.0-2                            arm64        fast and small AV1 video stream decoder (shared library)
 ii  libdb5.3:arm64                       5.3.28+dfsg1-0.10                  arm64        Berkeley v5.3 Database Libraries [runtime]
@@ -495,7 +494,7 @@ ii  rfkill                               2.38.1-1.1+b1                      arm6
 ii  rmtfs                                0.2+git20220718-2                  arm64        Qualcomm Remote Filesystem Service implementation
 ii  rpcsvc-proto                         1.4.2-4                            arm64        RPC protocol compiler and definitions
 ii  rsync                                3.2.6-4+b1                         arm64        fast, versatile, remote (and local) file-copying tool
-ii  rsyslog                              8.2210.0-1                         arm64        reliable system and kernel logging daemon
+ii  rsyslog                              8.2210.0-2                         arm64        reliable system and kernel logging daemon
 ii  runit-helper                         2.15.0                             all          dh-runit implementation detail
 ii  sed                                  4.8-1                              arm64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                       0.0.17                             all          Utilities for sensible alternative selection
