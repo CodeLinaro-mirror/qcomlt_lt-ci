@@ -8,7 +8,7 @@ ii  adduser                              3.129                              all 
 ii  anacron                              2.3-35+b1                          arm64        cron-like program that doesn't go by time
 ii  apt                                  2.5.4                              arm64        commandline package manager
 ii  apt-utils                            2.5.4                              arm64        package management related utility programs
-ii  babeltrace                           1.5.8-3                            arm64        Trace conversion program
+ii  babeltrace                           1.5.11-1                           arm64        Trace conversion program
 ii  base-files                           12.3                               arm64        Debian base system miscellaneous files
 ii  base-passwd                          3.6.1                              arm64        Debian base system master password and group files
 ii  bash                                 5.2-2                              arm64        GNU Bourne Again SHell
@@ -127,7 +127,7 @@ ii  libasan8:arm64                       12.2.0-7                           arm6
 ii  libasound2:arm64                     1.2.7.2-1                          arm64        shared library for ALSA applications
 ii  libasound2-data                      1.2.7.2-1                          all          Configuration files and profiles for ALSA drivers
 ii  libasound2-plugins:arm64             1.2.7.1-1                          arm64        ALSA library additional plugins
-ii  libassuan0:arm64                     2.5.5-4                            arm64        IPC library for the GnuPG components
+ii  libassuan0:arm64                     2.5.5-5                            arm64        IPC library for the GnuPG components
 ii  libasyncns0:arm64                    0.8-6+b3                           arm64        Asynchronous name service query library
 ii  libatomic1:arm64                     12.2.0-7                           arm64        support library providing __atomic built-in functions
 ii  libattr1:arm64                       1:2.5.1-1                          arm64        extended attribute handling - shared library
@@ -138,7 +138,7 @@ ii  libavahi-common-data:arm64           0.8-6+b1                           arm6
 ii  libavahi-common3:arm64               0.8-6+b1                           arm64        Avahi common library
 ii  libavcodec59:arm64                   7:5.1.2-1                          arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
 ii  libavutil57:arm64                    7:5.1.2-1                          arm64        FFmpeg library with functions for simplifying programming - runtime files
-ii  libbabeltrace1:arm64                 1.5.8-3                            arm64        Babeltrace conversion libraries
+ii  libbabeltrace1:arm64                 1.5.11-1                           arm64        Babeltrace conversion libraries
 ii  libbinutils:arm64                    2.39-8                             arm64        GNU binary utilities (private shared library)
 ii  libblkid1:arm64                      2.38.1-1.1+b1                      arm64        block device ID library
 ii  libbluetooth3:arm64                  5.65-1+b1                          arm64        Library to use the BlueZ Linux Bluetooth stack
