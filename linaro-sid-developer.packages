@@ -147,11 +147,11 @@ ii  libbpf1:arm64                        1:1.0.1-2                          arm6
 ii  libbrotli1:arm64                     1.0.9-2+b5                         arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                        0.11.7-1                           arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                     1.0.8-5+b1                         arm64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                             2.36-4                             arm64        GNU C Library: Binaries
-ii  libc-dev-bin                         2.36-4                             arm64        GNU C Library: Development binaries
-ii  libc6:arm64                          2.36-4                             arm64        GNU C Library: Shared libraries
-ii  libc6-dbg:arm64                      2.36-4                             arm64        GNU C Library: detached debugging symbols
-ii  libc6-dev:arm64                      2.36-4                             arm64        GNU C Library: Development Libraries and Header Files
+ii  libc-bin                             2.36-5                             arm64        GNU C Library: Binaries
+ii  libc-dev-bin                         2.36-5                             arm64        GNU C Library: Development binaries
+ii  libc6:arm64                          2.36-5                             arm64        GNU C Library: Shared libraries
+ii  libc6-dbg:arm64                      2.36-5                             arm64        GNU C Library: detached debugging symbols
+ii  libc6-dev:arm64                      2.36-5                             arm64        GNU C Library: Development Libraries and Header Files
 ii  libcairo-gobject2:arm64              1.16.0-6                           arm64        Cairo 2D vector graphics library (GObject library)
 ii  libcairo2:arm64                      1.16.0-6                           arm64        Cairo 2D vector graphics library
 ii  libcap-ng0:arm64                     0.8.3-1+b2                         arm64        alternate POSIX capabilities library
