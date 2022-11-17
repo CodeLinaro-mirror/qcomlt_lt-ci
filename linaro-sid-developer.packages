@@ -216,7 +216,7 @@ ii  libgpm2:arm64                        1.20.7-10+b1                       arm6
 ii  libgprofng0:arm64                    2.39-8                             arm64        GNU Next Generation profiler (runtime library)
 ii  libgraphite2-3:arm64                 1.3.14-1                           arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                        1.0.22-1                           arm64        Shared libraries for GSM speech compressor
-ii  libgssapi-krb5-2:arm64               1.20-1+b1                          arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ii  libgssapi-krb5-2:arm64               1.20.1-1                           arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii  libgstreamer-plugins-base1.0-0:arm64 1.20.4-1                           arm64        GStreamer libraries from the "base" set
 ii  libgstreamer1.0-0:arm64              1.20.4-1                           arm64        Core GStreamer libraries and elements
 ii  libharfbuzz0b:arm64                  5.2.0-2+b1                         arm64        OpenType text shaping engine (shared library)
@@ -236,12 +236,12 @@ ii  libjansson4:arm64                    2.14-2                             arm6
 ii  libjbig0:arm64                       2.1-6                              arm64        JBIGkit libraries
 ii  libjpeg62-turbo:arm64                1:2.1.2-1+b1                       arm64        libjpeg-turbo JPEG runtime library
 ii  libjson-c5:arm64                     0.16-2                             arm64        JSON manipulation library - shared library
-ii  libk5crypto3:arm64                   1.20-1+b1                          arm64        MIT Kerberos runtime libraries - Crypto Library
+ii  libk5crypto3:arm64                   1.20.1-1                           arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkeyutils1:arm64                   1.6.3-1                            arm64        Linux Key Management Utilities (library)
 ii  libklibc:arm64                       2.0.11-1                           arm64        minimal libc subset for use with initramfs
 ii  libkmod2:arm64                       30+20220905-1                      arm64        libkmod shared library
-ii  libkrb5-3:arm64                      1.20-1+b1                          arm64        MIT Kerberos runtime libraries
-ii  libkrb5support0:arm64                1.20-1+b1                          arm64        MIT Kerberos runtime libraries - Support library
+ii  libkrb5-3:arm64                      1.20.1-1                           arm64        MIT Kerberos runtime libraries
+ii  libkrb5support0:arm64                1.20.1-1                           arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                       1.6.2-3                            arm64        X.509 and CMS support library
 ii  liblcms2-2:arm64                     2.13.1-1+b1                        arm64        Little CMS 2 color management library
 ii  libldap-2.5-0:arm64                  2.5.13+dfsg-2+b1                   arm64        OpenLDAP libraries
