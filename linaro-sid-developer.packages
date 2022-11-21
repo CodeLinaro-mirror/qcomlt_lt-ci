@@ -357,7 +357,7 @@ ii  libsystemd0:arm64                    252.1-1                            arm6
 ii  libtasn1-6:arm64                     4.19.0-2                           arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                        1.4.7-2                            arm64        Trivial Database - shared library
 ii  libteamdctl0:arm64                   1.31-1                             arm64        library for communication with `teamd` process
-ii  libtext-charwidth-perl               0.04-10+b3                         arm64        get display widths of characters on the terminal
+ii  libtext-charwidth-perl:arm64         0.04-11                            arm64        get display widths of characters on the terminal
 ii  libtext-glob-perl                    0.11-3                             all          Perl module for matching globbing patterns against text
 ii  libtext-iconv-perl                   1.7-7+b3                           arm64        module to convert between character sets in Perl
 ii  libtext-wrapi18n-perl                0.06-10                            all          internationalized substitute of Text::Wrap
@@ -508,7 +508,7 @@ ii  systemd                              252.1-1                            arm6
 ii  systemd-sysv                         252.1-1                            arm64        system and service manager - SysV links
 ii  sysv-rc                              3.05-7                             all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                       3.05-7                             arm64        System-V-like utilities
-ii  tar                                  1.34+dfsg-1                        arm64        GNU version of the tar archiving utility
+ii  tar                                  1.34+dfsg-1.1                      arm64        GNU version of the tar archiving utility
 ii  tasksel                              3.70                               all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                         3.70                               all          official tasks used for installation of Debian systems
 ii  tqftpserv                            0.0+git20200207-2                  arm64        TFTP server implementation for the QRTR protocol
