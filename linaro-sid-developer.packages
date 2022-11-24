@@ -251,7 +251,7 @@ ii  liblognorm5:arm64                    2.0.6-4                            arm6
 ii  liblsan0:arm64                       12.2.0-9                           arm64        LeakSanitizer -- a memory leak detector (runtime)
 ii  libltdl7:arm64                       2.4.7-5                            arm64        System independent dlopen wrapper for GNU libtool
 ii  liblz4-1:arm64                       1.9.4-1                            arm64        Fast LZ compression algorithm library - runtime
-ii  liblzma5:arm64                       5.2.7-0.1                          arm64        XZ-format compression library
+ii  liblzma5:arm64                       5.2.8-0.0                          arm64        XZ-format compression library
 ii  libmagic-mgc                         1:5.41-4                           arm64        File type determination library using "magic" numbers (compiled magic file)
 ii  libmagic1:arm64                      1:5.41-4                           arm64        Recognize the type of data in a file using "magic" numbers - library
 ii  libmd0:arm64                         1.0.4-2                            arm64        message digest functions from BSD systems - shared library
@@ -298,7 +298,7 @@ ii  libpango-1.0-0:arm64                 1.50.10+ds-1                       arm6
 ii  libpangocairo-1.0-0:arm64            1.50.10+ds-1                       arm64        Layout and rendering of internationalized text
 ii  libpangoft2-1.0-0:arm64              1.50.10+ds-1                       arm64        Layout and rendering of internationalized text
 ii  libparted2:arm64                     3.5-3                              arm64        disk partition manipulator - shared library
-ii  libpci3:arm64                        1:3.8.0-1                          arm64        PCI utilities (shared library)
+ii  libpci3:arm64                        1:3.9.0-1                          arm64        PCI utilities (shared library)
 ii  libpcre2-8-0:arm64                   10.40-2                            arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
 ii  libpcsclite1:arm64                   1.9.9-1                            arm64        Middleware to access a smart card using PC/SC (library)
 ii  libperl5.36:arm64                    5.36.0-4                           arm64        shared Perl library
@@ -451,7 +451,7 @@ ii  openssl                              3.0.7-1                            arm6
 ii  parted                               3.5-3                              arm64        disk partition manipulator
 ii  passwd                               1:4.13+dfsg1-1                     arm64        change and administer password and group data
 ii  patch                                2.7.6-7                            arm64        Apply a diff file to an original
-ii  pci.ids                              0.0~2022.10.28-1                   all          PCI ID Repository
+ii  pci.ids                              0.0~2022.11.19-1                   all          PCI ID Repository
 ii  pd-mapper                            0.0+11gd7fe25f-1                   arm64        pd-mapper QMI service
 ii  perl                                 5.36.0-4                           arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                            5.36.0-4                           arm64        minimal Perl system
@@ -480,7 +480,7 @@ ii  python3-ntp                          1.2.1+dfsg1-8                      arm6
 ii  python3-pexpect                      4.8.0-3                            all          Python 3 module for automating interactive applications
 ii  python3-pkg-resources                65.5.0-1                           all          Package Discovery and Resource Access using pkg_resources
 ii  python3-ptyprocess                   0.7.0-3                            all          Run a subprocess in a pseudo terminal from Python 3
-ii  python3-requests                     2.27.1+dfsg-1                      all          elegant and simple HTTP library for Python3, built for human beings
+ii  python3-requests                     2.28.1+dfsg-1                      all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                          1.16.0-4                           all          Python 2 and 3 compatibility library
 ii  python3-urllib3                      1.26.12-1                          all          HTTP library with thread-safe connection pooling for Python3
 ii  python3-yaml                         6.0-3+b1                           arm64        YAML parser and emitter for Python3
@@ -534,6 +534,6 @@ ii  wpasupplicant                        2:2.10-9+b2                        arm6
 ii  x11-common                           1:7.7+23                           all          X Window System (X.Org) infrastructure
 ii  xkb-data                             2.35.1-1                           all          X Keyboard Extension (XKB) configuration data
 ii  xml-core                             0.18+nmu1                          all          XML infrastructure and XML catalog file support
-ii  xz-utils                             5.2.7-0.1                          arm64        XZ-format compression utilities
+ii  xz-utils                             5.2.8-0.0                          arm64        XZ-format compression utilities
 ii  zip                                  3.0-12                             arm64        Archiver for .zip files
 ii  zlib1g:arm64                         1:1.2.13.dfsg-1                    arm64        compression library - runtime
