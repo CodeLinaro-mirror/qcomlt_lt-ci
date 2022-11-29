@@ -29,8 +29,8 @@ ii  cpio                                 2.13+dfsg-7.1                      arm6
 ii  cpp                                  4:12.2.0-1                         arm64        GNU C preprocessor (cpp)
 ii  cpp-12                               12.2.0-9                           arm64        GNU C preprocessor
 ii  cpufrequtils                         008-2                              arm64        utilities to deal with the cpufreq Linux kernel feature
-ii  cron                                 3.0pl1-151                         arm64        process scheduling daemon
-ii  cron-daemon-common                   3.0pl1-151                         all          process scheduling daemon's configuration files
+ii  cron                                 3.0pl1-153                         arm64        process scheduling daemon
+ii  cron-daemon-common                   3.0pl1-153                         all          process scheduling daemon's configuration files
 ii  curl                                 7.86.0-2                           arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.11+git20210903+057cd650a4ed-9  arm64        POSIX-compliant shell
 ii  dbus                                 1.14.4-1                           arm64        simple interprocess messaging system (system message bus)
@@ -38,10 +38,10 @@ ii  dbus-bin                             1.14.4-1                           arm6
 ii  dbus-daemon                          1.14.4-1                           arm64        simple interprocess messaging system (reference message bus)
 ii  dbus-session-bus-common              1.14.4-1                           all          simple interprocess messaging system (session bus configuration)
 ii  dbus-system-bus-common               1.14.4-1                           all          simple interprocess messaging system (system bus configuration)
-ii  debconf                              1.5.79                             all          Debian configuration management system
-ii  debconf-i18n                         1.5.79                             all          full internationalization support for debconf
+ii  debconf                              1.5.80                             all          Debian configuration management system
+ii  debconf-i18n                         1.5.80                             all          full internationalization support for debconf
 ii  debian-archive-keyring               2021.1.1                           all          GnuPG archive keys of the Debian archive
-ii  debian-keyring                       2022.08.11                         all          GnuPG keys of Debian Developers and Maintainers
+ii  debian-keyring                       2022.11.26                         all          GnuPG keys of Debian Developers and Maintainers
 ii  debianutils                          5.7-0.4                            arm64        Miscellaneous utilities specific to Debian
 ii  default-jre-headless                 2:1.17-73                          arm64        Standard Java or Java compatible Runtime (headless)
 ii  diffutils                            1:3.8-1                            arm64        File comparison utilities
@@ -59,13 +59,13 @@ ii  fbset                                2.1-33                             arm6
 ii  fdisk                                2.38.1-4                           arm64        collection of partitioning utilities
 ii  file                                 1:5.41-4                           arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                            4.9.0-3                            arm64        utilities for finding files--find, xargs
-ii  firmware-atheros                     20221109-2                         all          Binary firmware for Qualcomm Atheros wireless cards
-ii  firmware-misc-nonfree                20221109-2                         all          Binary firmware for various drivers in the Linux kernel
+ii  firmware-atheros                     20221109-3                         all          Binary firmware for Qualcomm Atheros wireless cards
+ii  firmware-misc-nonfree                20221109-3                         all          Binary firmware for various drivers in the Linux kernel
 ii  firmware-qcom-dragonboard410c        1034.2.1-7                         all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
 ii  firmware-qcom-dragonboard820c        01700.1-5                          all          Binary firmware for various Qualcomm drivers used on Dragonboard 820c
 ii  firmware-qcom-dragonboard845c        20190529180356-v4+linaro7          all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
 ii  firmware-qcom-rb5                    1:20210331-v4+linaro2              all          Binary firmware for various Qualcomm drivers used on Robotics RB5
-ii  firmware-qcom-soc                    20221109-2                         all          Binary firmware for Qualcomm SoCs
+ii  firmware-qcom-soc                    20221109-3                         all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                           2.13.1-4.5                         arm64        generic font configuration library - support binaries
 ii  fontconfig-config                    2.13.1-4.5                         arm64        generic font configuration library - configuration
 ii  fonts-dejavu-core                    2.37-2                             all          Vera font family derivate with additional characters
@@ -107,7 +107,7 @@ ii  iotop                                0.6-42-ga14256a-0.1+b1             arm6
 ii  iperf                                2.1.7+dfsg1-1                      arm64        Internet Protocol bandwidth measuring tool
 ii  iproute2                             6.0.0-1+b1                         arm64        networking and traffic control tools
 ii  iptables                             1.8.8-1                            arm64        administration tools for packet filtering and NAT
-ii  iputils-ping                         3:20211215-1                       arm64        Tools to test the reachability of network hosts
+ii  iputils-ping                         3:20221126-1                       arm64        Tools to test the reachability of network hosts
 ii  isc-dhcp-client                      4.4.3-P1-1                         arm64        DHCP client for automatically obtaining an IP address
 ii  isc-dhcp-common                      4.4.3-P1-1                         arm64        common manpages relevant to all of the isc-dhcp packages
 ii  iso-codes                            4.12.0-1                           all          ISO language, territory, currency, script codes and their translations
@@ -147,11 +147,11 @@ ii  libbpf1:arm64                        1:1.0.1-2                          arm6
 ii  libbrotli1:arm64                     1.0.9-2+b5                         arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                        0.11.7-1                           arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                     1.0.8-5+b1                         arm64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                             2.36-5                             arm64        GNU C Library: Binaries
-ii  libc-dev-bin                         2.36-5                             arm64        GNU C Library: Development binaries
-ii  libc6:arm64                          2.36-5                             arm64        GNU C Library: Shared libraries
-ii  libc6-dbg:arm64                      2.36-5                             arm64        GNU C Library: detached debugging symbols
-ii  libc6-dev:arm64                      2.36-5                             arm64        GNU C Library: Development Libraries and Header Files
+ii  libc-bin                             2.36-6                             arm64        GNU C Library: Binaries
+ii  libc-dev-bin                         2.36-6                             arm64        GNU C Library: Development binaries
+ii  libc6:arm64                          2.36-6                             arm64        GNU C Library: Shared libraries
+ii  libc6-dbg:arm64                      2.36-6                             arm64        GNU C Library: detached debugging symbols
+ii  libc6-dev:arm64                      2.36-6                             arm64        GNU C Library: Development Libraries and Header Files
 ii  libcairo-gobject2:arm64              1.16.0-6                           arm64        Cairo 2D vector graphics library (GObject library)
 ii  libcairo2:arm64                      1.16.0-6                           arm64        Cairo 2D vector graphics library
 ii  libcap-ng0:arm64                     0.8.3-1+b2                         arm64        alternate POSIX capabilities library
@@ -303,7 +303,7 @@ ii  libpcre2-8-0:arm64                   10.40-2                            arm6
 ii  libpcsclite1:arm64                   1.9.9-1                            arm64        Middleware to access a smart card using PC/SC (library)
 ii  libperl5.36:arm64                    5.36.0-4                           arm64        shared Perl library
 ii  libpixman-1-0:arm64                  0.42.2-1                           arm64        pixel-manipulation library for X and cairo
-ii  libpng16-16:arm64                    1.6.38-2                           arm64        PNG library - runtime (version 1.6)
+ii  libpng16-16:arm64                    1.6.39-1                           arm64        PNG library - runtime (version 1.6)
 ii  libpolkit-agent-1-0:arm64            122-1                              arm64        polkit Authentication Agent API
 ii  libpolkit-gobject-1-0:arm64          122-1                              arm64        polkit Authorization API
 ii  libpopt0:arm64                       1.19+dfsg-1                        arm64        lib for parsing cmdline parameters
@@ -432,7 +432,7 @@ ii  mount                                2.38.1-4                           arm6
 ii  nano                                 7.0-1                              arm64        small, friendly text editor inspired by Pico
 ii  ncurses-base                         6.3+20220423-2                     all          basic terminal type definitions
 ii  ncurses-bin                          6.3+20220423-2                     arm64        terminal-related programs and man pages
-ii  net-tools                            1.60+git20181103.0eebece-1         arm64        NET-3 networking toolkit
+ii  net-tools                            2.10-0.1                           arm64        NET-3 networking toolkit
 ii  netbase                              6.4                                all          Basic TCP/IP networking system
 ii  netcat-openbsd                       1.219-1                            arm64        TCP/IP swiss army knife
 ii  network-manager                      1.40.4-1                           arm64        network management framework (daemon and userspace tools)
@@ -451,7 +451,7 @@ ii  openssl                              3.0.7-1                            arm6
 ii  parted                               3.5-3                              arm64        disk partition manipulator
 ii  passwd                               1:4.13+dfsg1-1                     arm64        change and administer password and group data
 ii  patch                                2.7.6-7                            arm64        Apply a diff file to an original
-ii  pci.ids                              0.0~2022.11.19-1                   all          PCI ID Repository
+ii  pci.ids                              0.0~2022.11.25-1                   all          PCI ID Repository
 ii  pd-mapper                            0.0+11gd7fe25f-1                   arm64        pd-mapper QMI service
 ii  perl                                 5.36.0-4                           arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                            5.36.0-4                           arm64        minimal Perl system
@@ -472,7 +472,7 @@ ii  python2.7-minimal                    2.7.18-13.2                        arm6
 ii  python3                              3.10.6-3                           arm64        interactive high-level object-oriented language (default python3 version)
 ii  python3-certifi                      2022.6.15-2                        all          root certificates for validating SSL certs and verifying TLS hosts (python3)
 ii  python3-chardet                      4.0.0-2                            all          universal character encoding detector for Python3
-ii  python3-charset-normalizer           2.0.6-3                            all          charset, encoding and language detection for Python
+ii  python3-charset-normalizer           3.0.1-2                            all          charset, encoding and language detection (Python 3)
 ii  python3-distro                       1.8.0-1                            all          Linux OS platform information API
 ii  python3-idna                         3.3-1                              all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                      3.10.6-3                           arm64        minimal subset of the Python language (default python3 version)
