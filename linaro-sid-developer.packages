@@ -49,8 +49,8 @@ ii  dirmngr                              2.2.40-1                           arm6
 ii  dmidecode                            3.4-1                              arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                         2.87-1.1                           arm64        Small caching DNS proxy and DHCP/TFTP server
-ii  dpkg                                 1.21.9+b1                          arm64        Debian package management system
-ii  dpkg-dev                             1.21.9                             all          Debian package development tools
+ii  dpkg                                 1.21.10                            arm64        Debian package management system
+ii  dpkg-dev                             1.21.10                            all          Debian package development tools
 ii  e2fsprogs                            1.46.6~rc1-1+b1                    arm64        ext2/ext3/ext4 file system utilities
 ii  eject                                2.38.1-4                           arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                               1:1.35-1                           arm64        utility to monitor Linux input device events
@@ -179,7 +179,7 @@ ii  libdebuginfod-common                 0.188-1                            all 
 ii  libdebuginfod1:arm64                 0.188-1                            arm64        library to interact with debuginfod (development files)
 ii  libdeflate0:arm64                    1.14-1                             arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
-ii  libdpkg-perl                         1.21.9                             all          Dpkg perl modules
+ii  libdpkg-perl                         1.21.10                            all          Dpkg perl modules
 ii  libdrm-common                        2.4.114-1                          all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                        2.4.114-1                          arm64        Userspace interface to kernel DRM services -- runtime
 ii  libduktape207:arm64                  2.7.0-1+b1                         arm64        embeddable Javascript engine, library
@@ -207,7 +207,7 @@ ii  libgdbm-compat4:arm64                1.23-3                             arm6
 ii  libgdbm6:arm64                       1.23-3                             arm64        GNU dbm database routines (runtime version) 
 ii  libgdk-pixbuf-2.0-0:arm64            2.42.10+dfsg-1                     arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common              2.42.10+dfsg-1                     all          GDK Pixbuf library - data files
-ii  libglib2.0-0:arm64                   2.74.1-2                           arm64        GLib library of C routines
+ii  libglib2.0-0:arm64                   2.74.2-1                           arm64        GLib library of C routines
 ii  libgmp10:arm64                       2:6.2.1+dfsg1-1.1                  arm64        Multiprecision arithmetic library
 ii  libgnutls30:arm64                    3.7.8-4                            arm64        GNU TLS library - main runtime library
 ii  libgomp1:arm64                       12.2.0-9                           arm64        GCC OpenMP (GOMP) support library
@@ -276,7 +276,7 @@ ii  libnghttp2-14:arm64                  1.50.0-1+b1                        arm6
 ii  libnl-3-200:arm64                    3.7.0-0.2+b1                       arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64               3.7.0-0.2+b1                       arm64        library for dealing with netlink sockets - generic netlink
 ii  libnl-route-3-200:arm64              3.7.0-0.2+b1                       arm64        library for dealing with netlink sockets - route interface
-ii  libnm0:arm64                         1.40.4-1                           arm64        GObject-based client library for NetworkManager
+ii  libnm0:arm64                         1.40.6-1                           arm64        GObject-based client library for NetworkManager
 ii  libnpth0:arm64                       1.6-3                              arm64        replacement for GNU Pth using system threads
 ii  libnsl-dev:arm64                     1.3.0-2                            arm64        libnsl development files
 ii  libnsl2:arm64                        1.3.0-2                            arm64        Public client interface for NIS(YP) and NIS+
@@ -303,7 +303,7 @@ ii  libpcre2-8-0:arm64                   10.40-2                            arm6
 ii  libpcsclite1:arm64                   1.9.9-1                            arm64        Middleware to access a smart card using PC/SC (library)
 ii  libperl5.36:arm64                    5.36.0-4                           arm64        shared Perl library
 ii  libpixman-1-0:arm64                  0.42.2-1                           arm64        pixel-manipulation library for X and cairo
-ii  libpng16-16:arm64                    1.6.39-1                           arm64        PNG library - runtime (version 1.6)
+ii  libpng16-16:arm64                    1.6.39-2                           arm64        PNG library - runtime (version 1.6)
 ii  libpolkit-agent-1-0:arm64            122-1                              arm64        polkit Authentication Agent API
 ii  libpolkit-gobject-1-0:arm64          122-1                              arm64        polkit Authorization API
 ii  libpopt0:arm64                       1.19+dfsg-1                        arm64        lib for parsing cmdline parameters
@@ -435,7 +435,7 @@ ii  ncurses-bin                          6.3+20220423-2                     arm6
 ii  net-tools                            2.10-0.1                           arm64        NET-3 networking toolkit
 ii  netbase                              6.4                                all          Basic TCP/IP networking system
 ii  netcat-openbsd                       1.219-1                            arm64        TCP/IP swiss army knife
-ii  network-manager                      1.40.4-1                           arm64        network management framework (daemon and userspace tools)
+ii  network-manager                      1.40.6-1                           arm64        network management framework (daemon and userspace tools)
 ii  nftables                             1.0.5-2                            arm64        Program to control packet filtering rules by Netfilter project
 ii  ntp                                  1:4.2.8p15+dfsg-2~1.2.1+dfsg1-8    all          Network Time Protocol daemon/utilities (transitional package)
 ii  ntpdate                              1:4.2.8p15+dfsg-2~1.2.1+dfsg1-8    all          Network Time Protocol client (transitional package)
@@ -457,8 +457,6 @@ ii  perl                                 5.36.0-4                           arm6
 ii  perl-base                            5.36.0-4                           arm64        minimal Perl system
 ii  perl-modules-5.36                    5.36.0-4                           all          Core Perl modules
 ii  pinentry-curses                      1.2.1-1                            arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
-ii  pkexec                               122-1                              arm64        run commands as another user with polkit authorization
-ii  policykit-1                          122-1                              arm64        transitional package for polkitd and pkexec
 ii  polkitd                              122-1                              arm64        framework for managing administrative policies and privileges
 ii  powerdebug                           0.7.0-2013.08-2                    arm64        tool to display regulator, sensor and clock information
 ii  powertop                             2.14-1+b2                          arm64        diagnose issues with power consumption and management
@@ -523,10 +521,10 @@ ii  usrmerge                             33                                 all 
 ii  util-linux                           2.38.1-4                           arm64        miscellaneous system utilities
 ii  util-linux-extra                     2.38.1-4                           arm64        interactive login tools
 ii  valgrind                             1:3.19.0-1                         arm64        instrumentation framework for building dynamic analysis tools
-ii  vim                                  2:9.0.0813-1                       arm64        Vi IMproved - enhanced vi editor
+ii  vim                                  2:9.0.0813-1+b1                    arm64        Vi IMproved - enhanced vi editor
 ii  vim-common                           2:9.0.0813-1                       all          Vi IMproved - Common files
 ii  vim-runtime                          2:9.0.0813-1                       all          Vi IMproved - Runtime files
-ii  vim-tiny                             2:9.0.0813-1                       arm64        Vi IMproved - enhanced vi editor - compact version
+ii  vim-tiny                             2:9.0.0813-1+b1                    arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wget                                 1.21.3-1+b1                        arm64        retrieves files from the web
 ii  whiptail                             0.52.23-1                          arm64        Displays user-friendly dialog boxes from shell scripts
 ii  wireless-tools                       30~pre9-14                         arm64        Tools for manipulating Linux Wireless Extensions
