@@ -41,7 +41,7 @@ ii  dbus-system-bus-common               1.14.4-1                           all 
 ii  debconf                              1.5.80                             all          Debian configuration management system
 ii  debconf-i18n                         1.5.80                             all          full internationalization support for debconf
 ii  debian-archive-keyring               2021.1.1                           all          GnuPG archive keys of the Debian archive
-ii  debian-keyring                       2022.11.26                         all          GnuPG keys of Debian Developers and Maintainers
+ii  debian-keyring                       2022.11.30                         all          GnuPG keys of Debian Developers and Maintainers
 ii  debianutils                          5.7-0.4                            arm64        Miscellaneous utilities specific to Debian
 ii  default-jre-headless                 2:1.17-73                          arm64        Standard Java or Java compatible Runtime (headless)
 ii  diffutils                            1:3.8-1                            arm64        File comparison utilities
@@ -49,8 +49,8 @@ ii  dirmngr                              2.2.40-1                           arm6
 ii  dmidecode                            3.4-1                              arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                         2.87-1.1                           arm64        Small caching DNS proxy and DHCP/TFTP server
-ii  dpkg                                 1.21.10                            arm64        Debian package management system
-ii  dpkg-dev                             1.21.10                            all          Debian package development tools
+ii  dpkg                                 1.21.11                            arm64        Debian package management system
+ii  dpkg-dev                             1.21.11                            all          Debian package development tools
 ii  e2fsprogs                            1.46.6~rc1-1+b1                    arm64        ext2/ext3/ext4 file system utilities
 ii  eject                                2.38.1-4                           arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                               1:1.35-1                           arm64        utility to monitor Linux input device events
@@ -59,13 +59,13 @@ ii  fbset                                2.1-33                             arm6
 ii  fdisk                                2.38.1-4                           arm64        collection of partitioning utilities
 ii  file                                 1:5.41-4                           arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                            4.9.0-3                            arm64        utilities for finding files--find, xargs
-ii  firmware-atheros                     20221109-3                         all          Binary firmware for Qualcomm Atheros wireless cards
-ii  firmware-misc-nonfree                20221109-3                         all          Binary firmware for various drivers in the Linux kernel
+ii  firmware-atheros                     20221109-4                         all          Binary firmware for Qualcomm Atheros wireless cards
+ii  firmware-misc-nonfree                20221109-4                         all          Binary firmware for various drivers in the Linux kernel
 ii  firmware-qcom-dragonboard410c        1034.2.1-7                         all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
 ii  firmware-qcom-dragonboard820c        01700.1-5                          all          Binary firmware for various Qualcomm drivers used on Dragonboard 820c
 ii  firmware-qcom-dragonboard845c        20190529180356-v4+linaro7          all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
 ii  firmware-qcom-rb5                    1:20210331-v4+linaro2              all          Binary firmware for various Qualcomm drivers used on Robotics RB5
-ii  firmware-qcom-soc                    20221109-3                         all          Binary firmware for Qualcomm SoCs
+ii  firmware-qcom-soc                    20221109-4                         all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                           2.13.1-4.5                         arm64        generic font configuration library - support binaries
 ii  fontconfig-config                    2.13.1-4.5                         arm64        generic font configuration library - configuration
 ii  fonts-dejavu-core                    2.37-2                             all          Vera font family derivate with additional characters
@@ -179,7 +179,7 @@ ii  libdebuginfod-common                 0.188-1                            all 
 ii  libdebuginfod1:arm64                 0.188-1                            arm64        library to interact with debuginfod (development files)
 ii  libdeflate0:arm64                    1.14-1                             arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
-ii  libdpkg-perl                         1.21.10                            all          Dpkg perl modules
+ii  libdpkg-perl                         1.21.11                            all          Dpkg perl modules
 ii  libdrm-common                        2.4.114-1                          all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                        2.4.114-1                          arm64        Userspace interface to kernel DRM services -- runtime
 ii  libduktape207:arm64                  2.7.0-1+b1                         arm64        embeddable Javascript engine, library
@@ -251,7 +251,7 @@ ii  liblognorm5:arm64                    2.0.6-4                            arm6
 ii  liblsan0:arm64                       12.2.0-9                           arm64        LeakSanitizer -- a memory leak detector (runtime)
 ii  libltdl7:arm64                       2.4.7-5                            arm64        System independent dlopen wrapper for GNU libtool
 ii  liblz4-1:arm64                       1.9.4-1                            arm64        Fast LZ compression algorithm library - runtime
-ii  liblzma5:arm64                       5.2.8-0.0                          arm64        XZ-format compression library
+ii  liblzma5:arm64                       5.2.9-0.0                          arm64        XZ-format compression library
 ii  libmagic-mgc                         1:5.41-4                           arm64        File type determination library using "magic" numbers (compiled magic file)
 ii  libmagic1:arm64                      1:5.41-4                           arm64        Recognize the type of data in a file using "magic" numbers - library
 ii  libmd0:arm64                         1.0.4-2                            arm64        message digest functions from BSD systems - shared library
@@ -299,7 +299,7 @@ ii  libpangocairo-1.0-0:arm64            1.50.10+ds-1                       arm6
 ii  libpangoft2-1.0-0:arm64              1.50.10+ds-1                       arm64        Layout and rendering of internationalized text
 ii  libparted2:arm64                     3.5-3                              arm64        disk partition manipulator - shared library
 ii  libpci3:arm64                        1:3.9.0-1                          arm64        PCI utilities (shared library)
-ii  libpcre2-8-0:arm64                   10.40-2                            arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
+ii  libpcre2-8-0:arm64                   10.40-3                            arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
 ii  libpcsclite1:arm64                   1.9.9-1                            arm64        Middleware to access a smart card using PC/SC (library)
 ii  libperl5.36:arm64                    5.36.0-4                           arm64        shared Perl library
 ii  libpixman-1-0:arm64                  0.42.2-1                           arm64        pixel-manipulation library for X and cairo
@@ -350,7 +350,7 @@ ii  libssh2-1:arm64                      1.10.0-3+b1                        arm6
 ii  libssl3:arm64                        3.0.7-1                            arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstdc++-12-dev:arm64               12.2.0-9                           arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                     12.2.0-9                           arm64        GNU Standard C++ Library v3
-ii  libsvtav1enc1:arm64                  1.3.0+dfsg-1                       arm64        Scalable Video Technology for AV1 (libsvtav1enc shared library)
+ii  libsvtav1enc1:arm64                  1.4.0+dfsg-1                       arm64        Scalable Video Technology for AV1 (libsvtav1enc shared library)
 ii  libswresample4:arm64                 7:5.1.2-1                          arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd-shared:arm64              252.2-1                            arm64        systemd shared private library
 ii  libsystemd0:arm64                    252.2-1                            arm64        systemd utility library
@@ -477,7 +477,7 @@ ii  python3-minimal                      3.10.6-3                           arm6
 ii  python3-ntp                          1.2.1+dfsg1-8                      arm64        Python 3 NTP Helper Classes
 ii  python3-pexpect                      4.8.0-3                            all          Python 3 module for automating interactive applications
 ii  python3-pkg-resources                65.5.0-1                           all          Package Discovery and Resource Access using pkg_resources
-ii  python3-ptyprocess                   0.7.0-3                            all          Run a subprocess in a pseudo terminal from Python 3
+ii  python3-ptyprocess                   0.7.0-5                            all          Run a subprocess in a pseudo terminal from Python 3
 ii  python3-requests                     2.28.1+dfsg-1                      all          elegant and simple HTTP library for Python3, built for human beings
 ii  python3-six                          1.16.0-4                           all          Python 2 and 3 compatibility library
 ii  python3-urllib3                      1.26.12-1                          all          HTTP library with thread-safe connection pooling for Python3
@@ -490,7 +490,7 @@ ii  readline-common                      8.2-1.2                            all 
 ii  resolvconf                           1.91+nmu1                          all          name server information handler
 ii  rfkill                               2.38.1-4                           arm64        tool for enabling and disabling wireless devices
 ii  rmtfs                                0.2+git20220718-2                  arm64        Qualcomm Remote Filesystem Service implementation
-ii  rpcsvc-proto                         1.4.2-4                            arm64        RPC protocol compiler and definitions
+ii  rpcsvc-proto                         1.4.3-1                            arm64        RPC protocol compiler and definitions
 ii  rsync                                3.2.6-4+b1                         arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                              8.2210.0-3                         arm64        reliable system and kernel logging daemon
 ii  runit-helper                         2.15.0                             all          dh-runit implementation detail
@@ -532,6 +532,6 @@ ii  wpasupplicant                        2:2.10-9+b2                        arm6
 ii  x11-common                           1:7.7+23                           all          X Window System (X.Org) infrastructure
 ii  xkb-data                             2.35.1-1                           all          X Keyboard Extension (XKB) configuration data
 ii  xml-core                             0.18+nmu1                          all          XML infrastructure and XML catalog file support
-ii  xz-utils                             5.2.8-0.0                          arm64        XZ-format compression utilities
+ii  xz-utils                             5.2.9-0.0                          arm64        XZ-format compression utilities
 ii  zip                                  3.0-12                             arm64        Archiver for .zip files
 ii  zlib1g:arm64                         1:1.2.13.dfsg-1                    arm64        compression library - runtime
