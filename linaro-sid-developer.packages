@@ -48,9 +48,9 @@ ii  diffutils                            1:3.8-1                            arm6
 ii  dirmngr                              2.2.40-1                           arm64        GNU privacy guard - network certificate management service
 ii  dmidecode                            3.4-1                              arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
-ii  dnsmasq-base                         2.87-1.1                           arm64        Small caching DNS proxy and DHCP/TFTP server
-ii  dpkg                                 1.21.11                            arm64        Debian package management system
-ii  dpkg-dev                             1.21.11                            all          Debian package development tools
+ii  dnsmasq-base                         2.88-1                             arm64        Small caching DNS proxy and DHCP/TFTP server
+ii  dpkg                                 1.21.12                            arm64        Debian package management system
+ii  dpkg-dev                             1.21.12                            all          Debian package development tools
 ii  e2fsprogs                            1.46.6~rc1-1+b1                    arm64        ext2/ext3/ext4 file system utilities
 ii  eject                                2.38.1-4                           arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                               1:1.35-1                           arm64        utility to monitor Linux input device events
@@ -130,7 +130,7 @@ ii  libasound2-plugins:arm64             1.2.7.1-1                          arm6
 ii  libassuan0:arm64                     2.5.5-5                            arm64        IPC library for the GnuPG components
 ii  libasyncns0:arm64                    0.8-6+b3                           arm64        Asynchronous name service query library
 ii  libatomic1:arm64                     12.2.0-9                           arm64        support library providing __atomic built-in functions
-ii  libattr1:arm64                       1:2.5.1-2                          arm64        extended attribute handling - shared library
+ii  libattr1:arm64                       1:2.5.1-3                          arm64        extended attribute handling - shared library
 ii  libaudit-common                      1:3.0.7-1.1                        all          Dynamic library for security auditing - common files
 ii  libaudit1:arm64                      1:3.0.7-1.1+b2                     arm64        Dynamic library for security auditing
 ii  libavahi-client3:arm64               0.8-6+b1                           arm64        Avahi client library
@@ -179,7 +179,7 @@ ii  libdebuginfod-common                 0.188-1                            all 
 ii  libdebuginfod1:arm64                 0.188-1                            arm64        library to interact with debuginfod (development files)
 ii  libdeflate0:arm64                    1.14-1                             arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
-ii  libdpkg-perl                         1.21.11                            all          Dpkg perl modules
+ii  libdpkg-perl                         1.21.12                            all          Dpkg perl modules
 ii  libdrm-common                        2.4.114-1                          all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                        2.4.114-1                          arm64        Userspace interface to kernel DRM services -- runtime
 ii  libduktape207:arm64                  2.7.0-1+b1                         arm64        embeddable Javascript engine, library
@@ -307,7 +307,7 @@ ii  libpng16-16:arm64                    1.6.39-2                           arm6
 ii  libpolkit-agent-1-0:arm64            122-1                              arm64        polkit Authentication Agent API
 ii  libpolkit-gobject-1-0:arm64          122-1                              arm64        polkit Authorization API
 ii  libpopt0:arm64                       1.19+dfsg-1                        arm64        lib for parsing cmdline parameters
-ii  libprocps8:arm64                     2:3.3.17-7.1                       arm64        library for accessing process information from /proc
+ii  libproc2-0:arm64                     2:4.0.2-1                          arm64        library for accessing process information from /proc
 ii  libpsl5:arm64                        0.21.0-1.2                         arm64        Library for Public Suffix List (shared libraries)
 ii  libpulse0:arm64                      16.1+dfsg1-2+b1                    arm64        PulseAudio client libraries
 ii  libpulsedsp:arm64                    16.1+dfsg1-2+b1                    arm64        PulseAudio OSS pre-load library
@@ -321,7 +321,7 @@ ii  librav1e0:arm64                      0.5.1-5                            arm6
 ii  libreadline8:arm64                   8.2-1.2                            arm64        GNU readline and history libraries, run-time libraries
 ii  librsvg2-2:arm64                     2.54.5+dfsg-1                      arm64        SAX-based renderer library for SVG files (runtime)
 ii  librtmp1:arm64                       2.4+20151223.gitfa8646d.1-2+b2     arm64        toolkit for RTMP streams (shared library)
-ii  libsamplerate0:arm64                 0.2.2-2                            arm64        Audio sample rate conversion library
+ii  libsamplerate0:arm64                 0.2.2-3                            arm64        Audio sample rate conversion library
 ii  libsasl2-2:arm64                     2.1.28+dfsg-10                     arm64        Cyrus SASL - authentication abstraction library
 ii  libsasl2-modules-db:arm64            2.1.28+dfsg-10                     arm64        Cyrus SASL - pluggable authentication modules (DB)
 ii  libsbc1:arm64                        2.0-1                              arm64        Sub Band CODEC library - runtime
@@ -460,7 +460,7 @@ ii  pinentry-curses                      1.2.1-1                            arm6
 ii  polkitd                              122-1                              arm64        framework for managing administrative policies and privileges
 ii  powerdebug                           0.7.0-2013.08-2                    arm64        tool to display regulator, sensor and clock information
 ii  powertop                             2.14-1+b2                          arm64        diagnose issues with power consumption and management
-ii  procps                               2:3.3.17-7.1                       arm64        /proc file system utilities
+ii  procps                               2:4.0.2-1                          arm64        /proc file system utilities
 ii  psmisc                               23.5-3                             arm64        utilities that use the proc file system
 ii  pulseaudio                           16.1+dfsg1-2+b1                    arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth          16.1+dfsg1-2+b1                    arm64        Bluetooth module for PulseAudio sound server
