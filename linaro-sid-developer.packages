@@ -246,7 +246,7 @@ ii  libksba8:arm64                       1.6.2-4                            arm6
 ii  liblcms2-2:arm64                     2.13.1-1+b1                        arm64        Little CMS 2 color management library
 ii  libldap-2.5-0:arm64                  2.5.13+dfsg-2+b1                   arm64        OpenLDAP libraries
 ii  liblerc4:arm64                       4.0.0+ds-2                         arm64        Limited Error Raster Compression library
-ii  liblocale-gettext-perl               1.07-4+b3                          arm64        module using libc functions for internationalization in Perl
+ii  liblocale-gettext-perl               1.07-5                             arm64        module using libc functions for internationalization in Perl
 ii  liblognorm5:arm64                    2.0.6-4                            arm64        log normalizing library
 ii  liblsan0:arm64                       12.2.0-9                           arm64        LeakSanitizer -- a memory leak detector (runtime)
 ii  libltdl7:arm64                       2.4.7-5                            arm64        System independent dlopen wrapper for GNU libtool
@@ -292,7 +292,7 @@ ii  libp11-kit0:arm64                    0.24.1-1                           arm6
 ii  libpam-modules:arm64                 1.5.2-5                            arm64        Pluggable Authentication Modules for PAM
 ii  libpam-modules-bin                   1.5.2-5                            arm64        Pluggable Authentication Modules for PAM - helper binaries
 ii  libpam-runtime                       1.5.2-5                            all          Runtime support for the PAM library
-ii  libpam-systemd:arm64                 252.2-1                            arm64        system and service manager - PAM module
+ii  libpam-systemd:arm64                 252.2-2                            arm64        system and service manager - PAM module
 ii  libpam0g:arm64                       1.5.2-5                            arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                 1.50.10+ds-1                       arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64            1.50.10+ds-1                       arm64        Layout and rendering of internationalized text
@@ -352,8 +352,8 @@ ii  libstdc++-12-dev:arm64               12.2.0-9                           arm6
 ii  libstdc++6:arm64                     12.2.0-9                           arm64        GNU Standard C++ Library v3
 ii  libsvtav1enc1:arm64                  1.4.0+dfsg-1                       arm64        Scalable Video Technology for AV1 (libsvtav1enc shared library)
 ii  libswresample4:arm64                 7:5.1.2-1                          arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
-ii  libsystemd-shared:arm64              252.2-1                            arm64        systemd shared private library
-ii  libsystemd0:arm64                    252.2-1                            arm64        systemd utility library
+ii  libsystemd-shared:arm64              252.2-2                            arm64        systemd shared private library
+ii  libsystemd0:arm64                    252.2-2                            arm64        systemd utility library
 ii  libtasn1-6:arm64                     4.19.0-2                           arm64        Manage ASN.1 structures (runtime)
 ii  libtdb1:arm64                        1.4.7-2                            arm64        Trivial Database - shared library
 ii  libteamdctl0:arm64                   1.31-1                             arm64        library for communication with `teamd` process
@@ -375,7 +375,7 @@ ii  libtracefs1:arm64                    1.5.0-1                            arm6
 ii  libtsan2:arm64                       12.2.0-9                           arm64        ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
 ii  libtwolame0:arm64                    0.4.0-2                            arm64        MPEG Audio Layer 2 encoding library
 ii  libubsan1:arm64                      12.2.0-9                           arm64        UBSan -- undefined behaviour sanitizer (runtime)
-ii  libudev1:arm64                       252.2-1                            arm64        libudev shared library
+ii  libudev1:arm64                       252.2-2                            arm64        libudev shared library
 ii  libunistring2:arm64                  1.0-2                              arm64        Unicode string library for C
 ii  libunwind8:arm64                     1.6.2-2                            arm64        library to determine the call-chain of a program - runtime
 ii  libusb-1.0-0:arm64                   2:1.0.26-1                         arm64        userspace USB programming library
@@ -502,8 +502,8 @@ ii  ssh-import-id                        5.10-1                             all 
 ii  startpar                             0.65-1+b1                          arm64        run processes in parallel and multiplex their output
 ii  strace                               5.10-1                             arm64        System call tracer
 ii  sudo                                 1.9.11p3-2                         arm64        Provide limited super user privileges to specific users
-ii  systemd                              252.2-1                            arm64        system and service manager
-ii  systemd-sysv                         252.2-1                            arm64        system and service manager - SysV links
+ii  systemd                              252.2-2                            arm64        system and service manager
+ii  systemd-sysv                         252.2-2                            arm64        system and service manager - SysV links
 ii  sysv-rc                              3.05-7                             all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                       3.05-7                             arm64        System-V-like utilities
 ii  tar                                  1.34+dfsg-1.1                      arm64        GNU version of the tar archiving utility
@@ -513,7 +513,7 @@ ii  tqftpserv                            0.0+git20200207-2                  arm6
 ii  trace-cmd                            3.1.4-1                            arm64        Utility for retrieving and analyzing function tracing in the kernel
 ii  tzdata                               2022f-1                            all          time zone and daylight-saving time data
 ii  ucf                                  3.0043                             all          Update Configuration File(s): preserve user changes to config files
-ii  udev                                 252.2-1                            arm64        /dev/ and hotplug management daemon
+ii  udev                                 252.2-2                            arm64        /dev/ and hotplug management daemon
 ii  unzip                                6.0-27                             arm64        De-archiver for .zip files
 ii  usbutils                             1:014-1                            arm64        Linux USB utilities
 ii  user-setup                           1.90                               all          Set up initial user and password
