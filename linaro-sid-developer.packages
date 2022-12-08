@@ -29,8 +29,8 @@ ii  cpio                                 2.13+dfsg-7.1                      arm6
 ii  cpp                                  4:12.2.0-1                         arm64        GNU C preprocessor (cpp)
 ii  cpp-12                               12.2.0-9                           arm64        GNU C preprocessor
 ii  cpufrequtils                         008-2                              arm64        utilities to deal with the cpufreq Linux kernel feature
-ii  cron                                 3.0pl1-153                         arm64        process scheduling daemon
-ii  cron-daemon-common                   3.0pl1-153                         all          process scheduling daemon's configuration files
+ii  cron                                 3.0pl1-154                         arm64        process scheduling daemon
+ii  cron-daemon-common                   3.0pl1-154                         all          process scheduling daemon's configuration files
 ii  curl                                 7.86.0-2                           arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.11+git20210903+057cd650a4ed-9  arm64        POSIX-compliant shell
 ii  dbus                                 1.14.4-1                           arm64        simple interprocess messaging system (system message bus)
