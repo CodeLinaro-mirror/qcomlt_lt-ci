@@ -13,9 +13,9 @@ ii  base-files                           12.3                               arm6
 ii  base-passwd                          3.6.1                              arm64        Debian base system master password and group files
 ii  bash                                 5.2-2+b1                           arm64        GNU Bourne Again SHell
 ii  bc                                   1.07.1-3                           arm64        GNU bc arbitrary precision calculator language
-ii  binutils                             2.39.50.20221208-2                 arm64        GNU assembler, linker and binary utilities
-ii  binutils-aarch64-linux-gnu           2.39.50.20221208-2                 arm64        GNU binary utilities, for aarch64-linux-gnu target
-ii  binutils-common:arm64                2.39.50.20221208-2                 arm64        Common files for the GNU assembler, linker and binary utilities
+ii  binutils                             2.39.50.20221208-4                 arm64        GNU assembler, linker and binary utilities
+ii  binutils-aarch64-linux-gnu           2.39.50.20221208-4                 arm64        GNU binary utilities, for aarch64-linux-gnu target
+ii  binutils-common:arm64                2.39.50.20221208-4                 arm64        Common files for the GNU assembler, linker and binary utilities
 ii  bluez                                5.66-1                             arm64        Bluetooth tools and daemons
 ii  bsdutils                             1:2.38.1-4                         arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                      12.9                               arm64        Informational list of build-essential packages
@@ -139,7 +139,7 @@ ii  libavahi-common3:arm64               0.8-6+b1                           arm6
 ii  libavcodec59:arm64                   7:5.1.2-1                          arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
 ii  libavutil57:arm64                    7:5.1.2-1                          arm64        FFmpeg library with functions for simplifying programming - runtime files
 ii  libbabeltrace1:arm64                 1.5.11-1+b1                        arm64        Babeltrace conversion libraries
-ii  libbinutils:arm64                    2.39.50.20221208-2                 arm64        GNU binary utilities (private shared library)
+ii  libbinutils:arm64                    2.39.50.20221208-4                 arm64        GNU binary utilities (private shared library)
 ii  libblkid1:arm64                      2.38.1-4                           arm64        block device ID library
 ii  libbluetooth3:arm64                  5.66-1                             arm64        Library to use the BlueZ Linux Bluetooth stack
 ii  libboost-regex1.74.0:arm64           1.74.0-17+b2                       arm64        regular expression library for C++
@@ -165,8 +165,8 @@ ii  libcpufreq0                          008-2                              arm6
 ii  libcrypt-dev:arm64                   1:4.4.33-1                         arm64        libcrypt development files
 ii  libcrypt1:arm64                      1:4.4.33-1                         arm64        libcrypt shared library
 ii  libcryptsetup12:arm64                2:2.6.0-2                          arm64        disk encryption support - shared library
-ii  libctf-nobfd0:arm64                  2.39.50.20221208-2                 arm64        Compact C Type Format library (runtime, no BFD dependency)
-ii  libctf0:arm64                        2.39.50.20221208-2                 arm64        Compact C Type Format library (runtime, BFD dependency)
+ii  libctf-nobfd0:arm64                  2.39.50.20221208-4                 arm64        Compact C Type Format library (runtime, no BFD dependency)
+ii  libctf0:arm64                        2.39.50.20221208-4                 arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcups2:arm64                       2.4.2-1+b2                         arm64        Common UNIX Printing System(tm) - Core library
 ii  libcurl3-gnutls:arm64                7.86.0-2                           arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii  libcurl4:arm64                       7.86.0-2                           arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
@@ -213,7 +213,7 @@ ii  libgnutls30:arm64                    3.7.8-4                            arm6
 ii  libgomp1:arm64                       12.2.0-9.1                         arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64                  1.46-1                             arm64        GnuPG development runtime library
 ii  libgpm2:arm64                        1.20.7-10+b1                       arm64        General Purpose Mouse - shared library
-ii  libgprofng0:arm64                    2.39.50.20221208-2                 arm64        GNU Next Generation profiler (runtime library)
+ii  libgprofng0:arm64                    2.39.50.20221208-4                 arm64        GNU Next Generation profiler (runtime library)
 ii  libgraphite2-3:arm64                 1.3.14-1                           arm64        Font rendering engine for Complex Scripts -- library
 ii  libgsm1:arm64                        1.0.22-1                           arm64        Shared libraries for GSM speech compressor
 ii  libgssapi-krb5-2:arm64               1.20.1-1                           arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
@@ -233,7 +233,7 @@ ii  libitm1:arm64                        12.2.0-9.1                         arm6
 ii  libiw30:arm64                        30~pre9-14                         arm64        Wireless tools - library
 ii  libjack-jackd2-0:arm64               1.9.21~dfsg-1                      arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                    2.14-2                             arm64        C library for encoding, decoding and manipulating JSON data
-ii  libjbig0:arm64                       2.1-6                              arm64        JBIGkit libraries
+ii  libjbig0:arm64                       2.1-6.1                            arm64        JBIGkit libraries
 ii  libjpeg62-turbo:arm64                1:2.1.2-1+b1                       arm64        libjpeg-turbo JPEG runtime library
 ii  libjson-c5:arm64                     0.16-2                             arm64        JSON manipulation library - shared library
 ii  libk5crypto3:arm64                   1.20.1-1                           arm64        MIT Kerberos runtime libraries - Crypto Library
