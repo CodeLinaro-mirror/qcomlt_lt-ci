@@ -31,7 +31,7 @@ ii  cpp-12                               12.2.0-10                          arm6
 ii  cpufrequtils                         008-2                              arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                 3.0pl1-154                         arm64        process scheduling daemon
 ii  cron-daemon-common                   3.0pl1-154                         all          process scheduling daemon's configuration files
-ii  curl                                 7.86.0-2                           arm64        command line tool for transferring data with URL syntax
+ii  curl                                 7.86.0-3                           arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.11+git20210903+057cd650a4ed-9  arm64        POSIX-compliant shell
 ii  dbus                                 1.14.4-1                           arm64        simple interprocess messaging system (system message bus)
 ii  dbus-bin                             1.14.4-1                           arm64        simple interprocess messaging system (command line utilities)
@@ -155,8 +155,8 @@ ii  libc6-dev:arm64                      2.36-6                             arm6
 ii  libcairo-gobject2:arm64              1.16.0-7                           arm64        Cairo 2D vector graphics library (GObject library)
 ii  libcairo2:arm64                      1.16.0-7                           arm64        Cairo 2D vector graphics library
 ii  libcap-ng0:arm64                     0.8.3-1+b2                         arm64        alternate POSIX capabilities library
-ii  libcap2:arm64                        1:2.66-2                           arm64        POSIX 1003.1e capabilities (library)
-ii  libcap2-bin                          1:2.66-2                           arm64        POSIX 1003.1e capabilities (utilities)
+ii  libcap2:arm64                        1:2.66-3                           arm64        POSIX 1003.1e capabilities (library)
+ii  libcap2-bin                          1:2.66-3                           arm64        POSIX 1003.1e capabilities (utilities)
 ii  libcbor0.8:arm64                     0.8.0-2+b1                         arm64        library for parsing and generating CBOR (RFC 7049)
 ii  libcc1-0:arm64                       12.2.0-10                          arm64        GCC cc1 plugin for GDB
 ii  libcodec2-1.0:arm64                  1.0.5-1                            arm64        Codec2 runtime library
@@ -168,24 +168,24 @@ ii  libcryptsetup12:arm64                2:2.6.0-2                          arm6
 ii  libctf-nobfd0:arm64                  2.39.50.20221208-5                 arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                        2.39.50.20221208-5                 arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcups2:arm64                       2.4.2-1+b2                         arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                7.86.0-2                           arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                       7.86.0-2                           arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                7.86.0-3                           arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                       7.86.0-3                           arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                     0.2.13-2+b1                        arm64        Double-array trie library
 ii  libdav1d6:arm64                      1.0.0-2                            arm64        fast and small AV1 video stream decoder (shared library)
 ii  libdb5.3:arm64                       5.3.28+dfsg1-0.10                  arm64        Berkeley v5.3 Database Libraries [runtime]
 ii  libdbus-1-3:arm64                    1.14.4-1                           arm64        simple interprocess messaging system (library)
 ii  libdebconfclient0:arm64              0.265                              arm64        Debian Configuration Management System (C-implementation library)
-ii  libdebuginfod-common                 0.188-1                            all          configuration to enable the Debian debug info server
-ii  libdebuginfod1:arm64                 0.188-1                            arm64        library to interact with debuginfod (development files)
+ii  libdebuginfod-common                 0.188-2                            all          configuration to enable the Debian debug info server
+ii  libdebuginfod1:arm64                 0.188-2                            arm64        library to interact with debuginfod (development files)
 ii  libdeflate0:arm64                    1.14-1                             arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
 ii  libdpkg-perl                         1.21.13                            all          Dpkg perl modules
 ii  libdrm-common                        2.4.114-1                          all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                        2.4.114-1                          arm64        Userspace interface to kernel DRM services -- runtime
 ii  libduktape207:arm64                  2.7.0-1+b1                         arm64        embeddable Javascript engine, library
-ii  libdw1:arm64                         0.188-1                            arm64        library that provides access to the DWARF debug information
+ii  libdw1:arm64                         0.188-2                            arm64        library that provides access to the DWARF debug information
 ii  libedit2:arm64                       3.1-20221030-2                     arm64        BSD editline and history libraries
-ii  libelf1:arm64                        0.188-1                            arm64        library to read and write ELF files
+ii  libelf1:arm64                        0.188-2                            arm64        library to read and write ELF files
 ii  liberror-perl                        0.17029-2                          all          Perl module for error/exception handling in an OO-ish way
 ii  libestr0:arm64                       0.1.11-1                           arm64        Helper functions for handling strings (lib)
 ii  libexpat1:arm64                      2.5.0-1                            arm64        XML parsing C library - runtime library
@@ -411,8 +411,8 @@ ii  libxvidcore4:arm64                   2:1.3.7-1                          arm6
 ii  libxxhash0:arm64                     0.8.1-1                            arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                    0.2.5-1                            arm64        Fast YAML 1.1 parser and emitter library
 ii  libzstd1:arm64                       1.5.2+dfsg-1                       arm64        fast lossless compression algorithm
-ii  libzvbi-common                       0.2.38-1                           all          Vertical Blanking Interval decoder (VBI) - common files
-ii  libzvbi0:arm64                       0.2.38-1                           arm64        Vertical Blanking Interval decoder (VBI) - runtime files
+ii  libzvbi-common                       0.2.39-1                           all          Vertical Blanking Interval decoder (VBI) - common files
+ii  libzvbi0:arm64                       0.2.39-1                           arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal               1112.14                            all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                           4.9                                all          Linux image base package
 ii  linux-image-6.0.0-qcomlt-arm64       6.0.0-00275-gf7784d3f77fdb-123     arm64        Linux kernel, version 6.0.0-qcomlt-arm64
@@ -528,7 +528,7 @@ ii  vim-tiny                             2:9.0.0813-1+b1                    arm6
 ii  wget                                 1.21.3-1+b1                        arm64        retrieves files from the web
 ii  whiptail                             0.52.23-1                          arm64        Displays user-friendly dialog boxes from shell scripts
 ii  wireless-tools                       30~pre9-14                         arm64        Tools for manipulating Linux Wireless Extensions
-ii  wpasupplicant                        2:2.10-9+b2                        arm64        client support for WPA and WPA2 (IEEE 802.11i)
+ii  wpasupplicant                        2:2.10-10                          arm64        client support for WPA and WPA2 (IEEE 802.11i)
 ii  x11-common                           1:7.7+23                           all          X Window System (X.Org) infrastructure
 ii  xkb-data                             2.35.1-1                           all          X Keyboard Extension (XKB) configuration data
 ii  xml-core                             0.18+nmu1                          all          XML infrastructure and XML catalog file support
