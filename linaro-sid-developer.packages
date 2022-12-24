@@ -31,7 +31,7 @@ ii  cpp-12                               12.2.0-10                          arm6
 ii  cpufrequtils                         008-2                              arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                 3.0pl1-154                         arm64        process scheduling daemon
 ii  cron-daemon-common                   3.0pl1-154                         all          process scheduling daemon's configuration files
-ii  curl                                 7.86.0-3                           arm64        command line tool for transferring data with URL syntax
+ii  curl                                 7.87.0-1                           arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.11+git20210903+057cd650a4ed-9  arm64        POSIX-compliant shell
 ii  dbus                                 1.14.4-1                           arm64        simple interprocess messaging system (system message bus)
 ii  dbus-bin                             1.14.4-1                           arm64        simple interprocess messaging system (command line utilities)
@@ -168,8 +168,8 @@ ii  libcryptsetup12:arm64                2:2.6.0-2                          arm6
 ii  libctf-nobfd0:arm64                  2.39.50.20221208-5                 arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                        2.39.50.20221208-5                 arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcups2:arm64                       2.4.2-1+b2                         arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                7.86.0-3                           arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                       7.86.0-3                           arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                7.87.0-1                           arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                       7.87.0-1                           arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                     0.2.13-2+b1                        arm64        Double-array trie library
 ii  libdav1d6:arm64                      1.0.0-2                            arm64        fast and small AV1 video stream decoder (shared library)
 ii  libdb5.3:arm64                       5.3.28+dfsg1-0.10                  arm64        Berkeley v5.3 Database Libraries [runtime]
@@ -326,9 +326,9 @@ ii  libsasl2-2:arm64                     2.1.28+dfsg-10                     arm6
 ii  libsasl2-modules-db:arm64            2.1.28+dfsg-10                     arm64        Cyrus SASL - pluggable authentication modules (DB)
 ii  libsbc1:arm64                        2.0-1                              arm64        Sub Band CODEC library - runtime
 ii  libseccomp2:arm64                    2.5.4-1+b2                         arm64        high level interface to Linux seccomp filter
-ii  libselinux1:arm64                    3.4-1+b3                           arm64        SELinux runtime shared libraries
+ii  libselinux1:arm64                    3.4-1+b4                           arm64        SELinux runtime shared libraries
 ii  libsemanage-common                   3.4-1                              all          Common files for SELinux policy management libraries
-ii  libsemanage2:arm64                   3.4-1+b3                           arm64        SELinux policy management library
+ii  libsemanage2:arm64                   3.4-1+b4                           arm64        SELinux policy management library
 ii  libsensors-config                    1:3.6.0-7.1                        all          lm-sensors configuration files
 ii  libsensors5:arm64                    1:3.6.0-7.1                        arm64        library to read temperature/voltage/fan sensors
 ii  libsepol2:arm64                      3.4-2                              arm64        SELinux library for manipulating binary security policies
@@ -391,9 +391,9 @@ ii  libwebp7:arm64                       1.2.2-2+b2                         arm6
 ii  libwebpmux3:arm64                    1.2.2-2+b2                         arm64        Lossy compression of digital photographic images
 ii  libwebrtc-audio-processing1:arm64    0.3-1+b1                           arm64        AudioProcessing module from the WebRTC project.
 ii  libwrap0:arm64                       7.6.q-31                           arm64        Wietse Venema's TCP wrappers library
-ii  libx11-6:arm64                       2:1.8.3-2                          arm64        X11 client-side library
-ii  libx11-data                          2:1.8.3-2                          all          X11 client-side library
-ii  libx11-xcb1:arm64                    2:1.8.3-2                          arm64        Xlib/XCB interface library
+ii  libx11-6:arm64                       2:1.8.3-3                          arm64        X11 client-side library
+ii  libx11-data                          2:1.8.3-3                          all          X11 client-side library
+ii  libx11-xcb1:arm64                    2:1.8.3-3                          arm64        Xlib/XCB interface library
 ii  libx264-164:arm64                    2:0.164.3095+gitbaee400-2+b1       arm64        x264 video coding library
 ii  libx265-199:arm64                    3.5-2+b1                           arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                        1:1.0.9-1                          arm64        X11 authorisation library
@@ -451,7 +451,7 @@ ii  openssl                              3.0.7-1                            arm6
 ii  parted                               3.5-3                              arm64        disk partition manipulator
 ii  passwd                               1:4.13+dfsg1-1                     arm64        change and administer password and group data
 ii  patch                                2.7.6-7                            arm64        Apply a diff file to an original
-ii  pci.ids                              0.0~2022.12.04-1                   all          PCI ID Repository
+ii  pci.ids                              0.0~2022.12.19-1                   all          PCI ID Repository
 ii  pd-mapper                            0.0+11gd7fe25f-1                   arm64        pd-mapper QMI service
 ii  perl                                 5.36.0-6                           arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                            5.36.0-6                           arm64        minimal Perl system
@@ -475,7 +475,7 @@ ii  python3-distro                       1.8.0-1                            all 
 ii  python3-idna                         3.3-1                              all          Python IDNA2008 (RFC 5891) handling (Python 3)
 ii  python3-minimal                      3.10.6-3                           arm64        minimal subset of the Python language (default python3 version)
 ii  python3-ntp                          1.2.1+dfsg1-8                      arm64        Python 3 NTP Helper Classes
-ii  python3-pexpect                      4.8.0-3                            all          Python 3 module for automating interactive applications
+ii  python3-pexpect                      4.8.0-4                            all          Python 3 module for automating interactive applications
 ii  python3-pkg-resources                65.5.0-1.1                         all          Package Discovery and Resource Access using pkg_resources
 ii  python3-ptyprocess                   0.7.0-5                            all          Run a subprocess in a pseudo terminal from Python 3
 ii  python3-requests                     2.28.1+dfsg-1                      all          elegant and simple HTTP library for Python3, built for human beings
