@@ -261,7 +261,7 @@ ii  libmount1:arm64                      2.38.1-4                           arm6
 ii  libmp3lame0:arm64                    3.100-6                            arm64        MP3 encoding library
 ii  libmpc3:arm64                        1.2.1-2                            arm64        multiple precision complex floating-point library
 ii  libmpdec3:arm64                      2.5.1-2                            arm64        library for decimal floating point arithmetic (runtime library)
-ii  libmpfr6:arm64                       4.1.0-3                            arm64        multiple precision floating-point computation
+ii  libmpfr6:arm64                       4.1.1-1                            arm64        multiple precision floating-point computation
 ii  libmpg123-0:arm64                    1.31.1-1                           arm64        MPEG layer 1/2/3 audio decoder (shared library)
 ii  libncurses6:arm64                    6.3+20220423-2                     arm64        shared libraries for terminal handling
 ii  libncursesw6:arm64                   6.3+20220423-2                     arm64        shared libraries for terminal handling (wide character support)
