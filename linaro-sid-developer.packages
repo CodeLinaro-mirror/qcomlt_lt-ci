@@ -410,7 +410,7 @@ ii  libxtst6:arm64                       2:1.2.3-1.1                        arm6
 ii  libxvidcore4:arm64                   2:1.3.7-1                          arm64        Open source MPEG-4 video codec (library)
 ii  libxxhash0:arm64                     0.8.1-1                            arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                    0.2.5-1                            arm64        Fast YAML 1.1 parser and emitter library
-ii  libzstd1:arm64                       1.5.2+dfsg-1                       arm64        fast lossless compression algorithm
+ii  libzstd1:arm64                       1.5.2+dfsg2-1                      arm64        fast lossless compression algorithm
 ii  libzvbi-common                       0.2.39-1                           all          Vertical Blanking Interval decoder (VBI) - common files
 ii  libzvbi0:arm64                       0.2.39-1                           arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal               1112.14                            all          Linaro Overlay for Linaro headless/minimal images
