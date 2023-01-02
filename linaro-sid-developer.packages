@@ -11,7 +11,7 @@ ii  apt-utils                            2.5.4                              arm6
 ii  babeltrace                           1.5.11-1+b1                        arm64        Trace conversion program
 ii  base-files                           12.3                               arm64        Debian base system miscellaneous files
 ii  base-passwd                          3.6.1                              arm64        Debian base system master password and group files
-ii  bash                                 5.2.15-1                           arm64        GNU Bourne Again SHell
+ii  bash                                 5.2.15-2                           arm64        GNU Bourne Again SHell
 ii  bc                                   1.07.1-3                           arm64        GNU bc arbitrary precision calculator language
 ii  binutils                             2.39.90.20221231-1                 arm64        GNU assembler, linker and binary utilities
 ii  binutils-aarch64-linux-gnu           2.39.90.20221231-1                 arm64        GNU binary utilities, for aarch64-linux-gnu target
@@ -49,8 +49,8 @@ ii  dirmngr                              2.2.40-1                           arm6
 ii  dmidecode                            3.4-1                              arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                         2.88-1                             arm64        Small caching DNS proxy and DHCP/TFTP server
-ii  dpkg                                 1.21.14                            arm64        Debian package management system
-ii  dpkg-dev                             1.21.14                            all          Debian package development tools
+ii  dpkg                                 1.21.15                            arm64        Debian package management system
+ii  dpkg-dev                             1.21.15                            all          Debian package development tools
 ii  e2fsprogs                            1.46.6~rc1-1+b1                    arm64        ext2/ext3/ext4 file system utilities
 ii  eject                                2.38.1-4                           arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                               1:1.35-1                           arm64        utility to monitor Linux input device events
@@ -179,7 +179,7 @@ ii  libdebuginfod-common                 0.188-2                            all 
 ii  libdebuginfod1:arm64                 0.188-2                            arm64        library to interact with debuginfod (development files)
 ii  libdeflate0:arm64                    1.14-1                             arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
-ii  libdpkg-perl                         1.21.14                            all          Dpkg perl modules
+ii  libdpkg-perl                         1.21.15                            all          Dpkg perl modules
 ii  libdrm-common                        2.4.114-1                          all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                        2.4.114-1                          arm64        Userspace interface to kernel DRM services -- runtime
 ii  libduktape207:arm64                  2.7.0-1+b1                         arm64        embeddable Javascript engine, library
@@ -263,8 +263,8 @@ ii  libmpc3:arm64                        1.3.1-1                            arm6
 ii  libmpdec3:arm64                      2.5.1-2                            arm64        library for decimal floating point arithmetic (runtime library)
 ii  libmpfr6:arm64                       4.1.1-3                            arm64        multiple precision floating-point computation
 ii  libmpg123-0:arm64                    1.31.1-1                           arm64        MPEG layer 1/2/3 audio decoder (shared library)
-ii  libncurses6:arm64                    6.3+20221224-2                     arm64        shared libraries for terminal handling
-ii  libncursesw6:arm64                   6.3+20221224-2                     arm64        shared libraries for terminal handling (wide character support)
+ii  libncurses6:arm64                    6.4-1                              arm64        shared libraries for terminal handling
+ii  libncursesw6:arm64                   6.4-1                              arm64        shared libraries for terminal handling (wide character support)
 ii  libndp0:arm64                        1.8-1                              arm64        Library for Neighbor Discovery Protocol
 ii  libnetfilter-conntrack3:arm64        1.0.9-2                            arm64        Netfilter netlink-conntrack library
 ii  libnettle8:arm64                     3.8.1-2                            arm64        low level cryptographic library (symmetric and one-way cryptos)
@@ -364,7 +364,7 @@ ii  libthai-data                         0.1.29-1                           all 
 ii  libthai0:arm64                       0.1.29-1                           arm64        Thai language support library
 ii  libtheora0:arm64                     1.1.1+dfsg.1-16.1                  arm64        Theora Video Compression Codec
 ii  libtiff5:arm64                       4.4.0-6                            arm64        Tag Image File Format (TIFF) library
-ii  libtinfo6:arm64                      6.3+20221224-2                     arm64        shared low-level terminfo library for terminal handling
+ii  libtinfo6:arm64                      6.4-1                              arm64        shared low-level terminfo library for terminal handling
 ii  libtirpc-common                      1.3.3+ds-1                         all          transport-independent RPC library - common files
 ii  libtirpc-dev:arm64                   1.3.3+ds-1                         arm64        transport-independent RPC library - development files
 ii  libtirpc3:arm64                      1.3.3+ds-1                         arm64        transport-independent RPC library
@@ -430,8 +430,8 @@ ii  mawk                                 1.3.4.20200120-3.1                 arm6
 ii  media-types                          8.0.0                              all          List of standard media types and their usual file extension
 ii  mount                                2.38.1-4                           arm64        tools for mounting and manipulating filesystems
 ii  nano                                 7.1-1                              arm64        small, friendly text editor inspired by Pico
-ii  ncurses-base                         6.3+20221224-2                     all          basic terminal type definitions
-ii  ncurses-bin                          6.3+20221224-2                     arm64        terminal-related programs and man pages
+ii  ncurses-base                         6.4-1                              all          basic terminal type definitions
+ii  ncurses-bin                          6.4-1                              arm64        terminal-related programs and man pages
 ii  net-tools                            2.10-0.1                           arm64        NET-3 networking toolkit
 ii  netbase                              6.4                                all          Basic TCP/IP networking system
 ii  netcat-openbsd                       1.219-1                            arm64        TCP/IP swiss army knife
@@ -519,10 +519,10 @@ ii  usrmerge                             35                                 all 
 ii  util-linux                           2.38.1-4                           arm64        miscellaneous system utilities
 ii  util-linux-extra                     2.38.1-4                           arm64        interactive login tools
 ii  valgrind                             1:3.19.0-1                         arm64        instrumentation framework for building dynamic analysis tools
-ii  vim                                  2:9.0.1000-1                       arm64        Vi IMproved - enhanced vi editor
-ii  vim-common                           2:9.0.1000-1                       all          Vi IMproved - Common files
-ii  vim-runtime                          2:9.0.1000-1                       all          Vi IMproved - Runtime files
-ii  vim-tiny                             2:9.0.1000-1                       arm64        Vi IMproved - enhanced vi editor - compact version
+ii  vim                                  2:9.0.1000-2                       arm64        Vi IMproved - enhanced vi editor
+ii  vim-common                           2:9.0.1000-2                       all          Vi IMproved - Common files
+ii  vim-runtime                          2:9.0.1000-2                       all          Vi IMproved - Runtime files
+ii  vim-tiny                             2:9.0.1000-2                       arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wget                                 1.21.3-1+b1                        arm64        retrieves files from the web
 ii  whiptail                             0.52.23-1                          arm64        Displays user-friendly dialog boxes from shell scripts
 ii  wireless-tools                       30~pre9-14                         arm64        Tools for manipulating Linux Wireless Extensions
