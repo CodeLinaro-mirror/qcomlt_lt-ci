@@ -266,7 +266,7 @@ ii  libmpg123-0:arm64                    1.31.1-1                           arm6
 ii  libncurses6:arm64                    6.4-1                              arm64        shared libraries for terminal handling
 ii  libncursesw6:arm64                   6.4-1                              arm64        shared libraries for terminal handling (wide character support)
 ii  libndp0:arm64                        1.8-1                              arm64        Library for Neighbor Discovery Protocol
-ii  libnetfilter-conntrack3:arm64        1.0.9-2                            arm64        Netfilter netlink-conntrack library
+ii  libnetfilter-conntrack3:arm64        1.0.9-3                            arm64        Netfilter netlink-conntrack library
 ii  libnettle8:arm64                     3.8.1-2                            arm64        low level cryptographic library (symmetric and one-way cryptos)
 ii  libnewt0.52:arm64                    0.52.23-1                          arm64        Not Erik's Windowing Toolkit - text mode windowing with slang
 ii  libnfnetlink0:arm64                  1.0.2-2                            arm64        Netfilter netlink library
