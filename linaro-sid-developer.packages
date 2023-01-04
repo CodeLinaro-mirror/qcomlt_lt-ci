@@ -315,7 +315,7 @@ ii  libpython3-stdlib:arm64              3.11.1-1                           arm6
 ii  libpython3.11:arm64                  3.11.1-2                           arm64        Shared Python runtime library (version 3.11)
 ii  libpython3.11-minimal:arm64          3.11.1-2                           arm64        Minimal subset of the Python language (version 3.11)
 ii  libpython3.11-stdlib:arm64           3.11.1-2                           arm64        Interactive high-level object-oriented language (standard library, version 3.11)
-ii  libqrtr1                             0.3+git20201207-2                  arm64        Userspace reference for QRTR -- shared libraries
+ii  libqrtr1:arm64                       1.0-1                              arm64        Userspace reference for QRTR -- shared libraries
 ii  librav1e0:arm64                      0.5.1-6                            arm64        Fastest and safest AV1 encoder - shared library
 ii  libreadline8:arm64                   8.2-1.2                            arm64        GNU readline and history libraries, run-time libraries
 ii  librsvg2-2:arm64                     2.54.5+dfsg-1                      arm64        SAX-based renderer library for SVG files (runtime)
@@ -444,9 +444,9 @@ ii  ntpsec-ntpdate                       1.2.1+dfsg1-8                      arm6
 ii  ntpsec-ntpdig                        1.2.1+dfsg1-8                      arm64        ntpdig SNTP client
 ii  ocl-icd-libopencl1:arm64             2.3.1-1                            arm64        Generic OpenCL ICD Loader
 ii  openjdk-17-jre-headless:arm64        17.0.5+8-2                         arm64        OpenJDK Java runtime, using Hotspot JIT (headless)
-ii  openssh-client                       1:9.1p1-1                          arm64        secure shell (SSH) client, for secure access to remote machines
-ii  openssh-server                       1:9.1p1-1                          arm64        secure shell (SSH) server, for secure access from remote machines
-ii  openssh-sftp-server                  1:9.1p1-1                          arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
+ii  openssh-client                       1:9.1p1-2                          arm64        secure shell (SSH) client, for secure access to remote machines
+ii  openssh-server                       1:9.1p1-2                          arm64        secure shell (SSH) server, for secure access from remote machines
+ii  openssh-sftp-server                  1:9.1p1-2                          arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
 ii  openssl                              3.0.7-1                            arm64        Secure Sockets Layer toolkit - cryptographic utility
 ii  parted                               3.5-3                              arm64        disk partition manipulator
 ii  passwd                               1:4.13+dfsg1-1                     arm64        change and administer password and group data
@@ -487,7 +487,7 @@ ii  read-edid                            3.0.2-1.1                          arm6
 ii  readline-common                      8.2-1.2                            all          GNU readline and history libraries, common files
 ii  resolvconf                           1.91+nmu1                          all          name server information handler
 ii  rfkill                               2.38.1-4                           arm64        tool for enabling and disabling wireless devices
-ii  rmtfs                                0.2+git20220718-2                  arm64        Qualcomm Remote Filesystem Service implementation
+ii  rmtfs                                1.0-1                              arm64        Qualcomm Remote Filesystem Service implementation
 ii  rpcsvc-proto                         1.4.3-1                            arm64        RPC protocol compiler and definitions
 ii  rsync                                3.2.7-1                            arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                              8.2212.0-1                         arm64        reliable system and kernel logging daemon
@@ -505,16 +505,16 @@ ii  systemd-sysv                         252.4-1                            arm6
 ii  sysv-rc                              3.06-2                             all          System-V-like runlevel change mechanism
 ii  sysvinit-utils                       3.06-2                             arm64        System-V-like utilities
 ii  tar                                  1.34+dfsg-1.1                      arm64        GNU version of the tar archiving utility
-ii  tasksel                              3.70                               all          tool for selecting tasks for installation on Debian systems
-ii  tasksel-data                         3.70                               all          official tasks used for installation of Debian systems
-ii  tqftpserv                            0.0+git20200207-2                  arm64        TFTP server implementation for the QRTR protocol
+ii  tasksel                              3.71                               all          tool for selecting tasks for installation on Debian systems
+ii  tasksel-data                         3.71                               all          official tasks used for installation of Debian systems
+ii  tqftpserv                            1.0-1                              arm64        TFTP server implementation for the QRTR protocol
 ii  trace-cmd                            3.1.4-1                            arm64        Utility for retrieving and analyzing function tracing in the kernel
 ii  tzdata                               2022g-1                            all          time zone and daylight-saving time data
 ii  ucf                                  3.0043                             all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                 252.4-1                            arm64        /dev/ and hotplug management daemon
 ii  unzip                                6.0-27                             arm64        De-archiver for .zip files
 ii  usbutils                             1:014-1                            arm64        Linux USB utilities
-ii  user-setup                           1.90                               all          Set up initial user and password
+ii  user-setup                           1.91                               all          Set up initial user and password
 ii  usrmerge                             35                                 all          Convert the system to the merged /usr directories scheme
 ii  util-linux                           2.38.1-4                           arm64        miscellaneous system utilities
 ii  util-linux-extra                     2.38.1-4                           arm64        interactive login tools
