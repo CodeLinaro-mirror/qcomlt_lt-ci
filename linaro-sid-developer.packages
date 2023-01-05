@@ -49,8 +49,8 @@ ii  dirmngr                              2.2.40-1                           arm6
 ii  dmidecode                            3.4-1                              arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                         2.88-1                             arm64        Small caching DNS proxy and DHCP/TFTP server
-ii  dpkg                                 1.21.15                            arm64        Debian package management system
-ii  dpkg-dev                             1.21.15                            all          Debian package development tools
+ii  dpkg                                 1.21.16                            arm64        Debian package management system
+ii  dpkg-dev                             1.21.16                            all          Debian package development tools
 ii  e2fsprogs                            1.46.6~rc1-1+b1                    arm64        ext2/ext3/ext4 file system utilities
 ii  eject                                2.38.1-4                           arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                               1:1.35-1                           arm64        utility to monitor Linux input device events
@@ -179,7 +179,7 @@ ii  libdebuginfod-common                 0.188-2                            all 
 ii  libdebuginfod1:arm64                 0.188-2                            arm64        library to interact with debuginfod (development files)
 ii  libdeflate0:arm64                    1.14-1                             arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.185-2                       arm64        Linux Kernel Device Mapper userspace library
-ii  libdpkg-perl                         1.21.15                            all          Dpkg perl modules
+ii  libdpkg-perl                         1.21.16                            all          Dpkg perl modules
 ii  libdrm-common                        2.4.114-1                          all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                        2.4.114-1                          arm64        Userspace interface to kernel DRM services -- runtime
 ii  libduktape207:arm64                  2.7.0-1+b1                         arm64        embeddable Javascript engine, library
@@ -218,7 +218,7 @@ ii  libgraphite2-3:arm64                 1.3.14-1                           arm6
 ii  libgsm1:arm64                        1.0.22-1                           arm64        Shared libraries for GSM speech compressor
 ii  libgssapi-krb5-2:arm64               1.20.1-1                           arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii  libgstreamer-plugins-base1.0-0:arm64 1.20.4-1                           arm64        GStreamer libraries from the "base" set
-ii  libgstreamer1.0-0:arm64              1.20.4-1                           arm64        Core GStreamer libraries and elements
+ii  libgstreamer1.0-0:arm64              1.20.5-1                           arm64        Core GStreamer libraries and elements
 ii  libharfbuzz0b:arm64                  6.0.0-1                            arm64        OpenType text shaping engine (shared library)
 ii  libhogweed6:arm64                    3.8.1-2                            arm64        low level cryptographic library (public-key cryptos)
 ii  libhwasan0:arm64                     12.2.0-13                          arm64        AddressSanitizer -- a fast memory error detector
@@ -289,11 +289,11 @@ ii  libopenjp2-7:arm64                   2.5.0-1                            arm6
 ii  libopus0:arm64                       1.3.1-2                            arm64        Opus codec runtime library
 ii  liborc-0.4-0:arm64                   1:0.4.32-2                         arm64        Library of Optimized Inner Loops Runtime Compiler
 ii  libp11-kit0:arm64                    0.24.1-2                           arm64        library for loading and coordinating access to PKCS#11 modules - runtime
-ii  libpam-modules:arm64                 1.5.2-5                            arm64        Pluggable Authentication Modules for PAM
-ii  libpam-modules-bin                   1.5.2-5                            arm64        Pluggable Authentication Modules for PAM - helper binaries
-ii  libpam-runtime                       1.5.2-5                            all          Runtime support for the PAM library
+ii  libpam-modules:arm64                 1.5.2-6                            arm64        Pluggable Authentication Modules for PAM
+ii  libpam-modules-bin                   1.5.2-6                            arm64        Pluggable Authentication Modules for PAM - helper binaries
+ii  libpam-runtime                       1.5.2-6                            all          Runtime support for the PAM library
 ii  libpam-systemd:arm64                 252.4-1                            arm64        system and service manager - PAM module
-ii  libpam0g:arm64                       1.5.2-5                            arm64        Pluggable Authentication Modules library
+ii  libpam0g:arm64                       1.5.2-6                            arm64        Pluggable Authentication Modules library
 ii  libpango-1.0-0:arm64                 1.50.12+ds-1                       arm64        Layout and rendering of internationalized text
 ii  libpangocairo-1.0-0:arm64            1.50.12+ds-1                       arm64        Layout and rendering of internationalized text
 ii  libpangoft2-1.0-0:arm64              1.50.12+ds-1                       arm64        Layout and rendering of internationalized text
@@ -411,8 +411,8 @@ ii  libxvidcore4:arm64                   2:1.3.7-1                          arm6
 ii  libxxhash0:arm64                     0.8.1-1                            arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                    0.2.5-1                            arm64        Fast YAML 1.1 parser and emitter library
 ii  libzstd1:arm64                       1.5.2+dfsg2-3                      arm64        fast lossless compression algorithm
-ii  libzvbi-common                       0.2.39-1                           all          Vertical Blanking Interval decoder (VBI) - common files
-ii  libzvbi0:arm64                       0.2.39-1                           arm64        Vertical Blanking Interval decoder (VBI) - runtime files
+ii  libzvbi-common                       0.2.39-2                           all          Vertical Blanking Interval decoder (VBI) - common files
+ii  libzvbi0:arm64                       0.2.39-2                           arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal               1112.14                            all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                           4.9                                all          Linux image base package
 ii  linux-image-6.0.0-qcomlt-arm64       6.0.0-00275-gf7784d3f77fdb-123     arm64        Linux kernel, version 6.0.0-qcomlt-arm64
