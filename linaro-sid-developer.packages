@@ -26,7 +26,7 @@ ii  console-setup                        1.215                           all    
 ii  console-setup-linux                  1.215                           all          Linux specific part of console-setup
 ii  coreutils                            9.1-1                           arm64        GNU core utilities
 ii  cpio                                 2.13+dfsg-7.1                   arm64        GNU cpio -- a program to manage archives of files
-ii  cpp                                  4:12.2.0-2+b1                   arm64        GNU C preprocessor (cpp)
+ii  cpp                                  4:12.2.0-3                      arm64        GNU C preprocessor (cpp)
 ii  cpp-12                               12.2.0-13                       arm64        GNU C preprocessor
 ii  cpufrequtils                         008-2                           arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                 3.0pl1-154                      arm64        process scheduling daemon
@@ -69,9 +69,9 @@ ii  firmware-qcom-soc                    20221214-3                      all    
 ii  fontconfig                           2.13.1-4.5                      arm64        generic font configuration library - support binaries
 ii  fontconfig-config                    2.13.1-4.5                      arm64        generic font configuration library - configuration
 ii  fonts-dejavu-core                    2.37-2                          all          Vera font family derivate with additional characters
-ii  g++                                  4:12.2.0-2+b1                   arm64        GNU C++ compiler
+ii  g++                                  4:12.2.0-3                      arm64        GNU C++ compiler
 ii  g++-12                               12.2.0-13                       arm64        GNU C++ compiler
-ii  gcc                                  4:12.2.0-2+b1                   arm64        GNU C compiler
+ii  gcc                                  4:12.2.0-3                      arm64        GNU C compiler
 ii  gcc-12                               12.2.0-13                       arm64        GNU C compiler
 ii  gcc-12-base:arm64                    12.2.0-13                       arm64        GCC, the GNU Compiler Collection (base package)
 ii  gdb                                  12.1-4+b1                       arm64        GNU Debugger
