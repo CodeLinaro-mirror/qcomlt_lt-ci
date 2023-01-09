@@ -38,8 +38,8 @@ ii  dbus-bin                             1.14.4-1                        arm64  
 ii  dbus-daemon                          1.14.4-1                        arm64        simple interprocess messaging system (reference message bus)
 ii  dbus-session-bus-common              1.14.4-1                        all          simple interprocess messaging system (session bus configuration)
 ii  dbus-system-bus-common               1.14.4-1                        all          simple interprocess messaging system (system bus configuration)
-ii  debconf                              1.5.81                          all          Debian configuration management system
-ii  debconf-i18n                         1.5.81                          all          full internationalization support for debconf
+ii  debconf                              1.5.82                          all          Debian configuration management system
+ii  debconf-i18n                         1.5.82                          all          full internationalization support for debconf
 ii  debian-archive-keyring               2021.1.1                        all          GnuPG archive keys of the Debian archive
 ii  debian-keyring                       2022.12.24                      all          GnuPG keys of Debian Developers and Maintainers
 ii  debianutils                          5.7-0.4                         arm64        Miscellaneous utilities specific to Debian
@@ -58,7 +58,7 @@ ii  fastrpc                              0.1-1                           arm64  
 ii  fbset                                2.1-33                          arm64        framebuffer device maintenance program
 ii  fdisk                                2.38.1-4                        arm64        collection of partitioning utilities
 ii  file                                 1:5.41-4                        arm64        Recognize the type of data in a file using "magic" numbers
-ii  findutils                            4.9.0-3                         arm64        utilities for finding files--find, xargs
+ii  findutils                            4.9.0-4                         arm64        utilities for finding files--find, xargs
 ii  firmware-atheros                     20221214-3                      all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-misc-nonfree                20221214-3                      all          Binary firmware for various drivers in the Linux kernel
 ii  firmware-qcom-dragonboard410c        1034.2.1-7                      all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
@@ -416,7 +416,7 @@ ii  libzvbi0:arm64                       0.2.39-2                        arm64  
 ii  linaro-overlay-minimal               1112.14                         all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                           4.9                             all          Linux image base package
 ii  linux-image-6.0.0-qcomlt-arm64       6.0.0-00275-gf7784d3f77fdb-123  arm64        Linux kernel, version 6.0.0-qcomlt-arm64
-ii  linux-libc-dev:arm64                 6.1.0-00267-gb3eb01d8b5a1d-123  arm64        Linux support headers for userspace development
+ii  linux-libc-dev:arm64                 6.1.4-1                         arm64        Linux support headers for userspace development
 ii  lm-sensors                           1:3.6.0-7.1                     arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                1:4.13+dfsg1-1                  arm64        system login tools
 ii  logrotate                            3.21.0-1                        arm64        Log rotation utility
