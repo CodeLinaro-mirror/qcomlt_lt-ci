@@ -29,8 +29,8 @@ ii  cpio                                 2.13+dfsg-7.1                   arm64  
 ii  cpp                                  4:12.2.0-3                      arm64        GNU C preprocessor (cpp)
 ii  cpp-12                               12.2.0-14                       arm64        GNU C preprocessor
 ii  cpufrequtils                         008-2                           arm64        utilities to deal with the cpufreq Linux kernel feature
-ii  cron                                 3.0pl1-154                      arm64        process scheduling daemon
-ii  cron-daemon-common                   3.0pl1-154                      all          process scheduling daemon's configuration files
+ii  cron                                 3.0pl1-155                      arm64        process scheduling daemon
+ii  cron-daemon-common                   3.0pl1-155                      all          process scheduling daemon's configuration files
 ii  curl                                 7.87.0-1                        arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.12-2                        arm64        POSIX-compliant shell
 ii  dbus                                 1.14.4-1                        arm64        simple interprocess messaging system (system message bus)
@@ -301,7 +301,7 @@ ii  libparted2:arm64                     3.5-3                           arm64  
 ii  libpci3:arm64                        1:3.9.0-3                       arm64        PCI utilities (shared library)
 ii  libpcre2-8-0:arm64                   10.42-1                         arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
 ii  libpcsclite1:arm64                   1.9.9-1                         arm64        Middleware to access a smart card using PC/SC (library)
-ii  libperl5.36:arm64                    5.36.0-6                        arm64        shared Perl library
+ii  libperl5.36:arm64                    5.36.0-7                        arm64        shared Perl library
 ii  libpixman-1-0:arm64                  0.42.2-1                        arm64        pixel-manipulation library for X and cairo
 ii  libpng16-16:arm64                    1.6.39-2                        arm64        PNG library - runtime (version 1.6)
 ii  libpolkit-agent-1-0:arm64            122-1                           arm64        polkit Authentication Agent API
@@ -415,7 +415,7 @@ ii  libzvbi-common                       0.2.39-2                        all    
 ii  libzvbi0:arm64                       0.2.39-2                        arm64        Vertical Blanking Interval decoder (VBI) - runtime files
 ii  linaro-overlay-minimal               1112.14                         all          Linaro Overlay for Linaro headless/minimal images
 ii  linux-base                           4.9                             all          Linux image base package
-ii  linux-image-6.0.0-qcomlt-arm64       6.0.0-00275-gf7784d3f77fdb-123  arm64        Linux kernel, version 6.0.0-qcomlt-arm64
+ii  linux-image-6.1.0-qcomlt-arm64       6.1.0-00267-gb3eb01d8b5a1d-123  arm64        Linux kernel, version 6.1.0-qcomlt-arm64
 ii  linux-libc-dev:arm64                 6.1.4-1                         arm64        Linux support headers for userspace development
 ii  lm-sensors                           1:3.6.0-7.1                     arm64        utilities to read temperature/voltage/fan sensors
 ii  login                                1:4.13+dfsg1-1                  arm64        system login tools
@@ -453,9 +453,9 @@ ii  passwd                               1:4.13+dfsg1-1                  arm64  
 ii  patch                                2.7.6-7                         arm64        Apply a diff file to an original
 ii  pci.ids                              0.0~2023.01.06-1                all          PCI ID Repository
 ii  pd-mapper                            0.0+11gd7fe25f-1                arm64        pd-mapper QMI service
-ii  perl                                 5.36.0-6                        arm64        Larry Wall's Practical Extraction and Report Language
-ii  perl-base                            5.36.0-6                        arm64        minimal Perl system
-ii  perl-modules-5.36                    5.36.0-6                        all          Core Perl modules
+ii  perl                                 5.36.0-7                        arm64        Larry Wall's Practical Extraction and Report Language
+ii  perl-base                            5.36.0-7                        arm64        minimal Perl system
+ii  perl-modules-5.36                    5.36.0-7                        all          Core Perl modules
 ii  pinentry-curses                      1.2.1-1                         arm64        curses-based PIN or pass-phrase entry dialog for GnuPG
 ii  polkitd                              122-1                           arm64        framework for managing administrative policies and privileges
 ii  powerdebug                           0.7.0-2013.08-2                 arm64        tool to display regulator, sensor and clock information
