@@ -5,7 +5,7 @@ Desired=Unknown/Install/Remove/Purge/Hold
 +++-====================================-===============================-============-================================================================================
 ii  96boards-tools-common                0.9                             all          common files used by 96boards
 ii  adduser                              3.130                           all          add and remove users and groups
-ii  anacron                              2.3-35+b1                       arm64        cron-like program that doesn't go by time
+ii  anacron                              2.3-36                          arm64        cron-like program that doesn't go by time
 ii  apt                                  2.5.4                           arm64        commandline package manager
 ii  apt-utils                            2.5.4                           arm64        package management related utility programs
 ii  babeltrace                           1.5.11-1+b1                     arm64        Trace conversion program
@@ -29,8 +29,8 @@ ii  cpio                                 2.13+dfsg-7.1                   arm64  
 ii  cpp                                  4:12.2.0-3                      arm64        GNU C preprocessor (cpp)
 ii  cpp-12                               12.2.0-14                       arm64        GNU C preprocessor
 ii  cpufrequtils                         008-2                           arm64        utilities to deal with the cpufreq Linux kernel feature
-ii  cron                                 3.0pl1-155                      arm64        process scheduling daemon
-ii  cron-daemon-common                   3.0pl1-155                      all          process scheduling daemon's configuration files
+ii  cron                                 3.0pl1-156                      arm64        process scheduling daemon
+ii  cron-daemon-common                   3.0pl1-156                      all          process scheduling daemon's configuration files
 ii  curl                                 7.87.0-1                        arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.12-2                        arm64        POSIX-compliant shell
 ii  dbus                                 1.14.4-1                        arm64        simple interprocess messaging system (system message bus)
@@ -205,7 +205,7 @@ ii  libgcc-s1:arm64                      12.2.0-14                       arm64  
 ii  libgcrypt20:arm64                    1.10.1-3                        arm64        LGPL Crypto library - runtime library
 ii  libgdbm-compat4:arm64                1.23-3                          arm64        GNU dbm database routines (legacy support runtime version) 
 ii  libgdbm6:arm64                       1.23-3                          arm64        GNU dbm database routines (runtime version) 
-ii  libgdk-pixbuf-2.0-0:arm64            2.42.10+dfsg-1                  arm64        GDK Pixbuf library
+ii  libgdk-pixbuf-2.0-0:arm64            2.42.10+dfsg-1+b1               arm64        GDK Pixbuf library
 ii  libgdk-pixbuf2.0-common              2.42.10+dfsg-1                  all          GDK Pixbuf library - data files
 ii  libglib2.0-0:arm64                   2.74.4-1                        arm64        GLib library of C routines
 ii  libgmp10:arm64                       2:6.2.1+dfsg1-1.1               arm64        Multiprecision arithmetic library
@@ -276,7 +276,7 @@ ii  libnghttp2-14:arm64                  1.51.0-1                        arm64  
 ii  libnl-3-200:arm64                    3.7.0-0.2+b1                    arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64               3.7.0-0.2+b1                    arm64        library for dealing with netlink sockets - generic netlink
 ii  libnl-route-3-200:arm64              3.7.0-0.2+b1                    arm64        library for dealing with netlink sockets - route interface
-ii  libnm0:arm64                         1.40.8-1                        arm64        GObject-based client library for NetworkManager
+ii  libnm0:arm64                         1.40.10-1                       arm64        GObject-based client library for NetworkManager
 ii  libnpth0:arm64                       1.6-3                           arm64        replacement for GNU Pth using system threads
 ii  libnsl-dev:arm64                     1.3.0-2                         arm64        libnsl development files
 ii  libnsl2:arm64                        1.3.0-2                         arm64        Public client interface for NIS(YP) and NIS+
@@ -315,7 +315,7 @@ ii  libpython3-stdlib:arm64              3.11.1-1                        arm64  
 ii  libpython3.11:arm64                  3.11.1-2                        arm64        Shared Python runtime library (version 3.11)
 ii  libpython3.11-minimal:arm64          3.11.1-2                        arm64        Minimal subset of the Python language (version 3.11)
 ii  libpython3.11-stdlib:arm64           3.11.1-2                        arm64        Interactive high-level object-oriented language (standard library, version 3.11)
-ii  libqrtr1:arm64                       1.0-1                           arm64        Userspace reference for QRTR -- shared libraries
+ii  libqrtr1:arm64                       1.0-2                           arm64        Userspace reference for QRTR -- shared libraries
 ii  librav1e0:arm64                      0.5.1-6                         arm64        Fastest and safest AV1 encoder - shared library
 ii  libreadline8:arm64                   8.2-1.2                         arm64        GNU readline and history libraries, run-time libraries
 ii  librsvg2-2:arm64                     2.54.5+dfsg-1                   arm64        SAX-based renderer library for SVG files (runtime)
@@ -363,7 +363,7 @@ ii  libtext-wrapi18n-perl                0.06-10                         all    
 ii  libthai-data                         0.1.29-1                        all          Data files for Thai language support library
 ii  libthai0:arm64                       0.1.29-1                        arm64        Thai language support library
 ii  libtheora0:arm64                     1.1.1+dfsg.1-16.1               arm64        Theora Video Compression Codec
-ii  libtiff5:arm64                       4.4.0-6                         arm64        Tag Image File Format (TIFF) library
+ii  libtiff6:arm64                       4.5.0-2                         arm64        Tag Image File Format (TIFF) library
 ii  libtinfo6:arm64                      6.4-1                           arm64        shared low-level terminfo library for terminal handling
 ii  libtirpc-common                      1.3.3+ds-1                      all          transport-independent RPC library - common files
 ii  libtirpc-dev:arm64                   1.3.3+ds-1                      arm64        transport-independent RPC library - development files
@@ -435,7 +435,7 @@ ii  ncurses-bin                          6.4-1                           arm64  
 ii  net-tools                            2.10-0.1                        arm64        NET-3 networking toolkit
 ii  netbase                              6.4                             all          Basic TCP/IP networking system
 ii  netcat-openbsd                       1.219-1                         arm64        TCP/IP swiss army knife
-ii  network-manager                      1.40.8-1                        arm64        network management framework (daemon and userspace tools)
+ii  network-manager                      1.40.10-1                       arm64        network management framework (daemon and userspace tools)
 ii  nftables                             1.0.6-1                         arm64        Program to control packet filtering rules by Netfilter project
 ii  ntp                                  1:4.2.8p15+dfsg-2~1.2.1+dfsg1-8 all          Network Time Protocol daemon/utilities (transitional package)
 ii  ntpdate                              1:4.2.8p15+dfsg-2~1.2.1+dfsg1-8 all          Network Time Protocol client (transitional package)
@@ -487,7 +487,7 @@ ii  read-edid                            3.0.2-1.1                       arm64  
 ii  readline-common                      8.2-1.2                         all          GNU readline and history libraries, common files
 ii  resolvconf                           1.91+nmu1                       all          name server information handler
 ii  rfkill                               2.38.1-4                        arm64        tool for enabling and disabling wireless devices
-ii  rmtfs                                1.0-1                           arm64        Qualcomm Remote Filesystem Service implementation
+ii  rmtfs                                1.0-2                           arm64        Qualcomm Remote Filesystem Service implementation
 ii  rpcsvc-proto                         1.4.3-1                         arm64        RPC protocol compiler and definitions
 ii  rsync                                3.2.7-1                         arm64        fast, versatile, remote (and local) file-copying tool
 ii  rsyslog                              8.2212.0-1                      arm64        reliable system and kernel logging daemon
@@ -507,7 +507,7 @@ ii  sysvinit-utils                       3.06-2                          arm64  
 ii  tar                                  1.34+dfsg-1.1                   arm64        GNU version of the tar archiving utility
 ii  tasksel                              3.71                            all          tool for selecting tasks for installation on Debian systems
 ii  tasksel-data                         3.71                            all          official tasks used for installation of Debian systems
-ii  tqftpserv                            1.0-1                           arm64        TFTP server implementation for the QRTR protocol
+ii  tqftpserv                            1.0-2                           arm64        TFTP server implementation for the QRTR protocol
 ii  trace-cmd                            3.1.4-1                         arm64        Utility for retrieving and analyzing function tracing in the kernel
 ii  tzdata                               2022g-2                         all          time zone and daylight-saving time data
 ii  ucf                                  3.0043                          all          Update Configuration File(s): preserve user changes to config files
@@ -519,10 +519,10 @@ ii  usrmerge                             35                              all    
 ii  util-linux                           2.38.1-4                        arm64        miscellaneous system utilities
 ii  util-linux-extra                     2.38.1-4                        arm64        interactive login tools
 ii  valgrind                             1:3.19.0-1                      arm64        instrumentation framework for building dynamic analysis tools
-ii  vim                                  2:9.0.1000-3                    arm64        Vi IMproved - enhanced vi editor
-ii  vim-common                           2:9.0.1000-3                    all          Vi IMproved - Common files
-ii  vim-runtime                          2:9.0.1000-3                    all          Vi IMproved - Runtime files
-ii  vim-tiny                             2:9.0.1000-3                    arm64        Vi IMproved - enhanced vi editor - compact version
+ii  vim                                  2:9.0.1000-4                    arm64        Vi IMproved - enhanced vi editor
+ii  vim-common                           2:9.0.1000-4                    all          Vi IMproved - Common files
+ii  vim-runtime                          2:9.0.1000-4                    all          Vi IMproved - Runtime files
+ii  vim-tiny                             2:9.0.1000-4                    arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wget                                 1.21.3-1+b1                     arm64        retrieves files from the web
 ii  whiptail                             0.52.23-1                       arm64        Displays user-friendly dialog boxes from shell scripts
 ii  wireless-tools                       30~pre9-14                      arm64        Tools for manipulating Linux Wireless Extensions
