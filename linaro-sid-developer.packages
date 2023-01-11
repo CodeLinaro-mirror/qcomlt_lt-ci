@@ -57,7 +57,7 @@ ii  evtest                               1:1.35-1                        arm64  
 ii  fastrpc                              0.1-1                           arm64        Qualcomm FastRPC applications and library
 ii  fbset                                2.1-33                          arm64        framebuffer device maintenance program
 ii  fdisk                                2.38.1-4                        arm64        collection of partitioning utilities
-ii  file                                 1:5.41-4                        arm64        Recognize the type of data in a file using "magic" numbers
+ii  file                                 1:5.44-1                        arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                            4.9.0-4                         arm64        utilities for finding files--find, xargs
 ii  firmware-atheros                     20221214-3                      all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-misc-nonfree                20221214-3                      all          Binary firmware for various drivers in the Linux kernel
@@ -252,8 +252,8 @@ ii  liblsan0:arm64                       12.2.0-14                       arm64  
 ii  libltdl7:arm64                       2.4.7-5                         arm64        System independent dlopen wrapper for GNU libtool
 ii  liblz4-1:arm64                       1.9.4-1                         arm64        Fast LZ compression algorithm library - runtime
 ii  liblzma5:arm64                       5.4.0-0.1                       arm64        XZ-format compression library
-ii  libmagic-mgc                         1:5.41-4                        arm64        File type determination library using "magic" numbers (compiled magic file)
-ii  libmagic1:arm64                      1:5.41-4                        arm64        Recognize the type of data in a file using "magic" numbers - library
+ii  libmagic-mgc                         1:5.44-1                        arm64        File type determination library using "magic" numbers (compiled magic file)
+ii  libmagic1:arm64                      1:5.44-1                        arm64        Recognize the type of data in a file using "magic" numbers - library
 ii  libmd0:arm64                         1.0.4-2                         arm64        message digest functions from BSD systems - shared library
 ii  libmm-glib0:arm64                    1.20.4-1                        arm64        D-Bus service for managing modems - shared libraries
 ii  libmnl0:arm64                        1.0.4-3                         arm64        minimalistic Netlink communication library
@@ -509,7 +509,7 @@ ii  tasksel                              3.71                            all    
 ii  tasksel-data                         3.71                            all          official tasks used for installation of Debian systems
 ii  tqftpserv                            1.0-1                           arm64        TFTP server implementation for the QRTR protocol
 ii  trace-cmd                            3.1.4-1                         arm64        Utility for retrieving and analyzing function tracing in the kernel
-ii  tzdata                               2022g-1                         all          time zone and daylight-saving time data
+ii  tzdata                               2022g-2                         all          time zone and daylight-saving time data
 ii  ucf                                  3.0043                          all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                 252.4-1                         arm64        /dev/ and hotplug management daemon
 ii  unzip                                6.0-27                          arm64        De-archiver for .zip files
