@@ -31,7 +31,7 @@ ii  cpp-12                               12.2.0-14                       arm64  
 ii  cpufrequtils                         008-2                           arm64        utilities to deal with the cpufreq Linux kernel feature
 ii  cron                                 3.0pl1-156                      arm64        process scheduling daemon
 ii  cron-daemon-common                   3.0pl1-156                      all          process scheduling daemon's configuration files
-ii  curl                                 7.87.0-1                        arm64        command line tool for transferring data with URL syntax
+ii  curl                                 7.87.0-2                        arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.12-2                        arm64        POSIX-compliant shell
 ii  dbus                                 1.14.4-1                        arm64        simple interprocess messaging system (system message bus)
 ii  dbus-bin                             1.14.4-1                        arm64        simple interprocess messaging system (command line utilities)
@@ -57,7 +57,7 @@ ii  evtest                               1:1.35-1                        arm64  
 ii  fastrpc                              0.1-1                           arm64        Qualcomm FastRPC applications and library
 ii  fbset                                2.1-33                          arm64        framebuffer device maintenance program
 ii  fdisk                                2.38.1-4                        arm64        collection of partitioning utilities
-ii  file                                 1:5.44-1                        arm64        Recognize the type of data in a file using "magic" numbers
+ii  file                                 1:5.44-2                        arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                            4.9.0-4                         arm64        utilities for finding files--find, xargs
 ii  firmware-atheros                     20221214-3                      all          Binary firmware for Qualcomm Atheros wireless cards
 ii  firmware-misc-nonfree                20221214-3                      all          Binary firmware for various drivers in the Linux kernel
@@ -168,8 +168,8 @@ ii  libcryptsetup12:arm64                2:2.6.0-2                       arm64  
 ii  libctf-nobfd0:arm64                  2.40-2                          arm64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:arm64                        2.40-2                          arm64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcups2:arm64                       2.4.2-1+b2                      arm64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3-gnutls:arm64                7.87.0-1                        arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4:arm64                       7.87.0-1                        arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3-gnutls:arm64                7.87.0-2                        arm64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4:arm64                       7.87.0-2                        arm64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:arm64                     0.2.13-2+b1                     arm64        Double-array trie library
 ii  libdav1d6:arm64                      1.0.0-2                         arm64        fast and small AV1 video stream decoder (shared library)
 ii  libdb5.3:arm64                       5.3.28+dfsg1-0.10               arm64        Berkeley v5.3 Database Libraries [runtime]
@@ -252,8 +252,8 @@ ii  liblsan0:arm64                       12.2.0-14                       arm64  
 ii  libltdl7:arm64                       2.4.7-5                         arm64        System independent dlopen wrapper for GNU libtool
 ii  liblz4-1:arm64                       1.9.4-1                         arm64        Fast LZ compression algorithm library - runtime
 ii  liblzma5:arm64                       5.4.1-0.0                       arm64        XZ-format compression library
-ii  libmagic-mgc                         1:5.44-1                        arm64        File type determination library using "magic" numbers (compiled magic file)
-ii  libmagic1:arm64                      1:5.44-1                        arm64        Recognize the type of data in a file using "magic" numbers - library
+ii  libmagic-mgc                         1:5.44-2                        arm64        File type determination library using "magic" numbers (compiled magic file)
+ii  libmagic1:arm64                      1:5.44-2                        arm64        Recognize the type of data in a file using "magic" numbers - library
 ii  libmd0:arm64                         1.0.4-2                         arm64        message digest functions from BSD systems - shared library
 ii  libmm-glib0:arm64                    1.20.4-1                        arm64        D-Bus service for managing modems - shared libraries
 ii  libmnl0:arm64                        1.0.4-3                         arm64        minimalistic Netlink communication library
@@ -514,7 +514,7 @@ ii  ucf                                  3.0043                          all    
 ii  udev                                 252.4-1                         arm64        /dev/ and hotplug management daemon
 ii  unzip                                6.0-27                          arm64        De-archiver for .zip files
 ii  usbutils                             1:014-1                         arm64        Linux USB utilities
-ii  user-setup                           1.91                            all          Set up initial user and password
+ii  user-setup                           1.92                            all          Set up initial user and password
 ii  usrmerge                             35                              all          Convert the system to the merged /usr directories scheme
 ii  util-linux                           2.38.1-4                        arm64        miscellaneous system utilities
 ii  util-linux-extra                     2.38.1-4                        arm64        interactive login tools
