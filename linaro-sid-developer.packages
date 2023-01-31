@@ -500,7 +500,7 @@ ii  sgml-base                            1.31                            all    
 ii  shared-mime-info                     2.2-1                           arm64        FreeDesktop.org shared MIME database and spec
 ii  ssh-import-id                        5.10-1                          all          securely retrieve an SSH public key and install it locally
 ii  startpar                             0.65-1+b1                       arm64        run processes in parallel and multiplex their output
-ii  strace                               5.10-1                          arm64        System call tracer
+ii  strace                               6.1-0.1                         arm64        System call tracer
 ii  sudo                                 1.9.12p2-1                      arm64        Provide limited super user privileges to specific users
 ii  systemd                              252.5-2                         arm64        system and service manager
 ii  systemd-sysv                         252.5-2                         arm64        system and service manager - SysV compatibility symlinks
