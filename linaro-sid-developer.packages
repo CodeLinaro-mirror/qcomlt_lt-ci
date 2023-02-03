@@ -235,7 +235,7 @@ ii  libiw30:arm64                        30~pre9-14                      arm64  
 ii  libjack-jackd2-0:arm64               1.9.21~dfsg-2                   arm64        JACK Audio Connection Kit (libraries)
 ii  libjansson4:arm64                    2.14-2                          arm64        C library for encoding, decoding and manipulating JSON data
 ii  libjbig0:arm64                       2.1-6.1                         arm64        JBIGkit libraries
-ii  libjpeg62-turbo:arm64                1:2.1.5-1                       arm64        libjpeg-turbo JPEG runtime library
+ii  libjpeg62-turbo:arm64                1:2.1.5-2                       arm64        libjpeg-turbo JPEG runtime library
 ii  libjson-c5:arm64                     0.16-2                          arm64        JSON manipulation library - shared library
 ii  libjxl0.7:arm64                      0.7.0-10                        arm64        JPEG XL Image Coding System - "JXL" (shared libraries)
 ii  libk5crypto3:arm64                   1.20.1-1                        arm64        MIT Kerberos runtime libraries - Crypto Library
@@ -429,7 +429,7 @@ ii  lsof                                 4.95.0-1                        arm64  
 ii  make                                 4.3-4.1                         arm64        utility for directing compilation
 ii  makedev                              2.3.1-97                        all          creates device files in /dev
 ii  mawk                                 1.3.4.20200120-3.1              arm64        Pattern scanning and text processing language
-ii  media-types                          8.0.0                           all          List of standard media types and their usual file extension
+ii  media-types                          9.0.0                           all          List of standard media types and their usual file extension
 ii  mount                                2.38.1-4                        arm64        tools for mounting and manipulating filesystems
 ii  nano                                 7.2-1                           arm64        small, friendly text editor inspired by Pico
 ii  ncurses-base                         6.4-2                           all          basic terminal type definitions
