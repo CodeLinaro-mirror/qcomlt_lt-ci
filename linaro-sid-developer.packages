@@ -4,7 +4,7 @@ Desired=Unknown/Install/Remove/Purge/Hold
 ||/ Name                                 Version                         Architecture Description
 +++-====================================-===============================-============-================================================================================
 ii  96boards-tools-common                0.9                             all          common files used by 96boards
-ii  adduser                              3.130                           all          add and remove users and groups
+ii  adduser                              3.131                           all          add and remove users and groups
 ii  anacron                              2.3-36                          arm64        cron-like program that doesn't go by time
 ii  apt                                  2.5.5                           arm64        commandline package manager
 ii  apt-utils                            2.5.5                           arm64        package management related utility programs
@@ -49,8 +49,8 @@ ii  dirmngr                              2.2.40-1                        arm64  
 ii  dmidecode                            3.4-1                           arm64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.185-2                    arm64        Linux Kernel Device Mapper userspace library
 ii  dnsmasq-base                         2.89-1                          arm64        Small caching DNS proxy and DHCP/TFTP server
-ii  dpkg                                 1.21.19                         arm64        Debian package management system
-ii  dpkg-dev                             1.21.19                         all          Debian package development tools
+ii  dpkg                                 1.21.20                         arm64        Debian package management system
+ii  dpkg-dev                             1.21.20                         all          Debian package development tools
 ii  e2fsprogs                            1.47.0-1                        arm64        ext2/ext3/ext4 file system utilities
 ii  eject                                2.38.1-4                        arm64        ejects CDs and operates CD-Changers under Linux
 ii  evtest                               1:1.35-1                        arm64        utility to monitor Linux input device events
@@ -68,7 +68,7 @@ ii  firmware-qcom-rb5                    1:20210331-v4+linaro4           all    
 ii  firmware-qcom-soc                    20230117-2                      all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                           2.14.1-4                        arm64        generic font configuration library - support binaries
 ii  fontconfig-config                    2.14.1-4                        arm64        generic font configuration library - configuration
-ii  fonts-dejavu-core                    2.37-2                          all          Vera font family derivate with additional characters
+ii  fonts-dejavu-core                    2.37-3                          all          Vera font family derivate with additional characters
 ii  g++                                  4:12.2.0-3                      arm64        GNU C++ compiler
 ii  g++-12                               12.2.0-14                       arm64        GNU C++ compiler
 ii  gcc                                  4:12.2.0-3                      arm64        GNU C compiler
@@ -179,7 +179,7 @@ ii  libdebuginfod-common                 0.188-2.1                       all    
 ii  libdebuginfod1:arm64                 0.188-2.1                       arm64        library to interact with debuginfod (development files)
 ii  libdeflate0:arm64                    1.14-1                          arm64        fast, whole-buffer DEFLATE-based compression and decompression
 ii  libdevmapper1.02.1:arm64             2:1.02.185-2                    arm64        Linux Kernel Device Mapper userspace library
-ii  libdpkg-perl                         1.21.19                         all          Dpkg perl modules
+ii  libdpkg-perl                         1.21.20                         all          Dpkg perl modules
 ii  libdrm-common                        2.4.114-1                       all          Userspace interface to kernel DRM services -- common files
 ii  libdrm2:arm64                        2.4.114-1                       arm64        Userspace interface to kernel DRM services -- runtime
 ii  libduktape207:arm64                  2.7.0-1+b1                      arm64        embeddable Javascript engine, library
