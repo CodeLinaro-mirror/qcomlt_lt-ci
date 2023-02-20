@@ -245,7 +245,7 @@ ii  libkmod2:arm64                       30+20221128-1                   arm64  
 ii  libkrb5-3:arm64                      1.20.1-1                        arm64        MIT Kerberos runtime libraries
 ii  libkrb5support0:arm64                1.20.1-1                        arm64        MIT Kerberos runtime libraries - Support library
 ii  libksba8:arm64                       1.6.3-2                         arm64        X.509 and CMS support library
-ii  liblcms2-2:arm64                     2.14-1+b1                       arm64        Little CMS 2 color management library
+ii  liblcms2-2:arm64                     2.14-2                          arm64        Little CMS 2 color management library
 ii  libldap-2.5-0:arm64                  2.5.13+dfsg-5                   arm64        OpenLDAP libraries
 ii  liblerc4:arm64                       4.0.0+ds-2                      arm64        Limited Error Raster Compression library
 ii  liblocale-gettext-perl               1.07-5                          arm64        module using libc functions for internationalization in Perl
@@ -453,7 +453,6 @@ ii  parted                               3.5-3                           arm64  
 ii  passwd                               1:4.13+dfsg1-1                  arm64        change and administer password and group data
 ii  patch                                2.7.6-7                         arm64        Apply a diff file to an original
 ii  pci.ids                              0.0~2023.02.11-1                all          PCI ID Repository
-ii  pd-mapper                            0.0+11gd7fe25f-1                arm64        pd-mapper QMI service
 ii  perl                                 5.36.0-7                        arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                            5.36.0-7                        arm64        minimal Perl system
 ii  perl-modules-5.36                    5.36.0-7                        all          Core Perl modules
@@ -462,6 +461,7 @@ ii  polkitd                              122-3                           arm64  
 ii  powerdebug                           0.7.0-2013.08-2                 arm64        tool to display regulator, sensor and clock information
 ii  powertop                             2.14-1+b2                       arm64        diagnose issues with power consumption and management
 ii  procps                               2:4.0.3-1                       arm64        /proc file system utilities
+ii  protection-domain-mapper             1.0-4                           arm64        Qualcomm Protection Domain mapper service
 ii  psmisc                               23.6-1                          arm64        utilities that use the proc file system
 ii  pulseaudio                           16.1+dfsg1-2+b1                 arm64        PulseAudio sound server
 ii  pulseaudio-module-bluetooth          16.1+dfsg1-2+b1                 arm64        Bluetooth module for PulseAudio sound server
@@ -483,7 +483,7 @@ ii  python3-urllib3                      1.26.12-1                       all    
 ii  python3-yaml                         6.0-3+b2                        arm64        YAML parser and emitter for Python3
 ii  python3.11                           3.11.2-4                        arm64        Interactive high-level object-oriented language (version 3.11)
 ii  python3.11-minimal                   3.11.2-4                        arm64        Minimal subset of the Python language (version 3.11)
-ii  qrtr                                 0.3+47g9dc7a88-1                arm64        QRTR applications
+ii  qrtr-tools                           1.0-2                           arm64        Userspace reference for QRTR -- tools and services
 ii  read-edid                            3.0.2-1.1                       arm64        hardware information-gathering tool for VESA PnP monitors
 ii  readline-common                      8.2-1.3                         all          GNU readline and history libraries, common files
 ii  resolvconf                           1.91+nmu1                       all          name server information handler
