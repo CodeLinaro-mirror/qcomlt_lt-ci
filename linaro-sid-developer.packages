@@ -29,8 +29,8 @@ ii  cpio                                 2.13+dfsg-7.1                          
 ii  cpp                                  4:12.2.0-3                                  arm64        GNU C preprocessor (cpp)
 ii  cpp-12                               12.2.0-14                                   arm64        GNU C preprocessor
 ii  cpufrequtils                         008-2                                       arm64        utilities to deal with the cpufreq Linux kernel feature
-ii  cron                                 3.0pl1-160                                  arm64        process scheduling daemon
-ii  cron-daemon-common                   3.0pl1-160                                  all          process scheduling daemon's configuration files
+ii  cron                                 3.0pl1-161                                  arm64        process scheduling daemon
+ii  cron-daemon-common                   3.0pl1-161                                  all          process scheduling daemon's configuration files
 ii  curl                                 7.88.1-1                                    arm64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.12-2                                    arm64        POSIX-compliant shell
 ii  dbus                                 1.14.6-1                                    arm64        simple interprocess messaging system (system message bus)
@@ -491,7 +491,7 @@ ii  rfkill                               2.38.1-5                               
 ii  rmtfs                                1.0-2                                       arm64        Qualcomm Remote Filesystem Service implementation
 ii  rpcsvc-proto                         1.4.3-1                                     arm64        RPC protocol compiler and definitions
 ii  rsync                                3.2.7-1                                     arm64        fast, versatile, remote (and local) file-copying tool
-ii  rsyslog                              8.2212.0-1                                  arm64        reliable system and kernel logging daemon
+ii  rsyslog                              8.2302.0-1                                  arm64        reliable system and kernel logging daemon
 ii  runit-helper                         2.15.2                                      all          dh-runit implementation detail
 ii  sed                                  4.9-1                                       arm64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                       0.0.17+nmu1                                 all          Utilities for sensible alternative selection
