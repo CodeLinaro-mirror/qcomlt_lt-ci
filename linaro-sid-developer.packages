@@ -20,7 +20,7 @@ ii  bluez                                5.66-1                                 
 ii  bsdutils                             1:2.38.1-5                                  arm64        basic utilities from 4.4BSD-Lite
 ii  build-essential                      12.9                                        arm64        Informational list of build-essential packages
 ii  bzip2                                1.0.8-5+b1                                  arm64        high-quality block-sorting file compressor - utilities
-ii  ca-certificates                      20211016                                    all          Common CA certificates
+ii  ca-certificates                      20230311                                    all          Common CA certificates
 ii  ca-certificates-java                 20230103                                    all          Common CA certificates (JKS keystore)
 ii  console-setup                        1.217                                       all          console font and keymap setup program
 ii  console-setup-linux                  1.217                                       all          Linux specific part of console-setup
@@ -68,7 +68,7 @@ ii  firmware-qcom-rb5                    1:20210331-v4+linaro4                  
 ii  firmware-qcom-soc                    20230210-2                                  all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                           2.14.1-4                                    arm64        generic font configuration library - support binaries
 ii  fontconfig-config                    2.14.1-4                                    arm64        generic font configuration library - configuration
-ii  fonts-dejavu-core                    2.37-5                                      all          Vera font family derivate with additional characters
+ii  fonts-dejavu-core                    2.37-6                                      all          Vera font family derivate with additional characters
 ii  g++                                  4:12.2.0-3                                  arm64        GNU C++ compiler
 ii  g++-12                               12.2.0-14                                   arm64        GNU C++ compiler
 ii  gcc                                  4:12.2.0-3                                  arm64        GNU C compiler
@@ -272,7 +272,7 @@ ii  libnettle8:arm64                     3.8.1-2                                
 ii  libnewt0.52:arm64                    0.52.23-1+b1                                arm64        Not Erik's Windowing Toolkit - text mode windowing with slang
 ii  libnfnetlink0:arm64                  1.0.2-2                                     arm64        Netfilter netlink library
 ii  libnftables1:arm64                   1.0.6-2                                     arm64        Netfilter nftables high level userspace API library
-ii  libnftnl11:arm64                     1.2.4-2                                     arm64        Netfilter nftables userspace API library
+ii  libnftnl11:arm64                     1.2.5-1                                     arm64        Netfilter nftables userspace API library
 ii  libnghttp2-14:arm64                  1.52.0-1                                    arm64        library implementing HTTP/2 protocol (shared library)
 ii  libnl-3-200:arm64                    3.7.0-0.2+b1                                arm64        library for dealing with netlink sockets
 ii  libnl-genl-3-200:arm64               3.7.0-0.2+b1                                arm64        library for dealing with netlink sockets - generic netlink
