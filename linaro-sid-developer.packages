@@ -59,13 +59,13 @@ ii  fbset                                2.1-33                                 
 ii  fdisk                                2.38.1-5                                    arm64        collection of partitioning utilities
 ii  file                                 1:5.44-3                                    arm64        Recognize the type of data in a file using "magic" numbers
 ii  findutils                            4.9.0-4                                     arm64        utilities for finding files--find, xargs
-ii  firmware-atheros                     20230210-3                                  all          Binary firmware for Qualcomm Atheros wireless cards
-ii  firmware-misc-nonfree                20230210-3                                  all          Binary firmware for various drivers in the Linux kernel
+ii  firmware-atheros                     20230210-4                                  all          Binary firmware for Qualcomm Atheros wireless cards
+ii  firmware-misc-nonfree                20230210-4                                  all          Binary firmware for various drivers in the Linux kernel
 ii  firmware-qcom-dragonboard410c        1034.2.1-7                                  all          Binary firmware for various Qualcomm drivers used on Dragonboard 410c
 ii  firmware-qcom-dragonboard820c        01700.1-5                                   all          Binary firmware for various Qualcomm drivers used on Dragonboard 820c
 ii  firmware-qcom-dragonboard845c        20190529180356-v4+linaro8                   all          Binary firmware for various Qualcomm drivers used on Dragonboard 845c
 ii  firmware-qcom-rb5                    1:20210331-v4+linaro4                       all          Binary firmware for various Qualcomm drivers used on Robotics RB5
-ii  firmware-qcom-soc                    20230210-3                                  all          Binary firmware for Qualcomm SoCs
+ii  firmware-qcom-soc                    20230210-4                                  all          Binary firmware for Qualcomm SoCs
 ii  fontconfig                           2.14.1-4                                    arm64        generic font configuration library - support binaries
 ii  fontconfig-config                    2.14.1-4                                    arm64        generic font configuration library - configuration
 ii  fonts-dejavu-core                    2.37-6                                      all          Vera font family derivate with additional characters
