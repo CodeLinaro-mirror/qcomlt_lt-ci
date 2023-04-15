@@ -136,8 +136,8 @@ ii  libaudit1:arm64                      1:3.0.9-1                              
 ii  libavahi-client3:arm64               0.8-9                                       arm64        Avahi client library
 ii  libavahi-common-data:arm64           0.8-9                                       arm64        Avahi common data files
 ii  libavahi-common3:arm64               0.8-9                                       arm64        Avahi common library
-ii  libavcodec59:arm64                   7:5.1.2-3                                   arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
-ii  libavutil57:arm64                    7:5.1.2-3                                   arm64        FFmpeg library with functions for simplifying programming - runtime files
+ii  libavcodec59:arm64                   7:5.1.3-1                                   arm64        FFmpeg library with de/encoders for audio/video codecs - runtime files
+ii  libavutil57:arm64                    7:5.1.3-1                                   arm64        FFmpeg library with functions for simplifying programming - runtime files
 ii  libbabeltrace1:arm64                 1.5.11-1+b2                                 arm64        Babeltrace conversion libraries
 ii  libbinutils:arm64                    2.40-2                                      arm64        GNU binary utilities (private shared library)
 ii  libblkid1:arm64                      2.38.1-5+b1                                 arm64        block device ID library
@@ -209,7 +209,7 @@ ii  libgdk-pixbuf-2.0-0:arm64            2.42.10+dfsg-1+b1                      
 ii  libgdk-pixbuf2.0-common              2.42.10+dfsg-1                              all          GDK Pixbuf library - data files
 ii  libglib2.0-0:arm64                   2.74.6-2                                    arm64        GLib library of C routines
 ii  libgmp10:arm64                       2:6.2.1+dfsg1-1.1                           arm64        Multiprecision arithmetic library
-ii  libgnutls30:arm64                    3.7.9-1                                     arm64        GNU TLS library - main runtime library
+ii  libgnutls30:arm64                    3.7.9-2                                     arm64        GNU TLS library - main runtime library
 ii  libgomp1:arm64                       12.2.0-14                                   arm64        GCC OpenMP (GOMP) support library
 ii  libgpg-error0:arm64                  1.46-1                                      arm64        GnuPG development runtime library
 ii  libgpm2:arm64                        1.20.7-10+b1                                arm64        General Purpose Mouse - shared library
@@ -301,7 +301,7 @@ ii  libpangoft2-1.0-0:arm64              1.50.12+ds-1                           
 ii  libparted2:arm64                     3.5-3                                       arm64        disk partition manipulator - shared library
 ii  libpci3:arm64                        1:3.9.0-4                                   arm64        PCI utilities (shared library)
 ii  libpcre2-8-0:arm64                   10.42-1                                     arm64        New Perl Compatible Regular Expression Library- 8 bit runtime files
-ii  libpcsclite1:arm64                   1.9.9-1                                     arm64        Middleware to access a smart card using PC/SC (library)
+ii  libpcsclite1:arm64                   1.9.9-2                                     arm64        Middleware to access a smart card using PC/SC (library)
 ii  libperl5.36:arm64                    5.36.0-7                                    arm64        shared Perl library
 ii  libpixman-1-0:arm64                  0.42.2-1                                    arm64        pixel-manipulation library for X and cairo
 ii  libpng16-16:arm64                    1.6.39-2                                    arm64        PNG library - runtime (version 1.6)
@@ -351,7 +351,7 @@ ii  libssl3:arm64                        3.0.8-1                                
 ii  libstdc++-12-dev:arm64               12.2.0-14                                   arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                     12.2.0-14                                   arm64        GNU Standard C++ Library v3
 ii  libsvtav1enc1:arm64                  1.4.1+dfsg-1                                arm64        Scalable Video Technology for AV1 (libsvtav1enc shared library)
-ii  libswresample4:arm64                 7:5.1.2-3                                   arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
+ii  libswresample4:arm64                 7:5.1.3-1                                   arm64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
 ii  libsystemd-shared:arm64              252.6-1                                     arm64        systemd shared private library
 ii  libsystemd0:arm64                    252.6-1                                     arm64        systemd utility library
 ii  libtasn1-6:arm64                     4.19.0-2                                    arm64        Manage ASN.1 structures (runtime)
@@ -394,7 +394,7 @@ ii  libwrap0:arm64                       7.6.q-32                               
 ii  libx11-6:arm64                       2:1.8.4-2                                   arm64        X11 client-side library
 ii  libx11-data                          2:1.8.4-2                                   all          X11 client-side library
 ii  libx11-xcb1:arm64                    2:1.8.4-2                                   arm64        Xlib/XCB interface library
-ii  libx264-164:arm64                    2:0.164.3095+gitbaee400-2+b1                arm64        x264 video coding library
+ii  libx264-164:arm64                    2:0.164.3095+gitbaee400-3                   arm64        x264 video coding library
 ii  libx265-199:arm64                    3.5-2+b1                                    arm64        H.265/HEVC video stream encoder (shared library)
 ii  libxau6:arm64                        1:1.0.9-1                                   arm64        X11 authorisation library
 ii  libxcb-dri3-0:arm64                  1.15-1                                      arm64        X C Binding, dri3 extension
@@ -510,7 +510,7 @@ ii  tasksel                              3.72                                   
 ii  tasksel-data                         3.72                                        all          official tasks used for installation of Debian systems
 ii  tqftpserv                            1.0-4                                       arm64        TFTP server implementation for the QRTR protocol
 ii  trace-cmd                            3.1.6-1                                     arm64        Utility for retrieving and analyzing function tracing in the kernel
-ii  tzdata                               2023c-2                                     all          time zone and daylight-saving time data
+ii  tzdata                               2023c-3                                     all          time zone and daylight-saving time data
 ii  ucf                                  3.0043+nmu1                                 all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                 252.6-1                                     arm64        /dev/ and hotplug management daemon
 ii  unzip                                6.0-28                                      arm64        De-archiver for .zip files
