@@ -404,7 +404,7 @@ ii  libxcb1:arm64                        1.15-1                                 
 ii  libxdmcp6:arm64                      1:1.1.2-3                                   arm64        X11 Display Manager Control Protocol library
 ii  libxext6:arm64                       2:1.3.4-1+b1                                arm64        X11 miscellaneous extension library
 ii  libxfixes3:arm64                     1:6.0.0-2                                   arm64        X11 miscellaneous 'fixes' extension library
-ii  libxml2:arm64                        2.9.14+dfsg-1.1+b3                          arm64        GNOME XML library
+ii  libxml2:arm64                        2.9.14+dfsg-1.2                             arm64        GNOME XML library
 ii  libxrender1:arm64                    1:0.9.10-1.1                                arm64        X Rendering Extension client library
 ii  libxtables12:arm64                   1.8.9-2                                     arm64        netfilter xtables library
 ii  libxtst6:arm64                       2:1.2.3-1.1                                 arm64        X11 Testing -- Record extension library
